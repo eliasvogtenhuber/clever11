@@ -235,7 +235,7 @@
       [['Herzkammern', 'Heart ventricles'], 2], [['Lendenwirbel', 'Lumbar vertebrae'], 5]
     ] },
     { id: 'n-num-strings', type: 'num', q: ['Wie viele Saiten hat das Instrument (Standard)?', 'How many strings does the instrument have (standard)?'], o: [
-      [['Gitarre', 'Guitar'], 6], [['Violine', 'Violin'], 4], ['Banjo', 5], ['Balalaika', 3], [['Konzertharfe', 'Concert harp'], 47], [['Mandoline', 'Mandolin'], 8], [['Zwölfsaitige Gitarre', '12-string guitar'], 12],
+      [['Gitarre', 'Guitar'], 6], [['Violine', 'Violin'], 4], ['Banjo', 5], ['Balalaika', 3], [['Konzertharfe', 'Concert harp'], 47], [['Mandoline', 'Mandolin'], 8], [['Kontrabass', 'Double bass'], 4],
       ['Ukulele', 4], [['Bratsche', 'Viola'], 4], [['E-Bass', 'Bass guitar'], 4], ['Cello', 4]
     ] },
     { id: 'n-num-logos', type: 'num', q: ['Wie viele? (Logos und Flaggen)', 'How many? (logos and flags)'], o: [
@@ -262,7 +262,7 @@
       [['Infinity-Steine (Marvel)', 'Infinity Stones (Marvel)'], 6], [['Bremer Stadtmusikanten', 'Town Musicians of Bremen'], 4], [['Kinder der Simpsons', 'Simpson children'], 3], [['Geißlein beim Wolf', 'Little goats in “The Wolf and the Seven Young Goats”'], 7]
     ] },
     { id: 'n-num-geography', type: 'num', q: ['Wie viele? (Geografie)', 'How many? (geography)'], o: [
-      [['Kontinente (7-Kontinente-Modell)', 'Continents (7-continent model)'], 7], [['Ozeane', 'Oceans'], 5], [['Staaten in Afrika', 'Countries in Africa'], 54], [['Zeitzonen Russlands', 'Time zones in Russia'], 11],
+      [['Länder, durch die die Donau fließt', 'Countries the Danube flows through'], 10], [['Ozeane', 'Oceans'], 5], [['Staaten in Afrika', 'Countries in Africa'], 54], [['Zeitzonen Russlands', 'Time zones in Russia'], 11],
       [['Staaten in Südamerika', 'Countries in South America'], 12], [['Nachbarländer Deutschlands', 'Countries bordering Germany'], 9], [['Nachbarländer Österreichs', 'Countries bordering Austria'], 8],
       [['Staaten in Mittelamerika', 'Countries in Central America'], 7], [['Große Seen Nordamerikas', 'Great Lakes of North America'], 5], [['Hauptinseln Hawaiis', 'Main Hawaiian islands'], 8], [['Nachbarländer der Schweiz', 'Countries bordering Switzerland'], 5]
     ] },
@@ -322,9 +322,9 @@
       ['IX', 9], ['XIV', 14], ['XL', 40], ['L', 50], ['XC', 90], ['C', 100], ['CD', 400], ['D', 500], ['M', 1000], ['MCM', 1900], ['MMXXVI', 2026]
     ] },
     { id: 'n-num-century', type: 'num', q: ['In welchem Jahrhundert (n. Chr.) geschah das?', 'In which century (AD) did this happen?'], o: [
-      [['Untergang des Weströmischen Reichs (476)', 'Fall of the Western Roman Empire (476)'], 5], [['Bau der Hagia Sophia (537)', 'Hagia Sophia built (537)'], 6], [['Hidschra Mohammeds (622)', 'Muhammad’s Hijra (622)'], 7],
-      [['Normannische Eroberung Englands', 'Norman conquest of England'], 11], [['Magna Carta', 'Magna Carta'], 13], [['Große Pestwelle in Europa', 'Black Death in Europe'], 14], [['Kolumbus erreicht Amerika', 'Columbus reaches the Americas'], 15],
-      [['Luthers 95 Thesen', 'Luther’s 95 Theses'], 16], [['Westfälischer Friede', 'Peace of Westphalia'], 17], [['Französische Revolution', 'French Revolution'], 18], [['Gründung des Deutschen Reichs', 'Founding of the German Empire'], 19]
+      [['Untergang des Weströmischen Reichs', 'Fall of the Western Roman Empire'], 5, '476'], [['Bau der Hagia Sophia', 'Hagia Sophia built'], 6, '537'], [['Hidschra Mohammeds', 'Muhammad’s Hijra'], 7, '622'],
+      [['Normannische Eroberung Englands', 'Norman conquest of England'], 11, '1066'], ['Magna Carta', 13, '1215'], [['Große Pestwelle in Europa', 'Black Death in Europe'], 14, '1347–1351'], [['Kolumbus erreicht Amerika', 'Columbus reaches the Americas'], 15, '1492'],
+      [['Luthers 95 Thesen', 'Luther’s 95 Theses'], 16, '1517'], [['Westfälischer Friede', 'Peace of Westphalia'], 17, '1648'], [['Französische Revolution', 'French Revolution'], 18, '1789'], [['Gründung des Deutschen Reichs', 'Founding of the German Empire'], 19, '1871']
     ] },
     { id: 'n-num-distances', type: 'num', q: ['Wie viele? (Sport und Distanzen)', 'How many? (sport and distances)'], o: [
       [['Kilometer eines Marathons (abgerundet)', 'Kilometres in a marathon (rounded down)'], 42], [['Kilometer eines Halbmarathons (abgerundet)', 'Kilometres in a half marathon (rounded down)'], 21],

@@ -680,7 +680,7 @@
       [['Buchdruck mit beweglichen Lettern (Europa)', 'Movable-type printing press (Europe)'], ['Johannes Gutenberg', 'Gutenberg']],
       [['Gravitationsgesetz', 'Law of universal gravitation'], ['Isaac Newton', 'Newton']],
       [['Evolutionstheorie (natürliche Selektion)', 'Theory of evolution (natural selection)'], ['Charles Darwin', 'Darwin', 'Alfred Russel Wallace', 'Wallace']],
-      [['Röntgenstrahlen', 'X-rays'], ['Wilhelm Conrad Röntgen', 'Röntgen', 'Roentgen', 'Wilhelm Röntgen']],
+      [['X-Strahlen (1895)', 'X-rays (1895)'], ['Wilhelm Conrad Röntgen', 'Röntgen', 'Roentgen', 'Wilhelm Röntgen']],
       [['Erstes Automobil mit Verbrennungsmotor (Patent 1886)', 'First petrol-engine automobile (patent 1886)'], ['Carl Benz', 'Karl Benz', 'Benz']],
       [['Dynamit', 'Dynamite'], ['Alfred Nobel', 'Nobel']],
       [['Periodensystem der Elemente', 'Periodic table of the elements'], [['Dmitri Mendelejew', 'Dmitri Mendeleev'], 'Mendelejew', 'Mendeleev', 'Mendeleyev', 'Lothar Meyer', 'Meyer']]
@@ -697,7 +697,7 @@
       ['Darth Vader', [['Star Wars', 'Star Wars'], 'Krieg der Sterne']],
       ['Elsa', [['Die Eiskönigin', 'Frozen'], 'Eiskönigin', 'Die Eiskönigin – Völlig unverfroren']],
       [['Dorie (blauer Fisch)', 'Dory (blue fish)'], [['Findet Nemo', 'Finding Nemo'], 'Findet Dorie', 'Finding Dory']],
-      ['Hannibal Lecter', [['Das Schweigen der Lämmer', 'The Silence of the Lambs'], 'Schweigen der Lämmer', 'Silence of the Lambs', 'Hannibal', 'Roter Drache', 'Red Dragon']],
+      ['Hannibal Lecter', [['Das Schweigen der Lämmer', 'The Silence of the Lambs'], 'Schweigen der Lämmer', 'Silence of the Lambs', 'Roter Drache', 'Red Dragon']],
       ['Marty McFly', [['Zurück in die Zukunft', 'Back to the Future']]],
       ['Neo', [['Matrix', 'The Matrix']]],
       ['Gollum', [['Der Herr der Ringe', 'The Lord of the Rings'], 'Herr der Ringe', 'Lord of the Rings', 'Der Hobbit', 'The Hobbit', 'Hobbit']],
@@ -791,7 +791,7 @@
       ['Hamburg', ['Elbe']], [['Florenz', 'Florence'], ['Arno']], [['Lissabon', 'Lisbon'], [['Tejo', 'Tagus'], 'Tajo']], [['Bagdad', 'Baghdad'], ['Tigris']]
     ] },
     { id: 'sports-terms', type: 'text', q: ['Zu welcher Sportart gehört der Begriff?', 'Which sport does the term belong to?'], o: [
-      ['Birdie', ['Golf']], ['Touchdown', ['American Football', 'Football', 'NFL']], [['Schachmatt', 'Checkmate'], [['Schach', 'Chess']]],
+      ['Birdie', ['Golf']], ['Touchdown', ['American Football', 'Football', 'NFL']], [['Matt', 'Checkmate'], [['Schach', 'Chess']]],
       ['Slam Dunk', ['Basketball']], ['Homerun', ['Baseball', 'Softball']], [['Try (Versuch)', 'Try'], ['Rugby']], ['Ippon', ['Judo', 'Karate']],
       [['Boxenstopp', 'Pit stop'], [['Formel 1', 'Formula 1'], 'F1', 'Motorsport', 'Autorennen', 'Motor racing', 'NASCAR', 'IndyCar']],
       ['Spare', ['Bowling', 'Kegeln']], [['„Love“ (= null Punkte)', '“Love” (= zero points)'], ['Tennis']],

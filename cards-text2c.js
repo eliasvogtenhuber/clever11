@@ -86,7 +86,7 @@ window.CARDS.push(
     [['Erdbeben', 'Earthquakes'], [['Seismologie', 'Seismology']]], [['Familien-Stammbäume', 'Family trees'], [['Genealogie', 'Genealogy'], 'Ahnenforschung', 'Familienforschung']]
   ] },
   { id: 'n-phobias', type: 'text', q: ['Wie heißt die Phobie?', 'What is the phobia called?'], o: [
-    [['Angst vor Spinnen', 'Fear of spiders'], [['Arachnophobie', 'Arachnophobia']]], [['Höhenangst', 'Fear of heights'], [['Akrophobie', 'Acrophobia'], 'Höhenangst']], [['Angst vor engen Räumen', 'Fear of confined spaces'], [['Klaustrophobie', 'Claustrophobia'], 'Platzangst']],
+    [['Angst vor Spinnen', 'Fear of spiders'], [['Arachnophobie', 'Arachnophobia']]], [['Höhenangst', 'Fear of heights'], [['Akrophobie', 'Acrophobia']]], [['Angst vor engen Räumen', 'Fear of confined spaces'], [['Klaustrophobie', 'Claustrophobia'], 'Platzangst']],
     [['Angst vor Fremden bzw. Fremdem', 'Fear of strangers or foreigners'], [['Xenophobie', 'Xenophobia']]], [['Angst vor Wasser', 'Fear of water'], [['Hydrophobie', 'Hydrophobia'], 'Aquaphobie', 'Aquaphobia']], [['Angst vor Schlangen', 'Fear of snakes'], [['Ophiophobie', 'Ophidiophobia'], 'Ophidiophobie']],
     [['Angst vor weiten Plätzen und Menschenmengen', 'Fear of open spaces and crowds'], [['Agoraphobie', 'Agoraphobia']]], [['Angst vor der Zahl 13', 'Fear of the number 13'], [['Triskaidekaphobie', 'Triskaidekaphobia']]],
     [['Angst vor Hunden', 'Fear of dogs'], [['Kynophobie', 'Cynophobia'], 'Cynophobie']], [['Angst vor Feuer', 'Fear of fire'], [['Pyrophobie', 'Pyrophobia']]], [['Angst vor Dunkelheit', 'Fear of the dark'], [['Nyktophobie', 'Nyctophobia'], 'Achluophobie', 'Skotophobie']]
@@ -103,7 +103,7 @@ window.CARDS.push(
     [['Tropischer Wirbelsturm im Atlantik', 'Tropical cyclone in the Atlantic'], [['Hurrikan', 'Hurricane'], 'Orkan']], [['Tropischer Wirbelsturm im Nordwestpazifik', 'Tropical cyclone in the north-west Pacific'], [['Taifun', 'Typhoon']]],
     [['Rüssel-Wirbelsturm über Land', 'Funnel-shaped storm over land'], ['Tornado', 'Windhose', 'Twister']], [['Regenzeit-Wind in Südasien', 'Rainy-season wind in South Asia'], [['Monsun', 'Monsoon']]], [['Heißer Wüstenwind aus der Sahara', 'Hot desert wind from the Sahara'], [['Schirokko', 'Sirocco'], 'Scirocco']],
     [['Pazifisches Klimaphänomen, „das Christkind“', 'Pacific climate pattern, “the Christ child”'], ['El Niño', 'El Nino']], [['Leuchten am Polarhimmel', 'Glowing lights in the polar sky'], [['Polarlicht', 'Aurora'], 'Nordlicht', 'Northern lights', 'Aurora borealis']],
-    [['Eiskörner aus Gewitterwolken', 'Balls of ice from thunderclouds'], [['Hagel', 'Hail']]], [['Luftspiegelung in der Wüste', 'Mirage in the desert'], ['Fata Morgana', 'Mirage', 'Luftspiegelung']]
+    [['Eiskörner aus Gewitterwolken', 'Balls of ice from thunderclouds'], [['Hagel', 'Hail']]], [['Trugbild eines flimmernden Sees in der Wüste', 'Shimmering fake lake seen in the desert'], ['Fata Morgana', 'Mirage', 'Luftspiegelung']]
   ] },
   { id: 'n-mythical-creatures', type: 'text', q: ['Welches Fabelwesen ist gemeint?', 'Which mythical creature is meant?'], o: [
     [['Halb Mensch, halb Pferd', 'Half human, half horse'], [['Zentaur', 'Centaur'], 'Kentaur']], [['Halb Frau, halb Fisch', 'Half woman, half fish'], [['Meerjungfrau', 'Mermaid'], 'Nixe', 'Sirene']],
@@ -125,7 +125,7 @@ window.CARDS.push(
   { id: 'n-muppets', type: 'text', q: ['Wie heißt die Figur (Muppets / Sesamstraße)?', 'What is the character called (Muppets / Sesame Street)?'], o: [
     [['Grüner Frosch, Moderator der Muppet Show', 'Green frog who hosts the Muppet Show'], ['Kermit']], [['Diva-Schwein mit Karateschlag', 'Diva pig with a karate chop'], ['Miss Piggy', 'Piggy']],
     [['Großer gelber Vogel', 'Big yellow bird'], [['Bibo', 'Big Bird'], 'Big Bird', 'Bibo']], [['Wohnt mit Bert zusammen, liebt seine Quietscheente', 'Lives with Bert, loves his rubber duck'], ['Ernie']],
-    [['Ernies Freund, sammelt Büroklammern', 'Ernie’s friend who collects paper clips'], ['Bert']], [['Griesgram in der Mülltonne', 'Grouch who lives in a trash can'], [['Oscar', 'Oscar the Grouch'], 'Oskar']], [['Vampir, der alles zählt', 'Vampire who counts everything'], [['Graf Zahl', 'Count von Count'], 'The Count', 'Graf']],
+    [['Ernies Freund, sammelt Büroklammern', 'Ernie’s friend who collects paper clips'], ['Bert']], [['Griesgram in der Mülltonne', 'Grouch who lives in a trash can'], [['Oscar', 'Oscar the Grouch'], 'Oskar']], [['Vampir, der alles zählt', 'Vampire obsessed with numbers'], [['Graf Zahl', 'Count von Count'], 'The Count', 'Graf']],
     [['Bär, der schlechte Witze reißt', 'Bear who tells bad jokes'], [['Fozzie Bär', 'Fozzie Bear'], 'Fozzie']], [['Blaues Wesen mit Hakennase, liebt Hühner', 'Blue creature with a hooked nose who loves chickens'], ['Gonzo', 'Der große Gonzo', 'The Great Gonzo']],
     [['Wilder Schlagzeuger', 'Wild drummer'], [['Tier', 'Animal']]], [['Zwei alte Herren, die von der Loge aus lästern', 'Two old men heckling from the balcony'], ['Statler und Waldorf', 'Statler & Waldorf', 'Statler and Waldorf']]
   ] },
@@ -149,15 +149,15 @@ window.CARDS.push(
     ['Andrea Bocelli', [['Italien', 'Italy']]], ['Enrique Iglesias', [['Spanien', 'Spain']]]
   ] },
   { id: 'n-fruit-riddles', type: 'text', q: ['Welche Frucht ist gemeint?', 'Which fruit is meant?'], o: [
-    [['Stachelige „Stinkfrucht“ aus Südostasien', 'Spiky “stinky fruit” from South-East Asia'], ['Durian', 'Stinkfrucht']], [['Frucht mit einer Blätterkrone', 'Fruit with a crown of leaves'], [['Ananas', 'Pineapple']]],
+    [['Stachelige „Stinkfrucht“ aus Südostasien', 'Spiky “stinky fruit” from South-East Asia'], ['Durian']], [['Frucht mit einer Blätterkrone', 'Fruit with a crown of leaves'], [['Ananas', 'Pineapple']]],
     [['Braun und haarig, innen grün', 'Brown and hairy, green inside'], ['Kiwi']], [['Rot, die Samen sitzen außen', 'Red, with its seeds on the outside'], [['Erdbeere', 'Strawberry']]], [['Innen voller roter Kerne', 'Full of red seeds inside'], [['Granatapfel', 'Pomegranate']]],
     [['Soll Isaac Newton auf den Kopf gefallen sein', 'Supposedly fell on Isaac Newton’s head'], [['Apfel', 'Apple']]], [['Aufgeschnitten sternförmig', 'Star-shaped when sliced'], [['Sternfrucht', 'Star fruit'], 'Karambole', 'Carambola']],
     [['Pinke Schale, weißes Fleisch mit schwarzen Kernen', 'Pink skin, white flesh with black seeds'], [['Drachenfrucht', 'Dragon fruit'], 'Pitaya', 'Pitahaya']], [['Bittere Zitrusfrucht mit rosa Fleisch', 'Bitter citrus fruit with pink flesh'], ['Grapefruit', 'Pampelmuse']],
     [['Wird zu Halloween geschnitzt', 'Carved at Halloween'], [['Kürbis', 'Pumpkin']]], [['Kleine Beere in einer Papierhülle', 'Small berry in a papery husk'], ['Physalis', 'Kapstachelbeere', 'Cape gooseberry', 'Andenbeere']]
   ] },
   { id: 'n-spices', type: 'text', q: ['Welches Gewürz bzw. Kraut ist gemeint?', 'Which spice or herb is meant?'], o: [
-    [['Gibt Curry die gelbe Farbe', 'Gives curry its yellow colour'], [['Kurkuma', 'Turmeric'], 'Gelbwurz']], [['Getrocknete Rinde, für Zimtsterne', 'Dried bark, for cinnamon stars'], [['Zimt', 'Cinnamon']]], [['Scharfe Schote', 'Hot pod'], ['Chili', 'Peperoni', 'Chilli', 'Pfefferschote']],
-    [['Sternförmige Frucht im Glühwein', 'Star-shaped fruit in mulled wine'], [['Sternanis', 'Star anise']]], [['Knolle gegen Vampire', 'Bulb against vampires'], [['Knoblauch', 'Garlic']]], [['Klassisches Pizzakraut', 'Classic pizza herb'], ['Oregano', 'Origano', 'Dost']],
+    [['Gibt Curry die gelbe Farbe', 'Gives curry its yellow colour'], [['Kurkuma', 'Turmeric'], 'Gelbwurz']], [['Getrocknete Rinde, in Apfelstrudel und Milchreis', 'Dried bark used in apple strudel and rice pudding'], [['Zimt', 'Cinnamon']]], [['Scharfe Schote', 'Hot pod'], ['Chili', 'Peperoni', 'Chilli', 'Pfefferschote']],
+    [['Sternförmige Frucht mit Lakritzaroma', 'Star-shaped fruit with a liquorice flavour'], [['Sternanis', 'Star anise']]], [['Knolle gegen Vampire', 'Bulb against vampires'], [['Knoblauch', 'Garlic']]], [['Klassisches Pizzakraut', 'Classic pizza herb'], ['Oregano', 'Origano', 'Dost']],
     [['Kraut für Gurkensalat und Graved Lachs', 'Herb for cucumber salad and gravlax'], ['Dill']], [['Schwarze Körner aus der Mühle', 'Black grains from the grinder'], [['Pfeffer', 'Pepper'], 'Schwarzer Pfeffer', 'Black pepper']],
     [['Grüne Kapseln im Chai-Tee', 'Green pods in chai tea'], [['Kardamom', 'Cardamom']]], [['Scharfe Wurzel, rosa eingelegt zu Sushi', 'Spicy root, pickled pink with sushi'], [['Ingwer', 'Ginger']]], [['Scharfe grüne Paste zu Sushi', 'Hot green paste with sushi'], ['Wasabi']]
   ] },
@@ -177,7 +177,7 @@ window.CARDS.push(
   ] },
   { id: 'n-german-islands', type: 'text', q: ['Welche Insel ist gemeint?', 'Which island is meant?'], o: [
     [['Größte Insel Deutschlands', 'Germany’s largest island'], ['Rügen']], [['Nördlichste Insel Deutschlands', 'Germany’s northernmost island'], ['Sylt']], [['Hochseeinsel mit roten Felsen („Lange Anna“)', 'Offshore island with red cliffs (“Lange Anna”)'], ['Helgoland', 'Heligoland']],
-    [['Blumeninsel im Bodensee', 'Flower island in Lake Constance'], ['Mainau']], [['Klosterinsel im Bodensee (UNESCO)', 'Monastery island in Lake Constance (UNESCO)'], ['Reichenau']], [['Chiemsee-Insel mit Schloss Herrenchiemsee', 'Chiemsee island with Herrenchiemsee Palace'], ['Herreninsel', 'Herrenchiemsee']],
+    [['Blumeninsel im Bodensee', 'Flower island in Lake Constance'], ['Mainau']], [['Klosterinsel im Bodensee (UNESCO)', 'Monastery island in Lake Constance (UNESCO)'], ['Reichenau']], [['Chiemsee-Insel mit Ludwigs II. Versailles-Nachbau', 'Chiemsee island with Ludwig II’s copy of Versailles'], ['Herreninsel', 'Herrenchiemsee']],
     [['Größte der Ostfriesischen Inseln', 'Largest of the East Frisian Islands'], ['Borkum']], [['Insel, die sich Deutschland und Polen teilen', 'Island shared by Germany and Poland'], ['Usedom']], [['Insel in Berlin voller Museen', 'Island in Berlin full of museums'], [['Museumsinsel', 'Museum Island']]],
     [['Ostseeinsel mit der „Kleiderbügel“-Brücke', 'Baltic island with the “coat-hanger” bridge'], ['Fehmarn']], [['Nordfriesische Insel zwischen Sylt und Amrum', 'North Frisian island between Sylt and Amrum'], ['Föhr']]
   ] },
@@ -185,7 +185,7 @@ window.CARDS.push(
     [['„Wetten, dass..?“ (über 100 Folgen)', '“Wetten, dass..?” (over 100 episodes)'], ['Thomas Gottschalk', 'Gottschalk']], ['TV total', ['Stefan Raab', 'Raab']], [['„Wer wird Millionär?“', '“Wer wird Millionär?” (German Who Wants to Be a Millionaire)'], ['Günther Jauch', 'Jauch']],
     ['Germany’s Next Topmodel', ['Heidi Klum', 'Klum']], [['„Deutschland sucht den Superstar“ (Jury) und Modern Talking', '“Deutschland sucht den Superstar” (judge) and Modern Talking'], ['Dieter Bohlen', 'Bohlen']], ['ZDF Magazin Royale', ['Jan Böhmermann', 'Böhmermann']],
     [['„Ich bin dann mal weg“', '“Ich bin dann mal weg” (I’m Off Then)'], ['Hape Kerkeling', 'Kerkeling']], [['„Pappa ante portas“ und Sketche mit Herrn Müller-Lüdenscheidt', '“Pappa ante portas” and the bathtub sketch'], ['Loriot', 'Vicco von Bülow']],
-    ['Mr. Bean', ['Rowan Atkinson', 'Atkinson']], [['„Nur die Liebe zählt“', '“Nur die Liebe zählt”'], ['Kai Pflaume', 'Pflaume']], [['„Joko & Klaas gegen ProSieben“ (einer von beiden)', '“Joko & Klaas gegen ProSieben” (either one)'], ['Joko Winterscheidt', 'Joko', 'Winterscheidt', 'Klaas Heufer-Umlauf', 'Klaas', 'Heufer-Umlauf']]
+    ['Mr. Bean', ['Rowan Atkinson', 'Atkinson']], [['„Nur die Liebe zählt“', '“Nur die Liebe zählt”'], ['Kai Pflaume', 'Pflaume']], [['„Circus HalliGalli“ (einer der beiden Moderatoren)', '“Circus HalliGalli” (either host)'], ['Joko Winterscheidt', 'Joko', 'Winterscheidt', 'Klaas Heufer-Umlauf', 'Klaas', 'Heufer-Umlauf']]
   ] },
   { id: 'n-animal-names', type: 'text', q: ['Wie heißt das Tier?', 'What is the animal’s name?'], o: [
     [['Charlie Browns Hund', 'Charlie Brown’s dog'], ['Snoopy']], [['Gargamels Kater (Schlümpfe)', 'Gargamel’s cat (Smurfs)'], ['Azrael']], [['Hund der Simpsons', 'The Simpsons’ dog'], [['Knecht Ruprecht', 'Santa’s Little Helper'], 'Santa’s Little Helper']],
@@ -209,7 +209,7 @@ window.CARDS.push(
   { id: 'n-au-ca-capitals', type: 'text', q: ['Wie heißt die Hauptstadt des Bundesstaats bzw. der Provinz?', 'What is the capital of this state or province?'], o: [
     [['New South Wales (Australien)', 'New South Wales (Australia)'], ['Sydney']], [['Victoria (Australien)', 'Victoria (Australia)'], ['Melbourne']], [['Queensland (Australien)', 'Queensland (Australia)'], ['Brisbane']],
     [['Western Australia', 'Western Australia'], ['Perth']], [['South Australia', 'South Australia'], ['Adelaide']], [['Tasmanien', 'Tasmania'], ['Hobart']], [['Ontario (Kanada)', 'Ontario (Canada)'], ['Toronto']],
-    [['Québec (Kanada)', 'Quebec (Canada)'], [['Québec (Stadt)', 'Quebec City'], 'Québec', 'Quebec', 'Quebec City']], [['British Columbia (Kanada)', 'British Columbia (Canada)'], ['Victoria'], ['Nicht Vancouver!', 'Not Vancouver!']],
+    [['Manitoba (Kanada)', 'Manitoba (Canada)'], ['Winnipeg']], [['British Columbia (Kanada)', 'British Columbia (Canada)'], ['Victoria'], ['Nicht Vancouver!', 'Not Vancouver!']],
     [['Alberta (Kanada)', 'Alberta (Canada)'], ['Edmonton'], ['Nicht Calgary!', 'Not Calgary!']], [['Nova Scotia (Kanada)', 'Nova Scotia (Canada)'], ['Halifax']]
   ] },
   { id: 'n-border-rivers', type: 'text', q: ['Welcher Fluss bildet (teilweise) die Grenze?', 'Which river forms (part of) the border?'], o: [
@@ -223,13 +223,13 @@ window.CARDS.push(
     [['Französischer Hochgeschwindigkeitszug', 'French high-speed train'], ['TGV']], [['Längste Bahnstrecke der Welt (Moskau–Wladiwostok)', 'World’s longest railway (Moscow–Vladivostok)'], [['Transsibirische Eisenbahn', 'Trans-Siberian Railway'], 'Transsib', 'Transsibirische']],
     [['Legendärer Luxuszug Paris–Istanbul', 'Legendary luxury train Paris–Istanbul'], ['Orient-Express', 'Orient Express']], [['Hängende Bahn in Wuppertal', 'Suspended railway in Wuppertal'], [['Schwebebahn', 'Schwebebahn'], 'Wuppertaler Schwebebahn']],
     [['Spitzname der Londoner U-Bahn', 'Nickname of the London Underground'], ['The Tube', 'Tube']], [['Kabelstraßenbahn in San Francisco', 'San Francisco’s cable-pulled tram'], ['Cable Car', 'Cable Cars']],
-    [['Rotes Doppeldecker-Modell in London', 'Classic red London double-decker'], ['Routemaster', 'Doppeldecker', 'Double-decker']], [['Gelbes Taxi in New York', 'Yellow New York taxi'], ['Yellow Cab', 'Taxi', 'Cab']],
+    [['Rotes Doppeldecker-Modell in London', 'Classic red London double-decker'], ['Routemaster', 'Routemaster-Bus']], [['Gelbes Taxi in New York', 'Yellow New York taxi'], ['Yellow Cab', 'Yellow Cabs']],
     [['Motorisiertes Dreirad-Taxi in Thailand', 'Motorised three-wheeled taxi in Thailand'], ['Tuk-Tuk', 'TukTuk', 'Tuktuk']]
   ] },
   { id: 'n-country-clues', type: 'text', q: ['Welches Land ist gemeint?', 'Which country is meant?'], o: [
     [['Zwergstaat in den Pyrenäen zwischen Spanien und Frankreich', 'Microstate in the Pyrenees between Spain and France'], ['Andorra']], [['Vollständig von Südafrika umschlossen', 'Completely surrounded by South Africa'], ['Lesotho']],
     [['Vollständig von Italien umschlossen (nicht der Vatikan)', 'Completely surrounded by Italy (not the Vatican)'], ['San Marino']], [['Einziges Land Südamerikas mit Englisch als Amtssprache', 'Only South American country with English as official language'], ['Guyana']],
-    [['Inselstaat südlich von Indien, früher Ceylon', 'Island nation south of India, formerly Ceylon'], ['Sri Lanka', 'Ceylon']], [['Zwischen Österreich und der Schweiz', 'Between Austria and Switzerland'], ['Liechtenstein']],
+    [['Inselstaat südlich von Indien, früher Ceylon', 'Island nation south of India, formerly Ceylon'], ['Sri Lanka']], [['Zwischen Österreich und der Schweiz', 'Between Austria and Switzerland'], ['Liechtenstein']],
     [['Größtes Land ohne Meerzugang', 'Largest landlocked country'], [['Kasachstan', 'Kazakhstan']]], [['Liegt auf zwei Kontinenten, größte Stadt Istanbul', 'Lies on two continents, largest city Istanbul'], [['Türkei', 'Turkey'], 'Türkiye']],
     [['Zu ihm gehört Grönland', 'Greenland belongs to it'], [['Dänemark', 'Denmark']]], [['Zu ihm gehören die Galápagos-Inseln', 'The Galápagos Islands belong to it'], ['Ecuador']], [['Zu ihm gehört die Osterinsel', 'Easter Island belongs to it'], ['Chile']]
   ] },

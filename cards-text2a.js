@@ -183,10 +183,10 @@ window.CARDS.push(
     [['Aztekische „Gefiederte Schlange“', 'Aztec “Feathered Serpent”'], ['Quetzalcoatl', 'Quetzalcóatl']]
   ] },
   { id: 'n-inventors-2', type: 'text', q: ['Wer hat es erfunden bzw. entdeckt?', 'Who invented or discovered it?'], o: [
-    [['Blitzableiter', 'Lightning rod'], ['Benjamin Franklin', 'Franklin']], [['Dieselmotor', 'Diesel engine'], ['Rudolf Diesel', 'Diesel']], [['Pockenimpfung', 'Smallpox vaccine'], ['Edward Jenner', 'Jenner']],
+    [['Blitzableiter', 'Lightning rod'], ['Benjamin Franklin', 'Franklin']], [['Selbstzündender Verbrennungsmotor (1893)', 'Compression-ignition engine (1893)'], ['Rudolf Diesel', 'Diesel']], [['Pockenimpfung', 'Smallpox vaccine'], ['Edward Jenner', 'Jenner']],
     [['Erster funktionsfähiger Computer (Z3)', 'First working computer (Z3)'], ['Konrad Zuse', 'Zuse']], ['World Wide Web', ['Tim Berners-Lee', 'Berners-Lee', 'Berners Lee']],
-    [['Jeans mit Nieten', 'Riveted jeans'], ['Levi Strauss', 'Levi Strauß', 'Strauss', 'Jacob Davis']], [['Morsecode', 'Morse code'], ['Samuel Morse', 'Morse']], [['Kugelschreiber', 'Ballpoint pen'], ['László Bíró', 'Biro', 'Bíró', 'Laszlo Biro']],
-    [['Laufmaschine (Vorläufer des Fahrrads)', 'Running machine (forerunner of the bicycle)'], ['Karl Drais', 'Drais', 'Karl von Drais']], [['Pasteurisierung', 'Pasteurisation'], ['Louis Pasteur', 'Pasteur']],
+    [['Jeans mit Nieten', 'Riveted jeans'], ['Levi Strauss', 'Levi Strauß', 'Strauss', 'Jacob Davis']], [['Telegrafen-Code aus Punkten und Strichen', 'Telegraph code of dots and dashes'], ['Samuel Morse', 'Morse']], [['Kugelschreiber', 'Ballpoint pen'], ['László Bíró', 'Biro', 'Bíró', 'Laszlo Biro']],
+    [['Laufmaschine (Vorläufer des Fahrrads)', 'Running machine (forerunner of the bicycle)'], ['Karl Drais', 'Drais', 'Karl von Drais']], [['Erste Impfung gegen Tollwut (1885)', 'First rabies vaccine (1885)'], ['Louis Pasteur', 'Pasteur']],
     [['Verbesserte Dampfmaschine (1769)', 'Improved steam engine (1769)'], ['James Watt', 'Watt']]
   ] },
   { id: 'n-scientists', type: 'text', q: ['Welche Person aus der Wissenschaft ist gemeint?', 'Which scientist is meant?'], o: [

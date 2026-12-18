@@ -13,11 +13,11 @@ window.CARDS.push(
     [['Die „Jungfrau von Orléans“', 'The “Maid of Orléans”'], [['Jeanne d’Arc', 'Joan of Arc'], 'Johanna von Orléans', 'Jeanne d Arc']], [['Gründer des Mongolischen Reichs', 'Founder of the Mongol Empire'], [['Dschingis Khan', 'Genghis Khan'], 'Temüdschin', 'Chinggis Khan']],
     [['Schlug 1517 seine 95 Thesen an', 'Posted the 95 Theses in 1517'], ['Martin Luther', 'Luther']], [['„Die Dame mit der Lampe“, Krankenschwester im Krimkrieg', '“The Lady with the Lamp”, nurse in the Crimean War'], ['Florence Nightingale', 'Nightingale']],
     [['Thronfolger, 1914 in Sarajevo ermordet', 'Heir to the throne, assassinated in Sarajevo in 1914'], ['Franz Ferdinand', 'Erzherzog Franz Ferdinand', 'Archduke Franz Ferdinand']],
-    [['Führte Indien gewaltlos in die Unabhängigkeit', 'Led India to independence through non-violence'], ['Mahatma Gandhi', 'Gandhi', 'Mohandas Gandhi']], [['Kaiserin von Österreich, genannt „Sisi“', 'Empress of Austria, known as “Sisi”'], ['Elisabeth', 'Kaiserin Elisabeth', 'Empress Elisabeth', 'Sisi', 'Sissi', 'Elisabeth von Österreich']],
+    [['Führte Indien gewaltlos in die Unabhängigkeit', 'Led India to independence through non-violence'], ['Mahatma Gandhi', 'Gandhi', 'Mohandas Gandhi']], [['Kaiserin von Österreich, Ehefrau von Franz Joseph I.', 'Empress of Austria, wife of Franz Joseph I'], ['Elisabeth', 'Kaiserin Elisabeth', 'Empress Elisabeth', 'Sisi', 'Sissi', 'Elisabeth von Österreich']],
     [['Letzter Zar Russlands', 'Last Tsar of Russia'], [['Nikolaus II.', 'Nicholas II'], 'Nikolaus II', 'Nikolaus', 'Nicholas', 'Nikolai II']], [['Erreichte 1498 als Erster auf dem Seeweg Indien', 'First to reach India by sea, in 1498'], ['Vasco da Gama', 'da Gama']]
   ] },
   { id: 'n-sports-equipment', type: 'text', q: ['Zu welcher Sportart gehört das?', 'Which sport does this belong to?'], o: [
-    ['Puck', [['Eishockey', 'Ice hockey'], 'Hockey']], [['Federball', 'Shuttlecock'], ['Badminton', 'Federball']], [['Florett', 'Foil'], [['Fechten', 'Fencing']]], [['Langer, biegsamer Stab', 'Long flexible pole'], [['Stabhochsprung', 'Pole vault'], 'Leichtathletik', 'Athletics']],
+    ['Puck', [['Eishockey', 'Ice hockey'], 'Hockey']], [['Shuttle mit Federkranz', 'Shuttlecock'], ['Badminton', 'Federball']], [['Florett', 'Foil'], [['Fechten', 'Fencing']]], [['Langer, biegsamer Stab', 'Long flexible pole'], [['Stabhochsprung', 'Pole vault'], 'Leichtathletik', 'Athletics']],
     ['Queue', [['Billard', 'Billiards'], 'Snooker', 'Pool', 'Poolbillard']], [['Stein und Besen', 'Stone and broom'], ['Curling']], [['Schwebebalken', 'Balance beam'], [['Turnen', 'Gymnastics'], 'Kunstturnen', 'Geräteturnen']],
     [['Stechpaddel', 'Single-blade paddle'], [['Kanu', 'Canoeing'], 'Kanusport', 'Kajak', 'Kayaking', 'Paddeln', 'Stand-up-Paddling']], [['Pfeil und Bogen', 'Bow and arrow'], [['Bogenschießen', 'Archery']]],
     [['Diskus', 'Discus'], [['Diskuswurf', 'Discus throw'], 'Leichtathletik', 'Athletics']], [['Zehn Pins', 'Ten pins'], ['Bowling', 'Kegeln']]
@@ -69,7 +69,7 @@ window.CARDS.push(
   ] },
   { id: 'n-plants', type: 'text', q: ['Welche Pflanze ist gemeint?', 'Which plant is meant?'], o: [
     [['Aus ihren Samen macht man Schokolade', 'Its seeds are made into chocolate'], [['Kakaobaum', 'Cacao tree'], 'Kakao', 'Cacao', 'Cocoa']], [['Aus ihren Fasern macht man Jeansstoff', 'Its fibres are made into denim'], [['Baumwolle', 'Cotton']]],
-    [['Aus ihr gewinnt man in Europa Zucker', 'Europe gets sugar from it'], [['Zuckerrübe', 'Sugar beet']]], [['Aus ihren Früchten wird Wein', 'Its fruit becomes wine'], [['Weinrebe', 'Grapevine'], 'Rebe', 'Wein', 'Traube', 'Vine']],
+    [['Aus ihr gewinnt man in Europa Zucker', 'Europe gets sugar from it'], [['Zuckerrübe', 'Sugar beet']]], [['Aus ihren Früchten wird Wein', 'Its fruit becomes wine'], [['Weinrebe', 'Grapevine'], 'Rebe', 'Traube', 'Vine', 'Weinstock']],
     [['Aus ihrem Milchsaft macht man Naturkautschuk', 'Its sap becomes natural rubber'], [['Kautschukbaum', 'Rubber tree'], 'Gummibaum', 'Hevea']], [['Daraus wird Tequila gebrannt', 'Tequila is distilled from it'], ['Agave', 'Blaue Agave', 'Blue agave']],
     [['Aus ihren Blüten gewinnt man Safran', 'Saffron comes from its flowers'], [['Safran-Krokus', 'Saffron crocus'], 'Krokus', 'Crocus']], [['Größter Baum der Welt (Volumen)', 'Largest tree in the world (by volume)'], [['Riesenmammutbaum', 'Giant sequoia'], 'Mammutbaum', 'Sequoia', 'General Sherman']],
     [['Aus ihrer Rinde macht man Korken', 'Its bark is made into corks'], [['Korkeiche', 'Cork oak']]], [['Würzt das Bier', 'Flavours beer'], [['Hopfen', 'Hops'], 'Hop']], [['Vanille stammt von dieser Pflanzenfamilie', 'Vanilla comes from this plant family'], [['Orchidee', 'Orchid'], 'Orchideen', 'Vanille-Orchidee']]
@@ -167,7 +167,7 @@ window.CARDS.push(
   ] },
   { id: 'n-sidekicks', type: 'text', q: ['Wie heißt der Begleiter bzw. die Begleiterin?', 'What is the companion’s name?'], o: [
     [['Batmans Gehilfe', 'Batman’s sidekick'], ['Robin']], [['Sherlock Holmes’ Freund', 'Sherlock Holmes’ friend'], ['Dr. Watson', 'Watson', 'John Watson']], [['Don Quijotes Knappe', 'Don Quixote’s squire'], ['Sancho Panza', 'Sancho']],
-    [['Asterix’ bester Freund', 'Asterix’s best friend'], ['Obelix']], [['Harry Potters Eule', 'Harry Potter’s owl'], ['Hedwig']], [['Mickys Hund', 'Mickey’s dog'], ['Pluto']], [['Tims Hund (Tim und Struppi)', 'Tintin’s dog'], [['Struppi', 'Snowy'], 'Milou']],
+    [['Asterix’ bester Freund', 'Asterix’s best friend'], ['Obelix']], [['Harry Potters Eule', 'Harry Potter’s owl'], ['Hedwig']], [['Mickys Hund', 'Mickey’s dog'], ['Pluto']], [['Tims weißer Foxterrier', 'Tintin’s white fox terrier'], [['Struppi', 'Snowy'], 'Milou']],
     [['Pippi Langstrumpfs Pferd', 'Pippi Longstocking’s horse'], [['Kleiner Onkel', 'Little Old Man'], 'Lilla Gubben', 'Old Man']], [['Shreks redseliger Freund', 'Shrek’s talkative friend'], [['Esel', 'Donkey']]],
     [['Frodos treuer Gefährte', 'Frodo’s loyal companion'], [['Sam (Samweis Gamdschie)', 'Sam (Samwise Gamgee)'], 'Sam', 'Samweis', 'Samwise', 'Samweis Gamdschie', 'Samwise Gamgee']], [['Winnetous Blutsbruder', 'Winnetou’s blood brother'], ['Old Shatterhand']]
   ] },
@@ -202,7 +202,7 @@ window.CARDS.push(
     [['The Ashes', 'The Ashes'], ['Cricket']], ['NBA Finals', ['Basketball']]
   ] },
   { id: 'n-animal-products', type: 'text', q: ['Von welchem Tier stammt das?', 'Which animal does this come from?'], o: [
-    [['Echter Kaviar', 'Real caviar'], [['Stör', 'Sturgeon'], 'Beluga']], [['Büffelmozzarella', 'Buffalo mozzarella'], [['Wasserbüffel', 'Water buffalo'], 'Büffel', 'Buffalo']], [['Honig', 'Honey'], [['Biene', 'Bee'], 'Honigbiene', 'Honeybee']],
+    [['Echter Kaviar', 'Real caviar'], [['Stör', 'Sturgeon'], 'Beluga']], [['Ambra (Parfümrohstoff)', 'Ambergris (perfume ingredient)'], [['Pottwal', 'Sperm whale'], 'Wal', 'Whale']], [['Honig', 'Honey'], [['Biene', 'Bee'], 'Honigbiene', 'Honeybee']],
     [['Kaschmirwolle', 'Cashmere'], [['Ziege', 'Goat'], 'Kaschmirziege', 'Cashmere goat']], [['Seide', 'Silk'], [['Seidenraupe', 'Silkworm'], 'Seidenspinner', 'Silk moth', 'Raupe']], [['Angorawolle', 'Angora wool'], [['Kaninchen', 'Rabbit'], 'Angorakaninchen', 'Hase']],
     [['Foie gras', 'Foie gras'], [['Gans', 'Goose'], 'Ente', 'Duck']], [['Parmaschinken', 'Parma ham'], [['Schwein', 'Pig'], 'Pork']], [['Elfenbein', 'Ivory'], [['Elefant', 'Elephant'], 'Walross', 'Walrus', 'Narwal']],
     [['Naturperle', 'Natural pearl'], [['Muschel', 'Mollusc'], 'Auster', 'Oyster', 'Perlmuschel', 'Mussel']], [['Lanolin (Wollfett)', 'Lanolin (wool grease)'], [['Schaf', 'Sheep']]]
