@@ -11,7 +11,8 @@
       "*.mjs",
       "firestore.*",
       "tests/**",
-      "*.log"
+      "*.log",
+      "*.vorlage.html"
     ],
     "headers": [
       {
@@ -74,7 +75,7 @@
       }
     ],
     "predeploy": [
-      "node tests/ready.mjs"
+      "node make-legal.mjs"
     ]
   },
   "firestore": {

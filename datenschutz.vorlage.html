@@ -13,7 +13,7 @@ main{max-width:760px;margin:0 auto;padding:16px}
 article{background:light-dark(#fff,#1a2564);border-radius:22px;padding:22px 24px;margin:16px 0}
 nav{display:flex;flex-wrap:wrap;gap:6px 20px}nav a{color:#fff;font-weight:700;padding:8px 0}
 h1{font-size:30px;line-height:1.15;margin:0 0 12px}h2{font-size:20px;line-height:1.25;margin:24px 0 4px}p,ul{margin:0 0 10px}ul{padding-left:22px}
-a{color:light-dark(#1c3bbf,#a9b8ff)}mark{background:#ffd43b;color:#17172b;padding:0 4px;border-radius:4px}
+a{color:light-dark(#1c3bbf,#a9b8ff)}
 </style>
 </head>
 <body>
@@ -21,8 +21,10 @@ a{color:light-dark(#1c3bbf,#a9b8ff)}mark{background:#ffd43b;color:#17172b;paddin
 <nav><a href="./">← Clever11</a><a href="#en" lang="en">English</a></nav>
 <article id="de">
 <h1>Impressum und Datenschutz</h1>
-<!-- FEHLT NOCH: vor dem Veröffentlichen Name, Anschrift und E-Mail eintragen (auch unten im englischen Teil) -->
-<p>Verantwortlich für diese Seite:<br><mark>[NAME]</mark><br><mark>[ANSCHRIFT]</mark><br>E-Mail: <mark>[E-MAIL]</mark></p>
+<!-- make-legal.mjs puts the details in; they are kept in .legal.json, which is not part of the public code -->
+<p>Offenlegung gemäß § 25 Mediengesetz. Medieninhaber und verantwortlich für den Datenschutz:</p>
+<p>[NAME]<br>[ORT], Österreich<br>E-Mail: [E-MAIL]</p>
+<p>Clever11 ist ein privates, kostenloses Quizspiel ohne Werbung und ohne Gewinnabsicht.</p>
 <h2>Spielen ohne Konto</h2>
 <p>Dein Name, deine Spielstände und deine Statistik liegen nur im Speicher deines Browsers. Wir bekommen sie nicht. Du löschst sie, indem du die Website-Daten in deinem Browser löschst. Es gibt keine Werbung und keine Auswertung deines Verhaltens.</p>
 <h2>Aufruf der Seite</h2>
@@ -39,12 +41,14 @@ a{color:light-dark(#1c3bbf,#a9b8ff)}mark{background:#ffd43b;color:#17172b;paddin
 <h2>Online mit Freunden</h2>
 <p>Online-Runden laufen über zwei öffentliche Vermittlungsserver (EMQX und HiveMQ). Name, Antworten und Punkte werden vorher auf deinem Gerät verschlüsselt. Lesen können sie nur Personen mit dem Raumcode. Die Server sehen deine IP-Adresse. Der verschlüsselte Spielstand bleibt dort höchstens zwölf Stunden.</p>
 <h2>Deine Rechte</h2>
-<p>Du kannst Auskunft über deine Daten verlangen und sie berichtigen, löschen, einschränken oder dir übertragen lassen. Du kannst der Verarbeitung widersprechen und dich bei einer Datenschutzbehörde beschweren. Schreib dafür an die Adresse oben.</p>
+<p>Du kannst Auskunft über deine Daten verlangen und sie berichtigen, löschen, einschränken oder dir übertragen lassen. Du kannst der Verarbeitung auch widersprechen. Schreib dafür an die E-Mail-Adresse oben. Beschweren kannst du dich bei der <a href="https://www.dsb.gv.at" rel="noopener">österreichischen Datenschutzbehörde</a> oder bei der Behörde in deinem Land.</p>
 <p>Stand: Dezember 2026</p>
 </article>
 <article id="en" lang="en">
 <h1>Legal notice and privacy</h1>
-<p>Responsible for this site:<br><mark>[NAME]</mark><br><mark>[ANSCHRIFT]</mark><br>Email: <mark>[E-MAIL]</mark></p>
+<p>Disclosure under section 25 of the Austrian Media Act. Media owner and responsible for data protection:</p>
+<p>[NAME]<br>[PLACE], Austria<br>Email: [E-MAIL]</p>
+<p>Clever11 is a private, free quiz game without ads and without any intent to make a profit.</p>
 <h2>Playing without an account</h2>
 <p>Your name, your games and your stats stay in your browser’s storage only. We don’t receive them. You delete them by clearing the site data in your browser. There are no ads, and your behaviour isn’t analysed.</p>
 <h2>Visiting the site</h2>
@@ -61,7 +65,7 @@ a{color:light-dark(#1c3bbf,#a9b8ff)}mark{background:#ffd43b;color:#17172b;paddin
 <h2>Online with friends</h2>
 <p>Online games run through two public relay servers (EMQX and HiveMQ). Names, answers and points are encrypted on your device first. Only people with the room code can read them. The servers see your IP address. The encrypted game state stays there for twelve hours at most.</p>
 <h2>Your rights</h2>
-<p>You can ask for access to your data and have it corrected, deleted, restricted or transferred. You can object to the processing and complain to a data protection authority. Please write to the address above.</p>
+<p>You can ask for access to your data and have it corrected, deleted, restricted or transferred. You can also object to the processing. Please write to the email address above. You can complain to the <a href="https://www.dsb.gv.at" rel="noopener">Austrian data protection authority</a> or to the authority in your country.</p>
 <p>As of December 2026</p>
 </article>
 </main>
