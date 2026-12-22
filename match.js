@@ -66,5 +66,85 @@
     return { ok: true, exact: false };
   }
 
-  root.C11Match = { norm, forms, dist, check, setDictionary, allowed };
+  /* ---- daily game: there is no "count it anyway" button, so everything around the answer is forgiven too.
+   * card: { o, no: [other words of that kind], f: 'words that may surround the answer', s: 'word endings to ignore', n: 1 = keep small words, x: 1 = exact } */
+  const FILLER = new Set(('der die das den dem des ein eine einen einem einer eines the a an in im ins am an ans auf into aus von vom zu zum zur nach bei mit of from to at on by with ' +
+    'ist sind es er sie is are it its he she ich glaube denke i think vielleicht maybe wahrscheinlich probably wohl und and').split(' '));
+  const ARTS = new Set('der die das den ein eine einen the a an'.split(' ')); // for cards where "at" or "und" is an answer
+  const NUMS = {};
+  'null zero|eins one|zwei two|drei three|vier four|fuenf five|sechs six|sieben seven|acht eight|neun nine|zehn ten|elf eleven|zwoelf twelve|dreizehn thirteen|vierzehn fourteen|fuenfzehn fifteen|sechzehn sixteen|siebzehn seventeen|achtzehn eighteen|neunzehn nineteen|zwanzig twenty|hundert einhundert hundred onehundred|tausend eintausend thousand onethousand'
+    .split('|').forEach((w, i) => w.split(' ').forEach(x => { NUMS[x] = i === 21 ? 100 : i === 22 ? 1000 : i; }));
+  const words = (s, mode) => {
+    s = String(s).toLowerCase();
+    if (mode === 0) s = s.replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue');
+    return s.replace(/ß/g, 'ss').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/['’`´]/g, '').replace(/[^a-z0-9]+/g, ' ').trim().split(' ').filter(Boolean);
+  };
+  const flat = a => a.flatMap(x => (Array.isArray(x) ? x : [x]));
+  function variants(s, card, label) {
+    const out = new Set(), fill = card.n ? ARTS : FILLER, own = new Set((card.f || '').split(' ')), ends = (card.s || '').split(' ').filter(Boolean);
+    for (const mode of [0, 1]) {
+      const w = words(s, mode), lab = new Set(label ? label.flatMap(l => words(l, mode)) : []);
+      const add = list => { if (list.some(x => !fill.has(x) && !own.has(x))) out.add(list.join('')); };
+      const lean = w.filter(x => !fill.has(x));
+      if (w.length) out.add(w.join('')); add(lean); add(w.filter(x => !own.has(x))); add(lean.filter(x => !own.has(x)));
+      if (lab.size) { add(w.filter(x => !lab.has(x))); add(lean.filter(x => !lab.has(x))); add(lean.filter(x => !lab.has(x) && !own.has(x))); }
+    }
+    for (const v of [...out]) for (const e of ends) if (v.length > e.length + 2 && v.endsWith(e)) out.add(v.slice(0, -e.length));
+    return out;
+  }
+  const known = new WeakMap(); // card → per slice: all accepted spellings and all other known words
+  function lists(card, i) {
+    let k = known.get(card); if (!k) known.set(card, k = []);
+    if (k[i]) return k[i];
+    const good = new Set(), other = new Set(card.no || []);
+    for (const a of flat(card.o[i][1])) for (const f of [...forms(a), ...(card.x ? [] : variants(a, { f: card.f, n: card.n }))]) if (f) good.add(f);
+    card.o.forEach((q, j) => { if (j !== i) for (const a of flat(q[1])) for (const f of forms(a)) if (f) other.add(f); });
+    for (const g of good) other.delete(g);
+    return (k[i] = { good, other });
+  }
+  function checkDaily(input, card, i) {
+    const o = card.o[i], label = Array.isArray(o[0]) ? o[0] : [o[0]], { good, other } = lists(card, i);
+    const one = text => {
+      const given = variants(text, card, card.x ? null : label);
+      if (!given.size) return { ok: false };
+      const typed = forms(text);
+      if (label.some(l => forms(l).some(f => f && typed.includes(f)))) return { ok: false }; // just the label again
+      for (const g of given) if (good.has(g)) return { ok: true, exact: true };
+      if (card.x) return { ok: false };
+      for (const g of given) if (other.has(g)) return { ok: false, near: g };
+      let near = '';
+      for (const g of given) {
+        let best = Infinity, len = 0;
+        for (const f of good) { if (Math.abs(f.length - g.length) > 2) continue; const d = dist(g, f); if (d < best || (d === best && f.length > len)) { best = d; len = f.length; } }
+        if (best > allowed(len)) continue;
+        let closer = '';
+        for (const w of other) if (Math.abs(w.length - g.length) < best && dist(g, w) < best) { closer = w; break; }
+        if (!closer) return { ok: true, exact: false };
+        near = closer;
+      }
+      return { ok: false, near };
+    };
+    const all = one(input);
+    if (all.ok || all.near) return all;
+    const seg = String(input).split(',');
+    if (seg.length === 2 && one(seg[0]).exact && ![...variants(seg[1], card)].some(v => lists(card, i).other.has(v))) return { ok: true, exact: false }; // "New Orleans, Louisiana"
+    const bare = String(input).replace(/\([^)]*\)/g, ' ');
+    if (bare !== String(input) && one(bare).ok) return { ok: true, exact: false };
+    // "Schwedisch / Dänisch", "Herzinfarkt (Infarkt)": counts if every part is right
+    const parts = String(input).split(/\s*(?:[\/,;()=]|\soder\s|\sor\s|\sbzw\.?\s)\s*/i).filter(p => words(p, 0).length);
+    if (parts.length > 1 && parts.length < 6 && parts.every(p => one(p).ok)) return { ok: true, exact: false };
+    return all;
+  }
+  /* "1.000", "+49", "0049", "7,0", "sieben" → number, or NaN if there is none */
+  function number(s) {
+    s = String(s).trim().replace(/[−–]/g, '-');
+    const w = words(s, 0).join('');
+    if (!/\d/.test(s)) return w in NUMS ? NUMS[w] : NaN;
+    s = s.replace(/(\d)[.,]0{1,2}(?!\d)/, '$1');
+    if (/\d[.,]\d{1,2}(?!\d)/.test(s)) return parseFloat(s.replace(/[^\d.,-]/g, '').replace(',', '.'));
+    const m = s.split('=').pop().replace(/[^\d-]/g, '');
+    return parseInt(m, 10);
+  }
+
+  root.C11Match = { norm, forms, dist, check, setDictionary, allowed, checkDaily, number };
 })(typeof window !== 'undefined' ? window : globalThis);

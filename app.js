@@ -1,5 +1,6 @@
 {
   /* ================================================================ data & helpers */
+  const ROOT = document.currentScript ? document.currentScript.src.replace(/[^/]*$/, '') : ''; // folder of the app, also for the page in /en/
   const CARDS = window.CARDS;
   const BY = Object.fromEntries(CARDS.map(c => [c.id, c]));
   const M = window.C11Match;
@@ -43,11 +44,15 @@
       sEarned: 'erspielt', sLost: 'verloren', sEarnedL: 'Erspielt (inkl. verlorener)', sLostL: 'Verlorene Punkte', sWrong: 'Fehler',
       sPass: 'Gepasst', sAcc: 'Trefferquote', sBest: 'Beste Runde', allMistakes: 'Alle Fehler', noMistakes: 'Keine Fehler – stark!',
       recap: 'Rückblick: alle Runden', passesAct: 'passt', history: 'Spielverlauf',
-      oneDevice: 'Ein Gerät', online: 'Online mit Freunden', yourName: 'Dein Name', create: 'Raum erstellen', orJoin: 'oder einem Raum beitreten', codePh: 'Code oder Link', join: 'Beitreten',
+      dailyTitle: 'Das Clever11 des Tages', dailyNo: 'Nr.', dailyLead: 'Eine Karte, elf Felder, fünfeinhalb Minuten. Heute bekommen alle dieselbe.', spin: 'Rad drehen', spinMe: 'Dreh mich!', oneTry: 'Ein Versuch. Die Uhr startet, sobald das Rad steht.', goOn: 'Weiterspielen', seeResult: 'Ergebnis ansehen', done: 'geschafft', nextWheel: 'Nächstes Rad in',
+      onlineSub: 'Mit Code oder Link', localSub: '2 bis 8 Personen, ein Handy', backToRoom: 'Zurück in den Raum', voteNow: 'Abstimmung läuft!', day: 'Tag', days: 'Tage', dPick: 'Tippe ein Feld an. Die Reihenfolge ist egal.', dontKnow: 'Weiß ich nicht', noAnswer: 'nicht beantwortet',
+      praise: ['Perfekt!', 'Richtig stark!', 'Gut gemacht!', 'Solide!', 'Harte Nuss heute.'], dScore: '{s} von 11 richtig in {t} Minuten.', dStreak: 'Dein {n}. Tag in Folge!', shareResult: 'Ergebnis teilen', resultCopied: 'Ergebnis kopiert!', rankSoon: 'Die Rangliste gegen alle anderen folgt mit dem Login.', dQuestion: 'Die Frage', yourAnswer: 'Deine Antwort', dRunning: 'Deine Uhr läuft schon, auch wenn du hier bist.',
+      profile: 'Profil', namePh: 'Wie heißt du?', dailyStats: 'Deine Tagesrad-Statistik', sPlayed: 'Gespielt', sAvg: 'Schnitt', sTop: 'Bestes Ergebnis', sStreak: 'Serie', sLongest: 'Längste Serie', sTime: 'Ø Zeit', sDist: 'Deine Ergebnisse', distNote: 'Links: richtige Antworten. Rechts: an wie vielen Tagen.', noDaily: 'Noch kein Tagesrad gespielt. Danach siehst du hier deine Serie, deinen Schnitt und deine Ergebnisse.', toDaily: 'Zum Rad des Tages', onlyHere: 'Name und Statistik sind im Moment nur auf diesem Gerät gespeichert.',
+      oneDevice: 'An einem Gerät', online: 'Online mit Freunden', yourName: 'Dein Name', create: 'Raum erstellen', orJoin: 'oder einem Raum beitreten', codePh: 'Code oder Link', join: 'Beitreten',
       onlineHint: 'Jede Person spielt auf dem eigenen Gerät. Du bekommst einen Code und einen Link zum Verschicken.', needName: 'Bitte gib deinen Namen ein.', badCode: 'Das ist kein gültiger Code. Er hat 6 Zeichen, z. B. K7M-2QX.',
       room: 'Raum', roomCode: 'Raumcode', copyLink: 'Link kopieren', copied: 'Link kopiert!', share: 'Teilen', shareText: 'Spiel mit mir Clever11!', seats: 'Spielerzahl', free: 'frei', host: 'Host', you: 'du', offline: 'offline',
       allowBack: 'Wieder zulassen', kick: 'Entfernen', kickSure: 'Wirklich entfernen?', needTwo: 'Mindestens zwei Personen müssen im Raum sein.', waitHostStart: 'Warte, bis der Host das Spiel startet …', waitHost: 'Warte auf den Host …', waitFor: 'Weiter geht’s, sobald {n} oder der Host auf „Weiter“ tippt.',
-      otherTab: 'Dein Raum ist schon in einem anderen Tab geöffnet.', connecting: 'Verbinde …', noNet: 'Keine Verbindung zu den Spielservern. Prüfe dein Internet. Online spielen geht auf eliasvogtenhuber.github.io/clever11.', noRoom: 'Der Raum antwortet nicht. Stimmt der Code? Der Host muss die Seite geöffnet haben.', hostGone: 'Host nicht erreichbar – das Spiel wartet, bis er zurück ist.', lostNet: 'Verbindung unterbrochen – verbinde neu …',
+      otherTab: 'Dein Raum ist schon in einem anderen Tab geöffnet.', connecting: 'Verbinde …', noNet: 'Keine Verbindung zu den Spielservern. Prüfe dein Internet. Online spielen geht auf clever11-quiz.web.app.', noCard: 'Das Rad des Tages lässt sich gerade nicht laden. Prüfe dein Internet und versuch es noch mal.', noRoom: 'Der Raum antwortet nicht. Stimmt der Code? Der Host muss die Seite geöffnet haben.', hostGone: 'Host nicht erreichbar – das Spiel wartet, bis er zurück ist.', lostNet: 'Verbindung unterbrochen – verbinde neu …',
       full: 'Der Raum ist voll. Der Host kann die Spielerzahl erhöhen.', banned: 'Der Host hat dich aus dem Raum entfernt.', version: 'Ihr habt verschiedene Versionen. Bitte ladet beide die Seite neu.', closed: 'Der Host hat den Raum geschlossen.', leave: 'Raum verlassen', leaveSure: 'Den Raum wirklich verlassen?', leaveHost: 'Wenn du gehst, wird der Raum für alle geschlossen. Wirklich verlassen?',
       yesLeave: 'Ja, verlassen', toLobby: 'Zurück zur Lobby', thinking: 'überlegt …', looksAt: 'überlegt bei', forcePass: 'Passen lassen', nextIn: 'ab nächster Runde', watching: 'Du spielst ab der nächsten Runde mit.', sending: 'Wird gesendet …', notSent: 'Das kam nicht an. Bitte versuch es noch mal.', left: 'hat den Raum verlassen', byVote: 'Abstimmung',
       vote: 'Abstimmung', vFlipOk: '{a} möchte: Die Antwort von {b} soll doch als richtig zählen.', vFlipBad: '{a} möchte: Die Antwort von {b} soll doch als falsch zählen.', vUndo: '{a} möchte die letzte Aktion rückgängig machen.', vSkip: '{a} möchte diese Karte überspringen.',
@@ -74,11 +79,15 @@
       sEarned: 'earned', sLost: 'lost', sEarnedL: 'Earned (incl. lost)', sLostL: 'Points lost', sWrong: 'Mistakes',
       sPass: 'Passes', sAcc: 'Accuracy', sBest: 'Best round', allMistakes: 'All mistakes', noMistakes: 'No mistakes – impressive!',
       recap: 'Recap: every round', passesAct: 'passes', history: 'Game so far',
-      oneDevice: 'One device', online: 'Online with friends', yourName: 'Your name', create: 'Create room', orJoin: 'or join a room', codePh: 'Code or link', join: 'Join',
+      dailyTitle: 'Today’s Clever11', dailyNo: 'No.', dailyLead: 'One card, eleven slices, five and a half minutes. Everyone gets the same one today.', spin: 'Spin the wheel', spinMe: 'Spin me!', oneTry: 'One try. The clock starts when the wheel stops.', goOn: 'Continue', seeResult: 'See your result', done: 'done', nextWheel: 'Next wheel in',
+      onlineSub: 'With a code or link', localSub: '2 to 8 people, one phone', backToRoom: 'Back to the room', voteNow: 'Vote in progress!', day: 'day', days: 'days', dPick: 'Tap a slice. The order doesn’t matter.', dontKnow: 'I don’t know', noAnswer: 'not answered',
+      praise: ['Perfect!', 'Really strong!', 'Well done!', 'Solid!', 'Tough one today.'], dScore: '{s} out of 11 correct in {t}.', dStreak: 'Day {n} in a row!', shareResult: 'Share result', resultCopied: 'Result copied!', rankSoon: 'The ranking against everyone else comes with the login.', dQuestion: 'The question', yourAnswer: 'Your answer', dRunning: 'Your clock is already running, even while you are here.',
+      profile: 'Profile', namePh: 'What’s your name?', dailyStats: 'Your daily wheel stats', sPlayed: 'Played', sAvg: 'Average', sTop: 'Best result', sStreak: 'Streak', sLongest: 'Longest streak', sTime: 'Avg. time', sDist: 'Your results', distNote: 'Left: correct answers. Right: on how many days.', noDaily: 'No daily wheel played yet. Afterwards you’ll see your streak, average and results here.', toDaily: 'To today’s wheel', onlyHere: 'Your name and stats are only stored on this device for now.',
+      oneDevice: 'On one device', online: 'Online with friends', yourName: 'Your name', create: 'Create room', orJoin: 'or join a room', codePh: 'Code or link', join: 'Join',
       onlineHint: 'Everyone plays on their own device. You get a code and a link to send around.', needName: 'Please enter your name.', badCode: 'That is not a valid code. It has 6 characters, e.g. K7M-2QX.',
       room: 'Room', roomCode: 'Room code', copyLink: 'Copy link', copied: 'Link copied!', share: 'Share', shareText: 'Play Clever11 with me!', seats: 'Number of players', free: 'free', host: 'Host', you: 'you', offline: 'offline',
       allowBack: 'Let back in', kick: 'Remove', kickSure: 'Really remove?', needTwo: 'At least two people must be in the room.', waitHostStart: 'Waiting for the host to start …', waitHost: 'Waiting for the host …', waitFor: 'Continues as soon as {n} or the host taps “Continue”.',
-      otherTab: 'Your room is already open in another tab.', connecting: 'Connecting …', noNet: 'No connection to the game servers. Check your internet. Online play works at eliasvogtenhuber.github.io/clever11.', noRoom: 'The room is not answering. Is the code right? The host must have the page open.', hostGone: 'Host unreachable – the game waits until they are back.', lostNet: 'Connection lost – reconnecting …',
+      otherTab: 'Your room is already open in another tab.', connecting: 'Connecting …', noNet: 'No connection to the game servers. Check your internet. Online play works at clever11-quiz.web.app.', noCard: 'Today’s wheel can’t be loaded right now. Check your internet and try again.', noRoom: 'The room is not answering. Is the code right? The host must have the page open.', hostGone: 'Host unreachable – the game waits until they are back.', lostNet: 'Connection lost – reconnecting …',
       full: 'The room is full. The host can raise the number of players.', banned: 'The host removed you from the room.', version: 'You have different versions. Please both reload the page.', closed: 'The host closed the room.', leave: 'Leave room', leaveSure: 'Really leave the room?', leaveHost: 'If you leave, the room closes for everyone. Really leave?',
       yesLeave: 'Yes, leave', toLobby: 'Back to the lobby', thinking: 'is thinking …', looksAt: 'is looking at', forcePass: 'Make them pass', nextIn: 'from next round', watching: 'You join in from the next round.', sending: 'Sending …', notSent: 'That didn’t get through. Please try again.', left: 'left the room', byVote: 'vote',
       vote: 'Vote', vFlipOk: '{a} says: {b}’s answer should count as correct.', vFlipBad: '{a} says: {b}’s answer should count as wrong.', vUndo: '{a} wants to undo the last action.', vSkip: '{a} wants to skip this card.',
@@ -88,6 +97,8 @@
   };
   const RULES = {
     de: `<h2>Spielregeln</h2>
+      <p><b>Das Clever11 des Tages</b>: jeden Tag um Mitternacht (deutsche Zeit) eine neue Karte, für alle dieselbe. Du beantwortest alle 11 Felder allein, jede richtige Antwort zählt einen Punkt, Fehler kosten nichts. Du hast einen Versuch und insgesamt 5:30 Minuten, die Uhr läuft auch bei geschlossener Seite weiter. Bei gleicher Punktzahl ist die schnellere Zeit besser.</p>
+      <h3>Zusammen spielen</h3>
       <p>Jede Karte hat eine Frage und <b>11 Antwortfelder</b> auf dem Rad.</p>
       <ol>
         <li>Wer dran ist, wählt <b>ein</b> Feld und beantwortet es – oder <b>passt</b>. Danach ist die nächste Person dran.</li>
@@ -103,6 +114,8 @@
       <p><b>Karte überspringen</b> geht, solange in der Runde noch niemand geantwortet hat.</p>
       <p><b>Online mit Freunden</b>: Der Host erstellt einen Raum und verschickt Code oder Link. Er legt die Spielerzahl fest (2 bis 8), kann sie auch während des Spiels ändern und Personen entfernen. Wer später dazukommt, spielt ab der nächsten Runde mit. „Doch richtig/falsch werten“, „Rückgängig“ und „Karte überspringen“ starten online eine <b>Abstimmung</b>: Mehr als die Hälfte aller Mitspielenden muss zustimmen, zu zweit also beide. Nach 30 Sekunden zählen fehlende Stimmen als Nein. Überspringen könnt ihr bis zur ersten Antwort: Wer in den ersten 5 Sekunden einer Karte antwortet, dessen Antwort wird erst nach Ablauf dieser Zeit gezeigt. Stimmt die Mehrheit fürs Überspringen, verfällt sie.</p>`,
     en: `<h2>Rules</h2>
+      <p><b>Today’s Clever11</b>: a new card every day at midnight (German time), the same for everyone. You answer all 11 slices on your own; each correct answer is one point and mistakes cost nothing. You get one try and 5:30 minutes in total, and the clock keeps running if you close the page. With equal points, the faster time is better.</p>
+      <h3>Playing together</h3>
       <p>Every card has a question and <b>11 answer slices</b> on the wheel.</p>
       <ol>
         <li>On your turn, pick <b>one</b> slice and answer it – or <b>pass</b>. Then it is the next person’s turn.</li>
@@ -125,11 +138,22 @@
     get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage unavailable */ } }
   };
-  const navLang = (navigator.language || 'de').toLowerCase().startsWith('de') ? 'de' : 'en';
+  if (location.hash.startsWith('#alt=')) { // moved here from the old address: take the running game and the cards already seen along
+    try {
+      const old = JSON.parse(decodeURIComponent(location.hash.slice(5)));
+      if (new URL(document.referrer).hostname === 'eliasvogtenhuber.github.io') for (const k of [KEY, SEEN]) if (old[k] && !store.get(k)) store.set(k, old[k]);
+    } catch (e) { /* nothing usable */ }
+    history.replaceState(history.state, '', location.pathname);
+  }
+  /* "/" is the German page, "/en/" the English one; search engines get the language of the page */
+  const TITLE = document.title, PAGE = document.documentElement.lang === 'en' ? 'en' : 'de';
+  const navLang = PAGE === 'en' || (!/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent) && !(navigator.language || 'de').toLowerCase().startsWith('de')) ? 'en' : 'de';
   let S = store.get(KEY);
   if (!S || !S.setup) S = { lang: navLang, setup: { n: 2, names: ['', ''], target: 30 }, game: null };
   if (S.game && S.game.round && !BY[S.game.round.cardId]) S.game = null; // card removed in an update
+  if (PAGE === 'en') try { if (sessionStorage.getItem('clever11.page') !== 'en') S.lang = 'en'; sessionStorage.setItem('clever11.page', 'en'); } catch (e) { S.lang = 'en'; }
   let modal = null;           // transient: {type, ...}
+  let view = 'home';          // home | daily | online | play | profile
   let net = null;             // online room, see "online" below
   let stash = null;           // the one-device game, parked while online
   const save = () => { store.set(KEY, net ? { ...S, game: stash } : S); if (net) netSave(); };
@@ -163,14 +187,15 @@
     if (card.type === 'rank') return `${t('rank')} ${g}`;
     return String(g);
   }
+  const isDay = card => card.id.startsWith('day-'); // scheduled daily cards have the most forgiving check, nobody can overrule it there
   function judge(card, i, g) {
     const o = card.o[i];
     switch (card.type) {
       case 'tf': return g === !!o[1];
       case 'choice': return M.check(g, choiceAnswers(card, o[1])).ok;
       case 'rank': return Number(g) === i + 1;
-      case 'num': { const n = parseInt(String(g).replace(/[^\d-]/g, ''), 10); return n === o[1]; }
-      case 'text': return M.check(g, flatAns(o[1])).ok;
+      case 'num': if (isDay(card)) return M.number(g) === o[1]; { const n = parseInt(String(g).replace(/[^\d-]/g, ''), 10); return n === o[1]; }
+      case 'text': return isDay(card) ? M.checkDaily(g, card, i).ok : M.check(g, flatAns(o[1])).ok;
     }
     return false;
   }
@@ -292,45 +317,45 @@
     document.getElementById('bLang').textContent = S.lang === 'de' ? 'EN' : 'DE';
     document.getElementById('bLang').setAttribute('aria-label', S.lang === 'de' ? 'Switch to English' : 'Auf Deutsch umschalten');
     document.getElementById('bMenu').textContent = t('menu');
-    const bU = document.getElementById('bUndo');
-    bU.textContent = t('undo');
+    const bU = document.getElementById('bUndo'), daily0 = view === 'daily' && !spinning && !dRec(dDay());
+    if (daily0) view = 'home';
+    const playing = view === 'play';
+    bU.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5 4 10l5 5M4 10h10a5.5 5.500 0 0 1 0 11h-3"/></svg><span>${t('undo')}</span>`; bU.setAttribute('aria-label', t('undo'));
+    avatar();
+    document.body.dataset.view = view;
+    const about = document.getElementById('about'); // text below the menu, written in the language of the page
+    if (about) about.hidden = view !== 'home' || S.lang !== PAGE;
+    try { sessionStorage.setItem('clever11.view', view); } catch (e) { /* storage unavailable */ }
     const g = S.game;
-    bU.hidden = !(g && !g.over);
+    bU.hidden = !(playing && g && !g.over);
     bU.disabled = !(g && g.round && (net ? mayPropose('undo') : g.round.log.length));
     const bR = document.getElementById('bRoom');
-    bR.hidden = !(net && g); bR.textContent = t('room');
+    bR.hidden = !(playing && net && g); bR.textContent = t('room');
     const openRecap = [...app.querySelectorAll('.recap details')].map(d => d.open);
-    if (net && !g) { meta.textContent = ''; renderLobby(); }
+    if (view === 'home') renderHome();
+    else if (view === 'daily') renderDaily();
+    else if (view === 'profile') { if (!document.activeElement || document.activeElement.id !== 'pName') renderProfile(); } // room news must not interrupt typing
+    else if (view === 'online' && !net) { meta.textContent = ''; renderSetup(true); }
+    else if (net && !g) { meta.textContent = ''; renderLobby(); }
     else if (!g) { meta.textContent = ''; renderSetup(); }
     else if (g.over) { meta.textContent = ''; renderWinner(); }
     else renderGame();
     if (net && net.fast) setTimeout(() => net && fastTick());
     if (net) { app.querySelectorAll('.recap details').forEach((d, i) => { d.open = !!openRecap[i]; }); netRendered(); }
-    document.title = net && g && !g.over && canPlay() ? '▶ ' + t('yours') + ' – Clever11' : 'Clever11';
+    dSeen = dKey();
+    document.title = net && g && !g.over && canPlay() ? '▶ ' + t('yours') + ' – Clever11' : TITLE;
     renderModal();
   }
 
-  function renderSetup() {
+  function renderSetup(online) {
     const s = S.setup;
     while (s.names.length < s.n) s.names.push('');
     const left = CARDS.length - seenList().filter(id => BY[id]).length;
     app.innerHTML = `
-      <section class="setup">
-        <div class="hero">
-          ${heroWheel()}
-          <div class="herotext"><h2>Clever<span>11</span></h2><p>${esc(t('tag'))}</p></div>
-        </div>
-        <form class="panel" id="setupForm">
-          <div class="row"><span class="lbl">${t('lang')}</span>
-            <div class="seg" role="group">
-              <button type="button" data-lang="de" aria-pressed="${S.lang === 'de'}">Deutsch</button>
-              <button type="button" data-lang="en" aria-pressed="${S.lang === 'en'}">English</button>
-            </div></div>
-          <div class="seg wide" role="group">
-            <button type="button" data-mode="local" aria-pressed="${!s.online}">${t('oneDevice')}</button>
-            <button type="button" data-mode="online" aria-pressed="${!!s.online}">${t('online')}</button>
-          </div>
-          ${s.online ? onlineForm() : `<div class="row"><span class="lbl">${t('players')}</span>
+      <section>
+        <form class="panel lobby" id="setupForm">
+          <h2>${online ? t('online') : t('oneDevice')}</h2>
+          ${online ? onlineForm() : `<div class="row"><span class="lbl">${t('players')}</span>
             <div class="stepper"><button type="button" id="pMinus" aria-label="−">−</button><output id="pN">${s.n}</output><button type="button" id="pPlus" aria-label="+">+</button></div></div>
           <div class="names">${Array.from({ length: s.n }, (_, i) => `
             <label class="name"><span class="dot" style="background:${col(i)}"></span>
@@ -345,11 +370,9 @@
             <button type="button" class="link" id="resetDeck">${t('resetDeck')}</button></div>
         </form>
       </section>`;
-    app.querySelectorAll('[data-lang]').forEach(b => b.onclick = () => { S.lang = b.dataset.lang; save(); render(); });
-    app.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => { s.online = b.dataset.mode === 'online'; save(); render(); });
     app.querySelector('#resetDeck').onclick = () => { store.set(SEEN, []); render(); toast(t('deckReset')); };
     app.querySelectorAll('[data-open]').forEach(b => b.onclick = () => { modal = { type: b.dataset.open }; renderModal(); });
-    if (s.online) return wireOnlineForm();
+    if (online) return wireOnlineForm();
     app.querySelector('#pMinus').onclick = () => { if (s.n > 2) { s.n--; s.names.length = s.n; save(); render(); } };
     app.querySelector('#pPlus').onclick = () => { if (s.n < 8) { s.n++; save(); render(); } };
     app.querySelectorAll('.names input').forEach(inp => inp.oninput = () => { s.names[+inp.dataset.i] = inp.value; save(); });
@@ -397,27 +420,11 @@
         <span class="bar"><i style="width:${pct}%"></i></span></li>`;
     }).join('') + waitingMembers().map(waitChip).join('');
 
-    const slices = r.pos.map((oi, k) => {
+    const wheel = wheelHtml(card, r.pos, oi => {
       const e = d.ans[oi];
-      const cls = e ? (e.void ? 'void' : okOf(e) ? 'ok' : 'bad') : r.done ? 'rev' : (play ? 'open' : 'idle') + (net && r.look === oi ? ' look' : '');
-      const clickable = play && !e;
-      return `<path d="${slicePath(k, 99, 33)}" fill="${SLICE[k]}" class="sl ${cls}" data-o="${oi}" ${clickable ? `tabindex="0" role="button" aria-label="${esc(labelText(card.o[oi]) || (t('player') + ' ' + (k + 1)))}"` : 'aria-hidden="true"'}/>`;
-    }).join('');
-
-    const labels = r.pos.map((oi, k) => {
-      const o = card.o[oi], e = d.ans[oi], img = labelImg(o);
-      const a = (-90 + (k + 0.5) * 360 / N) * Math.PI / 180;
-      const x = 50 + 33.2 * Math.cos(a), y = 50 + 33.2 * Math.sin(a);
-      const txt = labelText(o);
-      const showSol = !!e || r.done;
-      const mark = e ? (e.void ? '' : okOf(e) ? '<b class="mk ok">✓</b>' : '<b class="mk bad">✗</b>') : '';
-      const who = e ? `<i class="who" style="background:${col(e.p)}" title="${esc(pname(e.p))}"></i>` : '';
-      let body;
-      if (img) body = `<img src="${esc(img.img)}" alt="" class="${img.img.includes('flag-') ? 'flag' : 'photo'}" draggable="false">`;
-      else body = `<span class="lt" style="font-size:${fit(txt)}em">${esc(txt)}</span>`;
-      const sol = showSol ? `<span class="sol">${solHtml(card, oi)}</span>` : '';
-      return `<div class="lab ${showSol ? 'has' : ''}" style="left:${x}%;top:${y}%">${who}${mark}${body}${sol}</div>`;
-    }).join('');
+      return { e: e && { ok: okOf(e), void: e.void, who: e.p }, click: play && !e, sol: !!e || r.done,
+        cls: e ? (e.void ? 'void' : okOf(e) ? 'ok' : 'bad') : r.done ? 'rev' : (play ? 'open' : 'idle') + (net && r.look === oi ? ' look' : '') };
+    });
 
     let hub;
     if (r.done) hub = `<div class="hub"><strong>${t('roundOver')}</strong>${isHost() ? `<button class="hubbtn" id="hubNext">${t('nextRound')}</button>` : `<span class="hw">${t('waitHost')}</span>`}</div>`;
@@ -446,18 +453,13 @@
           ${(net ? mayPropose('skip') : !r.log.length && !r.done) ? `<button class="skip" id="bSkip" title="${esc(t('skipHint'))}">${t('skip')}${net ? ` (${t('byVote')})<span id="skLeft"></span>` : ''}</button>` : ''}
         </div>
         <div class="wheelwrap"><div class="wheel" id="wheel">
-          <svg viewBox="-100 -100 200 200" class="wsvg">${slices}<circle r="33" class="hubbg"/></svg>
-          ${labels}${hub}
+          ${wheel}${hub}
         </div></div>
         <p class="status" aria-live="polite">${status}</p>
         ${r.done ? summaryHtml(card, d) : ''}
       </section>`;
     sizeWheel();
-    app.querySelectorAll('.sl.open').forEach(pth => {
-      const open = () => { modal = { type: 'answer', i: +pth.dataset.o, card: card.id }; sendLook(modal.i); renderModal(); };
-      pth.addEventListener('click', open);
-      pth.addEventListener('keydown', ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); open(); } });
-    });
+    wireSlices(i => { modal = { type: 'answer', i, card: card.id }; sendLook(i); renderModal(); });
     app.querySelector('#hubPass')?.addEventListener('click', () => act({ k: 'pass' }));
     app.querySelector('#hubForce')?.addEventListener('click', () => act({ k: 'force' }));
     app.querySelector('#hubNext')?.addEventListener('click', () => act({ k: 'round' }));
@@ -465,7 +467,40 @@
     app.querySelector('#bSkip')?.addEventListener('click', () => act({ k: 'propose', v: 'skip' }));
     app.querySelectorAll('[data-flip]').forEach(b => b.onclick = () => act({ k: 'propose', v: 'flip', x: +b.dataset.flip }));
   }
-  function fit(s) { const n = s.length; return n > 34 ? 0.72 : n > 24 ? 0.8 : n > 15 ? 0.9 : 1; }
+  /* the wheel itself; look(i) says how slice i is shown: {cls, click, e: {ok, void, who}, sol} */
+  function wheelHtml(card, pos, look, extra) {
+    const at = pos.map(look);
+    const slices = pos.map((oi, k) => `<path d="${slicePath(k, 99, 33)}" fill="${SLICE[k]}" class="sl ${at[k].cls}" data-o="${oi}" ${at[k].click ? `tabindex="0" role="button" aria-label="${esc(labelImg(card.o[oi]) && card.type === 'text' ? t('option') + ' ' + (k + 1) : labelText(card.o[oi]))}"` : 'aria-hidden="true"'}/>`).join('');
+    const labels = pos.map((oi, k) => {
+      const o = card.o[oi], { e, sol, cls } = at[k], img = labelImg(o), txt = soft(labelText(o));
+      const a = (-90 + (k + 0.5) * 360 / N) * Math.PI / 180, x = 50 + 33.2 * Math.cos(a), y = 50 + 33.2 * Math.sin(a);
+      const mark = !e || e.void ? '' : e.ok ? '<b class="mk ok">✓</b>' : '<b class="mk bad">✗</b>';
+      const who = e && e.who != null ? `<i class="who" style="background:${col(e.who)}" title="${esc(pname(e.who))}"></i>` : '';
+      const body = img ? `<img src="${ROOT}${esc(img.img)}" alt="" class="${img.img.includes('flag-') ? 'flag' : 'photo'}" draggable="false">` : `<span class="lt" style="font-size:${fit(txt)}em">${esc(txt)}</span>`;
+      return `<div class="lab ${sol ? 'has' : ''}${/just/.test(cls) ? ' just' : ''}" style="left:${x}%;top:${y}%;--k:${k}">${who}${mark}${body}${sol ? `<span class="sol">${solHtml(card, oi)}</span>` : ''}</div>`;
+    }).join('');
+    return `<svg viewBox="-100 -100 200 200" class="wsvg">${slices}<circle r="33" class="hubbg"/>${extra || ''}</svg>${labels}`;
+  }
+  function wireSlices(open) {
+    app.querySelectorAll('.sl.open').forEach(p => {
+      const go1 = () => open(+p.dataset.o);
+      p.addEventListener('click', go1);
+      p.addEventListener('keydown', ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); go1(); } });
+    });
+  }
+  /* label size on the wheel: long texts get smaller, and the longest word has to fit on one line */
+  /* where very long German compounds may break */
+  const SHY = 'Welt|gesundheits|organisation Welt|raum|organisation Unabhängigkeits|krieg Völker|schlacht|denkmal Wind|geschwindigkeit Welt|handels|organisation Unabhängigkeits|erklärung Bundes|verfassungs|gericht Hoch|geschwindigkeits|zug Höchst|geschwindigkeit Rettungs|dienst Ober|schenkel|knochen Bevölkerungs|reichstes Rekord|tor|schütze Welt|meisterschaften Vier|schanzen|tournee Sommer|nachts|traum Gleich|gewichts|sinns Verbrennungs|motor Flüchtlings|hilfs|werk Selbst|zündender Sommer|sonnen|wende Nord|halbkugel Blech|blas|instrument Holz|blas|instrument Quetsch|kommode Hohenzollern|brücke Regenbogen|brücke Wieder|vereinigung Zwillings|schwester'
+    .split(' ').map(w => [w.replaceAll('|', ''), w.replaceAll('|', '\u00AD')]);
+  const soft = s => { if (s.length > 14) for (const [a, b] of SHY) if (s.includes(a)) s = s.replaceAll(a, b); return s.replace(/\/(?=\p{L})/gu, '/\u200B'); };
+  const LABEL_EM = 6.55; // width of a label in units of the wheel's font size
+  const ruler = document.createElement('canvas').getContext('2d');
+  function fit(s) {
+    const n = s.length, byLength = n > 34 ? 0.72 : n > 24 ? 0.8 : n > 15 ? 0.9 : 1;
+    ruler.font = '800 100px Nunito, sans-serif';
+    const widest = Math.max(...s.split(/\s+|\u200B|(?<=[-–\u00AD])/).map(w => ruler.measureText(w.replace('\u00AD', '-')).width / 100));
+    return Math.max(0.66, Math.min(byLength, LABEL_EM / widest)).toFixed(3);
+  }
   function solHtml(card, i) {
     if (card.type === 'choice' && card.ch[0][3]) {
       return [].concat(card.o[i][1]).map(k => { const c = card.ch.find(x => x[0] === k); return `<i class="sw" style="background:${c[3]}"></i>${esc(S.lang === 'de' ? c[1] : c[2])}`; }).join(' ');
@@ -516,7 +551,7 @@
   function acceptedList(card, i) {
     const o = card.o[i];
     if (card.type === 'text') {
-      let list = flatAns(o[1]);
+      let list = card.k ? flatAns(o[1].slice(0, card.k[i])) : flatAns(o[1]); // k: how many spellings are worth showing
       if (Array.isArray(o[1][0]) && S.lang === 'en') list = [o[1][0][1], o[1][0][0], ...list.slice(2)];
       const seen = new Set();
       return list.filter(a => { const k = a.toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; });
@@ -530,7 +565,7 @@
   }
   function solRow(card, i) {
     const o = card.o[i], img = labelImg(o), txt = labelText(o), inf = info(card, i);
-    const thumb = img ? `<img src="${esc(img.img)}" alt="" class="${img.img.includes('flag-') ? 'flag' : 'photo'}">` : '';
+    const thumb = img ? `<img src="${ROOT}${esc(img.img)}" alt="" class="${img.img.includes('flag-') ? 'flag' : 'photo'}">` : '';
     const acc = acceptedList(card, i).map(a => `<span class="acc">${esc(a)}</span>`).join('');
     return `<li><span class="so">${thumb}${txt ? `<b>${esc(txt)}</b>` : ''}</span>
       <span class="sa">${acc}${inf ? `<small>${esc(inf)}</small>` : ''}</span></li>`;
@@ -554,7 +589,7 @@
   /* ================================================================ game summary */
   function optLabelHtml(card, i) {
     const o = card.o[i], img = labelImg(o), txt = labelText(o);
-    return (img ? `<img src="${esc(img.img)}" alt="" class="mini-${img.img.includes('flag-') ? 'flag' : 'photo'}">` : '') + (txt ? esc(txt) : '');
+    return (img ? `<img src="${ROOT}${esc(img.img)}" alt="" class="mini-${img.img.includes('flag-') ? 'flag' : 'photo'}">` : '') + (txt ? esc(txt) : '');
   }
   function gameSummaryHtml(g) {
     const n = g.players.length;
@@ -625,8 +660,8 @@
   /* ================================================================ modals */
   function renderModal() {
     const g = S.game;
-    const voting = !!(net && g && g.vote && !g.over);
-    if (!voting) {
+    const here = view === 'play', voting = !!(here && net && g && g.vote && !g.over);
+    if (here && !voting) {
       if (g && g.round && g.round.pending != null && !g.over) modal = { type: 'verdict' };
       else if (net && modal && (modal.type === 'verdict' || (modal.type === 'answer' && (!g || g.over || !canPlay() || g.round.cardId !== modal.card)))) modal = null;
     }
@@ -635,13 +670,15 @@
     const sheet = ov.querySelector('.sheet');
     ov.hidden = false; document.body.classList.add('locked');
     // news from other players must not rebuild the answer box somebody is typing in
-    const r = g && g.round, key = shown === 'answer' ? ['a', r.cardId, modal.i, r.log.length, S.lang].join('|') : shown === 'verdict' ? ['v', g.roundNo, r.pending].join('|') : shown;
+    const r = g && g.round, key = shown === 'answer' ? ['a', r.cardId, modal.i, r.log.length, S.lang].join('|') : shown === 'verdict' ? ['v', g.roundNo, r.pending].join('|') : shown === 'dAnswer' ? ['d', modal.day, modal.i, S.lang].join('|') : shown;
     const fresh = ov.dataset.key !== key;
     ov.dataset.key = key;
-    if (shown === 'answer' && !fresh) return;
+    if ((shown === 'answer' || shown === 'dAnswer') && !fresh) return;
     if (voting) voteModal(sheet);
     else if (modal.type === 'answer') answerModal(sheet);
     else if (modal.type === 'verdict') verdictModal(sheet, fresh);
+    else if (modal.type === 'dAnswer') dailyAnswerModal(sheet);
+    else if (modal.type === 'shareText') sheet.innerHTML = `<h2>${t('shareResult')}</h2><pre class="sharepre">${esc(modal.text)}</pre><button class="go" data-close>${t('close')}</button>`;
     else if (modal.type === 'room') roomModal(sheet);
     else if (modal.type === 'confirmLeave') {
       sheet.innerHTML = `<p class="big">${net && net.role === 'host' ? t('leaveHost') : t('leaveSure')}</p><div class="btns"><button class="go" id="yesLeave">${t('yesLeave')}</button><button class="ghost" data-close>${t('no')}</button></div>`;
@@ -669,40 +706,40 @@
     const o = card.o[i], img = labelImg(o), cr = img && img.credit && window.CREDITS && window.CREDITS[img.credit];
     const txt = labelText(o);
     let h = `<p class="mq">${esc(tx(card.q))}${card.hint ? ` <span>(${esc(tx(card.hint))})</span>` : ''}</p>`;
-    if (img) h += `<figure class="big ${img.img.includes('flag-') ? 'flag' : ''}"><img src="${esc(img.img)}" alt="">${cr ? `<figcaption>${t('photo')}: ${esc(cr.artist)} · ${esc(cr.license)}</figcaption>` : ''}</figure>`;
+    if (img) h += `<figure class="big ${img.img.includes('flag-') ? 'flag' : ''}"><img src="${ROOT}${esc(img.img)}" alt="">${cr ? `<figcaption>${t('photo')}: ${esc(cr.artist)} · ${esc(cr.license)}</figcaption>` : ''}</figure>`;
     if (txt && !(img && card.type === 'text' && !reveal)) h += `<h3 class="opt">${esc(txt)}</h3>`;
     return h;
   }
 
+  function answerInput(card, taken) {
+    if (card.type === 'tf') return `<div class="tfb"><button class="tt" data-g="1">${t('tTrue')}</button><button class="tff" data-g="0">${t('tFalse')}</button></div>`;
+    if (card.type === 'rank') return `<div class="rkb">${Array.from({ length: N }, (_, k) => k + 1).map(n => `<button data-g="${n}" ${taken.has(n) ? 'disabled' : ''}>${n}</button>`).join('')}</div>`;
+    const num = card.type === 'num';
+    return `<form class="tin" id="tin"><input id="ansIn" ${num ? 'inputmode="numeric" pattern="-?[0-9]*"' : ''} autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" placeholder="${num ? t('numPh') : t('placeholder')}">
+        <button class="go" type="submit">${t('submit')}</button></form>${num ? '' : `<p class="note">${t('typoNote')}</p>`}`;
+  }
+  function wireAnswer(sheet, card, submit) {
+    sheet.querySelectorAll('[data-g]').forEach(b => b.onclick = () => submit(card.type === 'tf' ? b.dataset.g === '1' : +b.dataset.g));
+    const f = sheet.querySelector('#tin');
+    if (!f) return;
+    const inp = sheet.querySelector('#ansIn');
+    setTimeout(() => inp.focus(), 30);
+    f.onsubmit = e => { e.preventDefault(); const v = inp.value.trim(); if (!v) { inp.focus(); return; } submit(v); };
+    inp.value = modal.draft || '';
+    inp.oninput = () => { if (modal) modal.draft = inp.value; };
+  }
   function answerModal(sheet) {
     const g = S.game, r = g.round, card = BY[r.cardId], i = modal.i, d = derive(r);
-    let input = '';
-    if (card.type === 'tf') input = `<div class="tfb"><button class="tt" data-g="1">${t('tTrue')}</button><button class="tff" data-g="0">${t('tFalse')}</button></div>`;
-    else if (card.type === 'rank') {
-      const taken = new Set(Object.values(d.ans).map(e => e.i + 1));
-      input = `<div class="rkb">${Array.from({ length: N }, (_, k) => k + 1).map(n => `<button data-g="${n}" ${taken.has(n) ? 'disabled' : ''}>${n}</button>`).join('')}</div>`;
-    } else {
-      const num = card.type === 'num';
-      input = `<form class="tin" id="tin"><input id="ansIn" ${num ? 'inputmode="numeric" pattern="-?[0-9]*"' : ''} autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" placeholder="${num ? t('numPh') : t('placeholder')}">
-        <button class="go" type="submit">${t('submit')}</button></form>${num ? '' : `<p class="note">${t('typoNote')}</p>`}`;
-    }
-    sheet.innerHTML = `<p class="who2" style="--pc:${col(r.turn)}">${esc(pname(r.turn))} · ${t('yours')}</p>${optionHead(card, i)}${input}
+    sheet.innerHTML = `<p class="who2" style="--pc:${col(r.turn)}">${esc(pname(r.turn))} · ${t('yours')}</p>${optionHead(card, i)}${answerInput(card, new Set(Object.values(d.ans).map(e => e.i + 1)))}
       <button class="ghost" data-close>${t('cancel')}</button>`;
-    const submit = v => { if (net && net.role === 'client') modal = null; act({ k: 'answer', i, g: v }); };
-    sheet.querySelectorAll('[data-g]').forEach(b => b.onclick = () => {
-      let v = b.dataset.g;
-      if (card.type === 'tf') v = v === '1';
-      else if (card.type === 'rank') v = +v;
-      submit(v);
-    });
-    const f = sheet.querySelector('#tin');
-    if (f) {
-      const inp = sheet.querySelector('#ansIn');
-      setTimeout(() => inp.focus(), 30);
-      f.onsubmit = e => { e.preventDefault(); const v = inp.value.trim(); if (!v) { inp.focus(); return; } submit(v); };
-      inp.value = modal.draft || '';
-      inp.oninput = () => { if (modal) modal.draft = inp.value; };
-    }
+    wireAnswer(sheet, card, v => { if (net && net.role === 'client') modal = null; act({ k: 'answer', i, g: v }); });
+  }
+  function dailyAnswerModal(sheet) {
+    const r = dRec(modal.day), card = BY[r.card], i = modal.i;
+    sheet.innerHTML = `${optionHead(card, i)}${answerInput(card, new Set(Object.keys(r.a).map(k => +k + 1)))}
+      <div class="btns"><button class="ghost" id="dNo">${t('dontKnow')}</button><button class="ghost" data-close>${t('cancel')}</button></div>`;
+    wireAnswer(sheet, card, v => dAnswer(i, v));
+    sheet.querySelector('#dNo').onclick = () => dAnswer(i, null);
   }
 
   function verdictModal(sheet, fresh) {
@@ -726,14 +763,16 @@
 
   function menuModal(sheet) {
     const g = S.game;
-    sheet.innerHTML = `<h2>Clever11</h2><div class="menu">
-      ${g && g.history && g.history.length ? `<button class="ghost" data-open="history">${t('history')}</button>` : ''}
+    sheet.innerHTML = `<h2>${t('menu')}</h2><div class="menu">
+      <div class="seg wide" role="group"><button type="button" data-lang="de" aria-pressed="${S.lang === 'de'}">Deutsch</button><button type="button" data-lang="en" aria-pressed="${S.lang === 'en'}">English</button></div>
+      ${view === 'play' && g && g.history && g.history.length ? `<button class="ghost" data-open="history">${t('history')}</button>` : ''}
       <button class="ghost" data-open="rules">${t('rules')}</button>
       <button class="ghost" data-open="credits">${t('credits')}</button>
-      ${g && !net ? `<button class="ghost" data-open="confirmNew">${t('newGame')}</button>` : ''}
-      ${net && g && isHost() ? `<button class="ghost" id="mLobby">${t('toLobby')}</button>` : ''}
+      ${view === 'play' && g && !net ? `<button class="ghost" data-open="confirmNew">${t('newGame')}</button>` : ''}
+      ${view === 'play' && net && g && isHost() ? `<button class="ghost" id="mLobby">${t('toLobby')}</button>` : ''}
       ${net ? `<button class="ghost" data-open="confirmLeave">${t('leave')}</button>` : ''}
       <button class="go" data-close>${t('close')}</button></div>`;
+    sheet.querySelectorAll('[data-lang]').forEach(b => b.onclick = () => { S.lang = b.dataset.lang; save(); render(); });
     const ml = sheet.querySelector('#mLobby');
     if (ml) ml.onclick = () => { S.game = null; modal = null; save(); render(); };
   }
@@ -748,6 +787,7 @@
   }
 
   function toast(msg) {
+    document.querySelectorAll('.toast').forEach(e => e.remove());
     const el = document.createElement('div'); el.className = 'toast'; el.textContent = msg;
     document.body.appendChild(el); setTimeout(() => el.remove(), 3200);
   }
@@ -992,7 +1032,7 @@
     render();
     const r = S.game && S.game.round;
     if (r && r.done && !wasDone) setTimeout(() => document.getElementById('summary')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
-    else if (r && S.game.roundNo !== wasNo) window.scrollTo({ top: 0, behavior: 'smooth' });
+    else if (view === 'play' && r && S.game.roundNo !== wasNo) window.scrollTo({ top: 0, behavior: 'smooth' });
   }
   function sawHost() { net.hostSeen = Date.now(); if (net.quiet) { net.quiet = false; netbar(); } }
   const hello = () => net && net.link && net.link.send('u', { m: 'join', id: net.id, name: net.name, v: NETV });
@@ -1049,8 +1089,9 @@
     if (h) for (const m of net.room.members) net.seen[m.id] = Date.now();
     S.game = h ? o.game || null : null;
     modal = null;
-    history.replaceState(null, '', '#' + net.code);
-    save(); render();
+    history.replaceState(history.state, '', '#' + net.code);
+    save();
+    if (view !== 'play') go('play'); else render();
     const mine = net;
     try {
       const link = await window.C11Net.join(net.code, h ? ['u'] : ['s', 'h'], (k, m) => { if (net === mine) (h ? hostMsg : guestMsg)(k, m); }, up => {
@@ -1094,11 +1135,12 @@
       setTimeout(() => n.link.close(), 400);
     }
     if (unlock) { unlock(); unlock = null; }
-    net = null; S.game = stash; stash = null; modal = null; S.setup.online = true;
+    net = null; S.game = stash; stash = null; modal = null;
     try { localStorage.removeItem(NKEY); } catch (e) { /* storage unavailable */ }
-    history.replaceState(null, '', location.href.split('#')[0]);
+    history.replaceState(history.state, '', location.href.split('#')[0]);
+    if (msg && view === 'play') { oErr = msg; view = 'online'; } else if (msg) toast(msg);
     save(); render(); netbar();
-    if (msg) { oErr = msg; render(); }
+    if (!msg && view === 'play') goHome();
   }
   function netbar() {
     const el = document.getElementById('netbar');
@@ -1113,16 +1155,16 @@
   }
   function readHash() {
     const code = window.C11Net.parseCode(location.hash), saved = store.get(NKEY);
-    if (net) { if (code && code !== net.code) history.replaceState(null, '', '#' + net.code); return; }
+    if (net) { if (code && code !== net.code) history.replaceState(history.state, '', '#' + net.code); return; }
     if (saved && saved.code && Date.now() - saved.ts < 12 * 3600e3 && (!code || code === saved.code)) {
       if (saved.role !== 'host') { goOnline(saved); return; }
       hostLock(saved.code).then(free => {
         if (net) return;
-        if (free) goOnline(saved); else { S.setup.online = true; oErr = t('otherTab'); render(); }
+        if (free) goOnline(saved); else { oErr = t('otherTab'); go('online'); }
       });
       return;
     }
-    if (code) { S.setup.online = true; S.setup.join = code; oErr = ''; save(); render(); }
+    if (code) { S.setup.join = code; oErr = ''; save(); go('online'); }
   }
 
   /* ---------------- online screens */
@@ -1152,7 +1194,7 @@
     $('#oName').oninput = e => { s.me = e.target.value; save(); };
     $('#oJoin').onclick = e => { e.preventDefault(); go('client'); };
     $('#oCode').onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); go('client'); } };
-    if ($('#oOwn')) $('#oOwn').onclick = () => { s.join = ''; history.replaceState(null, '', location.href.split('#')[0]); save(); render(); };
+    if ($('#oOwn')) $('#oOwn').onclick = () => { s.join = ''; history.replaceState(history.state, '', location.href.split('#')[0]); save(); render(); };
     $('#setupForm').onsubmit = e => { e.preventDefault(); go(s.join ? 'client' : 'host'); };
   }
   function roomHtml() {
@@ -1228,6 +1270,310 @@
     }
   }
 
+  /* ================================================================ daily game
+   * One card per day (German time), the same for everyone, one attempt, one clock for all 11 slices.
+   * For now everything stays on this device; ranking and login will come from a server later. */
+  const DKEY = 'clever11.daily.v1', DAY1 = '2026-12-23', LIMIT = N * 30000;
+  let D = store.get(DKEY);
+  if (!D || !D.days) D = { v: 1, days: {} };
+  const dSave = () => store.set(DKEY, D);
+  const dayMs = d => Date.UTC(+d.slice(0, 4), +d.slice(5, 7) - 1, +d.slice(8, 10));
+  const shiftDay = (d, n) => new Date(dayMs(d) + n * 864e5).toISOString().slice(0, 10);
+  const dayNo = d => Math.round((dayMs(d) - dayMs(DAY1)) / 864e5) + 1;
+  const berlin = () => Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Berlin', hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' }).formatToParts(new Date()).map(p => [p.type, p.value]));
+  const today = () => { const b = berlin(); return `${b.year}-${b.month}-${b.day}`; };
+  const toMidnight = () => { const b = berlin(); return 86400 - (+b.hour * 3600 + +b.minute * 60 + +b.second); };
+  const dayText = (d, o) => new Intl.DateTimeFormat(S.lang === 'de' ? 'de-DE' : 'en-GB', { timeZone: 'UTC', ...(o || { weekday: 'long', day: 'numeric', month: 'long' }) }).format(dayMs(d));
+  const hash = s => { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.codePointAt(0), 16777619); h = Math.imul(h ^ h >>> 15, 2246822507); return (h ^ h >>> 13) >>> 0; };
+  /* The first days have cards of their own (daily/001.js …), loaded only when their day has come; after that the deck is used. */
+  const PLANNED = 100, DAYV = 1, planned = d => dayNo(d) >= 1 && dayNo(d) <= PLANNED, DC = {}, asked = {};
+  window.C11Day = (n, code) => {
+    const b = Uint8Array.from(atob(code), (c, i) => c.charCodeAt(0) ^ 'Clever11'.charCodeAt(i % 8) ^ (i & 63));
+    const c = JSON.parse(new TextDecoder().decode(b));
+    DC[n] = c; BY[c.id] = c;
+  };
+  function loadDay(d) { // true as soon as the day's card is there, false if it can't be loaded
+    const n = dayNo(d);
+    if (!planned(d) || DC[n]) return Promise.resolve(true);
+    return asked[n] || (asked[n] = new Promise(done => {
+      const el = document.createElement('script'), end = () => { clearTimeout(tm); el.remove(); delete asked[n]; done(!!DC[n]); };
+      const tm = setTimeout(end, 12000);
+      el.onload = el.onerror = end;
+      el.src = `${ROOT}daily/${String(n).padStart(3, '0')}.js?v=${DAYV}`;
+      document.head.appendChild(el);
+    }));
+  }
+  for (const r of Object.values(D.days)) if (r.c && r.c.id === r.card && Array.isArray(r.c.o)) BY[r.card] = r.c; // attempts keep their card
+  function dailyPick(d) { // same card and same slice order on every device; null while the card isn't loaded
+    const ids = CARDS.map(c => c.id).sort((a, b) => hash('d11' + a) - hash('d11' + b) || (a < b ? -1 : 1)), L = ids.length;
+    let x = hash('pos' + d) || 1;
+    const rnd = () => { x ^= x << 13; x ^= x >>> 17; x ^= x << 5; return (x >>> 0) / 4294967296; };
+    const pos = [...Array(N).keys()];
+    for (let i = N - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [pos[i], pos[j]] = [pos[j], pos[i]]; }
+    if (planned(d)) { const c = DC[dayNo(d)]; return c ? { card: c.id, pos, c } : null; }
+    return { card: ids[((dayNo(d) - 1) % L + L) % L], pos };
+  }
+  const mmss = ms => { const s = Math.max(0, Math.round(ms / 1000)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
+  const hms = s => [s / 3600, s / 60 % 60, s % 60].map(v => String(Math.floor(v)).padStart(2, '0')).join(':');
+
+  function dFinish(r) {
+    const all = Object.values(r.a);
+    r.score = all.filter(a => a.ok).length;
+    r.ms = all.length === N ? Math.min(LIMIT, Math.max(...all.map(a => a.t))) : LIMIT; // unanswered slices cost the full time
+    r.end = r.start + r.ms;
+    dSave();
+  }
+  /* the day on screen: an attempt that is still running wins over a new day */
+  function dDay() {
+    for (const [d, r] of Object.entries(D.days)) if (!r.end) { if (r.start > Date.now()) r.start = Date.now(); if (Date.now() - r.start < LIMIT) return d; dFinish(r); } // (a device clock may be set back)
+    return view === 'daily' && dView && D.days[dView] ? dView : today(); // a result stays readable after midnight
+  }
+  const dRec = d => { const r = D.days[d]; return r && BY[r.card] ? r : null; };
+  let dView = '';            // day of the attempt opened on the daily screen
+  let dSeen = '';            // what the screen last showed, to notice "time is up" and midnight
+  const dKey = () => { const d = dDay(), r = dRec(d); return today() + d + (r ? (r.end ? 'e' : 'r') : '-'); };
+  function dStats() {
+    const done = Object.keys(D.days).filter(d => D.days[d].end).sort(), rs = done.map(d => D.days[d]), n = rs.length;
+    let best = 0, run = 0, prev = '';
+    for (const d of done) { run = prev && shiftDay(prev, 1) === d ? run + 1 : 1; best = Math.max(best, run); prev = d; }
+    const now = prev === today() || prev === shiftDay(today(), -1) ? run : 0;
+    const dist = Array(N + 1).fill(0); rs.forEach(r => dist[r.score]++);
+    const avg = f => (n ? rs.reduce((a, r) => a + f(r), 0) / n : 0);
+    return { n, streak: now, longest: best, avg: avg(r => r.score), time: avg(r => r.ms), top: n ? Math.max(...rs.map(r => r.score)) : 0, dist };
+  }
+  const oneDigit = v => v.toLocaleString(S.lang === 'de' ? 'de-DE' : 'en-GB', { maximumFractionDigits: 1 });
+  const days = n => `${n} ${n === 1 ? t('day') : t('days')}`;
+
+  function dAnswer(i, g) { // g === null: "I don't know"
+    const d = dDay(), r = dRec(d);
+    modal = null;
+    if (r && !r.end && !r.a[i]) {
+      const card = BY[r.card];
+      r.a[i] = { g, ok: g !== null && judge(card, i, g), t: Date.now() - r.start };
+      r.last = i;
+      if (Object.keys(r.a).length === N) dFinish(r); else dSave();
+    }
+    render();
+    if (r && r.end) window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function renderDaily() {
+    const d = dDay(), r = dRec(d);
+    if (r) dView = d;
+    if (r && r.end) { renderDailyResult(d, r); return; }
+    const pick = r || dailyPick(d);
+    if (!pick) { go('home'); return; }
+    const card = BY[pick.card], ans = r ? r.a : {}, n = Object.keys(ans).length;
+    const typeLabel = { tf: t('tf'), rank: t('rankT'), num: t('num') }[card.type] || t('text');
+    const last = r && r.last != null ? ans[r.last] : null;
+    const pips = Object.values(ans).sort((a, b) => a.t - b.t).map(a => `<i class="${a.ok ? 'ok' : 'bad'}"></i>`).join('') + '<i></i>'.repeat(N - n);
+    app.innerHTML = `
+      <section class="game daily${spinning ? ' await' : ''}">
+        <div class="dbar"><b>${esc(t('dailyNo'))} ${dayNo(d)}</b><span class="pips" role="img" aria-label="${n} / ${N}">${pips}</span></div>
+        <div class="qcard"><p class="qtype">${esc(typeLabel)}</p><h2 class="q">${esc(tx(card.q))}</h2>${card.hint ? `<p class="hint">${esc(tx(card.hint))}</p>` : ''}</div>
+        <div class="wheelwrap"><div class="wheel" id="wheel">
+          ${wheelHtml(card, pick.pos, i => { const a = ans[i]; return { cls: (a ? (a.ok ? 'ok' : 'bad') : 'open') + (r && r.last === i ? ' just' : ''), click: !a, e: a, sol: !!a }; }, `<circle r="30.5" class="ringbg"/><circle r="30.5" class="ring" id="dRing" pathLength="100" transform="rotate(-90)"/>`)}
+          <div class="hub"><span class="hp" id="dLeft">${mmss(r ? LIMIT - (Date.now() - r.start) : LIMIT)}</span><span class="hw">${n} / ${N}</span></div>
+        </div></div>
+        <p class="status" aria-live="polite">${last ? `<b class="${last.ok ? 'good' : 'neg'}">${last.ok ? '✓' : '✗'} ${esc(solution(card, r.last))}</b>${info(card, r.last) ? ' · ' + esc(info(card, r.last)) : ''}` : esc(t('dPick'))}</p>
+      </section>`;
+    if (r) r.last = null; // announce each result once
+    sizeWheel();
+    wireSlices(i => { modal = { type: 'dAnswer', i, day: d }; renderModal(); });
+    dailyClock();
+  }
+  function dailyClock() {
+    const el = document.getElementById('dLeft'), r = dRec(dDay());
+    if (!el || !r || r.end) return;
+    const left = LIMIT - (Date.now() - r.start), ring = document.getElementById('dRing');
+    el.textContent = mmss(left);
+    ring.style.strokeDashoffset = 100 - 100 * left / LIMIT;
+    el.closest('.wheel').classList.toggle('hurry', left < 30000);
+  }
+
+  const praise = s => t('praise')[s === N ? 0 : s >= 9 ? 1 : s >= 7 ? 2 : s >= 5 ? 3 : 4];
+  function shareText(d, r) {
+    const grid = r.pos.map(i => (r.a[i] && r.a[i].ok ? '🟩' : r.a[i] ? '🟥' : '⬜')).join('');
+    return `Clever11 #${dayNo(d)} · ${r.score}/${N} · ${mmss(r.ms)}\n${grid}\n${location.href.split(/[?#]/)[0]}`;
+  }
+  async function shareDaily(d) {
+    const text = shareText(d, dRec(d));
+    if (navigator.share && matchMedia('(pointer: coarse)').matches) { try { await navigator.share({ text }); } catch (e) { /* closed */ } return; }
+    try { await navigator.clipboard.writeText(text); toast(t('resultCopied')); } catch (e) { modal = { type: 'shareText', text }; renderModal(); }
+  }
+  function renderDailyResult(d, r) {
+    const card = BY[r.card], st = dStats();
+    const rows = r.pos.map(i => {
+      const a = r.a[i], o = card.o[i], img = labelImg(o), txt = labelText(o), inf = info(card, i), good = a && a.ok;
+      const thumb = img ? `<img src="${ROOT}${esc(img.img)}" alt="" class="${img.img.includes('flag-') ? 'flag' : 'photo'}">` : '';
+      const mine = !a ? t('noAnswer') : a.g === null ? t('dontKnow') : givenText(card, a.g), same = good && mine.toLowerCase() === acceptedList(card, i)[0].toLowerCase();
+      return `<li class="${good ? 'ok' : 'bad'}"><span class="so"><b class="mk2 ${good ? 'ok' : 'bad'}">${good ? '✓' : '✗'}</b>${thumb}${txt ? `<b>${esc(txt)}</b>` : ''}</span>
+        <span class="sa">${same ? '' : `<small>${a ? t('yourAnswer') + ': ' : ''}${esc(mine)}</small>`}${acceptedList(card, i).map(x => `<span class="acc">${esc(x)}</span>`).join('')}${inf ? `<small>${esc(inf)}</small>` : ''}</span></li>`;
+    }).join('');
+    app.innerHTML = `
+      <section class="dres">
+        <div class="wheelwrap"><div class="wheel" id="wheel">
+          ${wheelHtml(card, r.pos, i => ({ cls: r.a[i] && r.a[i].ok ? 'ok' : 'bad', click: false, e: r.a[i] || { ok: false }, sol: true }))}
+          <div class="hub"><span class="hp big11">${r.score}<small>/${N}</small></span></div>
+        </div></div>
+        <div class="dside">
+          <p class="hdate">${esc(t('dailyNo'))} ${dayNo(d)} · ${esc(dayText(d))}</p>
+          <h2>${esc(praise(r.score))}</h2>
+          <p class="lead">${t('dScore').replace('{s}', `<b>${r.score}</b>`).replace('{t}', `<b>${mmss(r.ms)}</b>`)}${st.streak > 1 ? ' ' + t('dStreak').replace('{n}', `<b>${st.streak}</b>`) : ''}</p>
+          <p class="squares" aria-hidden="true">${r.pos.map(i => `<i class="${r.a[i] ? (r.a[i].ok ? 'ok' : 'bad') : ''}"></i>`).join('')}</p>
+          <button class="go" id="dShare">${t('shareResult')}</button>
+          ${d === today() ? `<p class="nextin">${t('nextWheel')} <b id="dNext">${hms(toMidnight())}</b></p>` : `<button class="ghost" id="dNew">${t('toDaily')}</button>`}
+          <p class="fine">${t('rankSoon')}</p>
+        </div>
+        <section class="summary"><p class="qtype">${esc(t('dQuestion'))}</p><h3>${esc(tx(card.q))}</h3><ul class="sollist">${rows}</ul></section>
+      </section>`;
+    sizeWheel();
+    app.querySelector('#dShare').onclick = () => shareDaily(d);
+    app.querySelector('#dNew')?.addEventListener('click', goHome);
+  }
+
+  /* ================================================================ start menu */
+  let spinning = false;
+  const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const device = (x, y, rot, s) => `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})"><rect x="-26" y="-42" width="52" height="84" rx="9" fill="#17172b"/><rect x="-21" y="-35" width="42" height="68" rx="4" fill="#fff"/><g transform="scale(.19)">${SLICE.map((c, k) => `<path d="${slicePath(k, 98, 34)}" fill="${c}"/>`).join('')}</g></g>`;
+  const ART = {
+    online: `<svg viewBox="0 0 150 90" aria-hidden="true">${device(28, 50, -14, .8)}${device(122, 50, 14, .8)}${device(75, 45, 0, .98)}</svg>`,
+    local: `<svg viewBox="0 0 150 90" aria-hidden="true">${device(75, 47, 90, 1.5)}</svg>`
+  };
+  function bigWheel(r) { // question marks before, ticks and crosses after
+    return `<svg viewBox="-100 -100 200 200" class="dwsvg${r ? ' done' : ''}" style="animation-delay:-${(Date.now() / 1000 % 60).toFixed(2)}s" aria-hidden="true">${SLICE.map((c, k) => {
+      const a = r ? r.a[r.pos[k]] : null, ok = a && a.ok, end = r && r.end, w = (k + .5) * 360 / N, at = `transform="rotate(${w}) translate(0 -66)${r ? ` rotate(${-w})` : ''}"`;
+      const mark = a || end ? `<path class="mark" ${at} d="${ok ? 'M-9 1l6 6L9-7' : 'M-7-7L7 7M7-7L-7 7'}"/>` : `<text ${at} text-anchor="middle" dominant-baseline="central">?</text>`;
+      return `<g class="${(a || end) && !ok ? 'dim' : ''}"><path class="seg11" d="${slicePath(k, 99, 33)}" fill="${c}"/>${mark}</g>`;
+    }).join('')}</svg>`;
+  }
+  function renderHome() {
+    const d = dDay(), r = dRec(d), st = dStats(), g = S.game, run = r && !r.end, end = r && r.end;
+    meta.textContent = '';
+    const hub = end ? `<b>${r.score}<small>/${N}</small></b><span>${t('done')}</span>` : run ? `<b class="t" id="dLeft">${mmss(LIMIT - (Date.now() - r.start))}</b><span>${t('goOn')}</span>` : `<span>${esc(t('dailyNo'))} ${dayNo(d)}</span><b class="w">${t('spinMe')}</b>`;
+    const names = g && !net ? g.players.map(p => `${p.name} ${p.score}`).join(' · ') : '';
+    const tiles = net
+      ? `<button class="tile room" id="hRoom">${ART.online}<span><b>${t('room')} ${niceCode(net.code)}</b><small>${g && g.vote ? t('voteNow') : g && canPlay() ? t('yours') + '!' : t('backToRoom')}</small></span></button>`
+      : `<button class="tile off" id="hLocal">${ART.local}<span><b>${t('oneDevice')}</b><small>${g ? esc(g.over ? t('seeResult') : `${t('goOn')}: ${names}`) : t('localSub')}</small></span></button>
+         <button class="tile on" id="hOnline">${ART.online}<span><b>${t('online')}</b><small>${t('onlineSub')}</small></span></button>`;
+    app.innerHTML = `
+      <section class="home">
+        <div class="htop"><p class="hdate">${esc(dayText(d))}</p><h2>${t('dailyTitle')}</h2></div>
+        <button class="dw" id="dWheel" aria-label="${esc(end ? t('seeResult') : run ? t('goOn') : t('spin'))}">${bigWheel(r)}<span class="dwhub">${hub}</span></button>
+        <div class="hcta">
+          <p class="lead">${end ? `${t('nextWheel')} <b id="dNext">${hms(toMidnight())}</b>` : run ? t('dRunning') : t('dailyLead')}</p>
+          <button class="go" id="dGo">${end ? t('seeResult') : run ? t('goOn') : t('spin')}</button>
+          <p class="fine">${st.streak ? `${t('sStreak')}: <b>${days(st.streak)}</b> · ` : ''}${end ? `${t('sAvg')}: <b>${oneDigit(st.avg)}</b>` : run ? `${Object.keys(r.a).length} / ${N}` : t('oneTry')}</p>
+        </div>
+        <div class="tilesrow">${tiles}</div>
+      </section>`;
+    if (!r) loadDay(d);
+    const open = () => (r ? go('daily') : spinIn());
+    app.querySelector('#dWheel').onclick = app.querySelector('#dGo').onclick = open;
+    if (net) app.querySelector('#hRoom').onclick = () => go('play');
+    else {
+      app.querySelector('#hOnline').onclick = () => { oErr = ''; go('online'); };
+      app.querySelector('#hLocal').onclick = () => { go('play'); };
+    }
+  }
+
+  /* the wheel leaves the menu, fills the screen while spinning, and lands on today's question */
+  async function spinIn() {
+    if (spinning) return;
+    spinning = true;
+    const d = today(), got = await loadDay(d); // usually there already, the menu asks for it
+    if (!got) { spinning = false; toast(t('noCard')); return; }
+    const src = app.querySelector('.dwsvg'), quick = still() || !src || !src.animate, wait = ms => new Promise(r => setTimeout(r, ms));
+    let lay = null;
+    if (!quick) {
+      const m = new DOMMatrixReadOnly(getComputedStyle(src).transform), a = Math.atan2(m.b, m.a) * 180 / Math.PI, box = src.parentNode.getBoundingClientRect(), size = Math.min(1100, Math.max(innerWidth, innerHeight));
+      const at = (b, s) => `translate(${b.left + b.width / 2 - size / 2}px, ${b.top + b.height / 2 - size / 2}px) scale(${s})`;
+      lay = document.createElement('div'); lay.className = 'spinlay';
+      lay.innerHTML = `<div class="spinback"></div><div class="spinner" style="width:${size}px;height:${size}px">${src.outerHTML}<b>11</b></div>`;
+      document.body.appendChild(lay); document.body.classList.add('locked');
+      const sp = lay.querySelector('.spinner'), wheel = sp.querySelector('svg'), full = Math.hypot(innerWidth, innerHeight) * 1.08 / size;
+      const mid = at({ left: 0, top: 0, width: innerWidth, height: innerHeight }, full);
+      src.parentNode.style.visibility = 'hidden';
+      wheel.animate([{ transform: `rotate(${a}deg)` }, { transform: 'rotate(1440deg)' }], { duration: 2700, easing: 'cubic-bezier(.45,.05,.2,1)', fill: 'forwards' });
+      lay.querySelector('.spinback').animate([{ opacity: 0 }, { opacity: 1 }], { duration: 450, fill: 'forwards' });
+      sp.animate([{ transform: at(box, box.width / size) }, { transform: mid }], { duration: 850, easing: 'cubic-bezier(.6,0,.3,1)', fill: 'forwards' });
+      await wait(900);
+      go('daily');
+      await wait(450);
+      const end = document.getElementById('wheel').getBoundingClientRect();
+      sp.animate([{ transform: mid }, { transform: at(end, end.width / size) }], { duration: 1250, easing: 'cubic-bezier(.5,0,.15,1)', fill: 'forwards' });
+      await wait(1330);
+    } else go('daily');
+    if (!D.days[d]) {
+      for (const k in D.days) if (k < shiftDay(d, -2)) delete D.days[k].c; // old cards aren't needed any more
+      D.days[d] = { ...dailyPick(d), start: Date.now(), end: 0, a: {} }; dSave(); // the clock starts only now
+    }
+    spinning = false; view = 'daily'; render();
+    const sec = app.querySelector('.daily'); if (sec && !quick) sec.classList.add('reveal');
+    if (lay) { lay.remove(); if (!shown) document.body.classList.remove('locked'); }
+  }
+
+  /* ================================================================ profile */
+  const initial = () => { const c = (S.setup.me || '').trim()[0]; return c ? c.toUpperCase() : ''; };
+  function renderProfile() {
+    const st = dStats(), most = Math.max(1, ...st.dist), td = dRec(today());
+    const tile = (k, v) => `<div><dt>${t(k)}</dt><dd>${v}</dd></div>`;
+    meta.textContent = '';
+    app.innerHTML = `
+      <section class="panel lobby prof">
+        <div class="phead"><span class="ava big">${esc(initial()) || PERSON}</span><label class="field">${t('yourName')}<input id="pName" maxlength="18" autocomplete="off" value="${esc(S.setup.me || '')}" placeholder="${t('namePh')}"></label></div>
+        <div class="row"><span class="lbl">${t('lang')}</span><div class="seg" role="group">
+          <button type="button" data-lang="de" aria-pressed="${S.lang === 'de'}">Deutsch</button><button type="button" data-lang="en" aria-pressed="${S.lang === 'en'}">English</button></div></div>
+        <h2>${t('dailyStats')}</h2>
+        ${st.n ? `<dl class="tiles stats">${tile('sPlayed', st.n)}${tile('sAvg', oneDigit(st.avg))}${tile('sTop', `${st.top}<small>/${N}</small>`)}${tile('sStreak', days(st.streak))}${tile('sLongest', days(st.longest))}${tile('sTime', mmss(st.time))}</dl>
+        <h3>${t('sDist')}</h3>
+        <ol class="dist" reversed>${st.dist.map((c, s) => ({ c, s })).reverse().map(({ c, s }) => `<li class="${td && td.end && td.score === s ? 'now' : ''}"><span>${s}</span><i style="width:${c / most * 100}%"></i><b>${c || ''}</b></li>`).join('')}</ol>
+        <p class="note">${t('distNote')}</p>` : `<p>${t('noDaily')}</p><button class="go" id="pDaily">${t('toDaily')}</button>`}
+        <p class="note">${t('onlyHere')}</p>
+      </section>`;
+    const inp = app.querySelector('#pName');
+    inp.oninput = () => { S.setup.me = inp.value; save(); app.querySelector('.ava').innerHTML = esc(initial()) || PERSON; avatar(); };
+    app.querySelectorAll('[data-lang]').forEach(b => b.onclick = () => { S.lang = b.dataset.lang; save(); render(); });
+    app.querySelector('#pDaily')?.addEventListener('click', goHome);
+  }
+  const PERSON = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c.6-5 4-7.4 8.5-7.4s7.900 2.400 8.500 7.400z"/></svg>';
+  function avatar() {
+    const b = document.getElementById('bProf');
+    b.innerHTML = esc(initial()) || PERSON; b.setAttribute('aria-label', t('profile')); b.title = t('profile');
+  }
+
+  /* ================================================================ moving between screens */
+  function go(v) {
+    if (modal && modal.type === 'answer') sendLook(null);
+    if (v !== view) {
+      modal = null;
+      if (view === 'home') try { // the menu entry itself never keeps a room code, or "back" would join again
+        const u = location.href;
+        history.replaceState(history.state, '', u.split('#')[0]); history.pushState({ c11: 1 }, '', u);
+      } catch (e) { /* not allowed here */ }
+    }
+    if (v === 'play' && net) history.replaceState(history.state, '', '#' + net.code); // the address stays the invite link
+    view = v; if (v !== 'daily') dView = '';
+    render(); window.scrollTo({ top: 0 });
+  }
+  function goHome() {
+    if (spinning) return;
+    if (view !== 'home' && history.state && history.state.c11) history.back(); // comes back as "popstate"
+    else go('home');
+  }
+  window.addEventListener('storage', e => { if (e.key === DKEY && !spinning) { D = store.get(DKEY) || { days: {} }; if (modal && modal.type === 'dAnswer') modal = null; render(); } }); // second tab
+  window.addEventListener('popstate', () => { if (view !== 'home' && !spinning) go('home'); });
+  setInterval(() => { // clocks on screen, and the change of day at midnight
+    if (document.hidden || spinning) return;
+    const d = dDay(), n = document.getElementById('dNext');
+    if (view === 'daily' || view === 'home') {
+      const r = dRec(d);
+      if (dSeen !== dKey()) { if (modal && modal.type === 'dAnswer') modal = null; render(); }
+      if (view === 'daily') dailyClock(); else if (r && !r.end && document.getElementById('dLeft')) document.getElementById('dLeft').textContent = mmss(LIMIT - (Date.now() - r.start));
+    }
+    if (n) n.textContent = hms(toMidnight());
+  }, 250);
+
   /* ================================================================ wiring */
   document.getElementById('bLang').onclick = () => { S.lang = S.lang === 'de' ? 'en' : 'de'; save(); render(); };
   document.getElementById('bMenu').onclick = () => { modal = { type: 'menu' }; renderModal(); };
@@ -1241,8 +1587,12 @@
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape' && shown && shown !== 'verdict' && shown !== 'vote') closeModal();
   });
+  document.getElementById('bHome').onclick = goHome;
+  document.getElementById('bProf').onclick = () => { if (!spinning) go('profile'); };
   window.addEventListener('hashchange', readHash);
+  try { const v = sessionStorage.getItem('clever11.view'); if (['daily', 'online', 'play', 'profile'].includes(v)) view = v; } catch (e) { /* storage unavailable */ }
+  if (view === 'play' && !S.game && !store.get(NKEY)) view = 'home';
   readHash();
   render();
-  window.__c11 = { S: () => S, judge, derive, BY, net: () => net };
+  window.__c11 = { wheelHtml, D: () => D, dailyPick, loadDay, planned: () => DC, today, view: () => view, S: () => S, judge, derive, BY, net: () => net };
 }

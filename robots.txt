@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /daily/
+
+Sitemap: https://clever11-quiz.web.app/sitemap.xml
