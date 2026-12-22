@@ -1,0 +1,44 @@
+rules_version = '2';
+/* users/{uid}                 private: name and daily results of one account, only for its owner
+ * days/{day}/results/{uid}    public: one line of that day's ranking; written once, only the name can change later
+ * The rules can't check the answers themselves (that would need a paid server), but they keep every account to
+ * one result per day, on the right day, with possible values, under its own id. */
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function me(uid) { return request.auth != null && request.auth.uid == uid; }
+    function okName(n) { return n is string && n.size() >= 1 && n.size() <= 18 && n.matches('[^\\s\\p{C}](.*[^\\s\\p{C}])?') && !n.matches('(?s).*[\\p{C}].*'); }
+    function midnight(day) { return timestamp.date(int(day[0:4]), int(day[5:7]), int(day[8:10])); } // in UTC
+    /* the German day starts 1 h (winter) or 2 h (summer) before midnight UTC; an attempt started just before the end may run 5:30 more */
+    function running(day) {
+      return day.matches('20[0-9][0-9]-[01][0-9]-[0-3][0-9]')
+        && request.time >= midnight(day) - duration.value(2, 'h')
+        && request.time <= midnight(day) + duration.value(23, 'h') + duration.value(10, 'm');
+    }
+
+    match /users/{uid} {
+      allow read, delete: if me(uid);
+      allow create, update: if me(uid)
+        && request.resource.data.keys().hasOnly(['name', 'days', 'at'])
+        && request.resource.data.keys().hasAll(['name', 'days', 'at'])
+        && okName(request.resource.data.name)
+        && request.resource.data.days is map && request.resource.data.days.size() <= 5000
+        && request.resource.data.at == request.time;
+    }
+
+    match /days/{day}/results/{uid} {
+      allow read: if true;
+      allow create: if me(uid) && running(day)
+        && request.resource.data.keys().hasOnly(['name', 'score', 'ms', 'p', 'at'])
+        && okName(request.resource.data.name)
+        && request.resource.data.score is int && request.resource.data.score >= 0 && request.resource.data.score <= 11
+        && request.resource.data.ms is int && request.resource.data.ms >= 5000 && request.resource.data.ms <= 330000
+        && request.resource.data.p == request.resource.data.score * 1000000 - request.resource.data.ms
+        && request.resource.data.at == request.time;
+      allow update: if me(uid)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name'])
+        && okName(request.resource.data.name);
+      /* a finished day can be erased any time, a running one only together with the account (else: delete, play again) */
+      allow delete: if me(uid) && (!running(day) || !existsAfter(/databases/$(db)/documents/users/$(uid)));
+    }
+  }
+}

@@ -5,7 +5,7 @@ const url = 'https://clever11-quiz.web.app/';
 const faq = [
   [
     "What does Clever11 cost?",
-    "Nothing. Clever11 is free and has no ads. You need neither an account nor an app."
+    "Nothing. Clever11 is free and has no ads. You need neither an account nor an app to play. There is a free account only for the ranking."
   ],
   [
     "When is there a new daily wheel?",
@@ -25,7 +25,7 @@ const faq = [
   ],
   [
     "What is stored about me?",
-    "Your name and your stats stay on your own device. In an online game, the others in the room see your name."
+    "Without an account, your name and your stats stay on your own device. With an account we store your email address, your name and your results. Your name and the day’s result appear in the ranking. You can delete your account yourself at any time."
   ]
 ];
 const title = 'Clever11 – free daily quiz with eleven answers, solo or with friends';
@@ -42,7 +42,7 @@ swap('<!-- ABOUT -->', '<!-- /ABOUT -->', `<!-- ABOUT -->
   <h2>Clever11: one quiz, eleven answers</h2>
   <p>Clever11 is a free quiz game in your browser. Every card asks one question, and eleven slices around the wheel wait for eleven answers. Sometimes you type the solution, sometimes you choose between true and false, sometimes you put everything in the right order.</p>
   <div class="cols">
-    <div><h3>Daily wheel</h3><p>There is a new card every day, the same for everyone. You get one attempt and five and a half minutes. Afterwards you see all the solutions and can share your result.</p></div>
+    <div><h3>Daily wheel</h3><p>There is a new card every day, the same for everyone. You get one attempt and five and a half minutes. Afterwards you see all the solutions and your place in the ranking.</p></div>
     <div><h3>Party game on one device</h3><p>For two to eight players: put a phone or tablet in the middle and take turns. If you pass, you keep your points. If you are wrong, you lose the points of that round.</p></div>
     <div><h3>Online with friends</h3><p>Create a room and send the code or link. Everyone plays on their own device, even if you are not in the same place.</p></div>
   </div>
@@ -50,7 +50,7 @@ swap('<!-- ABOUT -->', '<!-- /ABOUT -->', `<!-- ABOUT -->
   <p>Geography, history, film and TV, music, sport, nature, technology, food and language: the cards mix easy and tricky questions in English and German.</p>
   <h2>Questions and answers</h2>
 ${faq.map(([q, a]) => `  <details><summary>${q}</summary><p>${a}</p></details>`).join('\n')}
-  <p class="alt"><a href="../" hreflang="de" lang="de">Clever11 auf Deutsch spielen</a></p>
+  <p class="alt"><a href="../" hreflang="de" lang="de">Clever11 auf Deutsch spielen</a> · <a href="../datenschutz.html#en">Privacy and legal notice</a></p>
 </section>
 <!-- /ABOUT -->`);
 h = h.replace('<html lang="de">', '<html lang="en">').replace('Clever11 lädt …', 'Clever11 is loading …')

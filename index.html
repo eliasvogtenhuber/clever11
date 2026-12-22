@@ -23,7 +23,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Das Clever11-Rad mit elf bunten Feldern">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://clever11-quiz.web.app/#site","name":"Clever11","alternateName":["Clever 11","clever11-quiz.web.app"],"url":"https://clever11-quiz.web.app/","inLanguage":["de","en"]},{"@type":["WebApplication","Game"],"name":"Clever11","url":"https://clever11-quiz.web.app/","description":"Kostenloses Quizspiel mit elf Antworten auf einem Rad: jeden Tag eine neue Karte, dazu Partyquiz an einem Handy oder online mit Freunden. Ohne Anmeldung.","image":"https://clever11-quiz.web.app/img/site/vorschau.png","applicationCategory":"GameApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"de","isAccessibleForFree":true,"numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":8},"offers":{"@type":"Offer","price":0,"priceCurrency":"EUR"},"isPartOf":{"@id":"https://clever11-quiz.web.app/#site"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Was kostet Clever11?","acceptedAnswer":{"@type":"Answer","text":"Nichts. Clever11 ist kostenlos und ohne Werbung. Du brauchst weder eine Anmeldung noch eine App."}},{"@type":"Question","name":"Wann gibt es ein neues Rad des Tages?","acceptedAnswer":{"@type":"Answer","text":"Jeden Tag um Mitternacht deutscher Zeit. Alle bekommen dieselbe Karte und haben einen Versuch."}},{"@type":"Question","name":"Zählen Tippfehler als falsch?","acceptedAnswer":{"@type":"Answer","text":"Kleine Tippfehler werden verziehen, Groß- und Kleinschreibung ist egal. Auch gängige andere Namen und englische Antworten zählen."}},{"@type":"Question","name":"Wie viele Personen können mitspielen?","acceptedAnswer":{"@type":"Answer","text":"Das Rad des Tages spielst du allein. Mit Freunden spielt ihr zu zweit bis zu acht, an einem Gerät oder online mit einem Code oder Link."}},{"@type":"Question","name":"Auf welchen Geräten läuft das Quiz?","acceptedAnswer":{"@type":"Answer","text":"Im Browser auf Handy, Tablet und Computer. Installieren musst du nichts."}},{"@type":"Question","name":"Was wird über mich gespeichert?","acceptedAnswer":{"@type":"Answer","text":"Dein Name und deine Statistik liegen nur auf deinem Gerät. Beim Online-Spiel sehen die anderen im Raum deinen Namen."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://clever11-quiz.web.app/#site","name":"Clever11","alternateName":["Clever 11","clever11-quiz.web.app"],"url":"https://clever11-quiz.web.app/","inLanguage":["de","en"]},{"@type":["WebApplication","Game"],"name":"Clever11","url":"https://clever11-quiz.web.app/","description":"Kostenloses Quizspiel mit elf Antworten auf einem Rad: jeden Tag eine neue Karte, dazu Partyquiz an einem Handy oder online mit Freunden. Ohne Anmeldung.","image":"https://clever11-quiz.web.app/img/site/vorschau.png","applicationCategory":"GameApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"de","isAccessibleForFree":true,"numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":8},"offers":{"@type":"Offer","price":0,"priceCurrency":"EUR"},"isPartOf":{"@id":"https://clever11-quiz.web.app/#site"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Was kostet Clever11?","acceptedAnswer":{"@type":"Answer","text":"Nichts. Clever11 ist kostenlos und ohne Werbung. Zum Spielen brauchst du weder eine Anmeldung noch eine App. Nur für die Rangliste gibt es ein kostenloses Konto."}},{"@type":"Question","name":"Wann gibt es ein neues Rad des Tages?","acceptedAnswer":{"@type":"Answer","text":"Jeden Tag um Mitternacht deutscher Zeit. Alle bekommen dieselbe Karte und haben einen Versuch."}},{"@type":"Question","name":"Zählen Tippfehler als falsch?","acceptedAnswer":{"@type":"Answer","text":"Kleine Tippfehler werden verziehen, Groß- und Kleinschreibung ist egal. Auch gängige andere Namen und englische Antworten zählen."}},{"@type":"Question","name":"Wie viele Personen können mitspielen?","acceptedAnswer":{"@type":"Answer","text":"Das Rad des Tages spielst du allein. Mit Freunden spielt ihr zu zweit bis zu acht, an einem Gerät oder online mit einem Code oder Link."}},{"@type":"Question","name":"Auf welchen Geräten läuft das Quiz?","acceptedAnswer":{"@type":"Answer","text":"Im Browser auf Handy, Tablet und Computer. Installieren musst du nichts."}},{"@type":"Question","name":"Was wird über mich gespeichert?","acceptedAnswer":{"@type":"Answer","text":"Ohne Konto liegen dein Name und deine Statistik nur auf deinem Gerät. Mit Konto speichern wir deine E-Mail-Adresse, deinen Namen und deine Ergebnisse. Name und Tagesergebnis stehen in der Rangliste. Du kannst dein Konto jederzeit selbst löschen."}}]}]}</script>
 <!-- /SEO -->
 <script>/* old address and Firebase's second address → the main one; invite links, the running game and the cards already seen come along */
 (function(h){if(!/^eliasvogtenhuber\.github\.io$|\.firebaseapp\.com$/.test(h))return;var m=location.hash;try{if(!m){var o={},k,v;for(k of ['clever11.state.v1','clever11.seen.v1'])if(v=localStorage.getItem(k))o[k]=JSON.parse(v);if(Object.keys(o).length)m='#alt='+encodeURIComponent(JSON.stringify(o))}}catch(e){}
@@ -328,6 +328,35 @@ nav button.ava:hover{background:#ffe066}
 .mk2{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;color:#fff}.mk2.ok{background:var(--ok)}.mk2.bad{background:var(--bad)}
 @media(min-width:900px){.dres{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);column-gap:56px}.dres .wheel{width:min(100%,68vh,560px)}.dres .dside{justify-self:start}.dres .summary{grid-column:1/-1}}
 .sharepre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--field);border-radius:12px;padding:12px;font:700 16px/1.5 Nunito,sans-serif;user-select:all;-webkit-user-select:all}
+/* ranking */
+.tile.rank{grid-column:1/-1;background:#b197fc;min-height:0;display:flex;align-items:center;justify-content:center;gap:16px;text-align:left;padding:10px 18px}
+.tile.rank svg{width:58px;flex:none}
+@media(min-width:900px) and (max-height:1000px){.home{row-gap:14px}.tile{min-height:128px;padding:8px 10px 10px;gap:2px}.tile svg{width:112px}.tile.rank{padding:6px 18px}.tile.rank svg{width:50px}}
+@media(min-width:900px) and (max-height:760px){.home{row-gap:10px}.tile{min-height:0}.tile svg{width:86px}.tile.rank svg{width:42px}}
+.rbox{display:grid;gap:8px;background:rgba(255,255,255,.13);border-radius:18px;padding:14px 16px}.rbox p{margin:0;font-weight:700}
+.rplace,.rbox .rplace{margin:0;font:800 26px/1.15 var(--head)}
+.mybox{background:var(--field);border-radius:16px;padding:12px 16px}.mybox p{margin:0;font-weight:700}
+.dsw{display:grid;grid-template-columns:48px minmax(0,1fr) 48px;align-items:center;text-align:center}
+.dsw button{height:48px;border-radius:14px;border:2px solid var(--line);background:none;color:var(--ink);font:800 26px/1 var(--head)}.dsw button:disabled{opacity:.3;cursor:default}
+.dsw p{margin:0;line-height:1.2}.dsw b{display:block;font:800 22px/1.15 var(--head)}.dsw span{color:var(--soft);font-weight:700}
+.board{list-style:none;margin:0;padding:0;display:grid}
+.board li{display:grid;grid-template-columns:40px minmax(0,1fr) auto 46px;gap:10px;align-items:center;padding:8px 10px 8px 4px;border-top:1px solid var(--line);font-weight:700}
+.board li:first-child{border-top:0}.board li.me{background:var(--field);border-radius:12px;border-top-color:transparent}.board li.me+li{border-top-color:transparent}
+.board li.gap{display:block;text-align:center;padding:0;color:var(--soft)}
+.pl{justify-self:center;min-width:32px;height:32px;padding:0 6px;border-radius:16px;display:grid;place-items:center;font:800 17px/1 var(--head)}
+.pl.p1{background:#ffd43b;color:#17172b}.pl.p2{background:#ced4da;color:#17172b}.pl.p3{background:#e8a26a;color:#17172b}
+.nm{overflow-wrap:anywhere}.nm small,.sc small{color:var(--soft);font-weight:700}
+.sc{font:800 20px/1 var(--head)}.sc small{font-size:13px}.tm{text-align:right;font-variant-numeric:tabular-nums;color:var(--soft)}
+/* login */
+.accbox{display:grid;gap:12px;background:var(--field);border-radius:16px;padding:14px 16px}.accbox p,.mid{margin:0;font-weight:700}
+.accrow{border-top:1px solid var(--line);padding-top:14px;display:grid;gap:10px}.accrow p{margin:0;font-weight:700;overflow-wrap:anywhere}
+.gbtn{display:flex;align-items:center;justify-content:center;gap:12px;min-height:50px;border-radius:14px;border:2px solid var(--line);background:#fff;color:#1f1f1f;font-weight:800;font-size:17px;width:100%}.gbtn svg{width:22px;height:22px;flex:none}
+.aform{display:grid;gap:12px}.field small{font-weight:600;color:var(--soft);line-height:1.3}
+.aerr{margin:0;font-weight:800;color:var(--badt)}
+.links{display:flex;flex-wrap:wrap;gap:0 18px}.link{background:none;border:0;padding:10px 0;min-height:44px;color:var(--ink);font-weight:800;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center}
+a.ghost{display:grid;place-items:center;text-decoration:none}
+.go.danger{background:#c92a2a;color:#fff;box-shadow:0 4px 0 #8f1d1d}
+.gbtn:disabled,.ghost:disabled,.link:disabled,.field input:disabled{opacity:.5;cursor:default}
 /* profile */
 .phead{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center}
 .ava.big{width:84px;height:84px;font-size:42px;margin:0}.ava.big svg{width:52px;height:52px}
@@ -394,20 +423,20 @@ nav button.ava:hover{background:#ffe066}
   <h2>Clever11: ein Quiz, elf Antworten</h2>
   <p>Clever11 ist ein kostenloses Quizspiel im Browser. Auf jeder Karte steht eine Frage, und rund um das Rad warten elf Felder mit elf Antworten. Mal tippst du die Lösung ein, mal entscheidest du zwischen wahr und falsch, mal bringst du alles in die richtige Reihenfolge.</p>
   <div class="cols">
-    <div><h3>Rad des Tages</h3><p>Jeden Tag gibt es eine neue Karte, für alle dieselbe. Du hast einen Versuch und fünfeinhalb Minuten Zeit. Danach siehst du alle Lösungen und kannst dein Ergebnis teilen.</p></div>
+    <div><h3>Rad des Tages</h3><p>Jeden Tag gibt es eine neue Karte, für alle dieselbe. Du hast einen Versuch und fünfeinhalb Minuten Zeit. Danach siehst du alle Lösungen und deinen Platz in der Rangliste.</p></div>
     <div><h3>Partyspiel an einem Gerät</h3><p>Für zwei bis acht Personen: Legt ein Handy oder Tablet in die Mitte und antwortet reihum. Wer passt, sichert seine Punkte. Wer falsch liegt, verliert die Punkte der Runde.</p></div>
     <div><h3>Online mit Freunden</h3><p>Erstelle einen Raum und verschicke den Code oder Link. Alle spielen auf dem eigenen Gerät, auch wenn ihr nicht am selben Ort seid.</p></div>
   </div>
   <h3>400 Karten Allgemeinwissen</h3>
   <p>Geografie, Geschichte, Film und Serien, Musik, Sport, Natur, Technik, Essen und Sprache: Die Karten mischen leichte und knifflige Fragen auf Deutsch und Englisch.</p>
   <h2>Häufige Fragen</h2>
-  <details><summary>Was kostet Clever11?</summary><p>Nichts. Clever11 ist kostenlos und ohne Werbung. Du brauchst weder eine Anmeldung noch eine App.</p></details>
+  <details><summary>Was kostet Clever11?</summary><p>Nichts. Clever11 ist kostenlos und ohne Werbung. Zum Spielen brauchst du weder eine Anmeldung noch eine App. Nur für die Rangliste gibt es ein kostenloses Konto.</p></details>
   <details><summary>Wann gibt es ein neues Rad des Tages?</summary><p>Jeden Tag um Mitternacht deutscher Zeit. Alle bekommen dieselbe Karte und haben einen Versuch.</p></details>
   <details><summary>Zählen Tippfehler als falsch?</summary><p>Kleine Tippfehler werden verziehen, Groß- und Kleinschreibung ist egal. Auch gängige andere Namen und englische Antworten zählen.</p></details>
   <details><summary>Wie viele Personen können mitspielen?</summary><p>Das Rad des Tages spielst du allein. Mit Freunden spielt ihr zu zweit bis zu acht, an einem Gerät oder online mit einem Code oder Link.</p></details>
   <details><summary>Auf welchen Geräten läuft das Quiz?</summary><p>Im Browser auf Handy, Tablet und Computer. Installieren musst du nichts.</p></details>
-  <details><summary>Was wird über mich gespeichert?</summary><p>Dein Name und deine Statistik liegen nur auf deinem Gerät. Beim Online-Spiel sehen die anderen im Raum deinen Namen.</p></details>
-  <p class="alt"><a href="en/" hreflang="en" lang="en">Play Clever11 in English</a></p>
+  <details><summary>Was wird über mich gespeichert?</summary><p>Ohne Konto liegen dein Name und deine Statistik nur auf deinem Gerät. Mit Konto speichern wir deine E-Mail-Adresse, deinen Namen und deine Ergebnisse. Name und Tagesergebnis stehen in der Rangliste. Du kannst dein Konto jederzeit selbst löschen.</p></details>
+  <p class="alt"><a href="en/" hreflang="en" lang="en">Play Clever11 in English</a> · <a href="datenschutz.html">Datenschutz und Impressum</a></p>
 </section>
 <!-- /ABOUT -->
 <div id="modal" class="ov" hidden><div class="sheet" role="dialog" aria-modal="true"></div></div>
@@ -420,6 +449,7 @@ nav button.ava:hover{background:#ffe066}
 <script src="credits.js?v=2"></script>
 <script src="match.js?v=4"></script>
 <script src="net.js?v=1"></script>
-<script src="app.js?v=26"></script>
+<script src="account.js?v=1"></script>
+<script src="app.js?v=27"></script>
 </body>
 </html>

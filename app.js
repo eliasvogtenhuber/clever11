@@ -57,6 +57,15 @@
       yesLeave: 'Ja, verlassen', toLobby: 'Zurück zur Lobby', thinking: 'überlegt …', looksAt: 'überlegt bei', forcePass: 'Passen lassen', nextIn: 'ab nächster Runde', watching: 'Du spielst ab der nächsten Runde mit.', sending: 'Wird gesendet …', notSent: 'Das kam nicht an. Bitte versuch es noch mal.', left: 'hat den Raum verlassen', byVote: 'Abstimmung',
       vote: 'Abstimmung', vFlipOk: '{a} möchte: Die Antwort von {b} soll doch als richtig zählen.', vFlipBad: '{a} möchte: Die Antwort von {b} soll doch als falsch zählen.', vUndo: '{a} möchte die letzte Aktion rückgängig machen.', vSkip: '{a} möchte diese Karte überspringen.',
       vYes: 'Ja', vNo: 'Nein', vNeed: '{k} von {n} müssen zustimmen', vMine: 'Deine Stimme ist gezählt.', vPassed: 'Angenommen', vFailed: 'Abgelehnt', lastAct: 'Letzte Aktion', secs: 's',
+      aLogin: 'Anmelden', aCreate: 'Konto erstellen', aOpen: 'Anmelden oder Konto erstellen', aWhy: 'Mit Login kommst du in die Rangliste des Tages und hast deine Statistik auf jedem Gerät.', aGoogle: 'Mit Google anmelden', aOr: 'oder mit E-Mail',
+      aMail: 'E-Mail', aPw: 'Passwort', aPwNew: 'Passwort (mindestens 8 Zeichen)', aToNew: 'Neu hier? Konto erstellen', aToIn: 'Schon ein Konto? Anmelden', aForgot: 'Passwort vergessen?', aResetSent: 'Falls es dieses Konto gibt, ist eine E-Mail unterwegs.', aWait: 'Einen Moment …',
+      aName: 'Dein Name in der Rangliste', aNameNote: 'Diesen Namen sehen alle. Es muss nicht dein echter sein.', aPrivacy: 'Datenschutz', aWelcome: 'Fast fertig!', aGuestQ: 'Auf diesem Gerät wurde schon ohne Login gespielt ({n}). Gehören diese Ergebnisse dir?', aGuestToday: 'heute: {s} von 11', aGuestRun: 'heute: läuft gerade',
+      aMine: 'Ja, übernehmen', aNotMine: 'Nein', aDone: 'Fertig', aHello: 'Hallo, {n}!', aBye: 'Du bist abgemeldet.', aOut: 'Abmelden', aAs: 'Angemeldet als {m}', aSaved: 'Name gespeichert.', aKept: 'Deine Ergebnisse sind in deinem Konto gespeichert und auf jedem Gerät da.',
+      aDel: 'Konto löschen', aDelSure: 'Konto wirklich löschen? Dein Name, deine Statistik und deine Plätze in allen Ranglisten werden endgültig gelöscht.', aDelPw: 'Gib zur Sicherheit dein Passwort ein.', aDelGoogle: 'Google fragt dich gleich noch einmal, ob du es bist.', aDelGo: 'Endgültig löschen', aDeleted: 'Dein Konto ist gelöscht.',
+      eLogin: 'E-Mail oder Passwort stimmt nicht.', eUsed: 'Zu dieser E-Mail gibt es schon ein Konto. Melde dich an.', eWeak: 'Das Passwort braucht mindestens 8 Zeichen.', eMail: 'Diese E-Mail-Adresse stimmt nicht.', eMany: 'Zu viele Versuche. Warte ein paar Minuten.', eNet: 'Keine Verbindung. Prüfe dein Internet und versuch es noch einmal.', ePopup: 'Dein Browser hat das Google-Fenster blockiert. Erlaube Pop-ups oder nimm deine E-Mail.', eOther: 'Melde dich mit E-Mail und Passwort an, so hast du das Konto erstellt.', eAny: 'Das hat nicht geklappt. Versuch es noch einmal.', eName: 'Bitte gib einen Namen ein.', eUser: 'Das ist ein anderes Google-Konto.',
+      ranking: 'Rangliste', rkSub: 'Wer war heute am besten?', rkToday: 'Heute', rkYest: 'Gestern', rkPrev: 'Tag davor', rkNext: 'Tag danach', rkPlace: 'Platz {p} von {n}', rkBetter: 'Besser als {x} % der anderen.', rkTop: 'Niemand war besser!', rkOnly: 'Du bist bisher allein in der Rangliste.', rkGuest: 'Damit wärst du auf Platz {p} von {n}.',
+      rkIn: 'Anmelden und eintragen', rkAll: 'Ganze Rangliste', rkLoad: 'Rangliste lädt …', rkSend: 'Dein Ergebnis wird eingetragen …', rkOff: 'Keine Verbindung. Dein Ergebnis wird eingetragen, sobald du wieder online bist.', rkLate: 'Dieses Ergebnis steht nicht in der Rangliste, weil es nicht am selben Tag angekommen ist.', rkErr: 'Die Rangliste lässt sich gerade nicht laden.', rkRetry: 'Noch einmal versuchen',
+      rkNone: 'An diesem Tag steht noch niemand in der Rangliste.', rkCount1: '1 Person in der Rangliste', rkCount: '{n} Personen in der Rangliste', rkNote: 'Mehr richtige Antworten zählen zuerst, dann die schnellere Zeit.', rkNeed: 'Nur mit Login kommst du in die Rangliste.', rkPlay: 'Heute spielen',
       allSol: 'Alle gültigen Antworten', typosToo: 'Jede dieser Schreibweisen zählt – kleine Tippfehler darin werden zusätzlich verziehen.'
     },
     en: {
@@ -92,12 +101,21 @@
       yesLeave: 'Yes, leave', toLobby: 'Back to the lobby', thinking: 'is thinking …', looksAt: 'is looking at', forcePass: 'Make them pass', nextIn: 'from next round', watching: 'You join in from the next round.', sending: 'Sending …', notSent: 'That didn’t get through. Please try again.', left: 'left the room', byVote: 'vote',
       vote: 'Vote', vFlipOk: '{a} says: {b}’s answer should count as correct.', vFlipBad: '{a} says: {b}’s answer should count as wrong.', vUndo: '{a} wants to undo the last action.', vSkip: '{a} wants to skip this card.',
       vYes: 'Yes', vNo: 'No', vNeed: '{k} of {n} must agree', vMine: 'Your vote is counted.', vPassed: 'Accepted', vFailed: 'Rejected', lastAct: 'Last action', secs: 's',
+      aLogin: 'Log in', aCreate: 'Create account', aOpen: 'Log in or create an account', aWhy: 'With a login you join the daily ranking and have your stats on every device.', aGoogle: 'Continue with Google', aOr: 'or with email',
+      aMail: 'Email', aPw: 'Password', aPwNew: 'Password (at least 8 characters)', aToNew: 'New here? Create an account', aToIn: 'Already have an account? Log in', aForgot: 'Forgot your password?', aResetSent: 'If that account exists, an email is on its way.', aWait: 'One moment …',
+      aName: 'Your name in the ranking', aNameNote: 'Everyone can see this name. It doesn’t have to be your real one.', aPrivacy: 'Privacy', aWelcome: 'Almost done!', aGuestQ: 'Someone already played on this device without a login ({n}). Are these results yours?', aGuestToday: 'today: {s} out of 11', aGuestRun: 'today: in progress',
+      aMine: 'Yes, keep them', aNotMine: 'No', aDone: 'Done', aHello: 'Hello, {n}!', aBye: 'You are logged out.', aOut: 'Log out', aAs: 'Logged in as {m}', aSaved: 'Name saved.', aKept: 'Your results are saved in your account and available on every device.',
+      aDel: 'Delete account', aDelSure: 'Really delete your account? Your name, your stats and your places in all rankings will be erased for good.', aDelPw: 'Enter your password to confirm.', aDelGoogle: 'Google will ask you once more if it’s you.', aDelGo: 'Delete for good', aDeleted: 'Your account is deleted.',
+      eLogin: 'Email or password is wrong.', eUsed: 'There is already an account with this email. Please log in.', eWeak: 'The password needs at least 8 characters.', eMail: 'This email address isn’t valid.', eMany: 'Too many attempts. Wait a few minutes.', eNet: 'No connection. Check your internet and try again.', ePopup: 'Your browser blocked the Google window. Allow pop-ups or use your email.', eOther: 'Log in with email and password, that’s how you created the account.', eAny: 'That didn’t work. Please try again.', eName: 'Please enter a name.', eUser: 'That is a different Google account.',
+      ranking: 'Ranking', rkSub: 'Who did best today?', rkToday: 'Today', rkYest: 'Yesterday', rkPrev: 'Day before', rkNext: 'Day after', rkPlace: 'Place {p} of {n}', rkBetter: 'Better than {x}% of the others.', rkTop: 'Nobody did better!', rkOnly: 'You’re the only one in the ranking so far.', rkGuest: 'That would be place {p} of {n}.',
+      rkIn: 'Log in and join', rkAll: 'Full ranking', rkLoad: 'Loading the ranking …', rkSend: 'Adding your result …', rkOff: 'No connection. Your result will be added as soon as you’re back online.', rkLate: 'This result isn’t in the ranking because it didn’t arrive on the same day.', rkErr: 'The ranking can’t be loaded right now.', rkRetry: 'Try again',
+      rkNone: 'Nobody is in the ranking for this day yet.', rkCount1: '1 person in the ranking', rkCount: '{n} people in the ranking', rkNote: 'More correct answers count first, then the faster time.', rkNeed: 'You need a login to join the ranking.', rkPlay: 'Play today',
       allSol: 'All accepted answers', typosToo: 'Each of these spellings counts – small typos in them are forgiven on top.'
     }
   };
   const RULES = {
     de: `<h2>Spielregeln</h2>
-      <p><b>Das Clever11 des Tages</b>: jeden Tag um Mitternacht (deutsche Zeit) eine neue Karte, für alle dieselbe. Du beantwortest alle 11 Felder allein, jede richtige Antwort zählt einen Punkt, Fehler kosten nichts. Du hast einen Versuch und insgesamt 5:30 Minuten, die Uhr läuft auch bei geschlossener Seite weiter. Bei gleicher Punktzahl ist die schnellere Zeit besser.</p>
+      <p><b>Das Clever11 des Tages</b>: jeden Tag um Mitternacht (deutsche Zeit) eine neue Karte, für alle dieselbe. Du beantwortest alle 11 Felder allein, jede richtige Antwort zählt einen Punkt, Fehler kosten nichts. Du hast einen Versuch und insgesamt 5:30 Minuten, die Uhr läuft auch bei geschlossener Seite weiter. Bei gleicher Punktzahl ist die schnellere Zeit besser. Mit Login kommst du in die Rangliste des Tages, ohne Login bleibt dein Ergebnis nur auf diesem Gerät.</p>
       <h3>Zusammen spielen</h3>
       <p>Jede Karte hat eine Frage und <b>11 Antwortfelder</b> auf dem Rad.</p>
       <ol>
@@ -114,7 +132,7 @@
       <p><b>Karte überspringen</b> geht, solange in der Runde noch niemand geantwortet hat.</p>
       <p><b>Online mit Freunden</b>: Der Host erstellt einen Raum und verschickt Code oder Link. Er legt die Spielerzahl fest (2 bis 8), kann sie auch während des Spiels ändern und Personen entfernen. Wer später dazukommt, spielt ab der nächsten Runde mit. „Doch richtig/falsch werten“, „Rückgängig“ und „Karte überspringen“ starten online eine <b>Abstimmung</b>: Mehr als die Hälfte aller Mitspielenden muss zustimmen, zu zweit also beide. Nach 30 Sekunden zählen fehlende Stimmen als Nein. Überspringen könnt ihr bis zur ersten Antwort: Wer in den ersten 5 Sekunden einer Karte antwortet, dessen Antwort wird erst nach Ablauf dieser Zeit gezeigt. Stimmt die Mehrheit fürs Überspringen, verfällt sie.</p>`,
     en: `<h2>Rules</h2>
-      <p><b>Today’s Clever11</b>: a new card every day at midnight (German time), the same for everyone. You answer all 11 slices on your own; each correct answer is one point and mistakes cost nothing. You get one try and 5:30 minutes in total, and the clock keeps running if you close the page. With equal points, the faster time is better.</p>
+      <p><b>Today’s Clever11</b>: a new card every day at midnight (German time), the same for everyone. You answer all 11 slices on your own; each correct answer is one point and mistakes cost nothing. You get one try and 5:30 minutes in total, and the clock keeps running if you close the page. With equal points, the faster time is better. With a login you join the daily ranking; without one, your result stays on this device only.</p>
       <h3>Playing together</h3>
       <p>Every card has a question and <b>11 answer slices</b> on the wheel.</p>
       <ol>
@@ -136,7 +154,8 @@
   const KEY = 'clever11.state.v1', SEEN = 'clever11.seen.v1';
   const store = {
     get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
-    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage unavailable */ } }
+    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage unavailable */ } },
+    del(k) { try { localStorage.removeItem(k); } catch (e) { /* storage unavailable */ } }
   };
   if (location.hash.startsWith('#alt=')) { // moved here from the old address: take the running game and the cards already seen along
     try {
@@ -335,6 +354,7 @@
     if (view === 'home') renderHome();
     else if (view === 'daily') renderDaily();
     else if (view === 'profile') { if (!document.activeElement || document.activeElement.id !== 'pName') renderProfile(); } // room news must not interrupt typing
+    else if (view === 'rank' && CLOUD) renderRank();
     else if (view === 'online' && !net) { meta.textContent = ''; renderSetup(true); }
     else if (net && !g) { meta.textContent = ''; renderLobby(); }
     else if (!g) { meta.textContent = ''; renderSetup(); }
@@ -670,14 +690,15 @@
     const sheet = ov.querySelector('.sheet');
     ov.hidden = false; document.body.classList.add('locked');
     // news from other players must not rebuild the answer box somebody is typing in
-    const r = g && g.round, key = shown === 'answer' ? ['a', r.cardId, modal.i, r.log.length, S.lang].join('|') : shown === 'verdict' ? ['v', g.roundNo, r.pending].join('|') : shown === 'dAnswer' ? ['d', modal.day, modal.i, S.lang].join('|') : shown;
+    const r = g && g.round, key = shown === 'answer' ? ['a', r.cardId, modal.i, r.log.length, S.lang].join('|') : shown === 'verdict' ? ['v', g.roundNo, r.pending].join('|') : shown === 'dAnswer' ? ['d', modal.day, modal.i, S.lang].join('|') : ACCM[shown] ? [shown, modal.mode, modal.err, modal.busy, S.lang].join('|') : shown;
     const fresh = ov.dataset.key !== key;
     ov.dataset.key = key;
-    if ((shown === 'answer' || shown === 'dAnswer') && !fresh) return;
+    if ((shown === 'answer' || shown === 'dAnswer' || ACCM[shown]) && !fresh) return;
     if (voting) voteModal(sheet);
     else if (modal.type === 'answer') answerModal(sheet);
     else if (modal.type === 'verdict') verdictModal(sheet, fresh);
     else if (modal.type === 'dAnswer') dailyAnswerModal(sheet);
+    else if (ACCM[modal.type]) ACCM[modal.type](sheet);
     else if (modal.type === 'shareText') sheet.innerHTML = `<h2>${t('shareResult')}</h2><pre class="sharepre">${esc(modal.text)}</pre><button class="go" data-close>${t('close')}</button>`;
     else if (modal.type === 'room') roomModal(sheet);
     else if (modal.type === 'confirmLeave') {
@@ -763,11 +784,15 @@
 
   function menuModal(sheet) {
     const g = S.game;
+    const wire = () => sheet.querySelector('#mRank')?.addEventListener('click', () => { modal = null; rkDay = ''; go('rank'); });
+    setTimeout(wire);
     sheet.innerHTML = `<h2>${t('menu')}</h2><div class="menu">
       <div class="seg wide" role="group"><button type="button" data-lang="de" aria-pressed="${S.lang === 'de'}">Deutsch</button><button type="button" data-lang="en" aria-pressed="${S.lang === 'en'}">English</button></div>
       ${view === 'play' && g && g.history && g.history.length ? `<button class="ghost" data-open="history">${t('history')}</button>` : ''}
       <button class="ghost" data-open="rules">${t('rules')}</button>
+      ${CLOUD ? `<button class="ghost" id="mRank">${t('ranking')}</button>` : ''}
       <button class="ghost" data-open="credits">${t('credits')}</button>
+      ${CLOUD ? `<a class="ghost" href="${ROOT}datenschutz.html">${t('aPrivacy')}</a>` : ''}
       ${view === 'play' && g && !net ? `<button class="ghost" data-open="confirmNew">${t('newGame')}</button>` : ''}
       ${view === 'play' && net && g && isHost() ? `<button class="ghost" id="mLobby">${t('toLobby')}</button>` : ''}
       ${net ? `<button class="ghost" data-open="confirmLeave">${t('leave')}</button>` : ''}
@@ -1272,11 +1297,19 @@
 
   /* ================================================================ daily game
    * One card per day (German time), the same for everyone, one attempt, one clock for all 11 slices.
-   * For now everything stays on this device; ranking and login will come from a server later. */
-  const DKEY = 'clever11.daily.v1', DAY1 = '2026-12-23', LIMIT = N * 30000;
-  let D = store.get(DKEY);
-  if (!D || !D.days) D = { v: 1, days: {} };
-  const dSave = () => store.set(DKEY, D);
+   * Without a login everything stays on this device; with one, account.js keeps a copy in the account and enters the ranking. */
+  const DKEY = 'clever11.daily.v1', AKEY = 'clever11.account.v1', DAY1 = '2026-12-23', LIMIT = N * 30000;
+  const CLOUD = window.C11Acc && window.C11Acc.on ? window.C11Acc : null;
+  let acc = CLOUD ? store.get(AKEY) : null; // {uid, mail, pw, name}: who is logged in on this device
+  let D = null;
+  const dStore = () => (acc ? DKEY + '.' + acc.uid : DKEY); // every account has its own results here, and so do guests
+  const dOpen = () => {
+    D = store.get(dStore());
+    if (!D || !D.days) D = { v: 1, days: {} };
+    for (const r of Object.values(D.days)) if (r.c && r.c.id === r.card && Array.isArray(r.c.o)) BY[r.card] = r.c; // attempts keep their card
+  };
+  dOpen();
+  const dSave = () => store.set(dStore(), D);
   const dayMs = d => Date.UTC(+d.slice(0, 4), +d.slice(5, 7) - 1, +d.slice(8, 10));
   const shiftDay = (d, n) => new Date(dayMs(d) + n * 864e5).toISOString().slice(0, 10);
   const dayNo = d => Math.round((dayMs(d) - dayMs(DAY1)) / 864e5) + 1;
@@ -1303,7 +1336,6 @@
       document.head.appendChild(el);
     }));
   }
-  for (const r of Object.values(D.days)) if (r.c && r.c.id === r.card && Array.isArray(r.c.o)) BY[r.card] = r.c; // attempts keep their card
   function dailyPick(d) { // same card and same slice order on every device; null while the card isn't loaded
     const ids = CARDS.map(c => c.id).sort((a, b) => hash('d11' + a) - hash('d11' + b) || (a < b ? -1 : 1)), L = ids.length;
     let x = hash('pos' + d) || 1;
@@ -1322,6 +1354,7 @@
     r.ms = all.length === N ? Math.min(LIMIT, Math.max(...all.map(a => a.t))) : LIMIT; // unanswered slices cost the full time
     r.end = r.start + r.ms;
     dSave();
+    aSync();
   }
   /* the day on screen: an attempt that is still running wins over a new day */
   function dDay() {
@@ -1423,13 +1456,14 @@
           <p class="squares" aria-hidden="true">${r.pos.map(i => `<i class="${r.a[i] ? (r.a[i].ok ? 'ok' : 'bad') : ''}"></i>`).join('')}</p>
           <button class="go" id="dShare">${t('shareResult')}</button>
           ${d === today() ? `<p class="nextin">${t('nextWheel')} <b id="dNext">${hms(toMidnight())}</b></p>` : `<button class="ghost" id="dNew">${t('toDaily')}</button>`}
-          <p class="fine">${t('rankSoon')}</p>
+          ${rankBox(d, r)}
         </div>
         <section class="summary"><p class="qtype">${esc(t('dQuestion'))}</p><h3>${esc(tx(card.q))}</h3><ul class="sollist">${rows}</ul></section>
       </section>`;
     sizeWheel();
     app.querySelector('#dShare').onclick = () => shareDaily(d);
     app.querySelector('#dNew')?.addEventListener('click', goHome);
+    wireRank(d);
   }
 
   /* ================================================================ start menu */
@@ -1438,7 +1472,8 @@
   const device = (x, y, rot, s) => `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})"><rect x="-26" y="-42" width="52" height="84" rx="9" fill="#17172b"/><rect x="-21" y="-35" width="42" height="68" rx="4" fill="#fff"/><g transform="scale(.19)">${SLICE.map((c, k) => `<path d="${slicePath(k, 98, 34)}" fill="${c}"/>`).join('')}</g></g>`;
   const ART = {
     online: `<svg viewBox="0 0 150 90" aria-hidden="true">${device(28, 50, -14, .8)}${device(122, 50, 14, .8)}${device(75, 45, 0, .98)}</svg>`,
-    local: `<svg viewBox="0 0 150 90" aria-hidden="true">${device(75, 47, 90, 1.5)}</svg>`
+    local: `<svg viewBox="0 0 150 90" aria-hidden="true">${device(75, 47, 90, 1.5)}</svg>`,
+    rank: '<svg viewBox="0 0 72 48" aria-hidden="true"><g stroke="#17172b" stroke-width="3" stroke-linejoin="round"><path d="M3 24h22v22H3z" fill="#fff"/><path d="M47 30h22v16H47z" fill="#fff"/><path d="M25 12h22v34H25z" fill="#ffd43b"/></g><path d="M33 24.5 37 22v16" fill="none" stroke="#17172b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'
   };
   function bigWheel(r) { // question marks before, ticks and crosses after
     return `<svg viewBox="-100 -100 200 200" class="dwsvg${r ? ' done' : ''}" style="animation-delay:-${(Date.now() / 1000 % 60).toFixed(2)}s" aria-hidden="true">${SLICE.map((c, k) => {
@@ -1451,11 +1486,13 @@
     const d = dDay(), r = dRec(d), st = dStats(), g = S.game, run = r && !r.end, end = r && r.end;
     meta.textContent = '';
     const hub = end ? `<b>${r.score}<small>/${N}</small></b><span>${t('done')}</span>` : run ? `<b class="t" id="dLeft">${mmss(LIMIT - (Date.now() - r.start))}</b><span>${t('goOn')}</span>` : `<span>${esc(t('dailyNo'))} ${dayNo(d)}</span><b class="w">${t('spinMe')}</b>`;
+    const bd = end && acc && r.rk === 1 ? board(d) : null, place = bd && bd.at && bd.all ? t('rkPlace').replace('{p}', bd.place).replace('{n}', Math.max(bd.all, bd.place)) : '';
     const names = g && !net ? g.players.map(p => `${p.name} ${p.score}`).join(' · ') : '';
     const tiles = net
       ? `<button class="tile room" id="hRoom">${ART.online}<span><b>${t('room')} ${niceCode(net.code)}</b><small>${g && g.vote ? t('voteNow') : g && canPlay() ? t('yours') + '!' : t('backToRoom')}</small></span></button>`
       : `<button class="tile off" id="hLocal">${ART.local}<span><b>${t('oneDevice')}</b><small>${g ? esc(g.over ? t('seeResult') : `${t('goOn')}: ${names}`) : t('localSub')}</small></span></button>
          <button class="tile on" id="hOnline">${ART.online}<span><b>${t('online')}</b><small>${t('onlineSub')}</small></span></button>`;
+    const rank = CLOUD ? `<button class="tile rank" id="hRank">${ART.rank}<span><b>${t('ranking')}</b><small>${esc(place || t('rkSub'))}</small></span></button>` : '';
     app.innerHTML = `
       <section class="home">
         <div class="htop"><p class="hdate">${esc(dayText(d))}</p><h2>${t('dailyTitle')}</h2></div>
@@ -1465,11 +1502,12 @@
           <button class="go" id="dGo">${end ? t('seeResult') : run ? t('goOn') : t('spin')}</button>
           <p class="fine">${st.streak ? `${t('sStreak')}: <b>${days(st.streak)}</b> · ` : ''}${end ? `${t('sAvg')}: <b>${oneDigit(st.avg)}</b>` : run ? `${Object.keys(r.a).length} / ${N}` : t('oneTry')}</p>
         </div>
-        <div class="tilesrow">${tiles}</div>
+        <div class="tilesrow">${tiles}${rank}</div>
       </section>`;
     if (!r) loadDay(d);
     const open = () => (r ? go('daily') : spinIn());
     app.querySelector('#dWheel').onclick = app.querySelector('#dGo').onclick = open;
+    app.querySelector('#hRank')?.addEventListener('click', () => { rkDay = ''; go('rank'); });
     if (net) app.querySelector('#hRoom').onclick = () => go('play');
     else {
       app.querySelector('#hOnline').onclick = () => { oErr = ''; go('online'); };
@@ -1482,6 +1520,8 @@
     if (spinning) return;
     spinning = true;
     const d = today(), got = await loadDay(d); // usually there already, the menu asks for it
+    if (acc) await Promise.race([aSync(), new Promise(r => setTimeout(r, 5000))]); // maybe already played on another device
+    if (D.days[d]) { spinning = false; if (dRec(d)) go('daily'); else render(); return; }
     if (!got) { spinning = false; toast(t('noCard')); return; }
     const src = app.querySelector('.dwsvg'), quick = still() || !src || !src.animate, wait = ms => new Promise(r => setTimeout(r, ms));
     let lay = null;
@@ -1507,6 +1547,7 @@
     if (!D.days[d]) {
       for (const k in D.days) if (k < shiftDay(d, -2)) delete D.days[k].c; // old cards aren't needed any more
       D.days[d] = { ...dailyPick(d), start: Date.now(), end: 0, a: {} }; dSave(); // the clock starts only now
+      aSync();
     }
     spinning = false; view = 'daily'; render();
     const sec = app.querySelector('.daily'); if (sec && !quick) sec.classList.add('reveal');
@@ -1514,14 +1555,16 @@
   }
 
   /* ================================================================ profile */
-  const initial = () => { const c = (S.setup.me || '').trim()[0]; return c ? c.toUpperCase() : ''; };
+  const myName = () => (acc && acc.name) || S.setup.me || '';
+  const initial = () => { const c = [...myName().trim()][0]; return c ? c.toUpperCase() : ''; };
   function renderProfile() {
     const st = dStats(), most = Math.max(1, ...st.dist), td = dRec(today());
     const tile = (k, v) => `<div><dt>${t(k)}</dt><dd>${v}</dd></div>`;
     meta.textContent = '';
     app.innerHTML = `
       <section class="panel lobby prof">
-        <div class="phead"><span class="ava big">${esc(initial()) || PERSON}</span><label class="field">${t('yourName')}<input id="pName" maxlength="18" autocomplete="off" value="${esc(S.setup.me || '')}" placeholder="${t('namePh')}"></label></div>
+        <div class="phead"><span class="ava big">${esc(initial()) || PERSON}</span><label class="field">${t(acc ? 'aName' : 'yourName')}<input id="pName" maxlength="18" autocomplete="off" value="${esc(myName())}" placeholder="${t('namePh')}"></label></div>
+        ${CLOUD && !acc ? `<div class="accbox"><p>${t('aWhy')}</p><button class="go" id="aOpen">${t('aOpen')}</button></div>` : ''}
         <div class="row"><span class="lbl">${t('lang')}</span><div class="seg" role="group">
           <button type="button" data-lang="de" aria-pressed="${S.lang === 'de'}">Deutsch</button><button type="button" data-lang="en" aria-pressed="${S.lang === 'en'}">English</button></div></div>
         <h2>${t('dailyStats')}</h2>
@@ -1529,10 +1572,20 @@
         <h3>${t('sDist')}</h3>
         <ol class="dist" reversed>${st.dist.map((c, s) => ({ c, s })).reverse().map(({ c, s }) => `<li class="${td && td.end && td.score === s ? 'now' : ''}"><span>${s}</span><i style="width:${c / most * 100}%"></i><b>${c || ''}</b></li>`).join('')}</ol>
         <p class="note">${t('distNote')}</p>` : `<p>${t('noDaily')}</p><button class="go" id="pDaily">${t('toDaily')}</button>`}
-        <p class="note">${t('onlyHere')}</p>
+        <p class="note">${t(acc ? 'aKept' : 'onlyHere')}</p>
+        ${CLOUD ? `<button class="ghost" id="pRank">${t('ranking')}</button>` : ''}
+        ${acc ? `<div class="accrow"><p>${esc(t('aAs').replace('{m}', () => acc.mail))}</p><div class="btns"><button class="ghost" id="aOut">${t('aOut')}</button><button class="ghost" id="aDel">${t('aDel')}</button></div></div>` : ''}
       </section>`;
     const inp = app.querySelector('#pName');
-    inp.oninput = () => { S.setup.me = inp.value; save(); app.querySelector('.ava').innerHTML = esc(initial()) || PERSON; avatar(); };
+    inp.oninput = () => {
+      S.setup.me = inp.value; save();
+      if (acc) { clearTimeout(aNameT); if (cleanName(inp.value)) { acc.name = cleanName(inp.value); aNameT = setTimeout(aRename, 1000); } }
+      app.querySelector('.ava').innerHTML = esc(initial()) || PERSON; avatar();
+    };
+    if (acc) inp.onchange = () => { if (!cleanName(inp.value)) { inp.value = S.setup.me = acc.name; save(); } else if (aNameT) aRename(); };
+    app.querySelector('#aOpen')?.addEventListener('click', openLogin);
+    app.querySelector('#pRank')?.addEventListener('click', () => { rkDay = ''; go('rank'); });
+    if (acc) { app.querySelector('#aOut').onclick = aOut; app.querySelector('#aDel').onclick = () => { modal = { type: 'aDel' }; renderModal(); }; }
     app.querySelectorAll('[data-lang]').forEach(b => b.onclick = () => { S.lang = b.dataset.lang; save(); render(); });
     app.querySelector('#pDaily')?.addEventListener('click', goHome);
   }
@@ -1540,6 +1593,248 @@
   function avatar() {
     const b = document.getElementById('bProf');
     b.innerHTML = esc(initial()) || PERSON; b.setAttribute('aria-label', t('profile')); b.title = t('profile');
+  }
+
+  /* ================================================================ account: login, and keeping device and account in step */
+  const RANKN = 30;          // lines shown in the ranking
+  let RK = {};               // day → {at, top, all, place, p, busy, err}: what we know about its ranking
+  let rkDay = '';            // day on the ranking screen, '' = today
+  let aRun = null, aAgain = false, aLast = 0, aFail = false, aNameT = 0, aLeaving = false, aBack = false;
+  const cleanName = v => [...String(v || '').normalize('NFC').replace(/\s+/g, ' ').replace(/\p{C}/gu, '').trim()].slice(0, 18).join('').trim();
+  const aDraw = () => { if (!spinning) render(); };
+  const aKeep = () => store.set(AKEY, acc);
+
+  /* two attempts for the same day: one already finished in the account counts, otherwise the one started first */
+  const nA = r => Object.keys(r.a || {}).length;
+  const oneOf = (here, there) => (here.start !== there.start ? (there.end || there.start <= here.start ? there : here) : here.end ? here : there.end || nA(there) > nA(here) ? there : here);
+  /* what the account keeps: everything for the last days, later only points and time */
+  const slim = (d, r) => (d < shiftDay(today(), -2) ? { start: r.start, end: r.end, score: r.score, ms: r.ms } : { card: r.card, pos: r.pos, start: r.start, end: r.end || 0, a: r.a, ...(r.end ? { score: r.score, ms: r.ms } : {}) });
+
+  function aSync() { // one at a time; if asked again meanwhile, once more afterwards
+    if (!acc) return Promise.resolve();
+    if (aRun) { aAgain = true; return aRun; }
+    aRun = aOnce().then(() => { aFail = false; aLast = Date.now(); }, () => { aFail = true; }).then(() => {
+      aRun = null; aDraw();
+      if (aAgain) { aAgain = false; return aFail ? null : aSync(); }
+    });
+    return aRun;
+  }
+  async function aOnce() {
+    const uid = acc.uid, mine = () => acc && acc.uid === uid, doc = await CLOUD.read(uid);
+    if (!mine()) return;
+    if (!doc) { if (!modal || modal.type !== 'welcome') { modal = { type: 'welcome', isNew: true, name: S.setup.me, guest: [] }; } return; }
+    const rem = doc.days || {}, up = {}, old = shiftDay(today(), -2);
+    for (const d in rem) if (rem[d].card && !BY[rem[d].card]) await loadDay(d);
+    if (!mine()) return;
+    if (!aNameT && doc.name !== acc.name) { acc.name = S.setup.me = doc.name; save(); aKeep(); }
+    for (const d of new Set([...Object.keys(rem), ...Object.keys(D.days)])) {
+      const a = D.days[d], b = rem[d], win = !a ? b : !b ? a : oneOf(a, b);
+      if (win === b) {
+        D.days[d] = { a: {}, ...b, ...(DC[dayNo(d)] && b.card ? { c: DC[dayNo(d)] } : {}) };
+        if (a && modal && modal.type === 'dAnswer' && modal.day === d) modal = null;
+        if (b.a && d < old) up[d] = slim(d, b);
+      } else if (!b || (a.end || 0) !== (b.end || 0) || (d >= old && nA(a) !== nA(b))) up[d] = slim(d, a);
+    }
+    dSave();
+    await CLOUD.saveDays(uid, up);
+    for (const d of [shiftDay(today(), -1), today()]) {
+      const r = D.days[d];
+      if (!mine() || !r || !r.end || r.rk != null) continue;
+      const ok = await CLOUD.submit(uid, d, acc.name, r.score, r.ms);
+      if (!mine() || !D.days[d]) return;
+      D.days[d].rk = ok ? 1 : 0; delete RK[d]; dSave();
+    }
+  }
+  function aBoot() {
+    if (!CLOUD) return;
+    CLOUD.watch(u => { if (acc && !aLeaving && (!u || u.uid !== acc.uid)) aGone(); }); // the login ended elsewhere
+    if (acc) CLOUD.restore().then(u => { if (acc && u && u.uid === acc.uid) { CLOUD.lang(S.lang); return aSync(); } }, () => { aFail = true; });
+    window.addEventListener('online', () => aSync());
+    document.addEventListener('visibilitychange', () => {
+      const r = acc && D.days[dDay()];
+      if (document.hidden ? r && !r.end : Date.now() - aLast > 60000) aSync(); // leaving during a wheel: another device can go on; coming back: fetch news
+    });
+  }
+  function aGone(msg) { // logged out: back to what guests did on this device
+    if (!aFail) store.del(dStore());
+    acc = null; store.del(AKEY); RK = {}; S.setup.me = ''; save(); clearTimeout(aNameT); aNameT = 0;
+    dOpen(); modal = null; dView = '';
+    if (view === 'daily') view = 'home';
+    aDraw(); if (msg) toast(msg);
+  }
+  async function aOut() {
+    if (aLeaving) return;
+    aLeaving = true;
+    try { await aSync(); await CLOUD.out(); aGone(t('aBye')); } catch (e) { toast(t('eNet')); }
+    aLeaving = false;
+  }
+  async function aRename() {
+    clearTimeout(aNameT); aNameT = 0;
+    if (!acc) return;
+    const n = acc.name, d = today(), r = D.days[d];
+    aKeep();
+    try { await CLOUD.rename(acc.uid, n, r && r.rk === 1 ? d : ''); delete RK[d]; toast(t('aSaved')); } catch (e) { toast(t('eNet')); }
+  }
+  async function aIn(u, name) { // right after a login: name and guest results, then sync
+    const g = store.get(DKEY), guest = Object.keys((g && g.days) || {});
+    aBack = view === 'daily';
+    acc = { ...u, name: '' }; aKeep(); store.set(AKEY + '.known', 1); RK = {}; dOpen(); aFail = false;
+    const doc = await CLOUD.read(u.uid);
+    if (!doc && name && !guest.length) await CLOUD.create(u.uid, name, {});
+    else if (!doc || guest.length) { modal = { type: 'welcome', isNew: !doc, name: name || S.setup.me || '', guest }; render(); return; }
+    modal = null; render();
+    await aSync();
+    aWelcomed();
+  }
+  function aWelcomed() {
+    if (!acc || !acc.name) return;
+    if (aBack && view === 'home' && dRec(today())) { view = 'daily'; render(); } // back to the result the login was opened from
+    toast(t('aHello').replace('{n}', () => acc.name));
+  }
+  function aError(e) {
+    const c = String((e && e.code) || '');
+    if (/popup-closed|cancelled-popup|user-cancelled/.test(c)) return '';
+    if (/invalid-credential|wrong-password|user-not-found|invalid-login/.test(c)) return 'eLogin';
+    if (/different-credential/.test(c)) return 'eOther';
+    if (/email-already/.test(c)) return 'eUsed';
+    if (/weak-password|password-does-not/.test(c)) return 'eWeak';
+    if (/invalid-email|missing-email/.test(c)) return 'eMail';
+    if (/too-many/.test(c)) return 'eMany';
+    if (/popup-blocked/.test(c)) return 'ePopup';
+    if (/user-mismatch/.test(c)) return 'eUser';
+    if (/network|unavailable/.test(c) || !c) return 'eNet';
+    return 'eAny';
+  }
+  async function aTry(job) { // runs a step of a dialog: buttons off, errors shown in the dialog
+    const m = modal;
+    m.busy = true; m.err = ''; renderModal();
+    try { await job(); } catch (e) { m.err = aError(e); if (modal !== m) { if (m.err) toast(t(m.err)); return; } }
+    m.busy = false; if (modal === m) renderModal();
+  }
+  function openLogin() { modal = { type: 'login', mode: store.get(AKEY + '.known') ? 'in' : 'new', // the first time here, most people have no account yet
+    mail: '', name: S.setup.me || '' }; renderModal(); CLOUD.warm(); }
+
+  const GLOGO = '<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>';
+  const ACCM = {
+    login(sheet) {
+      const m = modal, neu = m.mode === 'new', off = m.busy ? 'disabled' : '';
+      sheet.innerHTML = `<h2>${t(neu ? 'aCreate' : 'aLogin')}</h2><p class="mid">${t('aWhy')}</p>
+        ${CLOUD.google ? `<button class="gbtn" id="aGoogle" ${off}>${GLOGO}<span>${t('aGoogle')}</span></button><div class="orline">${t('aOr')}</div>` : ''}
+        <form class="aform" id="aForm" novalidate>
+          ${neu ? `<label class="field">${t('aName')}<input id="aNm" maxlength="18" autocomplete="nickname" value="${esc(m.name)}" ${off}><small>${t('aNameNote')}</small></label>` : ''}
+          <label class="field">${t('aMail')}<input id="aMl" type="email" name="email" autocomplete="username" autocapitalize="off" spellcheck="false" value="${esc(m.mail)}" ${off}></label>
+          <label class="field">${t(neu ? 'aPwNew' : 'aPw')}<input id="aPw" type="password" name="password" autocomplete="${neu ? 'new-password' : 'current-password'}" ${off}></label>
+          ${m.err ? `<p class="aerr" role="alert">${t(m.err)}</p>` : ''}
+          <button class="go" type="submit" ${off}>${t(m.busy ? 'aWait' : neu ? 'aCreate' : 'aLogin')}</button>
+        </form>
+        <div class="links"><button class="link" id="aMode" ${off}>${t(neu ? 'aToIn' : 'aToNew')}</button>${neu ? '' : `<button class="link" id="aLost" ${off}>${t('aForgot')}</button>`}<a class="link" href="${ROOT}datenschutz.html" target="_blank" rel="noopener">${t('aPrivacy')}</a></div>
+        <button class="ghost" data-close>${t('cancel')}</button>`;
+      const $ = q => sheet.querySelector(q), keep = () => { m.mail = $('#aMl').value.trim(); if (neu) m.name = $('#aNm').value; };
+      const fail = (err, q) => { m.err = err; renderModal(); ov.querySelector(q)?.focus(); };
+      if (CLOUD.google) $('#aGoogle').onclick = () => { keep(); const name = neu ? cleanName(m.name) : ''; CLOUD.lang(S.lang); aTry(async () => aIn(await CLOUD.withGoogle(), name)); };
+      $('#aMode').onclick = () => { keep(); m.mode = neu ? 'in' : 'new'; m.err = ''; renderModal(); };
+      if (!neu) $('#aLost').onclick = () => { keep(); if (!/^\S+@\S+\.\S+$/.test(m.mail)) return fail('eMail', '#aMl'); aTry(async () => { CLOUD.lang(S.lang); await CLOUD.reset(m.mail); toast(t('aResetSent')); }); };
+      $('#aForm').onsubmit = e => {
+        e.preventDefault(); keep();
+        const pw = $('#aPw').value, name = cleanName(m.name);
+        if (neu && !name) return fail('eName', '#aNm');
+        if (!/^\S+@\S+\.\S+$/.test(m.mail)) return fail('eMail', '#aMl');
+        if (neu ? pw.length < 8 : !pw) return fail(neu ? 'eWeak' : 'eLogin', '#aPw');
+        aTry(async () => aIn(await (neu ? CLOUD.signUp(m.mail, pw) : CLOUD.signIn(m.mail, pw)), neu ? name : ''));
+      };
+    },
+    welcome(sheet) {
+      const m = modal, off = m.busy ? 'disabled' : '', g = store.get(DKEY), days0 = (g && g.days) || {}, td = days0[today()];
+      const what = m.guest.length ? days(m.guest.length) + (td ? ', ' + (td.end ? t('aGuestToday').replace('{s}', td.score) : t('aGuestRun')) : '') : '';
+      sheet.innerHTML = `<h2>${t('aWelcome')}</h2><form class="aform" id="aForm">
+        ${m.isNew ? `<label class="field">${t('aName')}<input id="aNm" maxlength="18" autocomplete="nickname" value="${esc(m.name || '')}" ${off}><small>${t('aNameNote')}</small></label>` : ''}
+        ${m.guest.length ? `<p class="big">${esc(t('aGuestQ').replace('{n}', what))}</p>` : ''}
+        ${m.err ? `<p class="aerr" role="alert">${t(m.err)}</p>` : ''}
+        <div class="btns">${m.guest.length ? `<button class="go" type="submit" ${off}>${t(m.busy ? 'aWait' : 'aMine')}</button><button class="ghost" type="button" id="aNo" ${off}>${t('aNotMine')}</button>` : `<button class="go" type="submit" ${off}>${t(m.busy ? 'aWait' : 'aDone')}</button>`}</div></form>`;
+      const done = take => {
+        const inp = sheet.querySelector('#aNm'), name = cleanName(inp ? inp.value : '');
+        if (inp) { m.name = inp.value; if (!name) { m.err = 'eName'; renderModal(); ov.querySelector('#aNm').focus(); return; } }
+        aTry(async () => {
+          if (m.isNew) { await CLOUD.create(acc.uid, name, {}); m.isNew = false; }
+          if (take) { // they move into the account and leave the guest's list
+            for (const d of m.guest) if (days0[d]) D.days[d] = D.days[d] ? oneOf(days0[d], D.days[d]) : days0[d];
+            dSave(); dOpen(); store.set(DKEY, { v: 1, days: {} });
+          }
+          modal = null; render();
+          await aSync();
+          aWelcomed();
+        });
+      };
+      sheet.querySelector('#aForm').onsubmit = e => { e.preventDefault(); done(true); };
+      sheet.querySelector('#aNo')?.addEventListener('click', () => done(false));
+    },
+    aDel(sheet) {
+      const m = modal, off = m.busy ? 'disabled' : '';
+      sheet.innerHTML = `<h2>${t('aDel')}</h2><p class="big">${t('aDelSure')}</p><form class="aform" id="aForm">
+        ${acc.pw ? `<input type="email" name="email" autocomplete="username" value="${esc(acc.mail)}" hidden><label class="field">${t('aDelPw')}<input id="aPw" type="password" name="password" autocomplete="current-password" ${off}></label>` : `<p>${t('aDelGoogle')}</p>`}
+        ${m.err ? `<p class="aerr" role="alert">${t(m.err)}</p>` : ''}
+        <div class="btns"><button class="go danger" type="submit" ${off}>${t(m.busy ? 'aWait' : 'aDelGo')}</button><button class="ghost" type="button" data-close ${off}>${t('cancel')}</button></div></form>`;
+      sheet.querySelector('#aForm').onsubmit = e => {
+        e.preventDefault();
+        const pw = acc.pw ? sheet.querySelector('#aPw').value : null;
+        if (pw === '') { m.err = 'eLogin'; renderModal(); return; }
+        aLeaving = true;
+        aTry(async () => { try { await CLOUD.remove(pw); aFail = false; aGone(t('aDeleted')); view = 'home'; render(); } finally { aLeaving = false; } });
+      };
+    }
+  };
+
+  /* ================================================================ ranking of a day */
+  function board(d) { // what is known now; asks for news when that is missing or a minute old
+    const r = D.days[d], p = r && r.end ? CLOUD.points(r.score, r.ms) : null, k = RK[d];
+    if (!k || (!k.busy && (k.p !== p || Date.now() - k.at > 60000))) {
+      const n = RK[d] = { ...(k && k.p === p ? k : {}), p, busy: true }; // a place from before the own result would be wrong
+      CLOUD.board(d, RANKN, p).then(b => Object.assign(n, b, { at: Date.now(), busy: false, err: false }), () => Object.assign(n, { at: Date.now() - 30000, busy: false, err: true }))
+        .then(() => { if (RK[d] === n && ['rank', 'daily', 'home'].includes(view)) aDraw(); });
+    }
+    return RK[d];
+  }
+  function standing(k, inIt) { // place and share of the others left behind
+    const all = Math.max(k.all + (inIt ? 0 : 1), k.place), others = all - 1, x = others ? Math.floor(100 * (all - k.place) / others) : 0;
+    return { text: t(inIt ? 'rkPlace' : 'rkGuest').replace('{p}', k.place).replace('{n}', all), sub: !others ? (inIt ? t('rkOnly') : '') : k.place === 1 ? t('rkTop') : x ? t('rkBetter').replace('{x}', x) : '' };
+  }
+  function rankBox(d, r) { // below a finished wheel
+    if (!CLOUD) return '';
+    const link = `<button class="ghost" id="rAll">${t('rkAll')}</button>`;
+    if (acc && r.rk == null) return `<div class="rbox"><p>${t(aFail ? 'rkOff' : 'rkSend')}</p></div>`;
+    if (acc && !r.rk) return `<div class="rbox"><p>${t('rkLate')}</p>${link}</div>`;
+    const k = board(d);
+    if (!k.at || k.err) return `<div class="rbox"><p>${t(k.err ? 'rkErr' : 'rkLoad')}</p>${k.err ? `<button class="ghost" id="rRetry">${t('rkRetry')}</button>` : ''}</div>`;
+    const s = standing(k, !!acc);
+    return `<div class="rbox"><p class="rplace">${esc(s.text)}</p>${s.sub ? `<p>${esc(s.sub)}</p>` : ''}${acc ? '' : d === today() ? `<button class="ghost" id="rIn">${t('rkIn')}</button>` : ''}${link}</div>`;
+  }
+  function wireRank(d) {
+    app.querySelector('#rAll')?.addEventListener('click', () => { rkDay = d === today() ? '' : d; go('rank'); });
+    app.querySelector('#rIn')?.addEventListener('click', openLogin);
+    app.querySelector('#rRetry')?.addEventListener('click', () => { delete RK[d]; render(); });
+  }
+  function renderRank() {
+    const now = today(), d = rkDay || now, r = D.days[d], done = r && r.end, inIt = !!(acc && done && r.rk === 1), k = board(d), s = done && k.at && !k.err && (inIt || !acc) ? standing(k, inIt) : null;
+    const label = d === now ? t('rkToday') : d === shiftDay(now, -1) ? t('rkYest') : dayText(d, { day: 'numeric', month: 'long' });
+    const line = (x, pl, me) => `<li class="${me ? 'me' : ''}"><b class="pl p${pl}">${pl}</b><span class="nm">${esc(x.name)}${me ? ` <small>(${t('you')})</small>` : ''}</span><b class="sc">${x.score}<small>/${N}</small></b><span class="tm">${mmss(x.ms)}</span></li>`;
+    let list = '', seen = false, pl = 0, last = null;
+    (k.top || []).forEach((x, i) => { if (x.p !== last) { pl = i + 1; last = x.p; } const me = !!acc && x.uid === acc.uid; seen = seen || me; list += line(x, pl, me); });
+    if (inIt && !seen && k.at) list += (k.top.length ? '<li class="gap" aria-hidden="true">…</li>' : '') + line({ name: acc.name, score: r.score, ms: r.ms }, k.place, true);
+    meta.textContent = '';
+    app.innerHTML = `
+      <section class="panel lobby rankp">
+        <h2>${t('ranking')}</h2>
+        <div class="dsw"><button id="rPrev" aria-label="${t('rkPrev')}" ${dayNo(d) <= 1 ? 'disabled' : ''}>‹</button><p><b>${esc(label)}</b><span>${esc(t('dailyNo'))} ${dayNo(d)}</span></p><button id="rNext" aria-label="${t('rkNext')}" ${d >= now ? 'disabled' : ''}>›</button></div>
+        ${s ? `<div class="mybox"><p class="rplace">${esc(s.text)}</p>${s.sub ? `<p>${esc(s.sub)}</p>` : ''}</div>` : ''}
+        ${!acc && (d === now || !done) ? `<div class="accbox"><p>${t('rkNeed')}</p><button class="${done ? 'go' : 'ghost'}" id="rIn">${t(done ? 'rkIn' : 'aOpen')}</button></div>` : ''}
+        ${d === now && !done ? `<button class="go" id="rPlay">${t('rkPlay')}</button>` : ''}
+        ${k.err ? `<p role="alert">${t('rkErr')}</p><button class="ghost" id="rRetry">${t('rkRetry')}</button>` : !k.at ? `<p>${t('rkLoad')}</p>` : list ? `<p class="lbl">${k.all === 1 ? t('rkCount1') : t('rkCount').replace('{n}', k.all)}</p><ol class="board">${list}</ol><p class="note">${t('rkNote')}</p>` : `<p>${t('rkNone')}</p>`}
+      </section>`;
+    const move = n => { const x = shiftDay(d, n); rkDay = x >= now ? '' : x; render(); };
+    app.querySelector('#rPrev').onclick = () => move(-1);
+    app.querySelector('#rNext').onclick = () => move(1);
+    app.querySelector('#rPlay')?.addEventListener('click', goHome);
+    wireRank(d);
   }
 
   /* ================================================================ moving between screens */
@@ -1561,7 +1856,11 @@
     if (view !== 'home' && history.state && history.state.c11) history.back(); // comes back as "popstate"
     else go('home');
   }
-  window.addEventListener('storage', e => { if (e.key === DKEY && !spinning) { D = store.get(DKEY) || { days: {} }; if (modal && modal.type === 'dAnswer') modal = null; render(); } }); // second tab
+  window.addEventListener('storage', e => { // second tab
+    if (spinning) return;
+    if (e.key === dStore()) { dOpen(); if (modal && modal.type === 'dAnswer') modal = null; render(); }
+    if (CLOUD && e.key === AKEY) { const a = store.get(AKEY); if ((a && a.uid) !== (acc && acc.uid)) { acc = a; RK = {}; if (acc) S.setup.me = acc.name || S.setup.me; dOpen(); modal = null; render(); aSync(); } }
+  });
   window.addEventListener('popstate', () => { if (view !== 'home' && !spinning) go('home'); });
   setInterval(() => { // clocks on screen, and the change of day at midnight
     if (document.hidden || spinning) return;
@@ -1581,18 +1880,19 @@
   document.getElementById('bRoom').onclick = () => { modal = { type: 'room' }; renderModal(); };
   ov.addEventListener('click', e => {
     if (e.target !== ov) return;
-    if (shown === 'verdict' || shown === 'vote') return; // these need an answer
+    if (shown === 'verdict' || shown === 'vote' || shown === 'welcome') return; // these need an answer
     closeModal();
   });
   document.addEventListener('keydown', e => {
-    if (e.key === 'Escape' && shown && shown !== 'verdict' && shown !== 'vote') closeModal();
+    if (e.key === 'Escape' && shown && shown !== 'verdict' && shown !== 'vote' && shown !== 'welcome') closeModal();
   });
   document.getElementById('bHome').onclick = goHome;
   document.getElementById('bProf').onclick = () => { if (!spinning) go('profile'); };
   window.addEventListener('hashchange', readHash);
-  try { const v = sessionStorage.getItem('clever11.view'); if (['daily', 'online', 'play', 'profile'].includes(v)) view = v; } catch (e) { /* storage unavailable */ }
+  try { const v = sessionStorage.getItem('clever11.view'); if (['daily', 'online', 'play', 'profile', ...(CLOUD ? ['rank'] : [])].includes(v)) view = v; } catch (e) { /* storage unavailable */ }
   if (view === 'play' && !S.game && !store.get(NKEY)) view = 'home';
   readHash();
   render();
-  window.__c11 = { wheelHtml, D: () => D, dailyPick, loadDay, planned: () => DC, today, view: () => view, S: () => S, judge, derive, BY, net: () => net };
+  aBoot();
+  window.__c11 = { acc: () => acc, aSync, RK: () => RK, wheelHtml, D: () => D, dailyPick, loadDay, planned: () => DC, today, view: () => view, S: () => S, judge, derive, BY, net: () => net };
 }
