@@ -6,6 +6,7 @@
   const N = 11;
   const SLICE = ['#ff6b6b', '#ffa94d', '#ffd43b', '#c0eb75', '#69db7c', '#38d9a9', '#3bc9db', '#74c0fc', '#91a7ff', '#b197fc', '#f783ac'];
   const PCOL = ['#e8590c', '#1971c2', '#c2255c', '#2b8a3e', '#7048e8', '#e67700', '#0c8599', '#5f3dc4'];
+  const col = i => PCOL[i % PCOL.length] || PCOL[0];
 
   const flatAns = a => a.flatMap(x => (Array.isArray(x) ? x : [x]));
   const chWords = ch => [ch[1], ch[2], ...(ch[4] || [])];
@@ -26,7 +27,7 @@
       tag: 'Das Quizspiel mit elf Antworten auf einem Rad', lang: 'Sprache', players: 'Spieler', player: 'Spieler', names: 'Namen',
       target: 'Gespielt wird bis', points: 'Punkte', start: 'Spiel starten', rules: 'Spielregeln', resume: 'Spiel fortsetzen',
       round: 'Runde', goal: 'Ziel', undo: 'Rückgängig', menu: 'Menü', pass: 'Passen', skip: 'Karte überspringen',
-      skipHint: 'Geht nur, solange noch niemand geantwortet hat.', turn: 'ist dran', alone: 'ist als Einzige(r) übrig und darf so lange antworten, bis sie/er passt.',
+      option: 'Feld', heldBy: 'hat schon geantwortet. Die Auflösung kommt, sobald die Zeit zum Überspringen vorbei ist.', answered: 'hat geantwortet', skipHint: 'Geht nur, solange noch niemand geantwortet hat.', turn: 'ist dran', alone: 'ist als Einzige(r) übrig und darf so lange antworten, bis sie/er passt.',
       pick: 'Tippe ein Feld an oder passe.', tTrue: 'Wahr', tFalse: 'Falsch', submit: 'Antworten', cancel: 'Abbrechen',
       placeholder: 'Antwort eingeben …', numPh: 'Zahl eingeben …', correct: 'Richtig!', wrong: 'Leider falsch', given: 'Antwort', solution: 'Lösung',
       flipToOk: 'Doch richtig werten', flipToBad: 'Doch falsch werten', overridden: 'Von euch geändert', next: 'Weiter',
@@ -42,13 +43,22 @@
       sEarned: 'erspielt', sLost: 'verloren', sEarnedL: 'Erspielt (inkl. verlorener)', sLostL: 'Verlorene Punkte', sWrong: 'Fehler',
       sPass: 'Gepasst', sAcc: 'Trefferquote', sBest: 'Beste Runde', allMistakes: 'Alle Fehler', noMistakes: 'Keine Fehler – stark!',
       recap: 'Rückblick: alle Runden', passesAct: 'passt', history: 'Spielverlauf',
+      oneDevice: 'Ein Gerät', online: 'Online mit Freunden', yourName: 'Dein Name', create: 'Raum erstellen', orJoin: 'oder einem Raum beitreten', codePh: 'Code oder Link', join: 'Beitreten',
+      onlineHint: 'Jede Person spielt auf dem eigenen Gerät. Du bekommst einen Code und einen Link zum Verschicken.', needName: 'Bitte gib deinen Namen ein.', badCode: 'Das ist kein gültiger Code. Er hat 6 Zeichen, z. B. K7M-2QX.',
+      room: 'Raum', roomCode: 'Raumcode', copyLink: 'Link kopieren', copied: 'Link kopiert!', share: 'Teilen', shareText: 'Spiel mit mir Clever11!', seats: 'Spielerzahl', free: 'frei', host: 'Host', you: 'du', offline: 'offline',
+      allowBack: 'Wieder zulassen', kick: 'Entfernen', kickSure: 'Wirklich entfernen?', needTwo: 'Mindestens zwei Personen müssen im Raum sein.', waitHostStart: 'Warte, bis der Host das Spiel startet …', waitHost: 'Warte auf den Host …', waitFor: 'Weiter geht’s, sobald {n} oder der Host auf „Weiter“ tippt.',
+      otherTab: 'Dein Raum ist schon in einem anderen Tab geöffnet.', connecting: 'Verbinde …', noNet: 'Keine Verbindung zu den Spielservern. Prüfe dein Internet. Online spielen geht auf eliasvogtenhuber.github.io/clever11.', noRoom: 'Der Raum antwortet nicht. Stimmt der Code? Der Host muss die Seite geöffnet haben.', hostGone: 'Host nicht erreichbar – das Spiel wartet, bis er zurück ist.', lostNet: 'Verbindung unterbrochen – verbinde neu …',
+      full: 'Der Raum ist voll. Der Host kann die Spielerzahl erhöhen.', banned: 'Der Host hat dich aus dem Raum entfernt.', version: 'Ihr habt verschiedene Versionen. Bitte ladet beide die Seite neu.', closed: 'Der Host hat den Raum geschlossen.', leave: 'Raum verlassen', leaveSure: 'Den Raum wirklich verlassen?', leaveHost: 'Wenn du gehst, wird der Raum für alle geschlossen. Wirklich verlassen?',
+      yesLeave: 'Ja, verlassen', toLobby: 'Zurück zur Lobby', thinking: 'überlegt …', looksAt: 'überlegt bei', forcePass: 'Passen lassen', nextIn: 'ab nächster Runde', watching: 'Du spielst ab der nächsten Runde mit.', sending: 'Wird gesendet …', notSent: 'Das kam nicht an. Bitte versuch es noch mal.', left: 'hat den Raum verlassen', byVote: 'Abstimmung',
+      vote: 'Abstimmung', vFlipOk: '{a} möchte: Die Antwort von {b} soll doch als richtig zählen.', vFlipBad: '{a} möchte: Die Antwort von {b} soll doch als falsch zählen.', vUndo: '{a} möchte die letzte Aktion rückgängig machen.', vSkip: '{a} möchte diese Karte überspringen.',
+      vYes: 'Ja', vNo: 'Nein', vNeed: '{k} von {n} müssen zustimmen', vMine: 'Deine Stimme ist gezählt.', vPassed: 'Angenommen', vFailed: 'Abgelehnt', lastAct: 'Letzte Aktion', secs: 's',
       allSol: 'Alle gültigen Antworten', typosToo: 'Jede dieser Schreibweisen zählt – kleine Tippfehler darin werden zusätzlich verziehen.'
     },
     en: {
       tag: 'The quiz game with eleven answers on a wheel', lang: 'Language', players: 'Players', player: 'Player', names: 'Names',
       target: 'Play up to', points: 'points', start: 'Start game', rules: 'Rules', resume: 'Resume game',
       round: 'Round', goal: 'Goal', undo: 'Undo', menu: 'Menu', pass: 'Pass', skip: 'Skip card',
-      skipHint: 'Only possible before anyone has answered.', turn: 'to play', alone: 'is the last one in and may keep answering until they pass.',
+      option: 'Slice', heldBy: 'has already answered. The result shows once the time to skip is over.', answered: 'has answered', skipHint: 'Only possible before anyone has answered.', turn: 'to play', alone: 'is the last one in and may keep answering until they pass.',
       pick: 'Tap a slice or pass.', tTrue: 'True', tFalse: 'False', submit: 'Answer', cancel: 'Cancel',
       placeholder: 'Type your answer …', numPh: 'Type a number …', correct: 'Correct!', wrong: 'Sorry, wrong', given: 'Answer', solution: 'Solution',
       flipToOk: 'Count as correct', flipToBad: 'Count as wrong', overridden: 'Changed by you', next: 'Continue',
@@ -64,6 +74,15 @@
       sEarned: 'earned', sLost: 'lost', sEarnedL: 'Earned (incl. lost)', sLostL: 'Points lost', sWrong: 'Mistakes',
       sPass: 'Passes', sAcc: 'Accuracy', sBest: 'Best round', allMistakes: 'All mistakes', noMistakes: 'No mistakes – impressive!',
       recap: 'Recap: every round', passesAct: 'passes', history: 'Game so far',
+      oneDevice: 'One device', online: 'Online with friends', yourName: 'Your name', create: 'Create room', orJoin: 'or join a room', codePh: 'Code or link', join: 'Join',
+      onlineHint: 'Everyone plays on their own device. You get a code and a link to send around.', needName: 'Please enter your name.', badCode: 'That is not a valid code. It has 6 characters, e.g. K7M-2QX.',
+      room: 'Room', roomCode: 'Room code', copyLink: 'Copy link', copied: 'Link copied!', share: 'Share', shareText: 'Play Clever11 with me!', seats: 'Number of players', free: 'free', host: 'Host', you: 'you', offline: 'offline',
+      allowBack: 'Let back in', kick: 'Remove', kickSure: 'Really remove?', needTwo: 'At least two people must be in the room.', waitHostStart: 'Waiting for the host to start …', waitHost: 'Waiting for the host …', waitFor: 'Continues as soon as {n} or the host taps “Continue”.',
+      otherTab: 'Your room is already open in another tab.', connecting: 'Connecting …', noNet: 'No connection to the game servers. Check your internet. Online play works at eliasvogtenhuber.github.io/clever11.', noRoom: 'The room is not answering. Is the code right? The host must have the page open.', hostGone: 'Host unreachable – the game waits until they are back.', lostNet: 'Connection lost – reconnecting …',
+      full: 'The room is full. The host can raise the number of players.', banned: 'The host removed you from the room.', version: 'You have different versions. Please both reload the page.', closed: 'The host closed the room.', leave: 'Leave room', leaveSure: 'Really leave the room?', leaveHost: 'If you leave, the room closes for everyone. Really leave?',
+      yesLeave: 'Yes, leave', toLobby: 'Back to the lobby', thinking: 'is thinking …', looksAt: 'is looking at', forcePass: 'Make them pass', nextIn: 'from next round', watching: 'You join in from the next round.', sending: 'Sending …', notSent: 'That didn’t get through. Please try again.', left: 'left the room', byVote: 'vote',
+      vote: 'Vote', vFlipOk: '{a} says: {b}’s answer should count as correct.', vFlipBad: '{a} says: {b}’s answer should count as wrong.', vUndo: '{a} wants to undo the last action.', vSkip: '{a} wants to skip this card.',
+      vYes: 'Yes', vNo: 'No', vNeed: '{k} of {n} must agree', vMine: 'Your vote is counted.', vPassed: 'Accepted', vFailed: 'Rejected', lastAct: 'Last action', secs: 's',
       allSol: 'All accepted answers', typosToo: 'Each of these spellings counts – small typos in them are forgiven on top.'
     }
   };
@@ -81,7 +100,8 @@
       <p><b>Kartentypen:</b> Wahr/Falsch und Reihenfolge (Platz 1 bis 11) per Knopf; alles andere – Farben, Länder, Namen, Zahlen – wird frei eingetippt.</p>
       <p><b>Freie Antworten</b>: Groß-/Kleinschreibung egal, Umlaute dürfen als ae/oe/ue geschrieben werden, Tippfehler werden verziehen (ab 6 Buchstaben bis zu 2, bei 4–5 Buchstaben einer, kürzere Antworten müssen stimmen). Deutsche und englische Namen sowie gängige Synonyme zählen.</p>
       <p><b>Entscheidung ändern</b>: Seid ihr euch einig, dass die Wertung unfair ist, dreht „Doch richtig/falsch werten“ sie um – direkt nach der Antwort oder am Rundenende in der Übersicht. <b>Rückgängig</b> nimmt die letzte Aktion zurück.</p>
-      <p><b>Karte überspringen</b> geht, solange in der Runde noch niemand geantwortet hat.</p>`,
+      <p><b>Karte überspringen</b> geht, solange in der Runde noch niemand geantwortet hat.</p>
+      <p><b>Online mit Freunden</b>: Der Host erstellt einen Raum und verschickt Code oder Link. Er legt die Spielerzahl fest (2 bis 8), kann sie auch während des Spiels ändern und Personen entfernen. Wer später dazukommt, spielt ab der nächsten Runde mit. „Doch richtig/falsch werten“, „Rückgängig“ und „Karte überspringen“ starten online eine <b>Abstimmung</b>: Mehr als die Hälfte aller Mitspielenden muss zustimmen, zu zweit also beide. Nach 30 Sekunden zählen fehlende Stimmen als Nein. Überspringen könnt ihr bis zur ersten Antwort: Wer in den ersten 5 Sekunden einer Karte antwortet, dessen Antwort wird erst nach Ablauf dieser Zeit gezeigt. Stimmt die Mehrheit fürs Überspringen, verfällt sie.</p>`,
     en: `<h2>Rules</h2>
       <p>Every card has a question and <b>11 answer slices</b> on the wheel.</p>
       <ol>
@@ -95,7 +115,8 @@
       <p><b>Card types:</b> true/false and ranking (place 1 to 11) use buttons; everything else – colours, countries, names, numbers – is typed freely.</p>
       <p><b>Free answers</b>: case doesn’t matter, accents are optional, typos are forgiven (up to 2 for 6+ letters, 1 for 4–5 letters, shorter answers must be exact). German and English names and common synonyms count.</p>
       <p><b>Override</b>: if you agree a call was unfair, “Count as correct/wrong” flips it – right after the answer or in the summary at the end of the round. <b>Undo</b> takes back the last action.</p>
-      <p><b>Skip card</b> works as long as nobody has answered yet this round.</p>`
+      <p><b>Skip card</b> works as long as nobody has answered yet this round.</p>
+      <p><b>Online with friends</b>: the host creates a room and shares the code or link. They set the number of players (2 to 8), can change it during the game and can remove people. Latecomers join in from the next round. Online, “Count as correct/wrong”, “Undo” and “Skip card” start a <b>vote</b>: more than half of all players must agree, so with two players both. After 30 seconds, missing votes count as no. You can skip until the first answer: if someone answers within the first 5 seconds of a card, the answer is only shown once that time is up. If the majority votes to skip, it is dropped.</p>`
   };
 
   /* ================================================================ state */
@@ -109,7 +130,9 @@
   if (!S || !S.setup) S = { lang: navLang, setup: { n: 2, names: ['', ''], target: 30 }, game: null };
   if (S.game && S.game.round && !BY[S.game.round.cardId]) S.game = null; // card removed in an update
   let modal = null;           // transient: {type, ...}
-  const save = () => store.set(KEY, S);
+  let net = null;             // online room, see "online" below
+  let stash = null;           // the one-device game, parked while online
+  const save = () => { store.set(KEY, net ? { ...S, game: stash } : S); if (net) netSave(); };
 
   const t = k => UI[S.lang][k];
   const tx = v => (v == null ? '' : Array.isArray(v) ? (S.lang === 'de' ? v[0] : (v[1] ?? v[0])) : String(v));
@@ -154,9 +177,10 @@
 
   /* ================================================================ game logic */
   /* replays a round's log: points, status, and stats (correct, wrong, points lost, passes) per player */
-  function analyze(log, n) {
+  function analyze(log, n, absent) {
     const z = () => Array(n).fill(0);
     const pts = z(), right = z(), wrong = z(), lost = z(), passes = z(), st = Array(n).fill('in'), ans = {}, lostAt = {};
+    for (const p of absent || []) st[p] = 'absent'; // online: joined later or already gone
     log.forEach((e, idx) => {
       if (e.t === 'a') {
         ans[e.i] = e;
@@ -170,7 +194,7 @@
     const open = N - Object.keys(ans).length;
     return { pts, st, ans, banked, open, over: open === 0 || !st.includes('in'), right, wrong, lost, passes, lostAt };
   }
-  function derive(r) { return analyze(r.log, S.game.players.length); }
+  function derive(r) { return analyze(r.log, S.game.players.length, r.absent); }
   const okOf = e => (e.ov ? !e.auto : e.auto);
 
   function seenList() { return store.get(SEEN) || []; }
@@ -186,9 +210,12 @@
     const g = S.game;
     const prev = g.round ? g.round.cardId : null;
     g.roundNo = (g.roundNo || 0) + 1;
+    const absent = net ? seatPlayers() : [];
     g.starter = g.round ? (g.starter + 1) % g.players.length : g.starter;
+    for (let k = 0; k < g.players.length && absent.includes(g.starter); k++) g.starter = (g.starter + 1) % g.players.length;
     const c = drawCard(prev);
-    g.round = { cardId: c.id, pos: shuffle([...Array(N).keys()]), log: [], turn: g.starter, base: g.players.map(p => p.score), done: false, pending: null };
+    g.round = { cardId: c.id, pos: shuffle([...Array(N).keys()]), log: [], turn: g.starter, base: g.players.map(p => p.score), done: false, pending: null, absent };
+    if (net) g.round.openAt = Date.now() + SKIP_MS;
   }
   function startGame(names) {
     S.game = { players: names.map(name => ({ name, score: 0 })), target: S.setup.target, roundNo: 0, starter: Math.floor(Math.random() * names.length), round: null, over: false };
@@ -245,9 +272,10 @@
   function finishRound() {
     const g = S.game, r = g.round, d = derive(r);
     g.players.forEach((p, i) => { p.score = r.base[i] + d.banked[i]; });
-    (g.history = g.history || []).push({ no: g.roundNo, cardId: r.cardId, log: JSON.parse(JSON.stringify(r.log)) });
-    const top = Math.max(...g.players.map(p => p.score));
-    const leaders = g.players.map((p, i) => i).filter(i => g.players[i].score === top);
+    (g.history = g.history || []).push({ no: g.roundNo, cardId: r.cardId, log: JSON.parse(JSON.stringify(r.log)), n: g.players.length, absent: r.absent || [] });
+    const here = g.players.map((p, i) => i).filter(i => isMember(i));
+    const top = Math.max(...here.map(i => g.players[i].score));
+    const leaders = here.filter(i => g.players[i].score === top);
     if (top >= g.target && leaders.length === 1) { g.over = true; g.winner = leaders[0]; save(); render(); return; }
     g.tieNote = top >= g.target && leaders.length > 1;
     newRound(); save(); render();
@@ -268,10 +296,17 @@
     bU.textContent = t('undo');
     const g = S.game;
     bU.hidden = !(g && !g.over);
-    bU.disabled = !(g && g.round && g.round.log.length);
-    if (!g) { meta.textContent = ''; renderSetup(); }
+    bU.disabled = !(g && g.round && (net ? mayPropose('undo') : g.round.log.length));
+    const bR = document.getElementById('bRoom');
+    bR.hidden = !(net && g); bR.textContent = t('room');
+    const openRecap = [...app.querySelectorAll('.recap details')].map(d => d.open);
+    if (net && !g) { meta.textContent = ''; renderLobby(); }
+    else if (!g) { meta.textContent = ''; renderSetup(); }
     else if (g.over) { meta.textContent = ''; renderWinner(); }
     else renderGame();
+    if (net && net.fast) setTimeout(() => net && fastTick());
+    if (net) { app.querySelectorAll('.recap details').forEach((d, i) => { d.open = !!openRecap[i]; }); netRendered(); }
+    document.title = net && g && !g.over && canPlay() ? '▶ ' + t('yours') + ' – Clever11' : 'Clever11';
     renderModal();
   }
 
@@ -291,28 +326,35 @@
               <button type="button" data-lang="de" aria-pressed="${S.lang === 'de'}">Deutsch</button>
               <button type="button" data-lang="en" aria-pressed="${S.lang === 'en'}">English</button>
             </div></div>
-          <div class="row"><span class="lbl">${t('players')}</span>
+          <div class="seg wide" role="group">
+            <button type="button" data-mode="local" aria-pressed="${!s.online}">${t('oneDevice')}</button>
+            <button type="button" data-mode="online" aria-pressed="${!!s.online}">${t('online')}</button>
+          </div>
+          ${s.online ? onlineForm() : `<div class="row"><span class="lbl">${t('players')}</span>
             <div class="stepper"><button type="button" id="pMinus" aria-label="−">−</button><output id="pN">${s.n}</output><button type="button" id="pPlus" aria-label="+">+</button></div></div>
           <div class="names">${Array.from({ length: s.n }, (_, i) => `
-            <label class="name"><span class="dot" style="background:${PCOL[i]}"></span>
+            <label class="name"><span class="dot" style="background:${col(i)}"></span>
               <input data-i="${i}" maxlength="18" value="${esc(s.names[i] || '')}" placeholder="${t('player')} ${i + 1}" autocomplete="off"></label>`).join('')}
           </div>
           <div class="row"><span class="lbl">${t('target')}</span>
             <div class="chips">${[10, 15, 20, 30, 50].map(v => `<button type="button" class="chip" data-target="${v}" aria-pressed="${s.target === v}">${v}</button>`).join('')}
               <input type="number" id="tCustom" min="3" max="500" value="${s.target}" aria-label="${t('target')}"> <span>${t('points')}</span></div></div>
-          <button class="go" type="submit">${t('start')}</button>
+          <button class="go" type="submit">${t('start')}</button>`}
           <div class="sub"><button type="button" class="link" data-open="rules">${t('rules')}</button>
             <span>${CARDS.length - left}/${CARDS.length} · ${left} ${t('cardsLeft')}</span>
             <button type="button" class="link" id="resetDeck">${t('resetDeck')}</button></div>
         </form>
       </section>`;
     app.querySelectorAll('[data-lang]').forEach(b => b.onclick = () => { S.lang = b.dataset.lang; save(); render(); });
+    app.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => { s.online = b.dataset.mode === 'online'; save(); render(); });
+    app.querySelector('#resetDeck').onclick = () => { store.set(SEEN, []); render(); toast(t('deckReset')); };
+    app.querySelectorAll('[data-open]').forEach(b => b.onclick = () => { modal = { type: b.dataset.open }; renderModal(); });
+    if (s.online) return wireOnlineForm();
     app.querySelector('#pMinus').onclick = () => { if (s.n > 2) { s.n--; s.names.length = s.n; save(); render(); } };
     app.querySelector('#pPlus').onclick = () => { if (s.n < 8) { s.n++; save(); render(); } };
     app.querySelectorAll('.names input').forEach(inp => inp.oninput = () => { s.names[+inp.dataset.i] = inp.value; save(); });
     app.querySelectorAll('[data-target]').forEach(b => b.onclick = () => { s.target = +b.dataset.target; save(); render(); });
-    app.querySelector('#tCustom').onchange = e => { const v = Math.max(3, Math.min(500, parseInt(e.target.value, 10) || 30)); s.target = v; save(); render(); };
-    app.querySelector('#resetDeck').onclick = () => { store.set(SEEN, []); render(); toast(t('deckReset')); };
+    app.querySelector('#tCustom').onchange = e => { s.target = clampTarget(e.target.value); save(); render(); };
     app.querySelector('#setupForm').onsubmit = e => {
       e.preventDefault();
       const names = Array.from({ length: s.n }, (_, i) => (s.names[i] || '').trim() || `${t('player')} ${i + 1}`);
@@ -320,6 +362,7 @@
     };
   }
 
+  const clampTarget = v => Math.max(3, Math.min(500, parseInt(v, 10) || 30));
   function heroWheel() {
     const paths = SLICE.map((c, k) => `<path d="${slicePath(k, 98, 34)}" fill="${c}"/>`).join('');
     return `<svg class="mini" viewBox="-100 -100 200 200" aria-hidden="true">${paths}<circle r="31" fill="var(--hub)"/><text y="9" text-anchor="middle" class="minitxt">11</text></svg>`;
@@ -336,23 +379,28 @@
     const typeLabel = { tf: t('tf'), choice: t('text'), rank: t('rankT'), text: t('text'), num: t('num') }[card.type];
     const alone = !r.done && d.st.filter(x => x === 'in').length === 1 && g.players.length > 1;
 
+    const waitChip = m => `<li class="pl out" style="--pc:var(--line)"><span class="pn">${esc(m.name)}</span><span class="pb">${t('nextIn')}</span></li>`;
+    const play = canPlay(), off = i => net && !memberOf(i)?.on;
     const chips = g.players.map((p, i) => {
+      if (!isMember(i)) return '';
+      if (d.st[i] === 'absent') return waitChip(p);
       const shown = r.base[i] + (r.done || d.st[i] === 'passed' ? d.banked[i] : 0);
       const st = d.st[i];
       const cls = [r.turn === i && !r.done ? 'now' : '', st].join(' ');
       const badge = r.done ? '' : st === 'passed' ? t('passed') : st === 'out' ? t('out') : (r.turn === i ? t('turn') : '');
+      const note = [badge, off(i) ? t('offline') : ''].filter(Boolean).join(' · ');
       const pct = Math.min(100, Math.round(shown / g.target * 100));
-      return `<li class="pl ${cls}" style="--pc:${PCOL[i]}">
-        <span class="pn">${esc(p.name)}</span>
+      return `<li class="pl ${cls}" style="--pc:${col(i)}">
+        <span class="pn">${esc(p.name)}${net && p.id === net.id ? ` <small>(${t('you')})</small>` : ''}</span>
         <span class="ps">${shown}${d.pts[i] && st !== 'passed' && !r.done ? `<em>+${d.pts[i]}</em>` : ''}</span>
-        <span class="pb">${esc(badge)}</span>
+        <span class="pb">${esc(note)}</span>
         <span class="bar"><i style="width:${pct}%"></i></span></li>`;
-    }).join('');
+    }).join('') + waitingMembers().map(waitChip).join('');
 
     const slices = r.pos.map((oi, k) => {
       const e = d.ans[oi];
-      const cls = e ? (e.void ? 'void' : okOf(e) ? 'ok' : 'bad') : r.done ? 'rev' : 'open';
-      const clickable = !r.done && !e;
+      const cls = e ? (e.void ? 'void' : okOf(e) ? 'ok' : 'bad') : r.done ? 'rev' : (play ? 'open' : 'idle') + (net && r.look === oi ? ' look' : '');
+      const clickable = play && !e;
       return `<path d="${slicePath(k, 99, 33)}" fill="${SLICE[k]}" class="sl ${cls}" data-o="${oi}" ${clickable ? `tabindex="0" role="button" aria-label="${esc(labelText(card.o[oi]) || (t('player') + ' ' + (k + 1)))}"` : 'aria-hidden="true"'}/>`;
     }).join('');
 
@@ -363,7 +411,7 @@
       const txt = labelText(o);
       const showSol = !!e || r.done;
       const mark = e ? (e.void ? '' : okOf(e) ? '<b class="mk ok">✓</b>' : '<b class="mk bad">✗</b>') : '';
-      const who = e ? `<i class="who" style="background:${PCOL[e.p]}" title="${esc(pname(e.p))}"></i>` : '';
+      const who = e ? `<i class="who" style="background:${col(e.p)}" title="${esc(pname(e.p))}"></i>` : '';
       let body;
       if (img) body = `<img src="${esc(img.img)}" alt="" class="${img.img.includes('flag-') ? 'flag' : 'photo'}" draggable="false">`;
       else body = `<span class="lt" style="font-size:${fit(txt)}em">${esc(txt)}</span>`;
@@ -372,12 +420,20 @@
     }).join('');
 
     let hub;
-    if (r.done) hub = `<div class="hub"><strong>${t('roundOver')}</strong><button class="hubbtn" id="hubNext">${t('nextRound')}</button></div>`;
-    else hub = `<div class="hub" style="--pc:${PCOL[r.turn]}"><span class="hn">${esc(pname(r.turn))}</span>
-        <span class="hp">+${d.pts[r.turn]}</span><button class="hubbtn" id="hubPass">${t('pass')}</button></div>`;
+    if (r.done) hub = `<div class="hub"><strong>${t('roundOver')}</strong>${isHost() ? `<button class="hubbtn" id="hubNext">${t('nextRound')}</button>` : `<span class="hw">${t('waitHost')}</span>`}</div>`;
+    else hub = `<div class="hub" style="--pc:${col(r.turn)}"><span class="hn">${esc(pname(r.turn))}</span>
+        <span class="hp">+${d.pts[r.turn]}</span>${play ? `<button class="hubbtn" id="hubPass">${t('pass')}</button>`
+          : net && isHost() && r.pending == null && off(r.turn) ? `<button class="hubbtn" id="hubForce">${t('forcePass')}</button>` : `<span class="hw">${off(r.turn) ? t('offline') : r.held ? t('answered') : t('thinking')}</span>`}</div>`;
 
     let status = '';
-    if (!r.done) status = alone ? `<b>${esc(pname(r.turn))}</b> ${esc(t('alone'))}` : `<b>${esc(pname(r.turn))}</b> ${esc(t('turn'))}. ${esc(t('pick'))}`;
+    if (!r.done) status = alone ? `<b>${esc(pname(r.turn))}</b> ${esc(t('alone'))}` : `<b>${esc(pname(r.turn))}</b> ${esc(t('turn'))}. ${play ? esc(t('pick')) : ''}`;
+    if (net && !r.done) {
+      const lk = !play && r.look != null && card.o[r.look] ? labelText(card.o[r.look]) || t('option') + ' ' + (r.pos.indexOf(r.look) + 1) : '';
+      if (lk) status = `<b>${esc(pname(r.turn))}</b> ${esc(t('looksAt'))}: <b>${esc(lk)}</b>`;
+      if (r.held) status = `<b>${esc(pname(r.held.p))}</b> ${esc(t('heldBy'))}`;
+      if (net.out) status = esc(t('sending'));
+    }
+    if (net && (myP() < 0 || d.st[myP()] === 'absent')) status += '<br>' + esc(t('watching'));
     if (g.tieNote && !r.log.length) status = esc(t('winsTie')) + '<br>' + status;
 
     app.innerHTML = `
@@ -387,7 +443,7 @@
           <p class="qtype">${esc(typeLabel)}</p>
           <h2 class="q">${esc(tx(card.q))}</h2>
           ${card.hint ? `<p class="hint">${esc(tx(card.hint))}</p>` : ''}
-          ${!r.log.length && !r.done ? `<button class="skip" id="bSkip" title="${esc(t('skipHint'))}">${t('skip')}</button>` : ''}
+          ${(net ? mayPropose('skip') : !r.log.length && !r.done) ? `<button class="skip" id="bSkip" title="${esc(t('skipHint'))}">${t('skip')}${net ? ` (${t('byVote')})<span id="skLeft"></span>` : ''}</button>` : ''}
         </div>
         <div class="wheelwrap"><div class="wheel" id="wheel">
           <svg viewBox="-100 -100 200 200" class="wsvg">${slices}<circle r="33" class="hubbg"/></svg>
@@ -398,15 +454,16 @@
       </section>`;
     sizeWheel();
     app.querySelectorAll('.sl.open').forEach(pth => {
-      const open = () => { modal = { type: 'answer', i: +pth.dataset.o }; renderModal(); };
+      const open = () => { modal = { type: 'answer', i: +pth.dataset.o, card: card.id }; sendLook(modal.i); renderModal(); };
       pth.addEventListener('click', open);
       pth.addEventListener('keydown', ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); open(); } });
     });
-    app.querySelector('#hubPass')?.addEventListener('click', doPass);
-    app.querySelector('#hubNext')?.addEventListener('click', finishRound);
-    app.querySelector('#sumNext')?.addEventListener('click', finishRound);
-    app.querySelector('#bSkip')?.addEventListener('click', skipCard);
-    app.querySelectorAll('[data-flip]').forEach(b => b.onclick = () => { const e = r.log[+b.dataset.flip]; e.ov = !e.ov; save(); render(); });
+    app.querySelector('#hubPass')?.addEventListener('click', () => act({ k: 'pass' }));
+    app.querySelector('#hubForce')?.addEventListener('click', () => act({ k: 'force' }));
+    app.querySelector('#hubNext')?.addEventListener('click', () => act({ k: 'round' }));
+    app.querySelector('#sumNext')?.addEventListener('click', () => act({ k: 'round' }));
+    app.querySelector('#bSkip')?.addEventListener('click', () => act({ k: 'propose', v: 'skip' }));
+    app.querySelectorAll('[data-flip]').forEach(b => b.onclick = () => act({ k: 'propose', v: 'flip', x: +b.dataset.flip }));
   }
   function fit(s) { const n = s.length; return n > 34 ? 0.72 : n > 24 ? 0.8 : n > 15 ? 0.9 : 1; }
   function solHtml(card, i) {
@@ -430,17 +487,18 @@
     const g = S.game, r = g.round;
     const rows = g.players.map((p, i) => {
       const st = d.st[i];
+      if (st === 'absent') return '';
       const what = st === 'out' ? `0 · ${t('lost')}` : `+${d.banked[i]}${st === 'passed' ? ' · ' + t('passed') : ''}`;
-      return `<li style="--pc:${PCOL[i]}"><span class="dot"></span><b>${esc(p.name)}</b><span>${what}</span><span class="tot">${t('total')}: ${r.base[i] + d.banked[i]}</span></li>`;
+      return `<li style="--pc:${col(i)}"><span class="dot"></span><b>${esc(p.name)}</b><span>${what}</span><span class="tot">${t('total')}: ${r.base[i] + d.banked[i]}</span></li>`;
     }).join('');
     const ans = r.log.map((e, idx) => {
       if (e.t !== 'a') return '';
       const ok = okOf(e);
       return `<li class="${e.void ? 'void' : ok ? 'ok' : 'bad'}">
-        <span class="dot" style="background:${PCOL[e.p]}"></span>
+        <span class="dot" style="background:${col(e.p)}"></span>
         <span class="aw"><b>${esc(pname(e.p))}</b> – ${esc(labelText(card.o[e.i]) || '#' + (r.pos.indexOf(e.i) + 1))}<br>
         <small>${t('given')}: ${esc(givenText(card, e.g))} · ${t('solution')}: ${esc(solution(card, e.i))}${e.ov ? ' · ' + t('overridden') : ''}</small></span>
-        ${e.void ? '' : `<button class="flip" data-flip="${idx}">${ok ? t('flipToBad') : t('flipToOk')}</button>`}</li>`;
+        ${e.void || (net && !mayPropose('flip', idx)) ? '' : `<button class="flip" data-flip="${idx}">${ok ? t('flipToBad') : t('flipToOk')}${net ? ` (${t('byVote')})` : ''}</button>`}</li>`;
     }).join('');
     return `<section class="summary" id="summary">
       <h3>${t('roundOver')}</h3>
@@ -450,7 +508,7 @@
       <h4>${t('allSol')}</h4>
       ${card.type === 'text' || card.type === 'choice' ? `<p class="note">${t('typosToo')}</p>` : ''}
       <ul class="sollist">${card.o.map((o, i) => solRow(card, i)).join('')}</ul>
-      <button class="go" id="sumNext">${t('nextRound')}</button>
+      ${isHost() ? `<button class="go" id="sumNext">${t('nextRound')}</button>` : `<p class="big center">${t('waitHost')}</p>`}
     </section>`;
   }
 
@@ -483,12 +541,13 @@
     const ranked = g.players.map((p, i) => ({ ...p, i })).sort((a, b) => b.score - a.score);
     app.innerHTML = `<section class="winner">
       ${heroWheel()}
-      <h2><span style="color:${PCOL[g.winner]}">${esc(g.players[g.winner].name)}</span> ${t('wins')}</h2>
-      <ol class="final">${ranked.map(p => `<li style="--pc:${PCOL[p.i]}"><span class="dot"></span><b>${esc(p.name)}</b><span>${p.score} ${t('points')}</span></li>`).join('')}</ol>
-      <div class="btns"><button class="go" id="bRematch">${t('rematch')}</button><button class="ghost" id="bNew">${t('newGame')}</button></div>
+      <h2><span style="color:${col(g.winner)}">${esc(g.players[g.winner].name)}</span> ${t('wins')}</h2>
+      <ol class="final">${ranked.map(p => `<li style="--pc:${col(p.i)}"><span class="dot"></span><b>${esc(p.name)}</b><span>${p.score} ${t('points')}</span></li>`).join('')}</ol>
+      ${isHost() ? `<div class="btns"><button class="go" id="bRematch">${t('rematch')}</button><button class="ghost" id="bNew">${net ? t('toLobby') : t('newGame')}</button></div>` : `<p class="big">${t('waitHost')}</p>`}
       <section class="summary gsum">${gameSummaryHtml(g)}</section>
     </section>`;
-    app.querySelector('#bRematch').onclick = () => startGame(g.players.map(p => p.name));
+    if (!isHost()) return;
+    app.querySelector('#bRematch').onclick = () => (net ? startOnline() : startGame(g.players.map(p => p.name)));
     app.querySelector('#bNew').onclick = () => { S.game = null; save(); render(); };
   }
 
@@ -503,7 +562,7 @@
     const tot = g.players.map(() => ({ right: 0, wrong: 0, lost: 0, passes: 0, best: 0, bestNo: 0 }));
     const mistakes = [];
     const rounds = H.map(h => {
-      const card = BY[h.cardId], a = analyze(h.log, n);
+      const card = BY[h.cardId], a = analyze(h.log, n, [...(h.absent || []), ...g.players.map((p, i) => i).filter(i => i >= (h.n ?? n))]);
       tot.forEach((s, p) => {
         s.right += a.right[p]; s.wrong += a.wrong[p]; s.lost += a.lost[p]; s.passes += a.passes[p];
         if (a.banked[p] > s.best) { s.best = a.banked[p]; s.bestNo = h.no; }
@@ -517,7 +576,7 @@
     const cards = order.map(p => {
       const s = tot[p], tries = s.right + s.wrong;
       const pct = tries ? Math.round(s.right / tries * 100) : 0;
-      return `<article class="pst" style="--pc:${PCOL[p]}">
+      return `<article class="pst" style="--pc:${col(p)}">
         <h4><span class="dot"></span>${esc(g.players[p].name)}</h4>
         <p class="pbig">${g.players[p].score} <small>${t('points')}</small></p>
         <p class="calc">${s.right} ${t('sEarned')} − ${s.lost} ${t('sLost')}</p>
@@ -531,7 +590,7 @@
         </dl></article>`;
     }).join('');
 
-    const mist = mistakes.map(({ h, card, e, lost }) => `<li style="--pc:${PCOL[e.p]}">
+    const mist = mistakes.map(({ h, card, e, lost }) => `<li style="--pc:${col(e.p)}">
         <span class="dot"></span>
         <span><small>${t('round')} ${h.no} · ${esc(tx(card.q))}</small><br>
         <b>${esc(pname(e.p))}</b> – ${optLabelHtml(card, e.i)}: „${esc(givenText(card, e.g))}“ · ${t('solution')}: <b>${esc(solution(card, e.i))}</b>
@@ -540,13 +599,14 @@
     const recap = rounds.map(({ h, card, a }) => {
       const res = g.players.map((p, i) => {
         const st = a.st[i];
+        if (st === 'absent') return '';
         const v = st === 'out' ? `✗ ${a.lost[i] ? '−' + a.lost[i] : '0'}` : `+${a.banked[i]}`;
-        return `<span class="rc ${st}" style="--pc:${PCOL[i]}">${esc(p.name)} ${v}</span>`;
+        return `<span class="rc ${st}" style="--pc:${col(i)}">${esc(p.name)} ${v}</span>`;
       }).join('');
       const ev = h.log.map(e => {
-        if (e.t === 'p') return `<li class="pass"><span class="dot" style="background:${PCOL[e.p]}"></span><span><b>${esc(pname(e.p))}</b> ${t('passesAct')}</span></li>`;
+        if (e.t === 'p') return `<li class="pass"><span class="dot" style="background:${col(e.p)}"></span><span><b>${esc(pname(e.p))}</b> ${e.gone ? t('left') : t('passesAct')}</span></li>`;
         const ok = okOf(e);
-        return `<li class="${e.void ? 'void' : ok ? 'ok' : 'bad'}"><span class="dot" style="background:${PCOL[e.p]}"></span>
+        return `<li class="${e.void ? 'void' : ok ? 'ok' : 'bad'}"><span class="dot" style="background:${col(e.p)}"></span>
           <span><b>${esc(pname(e.p))}</b> – ${optLabelHtml(card, e.i)}: „${esc(givenText(card, e.g))}“ ${e.void ? '' : ok ? '✓' : `✗ · ${esc(solution(card, e.i))}`}${e.ov ? ` <small>(${t('overridden')})</small>` : ''}</span></li>`;
       }).join('');
       return `<details><summary><b>${t('round')} ${h.no}</b> · ${esc(tx(card.q))}<span class="rcs">${res}</span></summary>
@@ -565,12 +625,28 @@
   /* ================================================================ modals */
   function renderModal() {
     const g = S.game;
-    if (g && g.round && g.round.pending != null && !g.over) modal = { type: 'verdict' };
-    if (!modal) { ov.hidden = true; ov.querySelector('.sheet').innerHTML = ''; document.body.classList.remove('locked'); return; }
+    const voting = !!(net && g && g.vote && !g.over);
+    if (!voting) {
+      if (g && g.round && g.round.pending != null && !g.over) modal = { type: 'verdict' };
+      else if (net && modal && (modal.type === 'verdict' || (modal.type === 'answer' && (!g || g.over || !canPlay() || g.round.cardId !== modal.card)))) modal = null;
+    }
+    shown = voting ? 'vote' : modal ? modal.type : '';
+    if (!shown) { ov.hidden = true; ov.dataset.key = ''; ov.querySelector('.sheet').innerHTML = ''; document.body.classList.remove('locked'); return; }
     const sheet = ov.querySelector('.sheet');
     ov.hidden = false; document.body.classList.add('locked');
-    if (modal.type === 'answer') answerModal(sheet);
-    else if (modal.type === 'verdict') verdictModal(sheet);
+    // news from other players must not rebuild the answer box somebody is typing in
+    const r = g && g.round, key = shown === 'answer' ? ['a', r.cardId, modal.i, r.log.length, S.lang].join('|') : shown === 'verdict' ? ['v', g.roundNo, r.pending].join('|') : shown;
+    const fresh = ov.dataset.key !== key;
+    ov.dataset.key = key;
+    if (shown === 'answer' && !fresh) return;
+    if (voting) voteModal(sheet);
+    else if (modal.type === 'answer') answerModal(sheet);
+    else if (modal.type === 'verdict') verdictModal(sheet, fresh);
+    else if (modal.type === 'room') roomModal(sheet);
+    else if (modal.type === 'confirmLeave') {
+      sheet.innerHTML = `<p class="big">${net && net.role === 'host' ? t('leaveHost') : t('leaveSure')}</p><div class="btns"><button class="go" id="yesLeave">${t('yesLeave')}</button><button class="ghost" data-close>${t('no')}</button></div>`;
+      sheet.querySelector('#yesLeave').onclick = () => leaveRoom();
+    }
     else if (modal.type === 'rules') { sheet.innerHTML = `<div class="rules">${RULES[S.lang]}</div><button class="go" data-close>${t('close')}</button>`; }
     else if (modal.type === 'credits') creditsModal(sheet);
     else if (modal.type === 'history') sheet.innerHTML = `<div class="gsum">${gameSummaryHtml(S.game)}</div><button class="go" data-close>${t('close')}</button>`;
@@ -579,16 +655,22 @@
       sheet.innerHTML = `<p class="big">${t('confirmNew')}</p><div class="btns"><button class="go" id="yesNew">${t('yes')}</button><button class="ghost" data-close>${t('no')}</button></div>`;
       sheet.querySelector('#yesNew').onclick = () => { S.game = null; modal = null; save(); render(); };
     }
-    sheet.querySelectorAll('[data-close]').forEach(b => b.onclick = () => { modal = null; renderModal(); });
+    sheet.querySelectorAll('[data-close]').forEach(b => b.onclick = closeModal);
     sheet.querySelectorAll('[data-open]').forEach(b => b.onclick = () => { modal = { type: b.dataset.open }; renderModal(); });
   }
 
-  function optionHead(card, i) {
+  let shown = '';             // which dialog is on screen
+  function closeModal() {
+    if (modal && modal.type === 'answer') sendLook(null);
+    modal = null; renderModal();
+  }
+
+  function optionHead(card, i, reveal) {
     const o = card.o[i], img = labelImg(o), cr = img && img.credit && window.CREDITS && window.CREDITS[img.credit];
     const txt = labelText(o);
     let h = `<p class="mq">${esc(tx(card.q))}${card.hint ? ` <span>(${esc(tx(card.hint))})</span>` : ''}</p>`;
     if (img) h += `<figure class="big ${img.img.includes('flag-') ? 'flag' : ''}"><img src="${esc(img.img)}" alt="">${cr ? `<figcaption>${t('photo')}: ${esc(cr.artist)} · ${esc(cr.license)}</figcaption>` : ''}</figure>`;
-    if (txt && !(img && card.type === 'text' && !modal.reveal)) h += `<h3 class="opt">${esc(txt)}</h3>`;
+    if (txt && !(img && card.type === 'text' && !reveal)) h += `<h3 class="opt">${esc(txt)}</h3>`;
     return h;
   }
 
@@ -604,38 +686,42 @@
       input = `<form class="tin" id="tin"><input id="ansIn" ${num ? 'inputmode="numeric" pattern="-?[0-9]*"' : ''} autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" placeholder="${num ? t('numPh') : t('placeholder')}">
         <button class="go" type="submit">${t('submit')}</button></form>${num ? '' : `<p class="note">${t('typoNote')}</p>`}`;
     }
-    sheet.innerHTML = `<p class="who2" style="--pc:${PCOL[r.turn]}">${esc(pname(r.turn))} · ${t('yours')}</p>${optionHead(card, i)}${input}
+    sheet.innerHTML = `<p class="who2" style="--pc:${col(r.turn)}">${esc(pname(r.turn))} · ${t('yours')}</p>${optionHead(card, i)}${input}
       <button class="ghost" data-close>${t('cancel')}</button>`;
+    const submit = v => { if (net && net.role === 'client') modal = null; act({ k: 'answer', i, g: v }); };
     sheet.querySelectorAll('[data-g]').forEach(b => b.onclick = () => {
       let v = b.dataset.g;
       if (card.type === 'tf') v = v === '1';
       else if (card.type === 'rank') v = +v;
-      doAnswer(i, v);
+      submit(v);
     });
     const f = sheet.querySelector('#tin');
     if (f) {
       const inp = sheet.querySelector('#ansIn');
       setTimeout(() => inp.focus(), 30);
-      f.onsubmit = e => { e.preventDefault(); const v = inp.value.trim(); if (!v) { inp.focus(); return; } doAnswer(i, v); };
+      f.onsubmit = e => { e.preventDefault(); const v = inp.value.trim(); if (!v) { inp.focus(); return; } submit(v); };
+      inp.value = modal.draft || '';
+      inp.oninput = () => { if (modal) modal.draft = inp.value; };
     }
   }
 
-  function verdictModal(sheet) {
+  function verdictModal(sheet, fresh) {
     const r = S.game.round, card = BY[r.cardId], e = r.log[r.pending];
     const ok = okOf(e), inf = info(card, e.i);
-    modal.reveal = true;
+    const mayNext = !net || isHost() || e.p === myP(), mayFlip = !net || mayPropose('flip', r.pending);
     sheet.innerHTML = `<div class="verdict ${ok ? 'ok' : 'bad'}">
         <p class="vbig">${ok ? '✓ ' + t('correct') : '✗ ' + t('wrong')}</p>
-        <p class="who2" style="--pc:${PCOL[e.p]}">${esc(pname(e.p))}</p>
+        <p class="who2" style="--pc:${col(e.p)}">${esc(pname(e.p))}</p>
       </div>
-      ${optionHead(card, e.i)}
+      ${optionHead(card, e.i, true)}
       <dl class="vd"><dt>${t('given')}</dt><dd>${esc(givenText(card, e.g))}</dd>
         <dt>${t('solution')}</dt><dd><b>${esc(solution(card, e.i))}</b>${inf ? `<br><small>${esc(inf)}</small>` : ''}</dd></dl>
       ${e.ov ? `<p class="note">${t('overridden')}</p>` : ''}
-      <div class="btns"><button class="go" id="vNext">${t('next')}</button><button class="ghost" id="vFlip">${ok ? t('flipToBad') : t('flipToOk')}</button></div>`;
-    sheet.querySelector('#vNext').onclick = closeVerdict;
-    sheet.querySelector('#vFlip').onclick = () => { e.ov = !e.ov; save(); render(); };
-    setTimeout(() => sheet.querySelector('#vNext')?.focus(), 30);
+      ${mayNext ? '' : `<p class="note">${esc(t('waitFor').replace('{n}', pname(e.p)))}</p>`}
+      <div class="btns">${mayNext ? `<button class="go" id="vNext">${t('next')}</button>` : ''}${mayFlip ? `<button class="ghost" id="vFlip">${ok ? t('flipToBad') : t('flipToOk')}${net ? ` (${t('byVote')})` : ''}</button>` : ''}</div>`;
+    if (mayNext) sheet.querySelector('#vNext').onclick = () => act({ k: 'next' });
+    if (mayFlip) sheet.querySelector('#vFlip').onclick = () => act({ k: 'propose', v: 'flip', x: r.pending });
+    if (fresh) setTimeout(() => sheet.querySelector('#vNext')?.focus(), 30);
   }
 
   function menuModal(sheet) {
@@ -644,8 +730,12 @@
       ${g && g.history && g.history.length ? `<button class="ghost" data-open="history">${t('history')}</button>` : ''}
       <button class="ghost" data-open="rules">${t('rules')}</button>
       <button class="ghost" data-open="credits">${t('credits')}</button>
-      ${g ? `<button class="ghost" data-open="confirmNew">${t('newGame')}</button>` : ''}
+      ${g && !net ? `<button class="ghost" data-open="confirmNew">${t('newGame')}</button>` : ''}
+      ${net && g && isHost() ? `<button class="ghost" id="mLobby">${t('toLobby')}</button>` : ''}
+      ${net ? `<button class="ghost" data-open="confirmLeave">${t('leave')}</button>` : ''}
       <button class="go" data-close>${t('close')}</button></div>`;
+    const ml = sheet.querySelector('#mLobby');
+    if (ml) ml.onclick = () => { S.game = null; modal = null; save(); render(); };
   }
 
   function creditsModal(sheet) {
@@ -659,21 +749,500 @@
 
   function toast(msg) {
     const el = document.createElement('div'); el.className = 'toast'; el.textContent = msg;
-    document.body.appendChild(el); setTimeout(() => el.remove(), 2200);
+    document.body.appendChild(el); setTimeout(() => el.remove(), 3200);
+  }
+
+  /* ================================================================ online rooms
+   * The host's browser runs the game: the others send wishes ("act"), the host checks them, applies
+   * them and sends the whole state back. net.js carries the encrypted messages. */
+  const NKEY = 'clever11.online.v1', NETV = 1, VOTE_SECS = 30, SKIP_MS = 5000, MAXP = 8;
+  const rid = () => [...crypto.getRandomValues(new Uint8Array(9))].map(b => b.toString(36).padStart(2, '0')).join('');
+  const isHost = () => !net || net.role === 'host';
+  const member = id => net.room.members.find(m => m.id === id);
+  const memberOf = i => (net ? member(S.game.players[i]?.id) : null);
+  const isMember = i => !net || !!memberOf(i);
+  const myP = () => (net && S.game && member(net.id) ? S.game.players.findIndex(p => p.id === net.id) : -1);
+  const waitingMembers = () => (net && S.game ? net.room.members.filter(m => !S.game.players.some(p => p.id === m.id)) : []);
+  const niceCode = c => c.slice(0, 3) + '-' + c.slice(3);
+  const inviteUrl = () => location.href.split('#')[0] + '#' + net.code;
+  function canPlay() {
+    const g = S.game, r = g && g.round;
+    if (!r || g.over || r.done) return false;
+    return !net || (r.turn === myP() && r.pending == null && !g.vote && !net.out && !r.held);
+  }
+  const unanswered = r => !r.log.some(e => e.t === 'a');
+  function mayPropose(v, x) {
+    const g = S.game, r = g && g.round;
+    if (!r || g.over || g.vote || net.out || myP() < 0) return false;
+    if (v === 'flip') { const e = r.log[x]; return !!e && e.t === 'a' && !e.void && !e.locked && (r.done || r.pending === x); }
+    if (v === 'skip') return unanswered(r) && !r.done && !r.noSkip;
+    const last = r.log[r.log.length - 1];
+    return !!last && r.pending == null && !last.gone && isMember(last.p) && r.noUndo !== r.log.length;
+  }
+
+  /* ---------------- actions: one device, host or guest */
+  const stamp = () => { const g = S.game, r = g && g.round; return r ? [g.gid, g.roundNo, r.cardId, r.log.length, r.pending ?? '-'].join(':') : ''; };
+  function act(a) {
+    if (!net) {
+      if (a.k === 'answer') doAnswer(a.i, a.g);
+      else if (a.k === 'pass') doPass();
+      else if (a.k === 'next') closeVerdict();
+      else if (a.k === 'round') finishRound();
+      else if (a.v === 'undo') undo();
+      else if (a.v === 'skip') skipCard();
+      else if (a.v === 'flip') { const e = S.game.round.log[a.x]; e.ov = !e.ov; save(); render(); }
+      return;
+    }
+    a.at = stamp();
+    if (net.role === 'host') { hostAct(net.id, a); return; }
+    if (net.out) return;
+    net.out = { n: Date.now(), a, tries: 0 };
+    sendOut(); render();
+  }
+  function sendOut() {
+    const o = net.out; o.tries++; o.last = Date.now();
+    net.link && net.link.send('u', { m: 'act', id: net.id, n: o.n, a: o.a });
+  }
+  function sendLook(i) {
+    if (!net) return;
+    const a = { k: 'look', i, at: stamp() };
+    if (net.role === 'host') hostAct(net.id, a);
+    else if (net.link) net.link.send('u', { m: 'look', id: net.id, n: Date.now(), a });
+  }
+
+  /* ---------------- host: rules */
+  function hostAct(id, a) {
+    const g = S.game, r = g && g.round, p = g && member(id) ? g.players.findIndex(x => x.id === id) : -1;
+    if (!r || g.over || p < 0 || !a) return;
+    if (a.k === 'vote') { castVote(p, a); return; }
+    if (g.vote || a.at !== stamp()) return;
+    const mine = !r.done && r.pending == null && !r.held && r.turn === p, boss = id === net.id, card = BY[r.cardId];
+    if (a.k === 'look') { const i = Number.isInteger(a.i) && card.o[a.i] ? a.i : null; if (mine && r.look !== i) { r.look = i; save(); if (!boss) render(); } }
+    else if (a.k === 'answer') {
+      if (!mine || !Number.isInteger(a.i) || !card.o[a.i] || derive(r).ans[a.i]) return;
+      let v = a.g;
+      if (card.type === 'tf') v = v === true;
+      else if (card.type === 'rank') { v = Number(v); if (!(v >= 1 && v <= N && Number.isInteger(v))) return; }
+      else { v = String(v ?? '').trim().slice(0, 80); if (!v) return; }
+      r.look = null;
+      if (unanswered(r) && Date.now() < r.openAt) { r.held = { p, i: a.i, g: v }; if (boss) modal = null; save(); render(); } // time to ask for a skip
+      else doAnswer(a.i, v);
+    }
+    else if (a.k === 'pass') { if (mine) { r.look = null; doPass(); } }
+    else if (a.k === 'force') { if (boss && !r.done && r.pending == null && !memberOf(r.turn)?.on) { r.look = null; doPass(); } }
+    else if (a.k === 'next') { if (r.pending != null && (boss || r.log[r.pending].p === p)) closeVerdict(); }
+    else if (a.k === 'round') { if (boss && r.done) finishRound(); }
+    else if (a.k === 'propose') openVote(p, a);
+  }
+  const voters = () => S.game.players.map((p, i) => i).filter(isMember);
+  const needYes = n => Math.floor(n / 2) + 1;
+  function openVote(p, a) {
+    const g = S.game, r = g.round, last = r.log[r.log.length - 1];
+    if (a.v === 'flip') { const e = Number.isInteger(a.x) && r.log[a.x]; if (!e || e.t !== 'a' || e.void || e.locked || !(r.done || r.pending === a.x)) return; }
+    else if (a.v === 'skip') { if (!unanswered(r) || r.done || r.noSkip) return; }
+    else if (a.v === 'undo') { if (!last || r.pending != null || last.gone || !isMember(last.p) || r.noUndo === r.log.length) return; }
+    else return;
+    r.look = null;
+    g.vote = { id: rid(), v: a.v, x: a.v === 'flip' ? a.x : null, by: p, yes: [p], no: [] };
+    tally();
+  }
+  function castVote(p, a) {
+    const v = S.game.vote;
+    if (!v || v.id !== a.id || v.yes.includes(p) || v.no.includes(p)) return;
+    (a.y === true ? v.yes : v.no).push(p);
+    tally();
+  }
+  function tally(timeUp) {
+    const g = S.game, r = g.round, v = g.vote, all = voters(), n = all.length, need = needYes(n);
+    v.yes = v.yes.filter(i => all.includes(i)); v.no = v.no.filter(i => all.includes(i));
+    const pass = v.yes.length >= need;
+    if (!pass && !timeUp && n - v.no.length >= need) { save(); render(); return; }
+    delete g.vote;
+    g.lastVote = { id: v.id, ok: pass, yes: v.yes.length, n };
+    if (pass && v.v === 'flip') { const e = r.log[v.x]; e.ov = !e.ov; }
+    else if (pass && v.v === 'undo') { undo(); return; }
+    else if (pass && v.v === 'skip') { skipOnline(); return; }
+    else if (v.v === 'flip') r.log[v.x].locked = true; // turned down: this call stands
+    else if (v.v === 'undo') r.noUndo = r.log.length;
+    else r.noSkip = true;
+    save(); render();
+  }
+  function skipOnline() { // fresh card, fresh start: whoever had passed is back in
+    const g = S.game, r = g.round, gone = r.log.filter(e => e.gone).map(e => e.p), c = drawCard(r.cardId);
+    r.absent = [...new Set([...r.absent, ...gone])];
+    Object.assign(r, { cardId: c.id, pos: shuffle([...Array(N).keys()]), log: [], held: null, look: null, noSkip: false, noUndo: null, openAt: Date.now() + SKIP_MS });
+    const st = derive(r).st;
+    r.turn = st[g.starter] === 'in' ? g.starter : nextIn(st, g.starter);
+    modal = null; save(); render();
+  }
+  function release() { // host: show the first answer once the skip time is over
+    const g = S.game, r = g && g.round;
+    if (!r || !r.held || g.vote || Date.now() < r.openAt) return;
+    const h = r.held; r.held = null; doAnswer(h.i, h.g);
+  }
+  const waitSecs = () => Math.max(0, Math.ceil(((net.role === 'host' ? S.game.round.openAt : net.openAt) - Date.now()) / 1000)) || 0;
+  function fastTick() {
+    if (net.role === 'host') release();
+    const el = document.getElementById('skLeft');
+    if (el && net && S.game && S.game.round) { const n = waitSecs(); el.textContent = n ? ` · ${n} ${t('secs')}` : ''; }
+  }
+  function seatPlayers() { // start of a round: seat newcomers, list who is gone
+    const g = S.game;
+    for (const m of waitingMembers()) g.players.push({ id: m.id, name: m.name, score: 0 });
+    return g.players.map((p, i) => i).filter(i => !isMember(i));
+  }
+  function startOnline() {
+    const ms = net.room.members;
+    if (ms.length < 2) return;
+    S.game = { gid: rid(), players: ms.map(m => ({ id: m.id, name: m.name, score: 0 })), target: net.room.target, roundNo: 0, starter: Math.floor(Math.random() * ms.length), round: null, over: false };
+    modal = null; newRound(); save(); render();
+    window.scrollTo({ top: 0 });
+  }
+  function removeMember(id, ban) {
+    const g = S.game, p = g ? g.players.findIndex(x => x.id === id) : -1;
+    if (id === net.id || !member(id)) return;
+    if (ban) net.banned.push({ id, name: member(id).name });
+    net.room.members = net.room.members.filter(m => m.id !== id);
+
+    const r = g && !g.over && p >= 0 ? g.round : null;
+    if (r && !r.done) {
+      const turn = r.turn === p;
+      if (r.held && r.held.p === p) r.held = null;
+      if (derive(r).st[p] === 'in') r.log.push({ t: 'p', p, turn: r.turn, gone: true });
+      if (turn) { r.pending = null; r.look = null; advance(p); }
+    }
+    if (g && g.vote) tally(); else { save(); render(); }
+  }
+  function setSeats(n) {
+    net.room.max = Math.max(2, net.room.members.length, Math.min(MAXP, n));
+    save(); render();
+  }
+
+  /* ---------------- host: messages */
+  function hostMsg(kind, o) {
+    if (kind !== 'u' || !o || typeof o.id !== 'string') return;
+    const id = o.id.slice(0, 40), m = member(id), deny = err => net.link.send('h', { to: id, err });
+    if (id === net.id) return;
+    if (m) { net.seen[id] = Date.now(); if (!m.on) { m.on = true; save(); render(); } }
+    if (o.m === 'join') {
+      if (o.v !== NETV) return deny('version');
+      if (net.banned.some(b => b.id === id)) return deny('banned');
+      if (!m) {
+        if (net.room.members.length >= net.room.max) return deny('full');
+        let name = String(o.name || '').trim().slice(0, 18) || t('player'), k = 2;
+        const base = name.slice(0, 15), old = S.game && S.game.players.find(p => p.id === id);
+        while (net.room.members.some(x => x.name === name)) name = base + ' ' + k++;
+        net.seen[id] = Date.now();
+        net.room.members.push({ id, name: old ? old.name : name, on: true });
+        save(); render();
+      } else broadcast();
+    } else if (!m) return;
+    else if (o.m === 'leave') removeMember(id);
+    else if (o.m === 'look') { if (o.n > (net.looks[id] || 0)) { net.looks[id] = o.n; hostAct(id, o.a); } }
+    else if (o.m === 'act') {
+      if (!(o.n > (net.ack[id] || 0))) return broadcast(); // came in twice, or the reply got lost
+      net.ack[id] = o.n; hostAct(id, o.a); broadcast();
+    }
+  }
+  function outGame() { // a held answer stays secret, and clocks differ: send the time left instead
+    const g = S.game, r = g && g.round;
+    if (!r) return { game: g };
+    const { held, openAt, ...round } = r;
+    return { wait: Math.max(0, openAt - Date.now()), game: { ...g, round: held ? { ...round, held: { p: held.p } } : round } };
+  }
+  function broadcast() {
+    if (!net || net.role !== 'host' || net.bc) return;
+    net.bc = setTimeout(() => {
+      if (!net) return;
+      net.bc = 0; net.seq = Math.max(net.seq + 1, Date.now());
+      if (net.link) net.link.send('s', { v: NETV, seq: net.seq, host: net.id, room: net.room, ack: net.ack, ...outGame() }, true);
+    }, 20);
+  }
+  function netSave() {
+    if (!net) return;
+    const h = net.role === 'host';
+    store.set(NKEY, { ts: Date.now(), role: net.role, code: net.code, id: net.id, name: net.name, ...(h ? { room: net.room, banned: net.banned, ack: net.ack, game: S.game } : {}) });
+    if (h) broadcast();
+  }
+
+  /* ---------------- guest: messages */
+  function guestMsg(kind, o) {
+    if (kind === 's' && o === null) { if (net.in) leaveRoom(t('closed'), true); return; }
+    if (!o) return;
+    if (kind === 'h') {
+      if (o.to) { if (o.to === net.id && !net.in && ['full', 'banned', 'version'].includes(o.err)) { S.setup.join = net.code; leaveRoom(t(o.err), true); } return; }
+      if (o.seq > net.seq && net.in) hello();
+      sawHost(); return;
+    }
+    if (o.v !== NETV || !(o.seq > net.seq)) return;
+    const st = cleanState(o);
+    if (!st) return;
+    const was = S.game && S.game.round, wasNo = S.game && S.game.roundNo, wasDone = was && was.done;
+    net.openAt = Date.now() + Math.max(0, Math.min(SKIP_MS, Number(o.wait) || 0));
+    net.seq = o.seq; net.hostId = String(o.host);
+    const inNow = st.room.members.some(m => m.id === net.id);
+    if (!inNow) { if (net.in) leaveRoom(t('banned'), true); return; } // not registered yet, or removed
+    const first = !net.in; net.in = true;
+    sawHost();
+    if (net.out && Number(o.ack && o.ack[net.id]) >= net.out.n) net.out = null;
+    const sig = JSON.stringify([st, !!net.out]);
+    if (!first && sig === net.sig) return;
+    net.sig = sig; net.room = st.room; S.game = st.game;
+    if (first) netSave();
+    render();
+    const r = S.game && S.game.round;
+    if (r && r.done && !wasDone) setTimeout(() => document.getElementById('summary')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
+    else if (r && S.game.roundNo !== wasNo) window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  function sawHost() { net.hostSeen = Date.now(); if (net.quiet) { net.quiet = false; netbar(); } }
+  const hello = () => net && net.link && net.link.send('u', { m: 'join', id: net.id, name: net.name, v: NETV });
+
+  /* the state comes from another person's browser: keep only what the game expects */
+  function cleanState(o) {
+    try {
+      const int = v => { v = Math.trunc(Number(v)); if (!Number.isFinite(v)) throw 0; return v; };
+      const s = (v, n) => String(v ?? '').slice(0, n), arr = (v, n) => { if (!Array.isArray(v)) throw 0; return v.slice(0, n); };
+      const ints = (v, n) => arr(v || [], n).map(int), opt = v => (v == null ? null : int(v));
+      const members = arr(o.room.members, MAXP).map(m => ({ id: s(m.id, 40), name: s(m.name, 24), on: !!m.on }));
+      const room = { max: int(o.room.max), target: int(o.room.target), members };
+      if (!o.game) return { room, game: null };
+      const G = o.game, players = arr(G.players, 60).map(p => ({ id: s(p.id, 40), name: s(p.name, 24), score: int(p.score) })), n = players.length;
+      const who = v => { v = int(v); if (v < 0 || v >= n) throw 0; return v; };
+      const log = (l, card) => arr(l, 200).map(e => {
+        const b = { t: e.t === 'a' ? 'a' : 'p', p: who(e.p), turn: int(e.turn) };
+        if (b.t === 'p') { if (e.gone) b.gone = true; return b; }
+        const i = int(e.i); if (!card.o[i]) throw 0;
+        return { ...b, i, g: typeof e.g === 'boolean' || typeof e.g === 'number' ? e.g : s(e.g, 80), auto: !!e.auto, ov: !!e.ov, void: !!e.void, locked: !!e.locked };
+      });
+      const cardOf = id => { const c = BY[id]; if (!c) throw 0; return c; };
+      const R = G.round, card = cardOf(R.cardId), rlog = log(R.log, card), pos = ints(R.pos, N);
+      if (pos.length !== N || new Set(pos).size !== N || pos.some(i => !card.o[i])) throw 0;
+      const round = { cardId: card.id, pos, log: rlog, done: !!R.done, turn: R.done ? -1 : who(R.turn), base: ints(R.base, 60), absent: ints(R.absent, 60), pending: opt(R.pending), look: opt(R.look), held: R.held ? { p: who(R.held.p) } : null, noSkip: !!R.noSkip, noUndo: opt(R.noUndo) };
+      if (round.pending != null && rlog[round.pending]?.t !== 'a') throw 0;
+      const game = { gid: s(G.gid, 40), players, target: int(G.target), roundNo: int(G.roundNo), over: !!G.over, winner: G.over ? who(G.winner) : null, tieNote: !!G.tieNote, round,
+        history: arr(G.history || [], 500).filter(h => BY[h.cardId]).map(h => ({ no: int(h.no), cardId: s(h.cardId, 60), log: log(h.log, BY[h.cardId]), n: int(h.n), absent: ints(h.absent, 60) })) };
+      if (G.vote) {
+        const v = G.vote, x = opt(v.x); if (v.v === 'flip' && rlog[x]?.t !== 'a') throw 0;
+        game.vote = { id: s(v.id, 40), v: s(v.v, 8), x, by: who(v.by), yes: ints(v.yes, 60), no: ints(v.no, 60) };
+      }
+      if (G.lastVote) game.lastVote = { id: s(G.lastVote.id, 40), ok: !!G.lastVote.ok, yes: int(G.lastVote.yes), n: int(G.lastVote.n) };
+      return { room, game };
+    } catch (e) { return null; }
+  }
+
+  /* ---------------- connection */
+  let unlock = null; // one host tab per room: a second tab with the same link must not run the game too
+  function hostLock(code) {
+    if (!navigator.locks) return Promise.resolve(true);
+    return new Promise(res => {
+      navigator.locks.request('clever11-host-' + code, { ifAvailable: true }, l => {
+        res(!!l); return l ? new Promise(done => { unlock = done; }) : null;
+      }).catch(() => res(true));
+    });
+  }
+  async function goOnline(o) { // o: {role, code, name} for a new room or guest, or a saved session
+    if (net) return;
+    const h = o.role === 'host', me = { id: o.id || (S.device = S.device || rid()), name: o.name };
+    stash = S.game;
+    net = { role: o.role, code: o.code, ...me, seq: 0, out: null, up: false, in: h, born: Date.now(), hostSeen: 0, looks: {}, seen: {}, banned: o.banned || [], ack: o.ack || {},
+      room: o.room || { max: Math.max(2, Math.min(MAXP, S.setup.seats || 4)), target: S.setup.target, members: h ? [{ ...me, on: true }] : [] } };
+    if (h) for (const m of net.room.members) net.seen[m.id] = Date.now();
+    S.game = h ? o.game || null : null;
+    modal = null;
+    history.replaceState(null, '', '#' + net.code);
+    save(); render();
+    const mine = net;
+    try {
+      const link = await window.C11Net.join(net.code, h ? ['u'] : ['s', 'h'], (k, m) => { if (net === mine) (h ? hostMsg : guestMsg)(k, m); }, up => {
+        if (net !== mine) return;
+        net.up = up; if (up) { net.ever = true; h ? broadcast() : hello(); }
+        if (!S.game) render(); netbar();
+      });
+      if (net !== mine) { link.close(); return; }
+      net.link = link; if (link.isUp()) h ? broadcast() : hello();
+      net.fast = setInterval(fastTick, 200); net.timer = setInterval(tick, 1000); net.tickAt = Date.now();
+    } catch (e) { leaveRoom(t('noNet'), true); }
+  }
+  function tick() {
+    const now = Date.now(), nap = now - net.tickAt > 9000, g = S.game; net.tickAt = now; net.n = (net.n || 0) + 1;
+    if (net.role === 'host') {
+      if (net.n % 6 === 0) net.link.send('h', { seq: net.seq });
+      if (nap || !net.up) for (const m of net.room.members) net.seen[m.id] = now; // I was asleep, not they
+      let ch = false;
+      for (const m of net.room.members) { const on = m.id === net.id || now - (net.seen[m.id] || 0) < 22000; if (on !== m.on) { m.on = on; ch = true; } }
+      if (ch) { save(); render(); }
+      if (g && g.vote && voteLeft() <= 0) tally(true);
+    } else {
+      if (net.in) { if (net.n % 6 === 0) net.link.send('u', { m: 'ping', id: net.id }); } else if (net.n % 4 === 0) hello();
+      if (net.out && now - net.out.last > 2500) { if (net.out.tries < 6) sendOut(); else { net.out = null; net.sig = ''; hello(); toast(t('notSent')); render(); } }
+      const quiet = net.in && now - net.hostSeen > 20000 && !nap;
+      if (quiet !== !!net.quiet) { net.quiet = quiet; netbar(); }
+    }
+    if (!g && (!net.in || !net.ever) && net.n % 3 === 0) render(); // "connecting" may turn into "no answer"
+    if (g && g.vote) { const el = document.getElementById('vLeft'); if (el) el.textContent = Math.max(0, voteLeft()) + ' ' + t('secs'); }
+  }
+  function voteLeft() { // counted on every device by itself, clocks differ
+    const v = S.game.vote;
+    if (!net.vt || net.vt.id !== v.id) net.vt = { id: v.id, end: Date.now() + VOTE_SECS * 1000 };
+    return Math.ceil((net.vt.end - Date.now()) / 1000);
+  }
+  function leaveRoom(msg, quiet) {
+    const n = net; if (!n) return;
+    clearInterval(n.timer); clearInterval(n.fast); clearTimeout(n.bc);
+    if (n.link) {
+      if (!quiet) n.role === 'host' ? n.link.send('s', null, true) : n.link.send('u', { m: 'leave', id: n.id });
+      setTimeout(() => n.link.close(), 400);
+    }
+    if (unlock) { unlock(); unlock = null; }
+    net = null; S.game = stash; stash = null; modal = null; S.setup.online = true;
+    try { localStorage.removeItem(NKEY); } catch (e) { /* storage unavailable */ }
+    history.replaceState(null, '', location.href.split('#')[0]);
+    save(); render(); netbar();
+    if (msg) { oErr = msg; render(); }
+  }
+  function netbar() {
+    const el = document.getElementById('netbar');
+    const msg = !net || !S.game ? '' : net.ever && !net.up ? t('lostNet') : net.quiet ? t('hostGone') : '';
+    el.textContent = msg; el.hidden = !msg;
+  }
+  function netRendered() { // after every render while online
+    netbar();
+    const lv = S.game && S.game.lastVote, id = lv ? lv.id : null;
+    if (net.lv !== undefined && id && id !== net.lv) toast(`${lv.ok ? t('vPassed') : t('vFailed')} (${lv.yes}/${lv.n})`);
+    net.lv = id;
+  }
+  function readHash() {
+    const code = window.C11Net.parseCode(location.hash), saved = store.get(NKEY);
+    if (net) { if (code && code !== net.code) history.replaceState(null, '', '#' + net.code); return; }
+    if (saved && saved.code && Date.now() - saved.ts < 12 * 3600e3 && (!code || code === saved.code)) {
+      if (saved.role !== 'host') { goOnline(saved); return; }
+      hostLock(saved.code).then(free => {
+        if (net) return;
+        if (free) goOnline(saved); else { S.setup.online = true; oErr = t('otherTab'); render(); }
+      });
+      return;
+    }
+    if (code) { S.setup.online = true; S.setup.join = code; oErr = ''; save(); render(); }
+  }
+
+  /* ---------------- online screens */
+  let oErr = '';
+  function onlineForm() {
+    const s = S.setup;
+    return `<div class="stack">
+        <p class="note">${t('onlineHint')}</p>
+        <label class="field">${t('yourName')}<input id="oName" maxlength="18" autocomplete="off" value="${esc(s.me || '')}"></label>
+        <p class="err" role="alert" ${oErr ? '' : 'hidden'}>${esc(oErr)}</p>
+        ${s.join ? '' : `<button class="go" type="submit" id="oCreate">${t('create')}</button><div class="orline">${t('orJoin')}</div>`}
+        <div class="joinrow"><input id="oCode" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="${t('codePh')}" aria-label="${t('roomCode')}" value="${s.join ? niceCode(s.join) : ''}">
+          <button class="${s.join ? 'go' : 'ghost'}" type="${s.join ? 'submit' : 'button'}" id="oJoin">${t('join')}</button></div>
+        ${s.join ? `<button class="link" type="button" id="oOwn">${t('create')}</button>` : ''}
+      </div>`;
+  }
+  function wireOnlineForm() {
+    const s = S.setup, $ = q => app.querySelector(q);
+    const fail = (msg, el) => { oErr = msg; const p = $('.err'); p.textContent = msg; p.hidden = false; $(el).focus(); };
+    const go = role => {
+      s.me = $('#oName').value.trim();
+      const code = role === 'host' ? window.C11Net.newCode() : window.C11Net.parseCode($('#oCode').value);
+      if (!s.me) return fail(t('needName'), '#oName');
+      if (!code) return fail(t('badCode'), '#oCode');
+      oErr = ''; s.join = ''; if (role === 'host') hostLock(code); goOnline({ role, code, name: s.me });
+    };
+    $('#oName').oninput = e => { s.me = e.target.value; save(); };
+    $('#oJoin').onclick = e => { e.preventDefault(); go('client'); };
+    $('#oCode').onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); go('client'); } };
+    if ($('#oOwn')) $('#oOwn').onclick = () => { s.join = ''; history.replaceState(null, '', location.href.split('#')[0]); save(); render(); };
+    $('#setupForm').onsubmit = e => { e.preventDefault(); go(s.join ? 'client' : 'host'); };
+  }
+  function roomHtml() {
+    const R = net.room, h = isHost(), g = S.game;
+    const rows = R.members.map(m => {
+      const i = g ? g.players.findIndex(p => p.id === m.id) : R.members.indexOf(m), tags = [m.id === (h ? net.id : net.hostId) ? t('host') : '', m.id === net.id ? t('you') : '', m.on ? '' : t('offline')].filter(Boolean).join(', ');
+      return `<li><span class="dot" style="background:${col(Math.max(0, i))}"></span><span>${esc(m.name)}${tags ? ` <small>(${tags})</small>` : ''}</span>
+        ${h && m.id !== net.id ? `<button type="button" class="flip" data-kick="${esc(m.id)}">${net.kick === m.id ? t('kickSure') : t('kick')}</button>` : ''}</li>`;
+    }).join('') + `<li class="empty">${t('free')}</li>`.repeat(Math.max(0, R.max - R.members.length)) + (h ? net.banned.map(b => `<li class="empty"><s>${esc(b.name)}</s><button type="button" class="flip" data-back="${esc(b.id)}">${t('allowBack')}</button></li>`).join('') : '');
+    return `<div class="codebox"><small>${t('roomCode')}</small><b>${niceCode(net.code)}</b></div>
+      <div class="btns"><button type="button" class="ghost" id="rCopy">${t('copyLink')}</button>${navigator.share ? `<button type="button" class="ghost" id="rShare">${t('share')}</button>` : ''}</div>
+      <div class="row"><span class="lbl">${t('seats')}</span>${h ? `<div class="stepper"><button type="button" id="rMinus" aria-label="−" ${R.max <= Math.max(2, R.members.length) ? 'disabled' : ''}>−</button><output>${R.max}</output><button type="button" id="rPlus" aria-label="+" ${R.max >= MAXP ? 'disabled' : ''}>+</button></div>` : `<b>${R.members.length} / ${R.max}</b>`}</div>
+      <ul class="mem">${rows}</ul>`;
+  }
+  function wireRoom(el) {
+    const $ = q => el.querySelector(q);
+    $('#rCopy').onclick = async () => {
+      try { await navigator.clipboard.writeText(inviteUrl()); toast(t('copied')); } catch (e) { toast(inviteUrl()); }
+    };
+    if ($('#rShare')) $('#rShare').onclick = () => navigator.share({ title: 'Clever11', text: `${t('shareText')} ${t('roomCode')}: ${niceCode(net.code)}`, url: inviteUrl() }).catch(() => {});
+    if ($('#rMinus')) { $('#rMinus').onclick = () => { S.setup.seats = net.room.max - 1; setSeats(net.room.max - 1); }; $('#rPlus').onclick = () => { S.setup.seats = net.room.max + 1; setSeats(net.room.max + 1); }; }
+    el.querySelectorAll('[data-back]').forEach(b => b.onclick = () => { net.banned = net.banned.filter(x => x.id !== b.dataset.back); save(); render(); });
+    el.querySelectorAll('[data-kick]').forEach(b => b.onclick = () => {
+      if (net.kick === b.dataset.kick) { net.kick = ''; removeMember(b.dataset.kick, true); } else { net.kick = b.dataset.kick; render(); }
+    });
+  }
+  function renderLobby() {
+    const h = isHost(), R = net.room, waited = Date.now() - net.born;
+    if (!net.in || (h && !net.ever)) {
+      const msg = !net.ever ? (waited > 15000 ? t('noNet') : t('connecting')) : !net.in && waited > 12000 ? t('noRoom') : t('connecting');
+      app.innerHTML = `<section class="panel lobby"><div class="codebox"><small>${t('roomCode')}</small><b>${niceCode(net.code)}</b></div><p class="big center" role="status">${esc(msg)}</p>
+        <button class="ghost" id="lLeave">${t('cancel')}</button></section>`;
+      app.querySelector('#lLeave').onclick = () => leaveRoom();
+      return;
+    }
+    const typing = document.activeElement && document.activeElement.id === 'lTarget' ? document.activeElement.value : null;
+    app.innerHTML = `<section class="panel lobby">${roomHtml()}
+        <div class="row"><span class="lbl">${t('target')}</span>${h ? `<div class="chips">${[10, 15, 20, 30, 50].map(v => `<button type="button" class="chip" data-target="${v}" aria-pressed="${R.target === v}">${v}</button>`).join('')}
+          <input type="number" id="lTarget" min="3" max="500" value="${R.target}" aria-label="${t('target')}" style="width:84px"> <span>${t('points')}</span></div>` : `<b>${R.target} ${t('points')}</b>`}</div>
+        ${h ? `<button class="go" id="lStart" ${R.members.length < 2 ? 'disabled' : ''}>${t('start')}</button>${R.members.length < 2 ? `<p class="note">${t('needTwo')}</p>` : ''}` : `<p class="big center">${t('waitHostStart')}</p>`}
+        <button class="ghost" id="lLeave">${t('leave')}</button></section>`;
+    wireRoom(app);
+    app.querySelector('#lLeave').onclick = () => { modal = { type: 'confirmLeave' }; renderModal(); };
+    if (!h) return;
+    const setT = v => { net.room.target = S.setup.target = clampTarget(v); save(); render(); };
+    app.querySelectorAll('[data-target]').forEach(b => b.onclick = () => setT(b.dataset.target));
+    const tf = app.querySelector('#lTarget'); tf.onchange = () => setT(tf.value);
+    if (typing !== null) { tf.value = typing; tf.focus(); }
+    app.querySelector('#lStart').onclick = () => { if (+tf.value !== net.room.target) net.room.target = clampTarget(tf.value); startOnline(); };
+  }
+  function roomModal(sheet) {
+    sheet.innerHTML = `${roomHtml()}<button class="go" data-close>${t('close')}</button>`;
+    wireRoom(sheet);
+  }
+  function voteModal(sheet) {
+    const g = S.game, r = g.round, v = g.vote, card = BY[r.cardId], me = myP(), all = voters(), e = v.v === 'flip' ? r.log[v.x] : null;
+    const key = v.v === 'undo' ? 'vUndo' : v.v === 'skip' ? 'vSkip' : okOf(e) ? 'vFlipBad' : 'vFlipOk';
+    const title = t(key).replace('{a}', () => pname(v.by)).replace('{b}', () => (e ? pname(e.p) : ''));
+    const last = r.log[r.log.length - 1];
+    let ctx = '';
+    if (e) ctx = `${optionHead(card, e.i, true)}<dl class="vd"><dt>${t('given')}</dt><dd>${esc(givenText(card, e.g))}</dd><dt>${t('solution')}</dt><dd><b>${esc(solution(card, e.i))}</b></dd></dl>`;
+    else if (v.v === 'undo' && last) ctx = `<p class="mq">${t('lastAct')}: ${esc(pname(last.p))} ${last.t === 'p' ? t('passesAct') : `– ${esc(labelText(card.o[last.i]))}: „${esc(givenText(card, last.g))}“`}</p>`;
+    else ctx = `<p class="mq">${esc(tx(card.q))}</p>`;
+    const voted = v.yes.includes(me) || v.no.includes(me);
+    sheet.innerHTML = `<div class="vtop"><h2>${t('vote')}</h2><b id="vLeft">${Math.max(0, voteLeft())} ${t('secs')}</b></div>
+      <p class="big">${esc(title)}</p>${ctx}
+      <ul class="votes">${all.map(i => `<li style="--pc:${col(i)}">${v.yes.includes(i) ? '✓' : v.no.includes(i) ? '✗' : '…'} ${esc(pname(i))}</li>`).join('')}</ul>
+      <p class="note">${t('vNeed').replace('{k}', needYes(all.length)).replace('{n}', all.length)}</p>
+      ${me < 0 ? '' : voted || net.out ? `<p class="big">${t('vMine')}</p>` : `<div class="btns"><button class="go" id="vYes">${t('vYes')}</button><button class="ghost" id="vNo">${t('vNo')}</button></div>`}`;
+    if (sheet.querySelector('#vYes')) {
+      sheet.querySelector('#vYes').onclick = () => act({ k: 'vote', id: v.id, y: true });
+      sheet.querySelector('#vNo').onclick = () => act({ k: 'vote', id: v.id, y: false });
+    }
   }
 
   /* ================================================================ wiring */
   document.getElementById('bLang').onclick = () => { S.lang = S.lang === 'de' ? 'en' : 'de'; save(); render(); };
   document.getElementById('bMenu').onclick = () => { modal = { type: 'menu' }; renderModal(); };
-  document.getElementById('bUndo').onclick = undo;
+  document.getElementById('bUndo').onclick = () => act({ k: 'propose', v: 'undo' });
+  document.getElementById('bRoom').onclick = () => { modal = { type: 'room' }; renderModal(); };
   ov.addEventListener('click', e => {
     if (e.target !== ov) return;
-    if (modal && modal.type === 'verdict') return; // must be confirmed with Continue
-    modal = null; renderModal();
+    if (shown === 'verdict' || shown === 'vote') return; // these need an answer
+    closeModal();
   });
   document.addEventListener('keydown', e => {
-    if (e.key === 'Escape' && modal && modal.type !== 'verdict') { modal = null; renderModal(); }
+    if (e.key === 'Escape' && shown && shown !== 'verdict' && shown !== 'vote') closeModal();
   });
+  window.addEventListener('hashchange', readHash);
+  readHash();
   render();
-  window.__c11 = { S: () => S, judge, derive, BY };
+  window.__c11 = { S: () => S, judge, derive, BY, net: () => net };
 }

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Clever11</title>
-<meta name="claude:search" content="Clever11 is a pass-and-play quiz party game for two to eight players on one device. Each card shows a question and eleven answer slices on a colourful wheel; players take turns answering one slice or passing to bank their points, and a wrong answer loses the round's points. Cards include true/false, colours, rankings, flags, landmark and animal-pattern photos and free-text answers, in German or English.">
+<meta name="claude:search" content="Clever11 is a quiz party game for two to eight players, on one shared device or online in a room with a code or link. Each card shows a question and eleven answer slices on a colourful wheel; players take turns answering one slice or passing to bank their points, and a wrong answer loses the round's points. Cards include true/false, colours, rankings, flags, landmark and animal-pattern photos and free-text answers, in German or English.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
@@ -215,14 +215,49 @@ figcaption{font-size:13px;color:var(--soft);margin-top:4px}
 .final li span:last-child{margin-left:auto;font-weight:800}
 .winner .btns{width:min(460px,100%)}
 .winner .ghost{color:#fff;border-color:rgba(255,255,255,.5)}
+/* online */
+@media(max-width:640px){.skip{font-size:14px;padding:6px 8px}
+  .top:has(#bRoom:not([hidden])) #meta{order:0;flex-basis:auto;text-align:right}
+  .top:has(#bRoom:not([hidden])) nav{flex:1 1 100%}.top:has(#bRoom:not([hidden])) nav button{flex:1 1 auto}}
+.btns>:only-child{grid-column:1/-1}
+.go:disabled,.stepper button:disabled{opacity:.4;cursor:default}
+.seg.wide{display:grid;grid-template-columns:1fr 1fr}
+.stack{display:grid;gap:10px}
+.field{display:grid;gap:4px;font-weight:800}
+.orline{display:flex;align-items:center;gap:10px;color:var(--soft);font-weight:700}
+.orline::before,.orline::after{content:'';flex:1;height:2px;background:var(--line)}
+.joinrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.joinrow .ghost{width:auto}
+#oCode{text-transform:uppercase}#oCode::placeholder{text-transform:none}
+.err{margin:0;color:var(--bad);font-weight:800}
+.lobby{max-width:620px;margin:10px auto 0}
+.codebox{text-align:center;background:var(--field);border-radius:18px;padding:14px}
+.codebox small{display:block;color:var(--soft);font-weight:800;font-size:15px}
+.codebox b{font:800 clamp(40px,12vw,64px)/1.1 var(--head);letter-spacing:.06em;user-select:all;-webkit-user-select:all}
+.mem{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.mem li{display:flex;align-items:center;gap:10px;padding:8px 12px;min-height:52px;border-radius:12px;background:var(--field);font-weight:800}
+.mem li.empty{background:none;border:2px dashed var(--line);color:var(--soft);font-weight:700}
+.mem small{color:var(--soft);font-weight:700}
+.mem .flip{margin-left:auto}
+.big.center{text-align:center;margin-top:14px}
+.pn small{font-weight:700;opacity:.8}
+#skLeft{white-space:nowrap}
+.hw{font-size:max(12px,.85em);font-weight:700;line-height:1.15}
+.sl.look{stroke:#fff;stroke-width:3.5;filter:brightness(1.12)}
+.netbar{position:sticky;top:0;z-index:40;background:#e67700;color:#fff;font-weight:800;text-align:center;padding:8px 14px}
+.votes{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.votes li{border:2px solid var(--pc);border-radius:999px;padding:2px 12px;font-weight:800;background:var(--field)}
+.vtop{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.vtop b{font:800 22px var(--head);color:var(--soft)}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--card);padding:10px 16px;border-radius:12px;font-weight:800;z-index:60}
 </style>
 </head>
 <body>
+<div id="netbar" class="netbar" role="status" hidden></div>
 <header class="top">
   <h1 class="logo">Clever<span>11</span></h1>
   <div id="meta"></div>
-  <nav><button id="bUndo" type="button">Rückgängig</button><button id="bLang" type="button">EN</button><button id="bMenu" type="button">Menü</button></nav>
+  <nav><button id="bUndo" type="button">Rückgängig</button><button id="bRoom" type="button" hidden>Raum</button><button id="bLang" type="button">EN</button><button id="bMenu" type="button">Menü</button></nav>
 </header>
 <main id="app"><p>Clever11 lädt …</p></main>
 <div id="modal" class="ov" hidden><div class="sheet" role="dialog" aria-modal="true"></div></div>
@@ -234,6 +269,7 @@ figcaption{font-size:13px;color:var(--soft);margin-top:4px}
 <script src="cards-text2c.js?v=2"></script>
 <script src="credits.js?v=2"></script>
 <script src="match.js?v=3"></script>
-<script src="app.js?v=7"></script>
+<script src="net.js?v=1"></script>
+<script src="app.js?v=12"></script>
 </body>
 </html>
