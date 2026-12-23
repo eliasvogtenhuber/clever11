@@ -2,6 +2,8 @@
  *   node make-en.mjs        The texts are in lang-source/pages.mjs. */
 import fs from 'node:fs'; import vm from 'node:vm';
 import pages from './lang-source/pages.mjs';
+/* French: no line break before ? ! : ; » and after « */
+const nb = v => (Array.isArray(v) ? v.map(nb) : typeof v === 'string' ? v.replace(/<[^>]*>| (?=[?!:;»])|(?<=«) /g, x => (x === ' ' ? '\u00a0' : x)) : v); for (const k in pages.fr) pages.fr[k] = nb(pages.fr[k]);
 const url = 'https://clever11-quiz.web.app/', LANGS = ['de', 'en', 'es', 'fr', 'it', 'pt'], NAME = { de: 'Deutsch', en: 'English', es: 'Español', fr: 'Français', it: 'Italiano', pt: 'Português' };
 const src = fs.readFileSync('index.html', 'utf8').replace(/\r\n/g, '\n'), esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 /* how many questions and categories there are in the language */

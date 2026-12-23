@@ -58,11 +58,13 @@ function noWords(c) { const good = new Map(), G = new Set(); c.o.forEach((o, i) 
   for (const [f, src] of CAND) { if (![...src].some(e => kin.has(e)) || G.has(f) || had.has(f) || [...src].some(e => G.has(e))) continue; const h = H.get(f);
     for (const [g, x, a] of gh) { if (!a || Math.abs(g.length - f.length) > a + 1) continue; let s = 0; for (let i = 0; i < 36; i++) s += Math.abs(h[i] - x[i]); if (s > 2 * a + 2) continue; const d = M.dist(f, g); if (d <= a + 1) { no.add(f); if (d <= a) near.push(`${c.id}: ${f} (${[...src][0]}) ~ ${g}`); break; } } }
   return [...no]; }
+/* French: no line break before ? ! : ; » and after « */
+const nb = v => (Array.isArray(v) ? v.map(nb) : typeof v === 'string' ? v.replace(/<[^>]*>| (?=[?!:;»])|(?<=«) /g, x => (x === ' ' ? '\u00a0' : x)) : v), nbAll = o => { for (const k in o) o[k] = nb(o[k]); };
 if (!errs.length && !process.argv.includes('--check')) { fs.mkdirSync(path.join(ROOT, 'lang'), { recursive: true });
-  L.forEach((l, i) => { const u = Object.fromEntries(ui.map(r => [r[0], r[0] === 'praise' ? r[i + 1].split(';') : r[i + 1]]));
-    fs.writeFileSync(path.join(ROOT, 'lang', l + '.js'), `/* made by lang-source/build.mjs */\nC11Lang('${l}', ${JSON.stringify({ ui: u, rules: fs.readFileSync(path.join(DIR, `rules.${l}.html`), 'utf8').replace(/\r?\n/g, ''), w: w[i] })});\n`); });
+  L.forEach((l, i) => { const u = Object.fromEntries(ui.map(r => [r[0], r[0] === 'praise' ? r[i + 1].split(';') : r[i + 1]])); let rules = fs.readFileSync(path.join(DIR, `rules.${l}.html`), 'utf8').replace(/\r?\n/g, ''); if (l === 'fr') { nbAll(u); nbAll(w[i]); rules = nb(rules); }
+    fs.writeFileSync(path.join(ROOT, 'lang', l + '.js'), `/* made by lang-source/build.mjs */\nC11Lang('${l}', ${JSON.stringify({ ui: u, rules, w: w[i] })});\n`); });
   console.log('lang/', L.map(l => fs.statSync(path.join(ROOT, 'lang', l + '.js')).size));
   if (fs.existsSync(DAYS)) { let bytes = 0; const pack = o => Buffer.from(Buffer.from(JSON.stringify(o), 'utf8').map((b, i) => b ^ 'Clever11'.charCodeAt(i % 8) ^ (i & 63))).toString('base64');
-    for (const { day: n, ...c } of cards) { delete c.nl; c.l = day[n]; if (c.type === 'text') { c.f = fill(c.f); c.no2 = noWords(c); } const s = `C11Day(${n},"${pack(c)}");\n`; bytes += s.length; fs.writeFileSync(path.join(ROOT, 'daily', String(n).padStart(3, '0') + '.js'), s); }
+    for (const { day: n, ...c } of cards) { delete c.nl; nbAll((day[n] || {}).fr); c.l = day[n]; if (c.type === 'text') { c.f = fill(c.f); c.no2 = noWords(c); } const s = `C11Day(${n},"${pack(c)}");\n`; bytes += s.length; fs.writeFileSync(path.join(ROOT, 'daily', String(n).padStart(3, '0') + '.js'), s); }
     console.log(`daily/ ${cards.length} files, ${(bytes / 1024).toFixed(0)} KB`); if (process.argv.includes('-v')) console.log(near.join('\n')); } }
 export { day, w, missing, errs };

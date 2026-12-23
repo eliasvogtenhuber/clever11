@@ -187,7 +187,7 @@ history|La partida hasta ahora|La partie jusqu’ici|La partita finora|A partida
 dailyTitle|Reto diario|Défi du jour|Sfida del giorno|Desafio diário
 dailyNo|N.º|Nº|N.|Nº
 spin|Empezar el reto diario|Lancer le défi du jour|Inizia la sfida del giorno|Começar o desafio diário
-spinMe|¡Gira!|Tourne !|Gira!|Gire!
+spinMe|¡Gira!|Vas-y !|Gira!|Gire!
 oneTry|Un intento, cinco minutos y medio|Un essai, cinq minutes et demie|Un tentativo, cinque minuti e mezzo|Uma tentativa, cinco minutos e meio
 goOn|Seguir|Continuer|Continua|Continuar
 seeResult|Ver tu resultado|Voir ton résultat|Guarda il risultato|Ver resultado
