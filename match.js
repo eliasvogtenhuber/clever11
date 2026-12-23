@@ -14,9 +14,14 @@
     s = s.replace(/[^a-z0-9]+/g, ' ').trim().replace(ART, '');
     return s.replace(/ /g, '');
   }
+  /* Spanish, French, Italian and Portuguese articles: the word counts with and without them */
+  const ART2 = /^(el|la|los|las|le|les|l|il|lo|gli|i|o|os|a|as|un|una|une|uno|um|uma) (?=\S)/;
+  const GLUED = /^(?:der|die|das|the|el|la|los|las|le|les|il|lo|gli)(?=[a-z0-9]{4})/, glued = s => (/\s/.test(String(s).trim()) ? '' : norm(s, 0).replace(GLUED, '')); // "DieSchneekönigin": the space after the article is missing
   function forms(s) {
-    const a = norm(s, 0), b = norm(s, 1);
-    return a === b ? [a] : [a, b];
+    const a = norm(s, 0), b = norm(s, 1), bare = String(s).toLowerCase().replace(/ß/g, 'ss').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+    const r = a === b ? [a] : [a, b];
+    if (ART2.test(bare)) { const c = bare.replace(ART2, '').replace(/ /g, ''); if (!r.includes(c)) r.push(c); }
+    return r;
   }
   // optimal string alignment distance (a swap of two neighbours counts as one typo)
   function dist(a, b) {
@@ -57,6 +62,7 @@
       if (d < best || (d === best && fa.length > bestLen)) { best = d; bestLen = fa.length; }
     }
     if (best === 0) return { ok: true, exact: true };
+    if (good.has(glued(input))) return { ok: true, exact: false };
     if (best > allowed(bestLen)) return { ok: false };
     for (const fi of inF) for (const w of dict) {
       if (good.has(w)) continue;
@@ -69,17 +75,20 @@
   /* ---- daily game: there is no "count it anyway" button, so everything around the answer is forgiven too.
    * card: { o, no: [other words of that kind], f: 'words that may surround the answer', s: 'word endings to ignore', n: 1 = keep small words, x: 1 = exact } */
   const FILLER = new Set(('der die das den dem des ein eine einen einem einer eines the a an in im ins am an ans auf into aus von vom zu zum zur nach bei mit of from to at on by with ' +
-    'ist sind es er sie is are it its he she ich glaube denke i think vielleicht maybe wahrscheinlich probably wohl und and').split(' '));
+    'ist sind es er sie is are it its he she ich glaube denke i think vielleicht maybe wahrscheinlich probably wohl und and ' +
+    'el la los las un una unos unas de del al en y le les une du et il lo gli uno di dal della dei delle degli nel nella con o os as um uma do dos em na com l d creo pienso crois pense credo penso acho').split(' '));
   const ARTS = new Set('der die das den ein eine einen the a an'.split(' ')); // for cards where "at" or "und" is an answer
   const NUMS = {};
-  'null zero|eins one|zwei two|drei three|vier four|fuenf five|sechs six|sieben seven|acht eight|neun nine|zehn ten|elf eleven|zwoelf twelve|dreizehn thirteen|vierzehn fourteen|fuenfzehn fifteen|sechzehn sixteen|siebzehn seventeen|achtzehn eighteen|neunzehn nineteen|zwanzig twenty|hundert einhundert hundred onehundred|tausend eintausend thousand onethousand'
+  ('null zero cero|eins one uno una un une um uma|zwei two dos deux due dois duas|drei three tres trois tre|vier four cuatro quatre quattro quatro|fuenf five cinco cinq cinque|sechs six seis sei|sieben seven siete sept sette sete|acht eight ocho huit otto oito|neun nine nueve neuf nove|zehn ten diez dix dieci dez|elf eleven once onze undici|zwoelf twelve doce douze dodici doze|dreizehn thirteen trece treize tredici treze|' +
+    'vierzehn fourteen catorce quatorze quattordici catorze|fuenfzehn fifteen quince quinze quindici|sechzehn sixteen dieciseis seize sedici dezesseis|siebzehn seventeen diecisiete dixsept diciassette dezessete|achtzehn eighteen dieciocho dixhuit diciotto dezoito|neunzehn nineteen diecinueve dixneuf diciannove dezenove|zwanzig twenty veinte vingt venti vinte|' +
+    'hundert einhundert hundred onehundred cien cent cento cem|tausend eintausend thousand onethousand mil mille')
     .split('|').forEach((w, i) => w.split(' ').forEach(x => { NUMS[x] = i === 21 ? 100 : i === 22 ? 1000 : i; }));
   const words = (s, mode) => {
     s = String(s).toLowerCase();
     if (mode === 0) s = s.replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue');
     return s.replace(/ß/g, 'ss').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/['’`´]/g, '').replace(/[^a-z0-9]+/g, ' ').trim().split(' ').filter(Boolean);
   };
-  const flat = a => a.flatMap(x => (Array.isArray(x) ? x : [x]));
+  const flat = a => a.flatMap(x => (Array.isArray(x) ? x : [x])).filter(Boolean);
   function variants(s, card, label) {
     const out = new Set(), fill = card.n ? ARTS : FILLER, own = new Set((card.f || '').split(' ')), ends = (card.s || '').split(' ').filter(Boolean);
     for (const mode of [0, 1]) {
@@ -96,7 +105,7 @@
   function lists(card, i) {
     let k = known.get(card); if (!k) known.set(card, k = []);
     if (k[i]) return k[i];
-    const good = new Set(), other = new Set(card.no || []);
+    const good = new Set(), other = new Set([...(card.no || []), ...(card.no2 || [])]);
     for (const a of flat(card.o[i][1])) for (const f of [...forms(a), ...(card.x ? [] : variants(a, { f: card.f, n: card.n }))]) if (f) good.add(f);
     card.o.forEach((q, j) => { if (j !== i) for (const a of flat(q[1])) for (const f of forms(a)) if (f) other.add(f); });
     for (const g of good) other.delete(g);
@@ -126,6 +135,7 @@
     };
     const all = one(input);
     if (all.ok || all.near) return all;
+    if (!card.x && lists(card, i).good.has(glued(input))) return { ok: true, exact: false };
     const seg = String(input).split(',');
     if (seg.length === 2 && one(seg[0]).exact && ![...variants(seg[1], card)].some(v => lists(card, i).other.has(v))) return { ok: true, exact: false }; // "New Orleans, Louisiana"
     const bare = String(input).replace(/\([^)]*\)/g, ' ');
@@ -146,5 +156,5 @@
     return parseInt(m, 10);
   }
 
-  root.C11Match = { norm, forms, dist, check, setDictionary, allowed, checkDaily, number };
+  root.C11Match = { norm, forms, dist, check, setDictionary, allowed, checkDaily, number, forget: card => known.delete(card) };
 })(typeof window !== 'undefined' ? window : globalThis);

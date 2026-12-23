@@ -1,60 +1,59 @@
-/* Writes en/index.html from index.html: same app, English head and text. Run it after every change of index.html:
- *   node make-en.mjs */
-import fs from 'node:fs';
-const url = 'https://clever11-quiz.web.app/';
-const faq = [
-  [
-    "What does Clever11 cost?",
-    "Nothing. Clever11 is free and has no ads. You need neither an account nor an app to play. There is a free account only for the ranking."
-  ],
-  [
-    "When is there a new daily wheel?",
-    "Every day at midnight German time. Everyone gets the same card and one attempt."
-  ],
-  [
-    "Do typos count as wrong?",
-    "Small typos are forgiven and capital letters don’t matter. Common other names and German answers count too."
-  ],
-  [
-    "How many people can play?",
-    "The daily wheel is for one player. With friends it’s two to eight, on one device or online with a code or link."
-  ],
-  [
-    "Which devices does the quiz run on?",
-    "In the browser on phones, tablets and computers. There is nothing to install."
-  ],
-  [
-    "What is stored about me?",
-    "Without an account, your name and your stats stay on your own device. With an account we store your email address, your name and your results. Your name and the day’s result appear in the ranking. You can delete your account yourself at any time."
-  ]
-];
-const title = 'Clever11 – free daily quiz with eleven answers, solo or with friends';
-const desc = 'A free quiz game with eleven answers on one wheel: a new card every day, plus a party quiz on one phone or online with friends. No sign-up, no app.';
-let h = fs.readFileSync('index.html', 'utf8');
-const swap = (from, to, text) => { const a = h.indexOf(from), b = h.indexOf(to); if (a < 0 || b < 0) throw new Error(from); h = h.slice(0, a) + text + h.slice(b + to.length); };
-const ld = JSON.parse(/<script type="application\/ld\+json">(.*?)<\/script>/.exec(h)[1]);
-Object.assign(ld['@graph'][1], { url: url + 'en/', description: desc, inLanguage: 'en', image: url + 'img/site/vorschau-en.png' });
-ld['@graph'][2].mainEntity = faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } }));
-swap('<!-- SEO -->', '<!-- /SEO -->', "<!-- SEO -->\n<title>@@T</title>\n<meta name=\"description\" content=\"@@D\">\n<link rel=\"canonical\" href=\"https://clever11-quiz.web.app/en/\">\n<link rel=\"alternate\" hreflang=\"de\" href=\"https://clever11-quiz.web.app/\">\n<link rel=\"alternate\" hreflang=\"en\" href=\"https://clever11-quiz.web.app/en/\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://clever11-quiz.web.app/en/\">\n<meta name=\"robots\" content=\"index,follow,max-image-preview:large\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:site_name\" content=\"Clever11\">\n<meta property=\"og:title\" content=\"@@T\">\n<meta property=\"og:description\" content=\"@@D\">\n<meta property=\"og:url\" content=\"https://clever11-quiz.web.app/en/\">\n<meta property=\"og:locale\" content=\"en_GB\">\n<meta property=\"og:locale:alternate\" content=\"de_DE\">\n<meta property=\"og:image\" content=\"https://clever11-quiz.web.app/img/site/vorschau-en.png\">\n<meta property=\"og:image:width\" content=\"1200\">\n<meta property=\"og:image:height\" content=\"630\">\n<meta property=\"og:image:alt\" content=\"The Clever11 wheel with eleven colourful slices\">\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebSite\",\"@id\":\"https://clever11-quiz.web.app/#site\",\"name\":\"Clever11\",\"alternateName\":[\"Clever 11\",\"clever11-quiz.web.app\"],\"url\":\"https://clever11-quiz.web.app/\",\"inLanguage\":[\"de\",\"en\"]},{\"@type\":[\"WebApplication\",\"Game\"],\"name\":\"Clever11\",\"url\":\"https://clever11-quiz.web.app/en/\",\"description\":\"@@D\",\"image\":\"https://clever11-quiz.web.app/img/site/vorschau.png\",\"applicationCategory\":\"GameApplication\",\"operatingSystem\":\"Any\",\"browserRequirements\":\"JavaScript\",\"inLanguage\":\"en\",\"isAccessibleForFree\":true,\"numberOfPlayers\":{\"@type\":\"QuantitativeValue\",\"minValue\":1,\"maxValue\":8},\"offers\":{\"@type\":\"Offer\",\"price\":0,\"priceCurrency\":\"EUR\"},\"isPartOf\":{\"@id\":\"https://clever11-quiz.web.app/#site\"}},{\"@type\":\"FAQPage\",\"mainEntity\":[]}]}</script>\n<!-- /SEO -->"
-  .replaceAll('@@T', title).replaceAll('@@D', desc).replace(/(<script type="application\/ld\+json">).*?(<\/script>)/, (m, a, b) => a + JSON.stringify(ld) + b));
-swap('<!-- ABOUT -->', '<!-- /ABOUT -->', `<!-- ABOUT -->
+/* Writes en/, es/, fr/, it/ and pt/index.html from index.html: same app, head and text in that language. Run it after every change of index.html:
+ *   node make-en.mjs        The texts are in lang-source/pages.mjs. */
+import fs from 'node:fs'; import vm from 'node:vm';
+import pages from './lang-source/pages.mjs';
+const url = 'https://clever11-quiz.web.app/', LANGS = ['de', 'en', 'es', 'fr', 'it', 'pt'], NAME = { de: 'Deutsch', en: 'English', es: 'Español', fr: 'Français', it: 'Italiano', pt: 'Português' };
+const src = fs.readFileSync('index.html', 'utf8').replace(/\r\n/g, '\n'), esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+/* how many questions and categories there are in the language */
+const w = {}; w.window = w; const ctx = vm.createContext(w);
+for (const m of src.matchAll(/src="((?:cards|cats|words)[\w-]*\.js)/g)) vm.runInContext(fs.readFileSync(m[1], 'utf8'), ctx);
+const count = l => { const home = new Set(l === 'de' || l === 'en' ? [] : w.C11Words.home), ids = w.CARDS.map(c => c.id).filter(id => !home.has(id)); return [ids.length, Object.values(w.C11Cats).filter(c => c[3].split(/\s+/).some(id => ids.includes(id))).length]; };
+const alternates = LANGS.map(l => `<link rel="alternate" hreflang="${l}" href="${url}${l === 'de' ? '' : l + '/'}">`).join('\n') + `\n<link rel="alternate" hreflang="x-default" href="${url}en/">`;
+const links = (own, up) => LANGS.filter(l => l !== own).map(l => `<a href="${l === 'de' ? up || './' : `${up}${l}/`}" hreflang="${l}" lang="${l}">${NAME[l]}</a>`).join(' · ');
+const between = (h, from, to, text) => { const a = h.indexOf(from), b = h.indexOf(to); if (a < 0 || b < 0) throw new Error(from); return h.slice(0, a) + text + h.slice(b + to.length); };
+const [dq, dk] = count('de'); if (!src.includes(`${dq} Fragen in ${dk} Kategorien`)) throw new Error(`index.html should say: ${dq} Fragen in ${dk} Kategorien`);
+if (!src.includes(alternates) || !src.includes(links('de', ''))) throw new Error('index.html needs these language links:\n' + alternates + '\n' + links('de', ''));
+for (const [l, p] of Object.entries(pages)) {
+  const own = `${url}${l}/`, [q, k] = count(l), image = url + 'img/site/vorschau-en.png';
+  const ld = JSON.parse(/<script type="application\/ld\+json">(.*?)<\/script>/.exec(src)[1]);
+  ld['@graph'][0].inLanguage = LANGS; Object.assign(ld['@graph'][1], { url: own, description: p.desc, inLanguage: l, image });
+  ld['@graph'][2].mainEntity = p.faq.map(([a, b]) => ({ '@type': 'Question', name: a, acceptedAnswer: { '@type': 'Answer', text: b } }));
+  let h = between(src, '<!-- SEO -->', '<!-- /SEO -->', `<!-- SEO -->
+<title>${esc(p.title)}</title>
+<meta name="description" content="${esc(p.desc)}">
+<link rel="canonical" href="${own}">
+${alternates}
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Clever11">
+<meta property="og:title" content="${esc(p.title)}">
+<meta property="og:description" content="${esc(p.desc)}">
+<meta property="og:url" content="${own}">
+<meta property="og:locale" content="${p.locale}">
+<meta property="og:image" content="${image}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${esc(p.alt)}">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
+<!-- /SEO -->`);
+  h = between(h, '<!-- ABOUT -->', '<!-- /ABOUT -->', `<!-- ABOUT -->
 <section id="about" class="about">
-  <h2>Clever11: one quiz, eleven answers</h2>
-  <p>Clever11 is a free quiz game in your browser. Every card asks one question, and eleven slices around the wheel wait for eleven answers. Sometimes you type the solution, sometimes you choose between true and false, sometimes you put everything in the right order.</p>
+  <h2>${esc(p.h)}</h2>
+  <p>${esc(p.p)}</p>
   <div class="cols">
-    <div><h3>Daily wheel</h3><p>There is a new card every day, the same for everyone. You get one attempt and five and a half minutes. Afterwards you see all the solutions and your place in the ranking.</p></div>
-    <div><h3>Party game on one device</h3><p>For two to eight players: put a phone or tablet in the middle and take turns. If you pass, you keep your points. If you are wrong, you lose the points of that round.</p></div>
-    <div><h3>Online with friends</h3><p>Create a room and send the code or link. Everyone plays on their own device, even if you are not in the same place.</p></div>
+${p.boxes.map(([a, b]) => `    <div><h3>${esc(a)}</h3><p>${esc(b)}</p></div>`).join('\n')}
   </div>
-  <h3>400 general knowledge cards</h3>
-  <p>Geography, history, film and TV, music, sport, nature, technology, food and language: the cards mix easy and tricky questions in English and German.</p>
-  <h2>Questions and answers</h2>
-${faq.map(([q, a]) => `  <details><summary>${q}</summary><p>${a}</p></details>`).join('\n')}
-  <p class="alt"><a href="../" hreflang="de" lang="de">Clever11 auf Deutsch spielen</a> · <a href="../datenschutz.html#en">Privacy and legal notice</a></p>
+  <h3>${esc(p.ch.replace('{q}', q).replace('{k}', k))}</h3>
+  <p>${esc(p.cp)}</p>
+  <h2>${esc(p.fh)}</h2>
+${p.faq.map(([a, b]) => `  <details><summary>${esc(a)}</summary><p>${esc(b)}</p></details>`).join('\n')}
+  <p class="alt">${links(l, '../')} · <a href="../datenschutz.html#en">${esc(p.priv)}</a></p>
 </section>
 <!-- /ABOUT -->`);
-h = h.replace('<html lang="de">', '<html lang="en">').replace('Clever11 lädt …', 'Clever11 is loading …')
-  .replace(/(src|href)="(?!https?:|\.\.\/|#)([^"]+)"/g, '$1="../$2"');
-fs.mkdirSync('en', { recursive: true });
-fs.writeFileSync('en/index.html', h);
-console.log('en/index.html', h.length);
+  h = h.replace('<html lang="de">', `<html lang="${l}">`).replace('Clever11 lädt …', p.load).replace(/(src|href)="(?!https?:|\.\.\/|#)([^"]+)"/g, '$1="../$2"');
+  fs.mkdirSync(l, { recursive: true }); fs.writeFileSync(`${l}/index.html`, h);
+  console.log(`${l}/index.html ${h.length} (${q} questions, ${k} categories)`);
+}
+const day = new Date().toISOString().slice(0, 10), alt = alternates.replace(/<link /g, '<xhtml:link ').replace(/>/g, '/>').replace(/\n/g, '');
+fs.writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${LANGS.map(l => `<url><loc>${url}${l === 'de' ? '' : l + '/'}</loc><lastmod>${day}</lastmod>${alt}</url>`).join('\n')}\n</urlset>\n`);

@@ -1,0 +1,617 @@
+#x-space-missions
+¿Qué misión o nave es?|De quelle mission ou sonde s’agit-il ?|Di quale missione o sonda si tratta?|Que missão ou nave é?
+Primer satélite del mundo (1957)|Premier satellite du monde (1957)|Primo satellite del mondo (1957)|Primeiro satélite do mundo (1957)
+Llevó a los primeros humanos a la Luna en 1969|A emmené les premiers humains sur la Lune en 1969|Portò i primi uomini sulla Luna nel 1969|Levou as primeiras pessoas à Lua em 1969
+Telescopio espacial desde 1990|Télescope spatial depuis 1990|Telescopio spaziale dal 1990|Telescópio espacial desde 1990
+La sonda más lejana a la Tierra|La sonde la plus éloignée de la Terre|La sonda più lontana dalla Terra|A sonda mais distante da Terra
+Pasó junto a Plutón en 2015|A survolé Pluton en 2015|Sorvolò Plutone nel 2015|Passou por Plutão em 2015
+Soltó a «Philae» sobre un cometa en 2014|A largué « Philae » sur une comète en 2014|Sganciò «Philae» su una cometa nel 2014|Soltou “Philae” em um cometa em 2014
+Primer róver en Marte (1997)|Premier rover sur Mars (1997)|Primo rover su Marte (1997)|Primeiro jipe em Marte (1997)
+Pequeño helicóptero en Marte|Petit hélicoptère sur Mars|Piccolo elicottero su Marte|Pequeno helicóptero em Marte
+Orbitó Saturno hasta 2017|En orbite autour de Saturne jusqu’en 2017|In orbita intorno a Saturno fino al 2017|Orbitou Saturno até 2017
+Vuelo lunar con una explosión a bordo (1970)|Vol lunaire avec une explosion à bord (1970)|Volo lunare con un’esplosione a bordo (1970)|Voo lunar com explosão a bordo (1970)
+Gran telescopio infrarrojo lanzado a finales de 2021|Grand télescope infrarouge lancé fin 2021|Grande telescopio a infrarossi lanciato a fine 2021|Grande telescópio infravermelho lançado no fim de 2021
+#x-space-facts
+Espacio: ¿es verdad?|Espace : est-ce vrai ?|Spazio: è vero?|Espaço: é verdade?
+Venus es más caliente que Mercurio|Vénus est plus chaude que Mercure|Venere è più calda di Mercurio|Vênus é mais quente que Mercúrio
+por el efecto invernadero|à cause de l’effet de serre|per l’effetto serra|por causa do efeito estufa
+Saturno es menos denso que el agua|Saturne est moins dense que l’eau|Saturno è meno denso dell’acqua|Saturno é menos denso que a água
+Júpiter también tiene anillos|Jupiter a aussi des anneaux|Anche Giove ha gli anelli|Júpiter também tem anéis
+Marte tiene dos lunas|Mars a deux lunes|Marte ha due lune|Marte tem duas luas
+Fobos y Deimos|Phobos et Déimos|Fobos e Deimos|Fobos e Deimos
+Urano está casi tumbado de lado|Uranus est presque couchée sur le côté|Urano è quasi coricato su un fianco|Urano está quase deitado de lado
+En la Luna no hay sonido|Il n’y a pas de son sur la Lune|Sulla Luna non c’è suono|Na Lua não há som
+no hay aire|il n’y a pas d’air|non c’è aria|não há ar
+El Sol es una gigante roja|Le Soleil est une géante rouge|Il Sole è una gigante rossa|O Sol é uma gigante vermelha
+lo será dentro de miles de millones de años|seulement dans des milliards d’années|solo tra miliardi di anni|só daqui a bilhões de anos
+La luz del Sol tarda ocho horas en llegar a la Tierra|La lumière du Soleil met huit heures à atteindre la Terre|La luce del Sole impiega otto ore per arrivare sulla Terra|A luz do Sol leva oito horas para chegar à Terra
+ocho minutos|huit minutes|otto minuti|oito minutos
+La Luna no gira sobre sí misma|La Lune ne tourne pas sur elle-même|La Luna non ruota su sé stessa|A Lua não gira em torno de si mesma
+una vez por órbita|une fois par orbite|una volta per orbita|uma vez por órbita
+Un año luz es una medida de tiempo|Une année-lumière est une durée|Un anno luce è una misura di tempo|Um ano-luz é uma medida de tempo
+es una distancia|c’est une distance|è una distanza|é uma distância
+Las estrellas fugaces son estrellas que arden|Les étoiles filantes sont des étoiles qui brûlent|Le stelle cadenti sono stelle che bruciano|Estrelas cadentes são estrelas que queimam
+son granos de polvo y roca|ce sont des grains de poussière et de roche|sono granelli di polvere e roccia|são grãos de poeira e rocha
+#x-star-constellation
+¿En qué constelación está la estrella?|Dans quelle constellation se trouve l’étoile ?|In quale costellazione si trova la stella?|Em que constelação fica a estrela?
+Can Mayor;Perro Mayor|Grand Chien;Canis Major|Cane Maggiore|Cão Maior
+Estrella Polar|Étoile polaire|Stella Polare|Estrela Polar
+Osa Menor|Petite Ourse|Orsa Minore|Ursa Menor
+Lira|Lyre|Lira|Lira
+Altair|Altaïr|Altair|Altair
+Águila|Aigle|Aquila|Águia
+Cástor|Castor|Castore|Castor
+#x-astronauts
+Astronáutica: ¿quién es?|Conquête spatiale : qui est-ce ?|Viaggi spaziali: chi è?|Viagens espaciais: quem é?
+Primer ser humano en el espacio (1961)|Premier humain dans l’espace (1961)|Primo essere umano nello spazio (1961)|Primeira pessoa no espaço (1961)
+Segunda persona que pisó la Luna|Deuxième personne à marcher sur la Lune|Seconda persona a camminare sulla Luna|Segunda pessoa a pisar na Lua
+Se quedó solo en órbita durante el Apolo 11|Resté seul en orbite pendant Apollo 11|Rimase solo in orbita durante l’Apollo 11|Ficou sozinho em órbita na Apollo 11
+Primera mujer en el espacio (1963)|Première femme dans l’espace (1963)|Prima donna nello spazio (1963)|Primeira mulher no espaço (1963)
+Valentina Tereshkova;Tereshkova|Valentina Terechkova;Terechkova|Valentina Tereškova;Tereškova;Tereshkova|Valentina Tereshkova;Tereshkova
+Primer alemán en el espacio (1978)|Premier Allemand dans l’espace (1978)|Primo tedesco nello spazio (1978)|Primeiro alemão no espaço (1978)
+Cantó «Space Oddity» en la ISS|A chanté « Space Oddity » dans l’ISS|Cantò «Space Oddity» sulla ISS|Cantou “Space Oddity” na ISS
+Comandante alemán de la ISS (2018)|Commandant allemand de l’ISS (2018)|Comandante tedesco della ISS (2018)|Comandante alemão da ISS (2018)
+Primera estadounidense en el espacio (1983)|Première Américaine dans l’espace (1983)|Prima americana nello spazio (1983)|Primeira americana no espaço (1983)
+Primer austríaco en el espacio (1991)|Premier Autrichien dans l’espace (1991)|Primo austriaco nello spazio (1991)|Primeiro austríaco no espaço (1991)
+Primer estadounidense en orbitar la Tierra (1962)|Premier Américain en orbite autour de la Terre (1962)|Primo americano in orbita intorno alla Terra (1962)|Primeiro americano a orbitar a Terra (1962)
+Jugó al golf en la Luna|A joué au golf sur la Lune|Giocò a golf sulla Luna|Jogou golfe na Lua
+#x-rank-rotation
+Ordena por la duración de una rotación.|Classe par durée d’une rotation.|Ordina per durata di una rotazione.|Ordene pelo tempo de uma rotação.
+1 = gira más rápido|1 = tourne le plus vite|1 = ruota più veloce|1 = gira mais rápido
+9,9 horas|9,9 heures|9,9 ore|9,9 horas
+10,7 horas|10,7 heures|10,7 ore|10,7 horas
+16 horas|16 heures|16 ore|16 horas
+17 horas|17 heures|17 ore|17 horas
+23,9 horas|23,9 heures|23,9 ore|23,9 horas
+24,6 horas|24,6 heures|24,6 ore|24,6 horas
+6,4 días|6,4 jours|6,4 giorni|6,4 dias
+Sol (en el ecuador)|Soleil (à l’équateur)|Sole (all’equatore)|Sol (no equador)
+25 días|25 jours|25 giorni|25 dias
+Luna|Lune|Luna|Lua
+27 días|27 jours|27 giorni|27 dias
+Mercurio|Mercure|Mercurio|Mercúrio
+59 días|59 jours|59 giorni|59 dias
+243 días|243 jours|243 giorni|243 dias
+#x-space-terms
+Espacio: ¿qué término es?|Espace : quel est le terme ?|Spazio: qual è il termine?|Espaço: qual é o termo?
+Enorme explosión de una estrella|Énorme explosion d’une étoile|Enorme esplosione di una stella|Enorme explosão de uma estrela
+Se traga hasta la luz|Avale même la lumière|Inghiotte perfino la luce|Engole até a luz
+Agujero negro;hoyo negro|Trou noir|Buco nero|Buraco negro
+Comienzo del universo|Début de l’univers|Inizio dell’universo|Início do universo
+Big Bang;Gran Explosión|Big Bang|Big Bang;grande esplosione|Big Bang;Grande Explosão
+Nuestra galaxia|Notre galaxie|La nostra galassia|Nossa galáxia
+La Luna se pone delante del Sol|La Lune passe devant le Soleil|La Luna passa davanti al Sole|A Lua passa na frente do Sol
+Eclipse solar;eclipse de sol;eclipse|Éclipse solaire;éclipse de Soleil;éclipse|Eclissi solare;eclissi di sole;eclissi|Eclipse solar;eclipse do Sol;eclipse
+Roca del espacio que llega al suelo|Roche venue de l’espace qui atteint le sol|Roccia dallo spazio che raggiunge il suolo|Rocha do espaço que chega ao chão
+Meteorito|Météorite|Meteorite|Meteorito
+Distancia media Tierra–Sol como unidad|Distance moyenne Terre–Soleil comme unité|Distanza media Terra–Sole come unità|Distância média Terra–Sol como unidade
+Zona de cuerpos helados más allá de Neptuno|Zone de corps glacés au-delà de Neptune|Zona di corpi ghiacciati oltre Nettuno|Zona de corpos gelados além de Netuno
+Cinturón de Kuiper;Kuiper|Ceinture de Kuiper;Kuiper|Fascia di Kuiper;cintura di Kuiper;Kuiper|Cinturão de Kuiper;Kuiper
+Límite de un agujero negro|Limite d’un trou noir|Confine di un buco nero|Limite de um buraco negro
+Horizonte de sucesos;horizonte de eventos|Horizon des événements|Orizzonte degli eventi|Horizonte de eventos
+Estrella que gira muy rápido y «parpadea»|Étoile qui tourne très vite et « clignote »|Stella che ruota velocissima e «lampeggia»|Estrela que gira muito rápido e “pisca”
+Planeta de otra estrella|Planète autour d’une autre étoile|Pianeta di un’altra stella|Planeta de outra estrela
+#x-body-facts
+Cuerpo humano: ¿es verdad?|Corps humain : est-ce vrai ?|Corpo umano: è vero?|Corpo humano: é verdade?
+Los bebés tienen más huesos que los adultos|Les bébés ont plus d’os que les adultes|I neonati hanno più ossa degli adulti|Bebês têm mais ossos que adultos
+algunos se unen después|certains fusionnent plus tard|alcune si fondono più tardi|alguns se unem depois
+Las uñas de las manos crecen más que las de los pies|Les ongles des mains poussent plus vite que ceux des pieds|Le unghie delle mani crescono più di quelle dei piedi|As unhas das mãos crescem mais rápido que as dos pés
+El intestino delgado es más largo que el grueso|L’intestin grêle est plus long que le gros intestin|L’intestino tenue è più lungo del crasso|O intestino delgado é mais longo que o grosso
+Se puede estornudar con los ojos abiertos|On peut éternuer les yeux ouverts|Si può starnutire a occhi aperti|Dá para espirrar de olhos abertos
+La córnea no tiene vasos sanguíneos|La cornée n’a pas de vaisseaux sanguins|La cornea non ha vasi sanguigni|A córnea não tem vasos sanguíneos
+El hueso más pequeño está en el oído|Le plus petit os se trouve dans l’oreille|L’osso più piccolo è nell’orecchio|O menor osso fica no ouvido
+el estribo|l’étrier|la staffa|o estribo
+El pelo y las uñas siguen creciendo tras la muerte|Cheveux et ongles poussent encore après la mort|Capelli e unghie crescono anche dopo la morte|Cabelo e unhas continuam crescendo após a morte
+la piel se retrae|la peau se rétracte|è la pelle che si ritira|a pele é que se retrai
+Solo usamos el 10 % del cerebro|Nous n’utilisons que 10 % de notre cerveau|Usiamo solo il 10% del cervello|Usamos só 10% do cérebro
+La sangre sin oxígeno es azul|Le sang sans oxygène est bleu|Il sangue senza ossigeno è blu|O sangue sem oxigênio é azul
+rojo oscuro|rouge foncé|rosso scuro|vermelho-escuro
+Crujirse los dedos provoca artritis|Faire craquer ses doigts donne de l’arthrite|Scrocchiarsi le dita fa venire l’artrite|Estalar os dedos causa artrite
+Hay papilas gustativas para el picante|Il existe des papilles pour le « piquant »|Esistono papille gustative per il piccante|Existem papilas gustativas para o “picante”
+el picante es una señal de dolor|le piquant est un signal de douleur|il piccante è un segnale di dolore|o picante é um sinal de dor
+#x-body-where
+¿A qué parte del cuerpo u órgano pertenece?|À quelle partie du corps ou organe cela appartient-il ?|A quale parte del corpo o organo appartiene?|A que parte do corpo ou órgão pertence?
+Antebrazo;brazo|Avant-bras;bras|Avambraccio;braccio|Antebraço;braço
+Brazo;parte superior del brazo|Bras;haut du bras|Braccio;parte superiore del braccio|Braço;parte superior do braço
+Peroné|Péroné;fibula|Perone|Fíbula
+Pierna;pantorrilla;parte inferior de la pierna;espinilla|Jambe;bas de la jambe;mollet;tibia|Gamba;parte inferiore della gamba;polpaccio;stinco|Perna;parte inferior da perna;panturrilha;canela
+Menisco|Ménisque|Menisco|Menisco
+Rodilla|Genou|Ginocchio|Joelho
+Oído;oreja|Oreille|Orecchio|Ouvido;orelha
+Talón;pie|Talon;pied|Tallone;calcagno;piede|Calcanhar;pé
+Atlas (vértebra)|Atlas (vertèbre)|Atlante (vertebra)|Atlas (vértebra)
+Cuello;nuca;columna vertebral;columna|Cou;nuque;colonne vertébrale|Collo;nuca;colonna vertebrale|Pescoço;nuca;coluna vertebral;coluna
+Válvula mitral|Valve mitrale|Valvola mitrale|Válvula mitral
+Islotes de Langerhans|Îlots de Langerhans|Isole di Langerhans|Ilhotas de Langerhans
+#x-disease
+¿Qué enfermedad es?|De quelle maladie s’agit-il ?|Di quale malattia si tratta?|Que doença é?
+A los marineros les faltaba vitamina C|Les marins manquaient de vitamine C|Ai marinai mancava la vitamina C|Faltava vitamina C aos marinheiros
+Escorbuto|Scorbut|Scorbuto|Escorbuto
+Se trata con insulina|Se soigne à l’insuline|Si cura con l’insulina|Trata-se com insulina
+La «muerte negra» de la Edad Media|La « mort noire » du Moyen Âge|La «morte nera» del Medioevo|A “morte negra” da Idade Média
+Fiebre transmitida por mosquitos Anopheles|Fièvre transmise par les moustiques anophèles|Febbre trasmessa dalle zanzare Anopheles|Febre transmitida por mosquitos Anopheles
+Antes se llamaba «tisis»|Autrefois appelée « phtisie »|Un tempo detta «tisi»|Antes chamada de “tísica”
+Erradicada desde 1980 gracias a la vacuna|Éradiquée depuis 1980 grâce au vaccin|Debellata dal 1980 grazie al vaccino|Erradicada desde 1980 graças à vacina
+Viruela|Variole;petite vérole|Vaiolo|Varíola
+Cristales de ácido úrico en las articulaciones|Cristaux d’acide urique dans les articulations|Cristalli di acido urico nelle articolazioni|Cristais de ácido úrico nas articulações
+Gota|Goutte|Gotta|Gota
+Temblor por falta de dopamina|Tremblements par manque de dopamine|Tremore per mancanza di dopamina|Tremor por falta de dopamina
+El intestino no tolera el gluten|L’intestin ne supporte pas le gluten|L’intestino non tollera il glutine|O intestino não tolera glúten
+Celiaquía;enfermedad celíaca;celiaca|Maladie cœliaque;cœliaquie|Celiachia;morbo celiaco|Doença celíaca;celíaca
+Mortal, se transmite por la mordedura de animales enfermos|Mortelle, transmise par la morsure d’animaux malades|Mortale, trasmessa dal morso di animali malati|Mortal, transmitida pela mordida de animais doentes
+La piel y los ojos se ponen amarillos|La peau et les yeux deviennent jaunes|Pelle e occhi diventano gialli|A pele e os olhos ficam amarelos
+Ictericia;hepatitis|Jaunisse;ictère;hépatite|Ittero;itterizia;epatite|Icterícia;hepatite
+#x-rank-organs
+Ordena por peso en un adulto.|Classe par poids chez l’adulte.|Ordina per peso in un adulto.|Ordene pelo peso em um adulto.
+1 = el más ligero|1 = le plus léger|1 = il più leggero|1 = o mais leve
+Glándula pineal|Glande pinéale|Ghiandola pineale|Glândula pineal
+Hipófisis|Hypophyse|Ipofisi|Hipófise
+Globo ocular|Globe oculaire|Bulbo oculare|Globo ocular
+Tiroides|Thyroïde|Tiroide|Tireoide
+unos 20 g|env. 20 g|circa 20 g|cerca de 20 g
+unos 90 g|env. 90 g|circa 90 g|cerca de 90 g
+Un riñón|Un rein|Un rene|Um rim
+unos 150 g|env. 150 g|circa 150 g|cerca de 150 g
+unos 300 g|env. 300 g|circa 300 g|cerca de 300 g
+Un pulmón|Un poumon|Un polmone|Um pulmão
+unos 550 g|env. 550 g|circa 550 g|cerca de 550 g
+unos 1,35 kg|env. 1,35 kg|circa 1,35 kg|cerca de 1,35 kg
+unos 1,6 kg|env. 1,6 kg|circa 1,6 kg|cerca de 1,6 kg
+varios kilos|plusieurs kilos|diversi chili|vários quilos
+#x-med-words
+¿Cómo se dice en lenguaje corriente?|Comment dit-on dans la langue courante ?|Come si dice nel linguaggio comune?|Como se diz no dia a dia?
+Fractura|Fracture|Frattura|Fratura
+Hueso roto;rotura de hueso|Os cassé;jambe cassée;cassure|Osso rotto;rottura di un osso|Osso quebrado;quebra de osso
+Hematoma|Hématome|Ematoma|Hematoma
+Moratón;cardenal;moretón;morado|Bleu;ecchymose|Livido;ecchimosi|Roxo;mancha roxa;equimose
+Hipertensión|Hypertension|Ipertensione|Hipertensão
+Tensión alta;presión alta|Tension élevée;tension;trop de tension|Pressione alta|Pressão alta
+Miopía|Myopie|Miopia|Miopia
+Ver mal de lejos;corto de vista;vista corta|Mal voir de loin;vue courte;vue basse|Vedere male da lontano;vista corta|Enxergar mal de longe;vista curta
+Insomnio|Insomnie|Insonnia|Insônia
+Falta de sueño;no poder dormir;desvelo|Manque de sommeil;ne pas dormir;nuit blanche|Mancanza di sonno;non riuscire a dormire|Falta de sono;não conseguir dormir
+Neumonía|Pneumonie|Polmonite|Pneumonia
+Infección pulmonar;inflamación de los pulmones;pulmonía|Infection des poumons;inflammation des poumons;fluxion de poitrine|Infezione ai polmoni;infiammazione dei polmoni|Infecção no pulmão;inflamação dos pulmões;infecção pulmonar
+Hemorragia nasal;sangre por la nariz;sangrado de nariz|Saignement de nez;nez qui saigne|Sangue dal naso;naso che sanguina|Sangramento no nariz;nariz sangrando;sangue no nariz
+Varices|Varices|Varici|Varizes
+Venas hinchadas;venas dilatadas|Veines gonflées;veines dilatées|Vene gonfie;vene dilatate|Veias inchadas;veias dilatadas
+Hipo|Hoquet|Singhiozzo|Soluço
+Vómito;vomitar;devolver|Vomissement;vomir;vomi|Vomito;vomitare|Vômito;vomitar
+#x-made-in-body
+¿En qué parte del cuerpo se produce?|Où dans le corps est-ce produit ?|Dove si produce nel corpo?|Onde no corpo é produzido?
+Glándulas suprarrenales;suprarrenales;glándula suprarrenal|Glandes surrénales;surrénales|Ghiandole surrenali;surreni|Glândulas suprarrenais;suprarrenais;adrenais
+Bilis|Bile|Bile|Bile
+Tiroxina|Thyroxine|Tiroxina|Tiroxina
+Tiroides;glándula tiroides|Thyroïde;glande thyroïde|Tiroide;ghiandola tiroidea|Tireoide;glândula tireoide
+Testículos;testículo|Testicules;testicule|Testicoli;testicolo|Testículos;testículo
+Ovarios;ovario|Ovaires;ovaire|Ovaie;ovaia|Ovários;ovário
+Hormona del crecimiento|Hormone de croissance|Ormone della crescita|Hormônio do crescimento
+Orina|Urine|Urina|Urina
+Riñones;riñón|Reins;rein|Reni;rene|Rins;rim
+Glóbulos rojos|Globules rouges|Globuli rossi|Glóbulos vermelhos
+Médula ósea;médula|Moelle osseuse;moelle|Midollo osseo;midollo|Medula óssea;medula
+#x-bones-latin
+¿Dónde está el hueso o cómo se llama comúnmente?|Où est cet os ou quel est son nom courant ?|Dov’è l’osso o qual è il nome comune?|Onde fica o osso ou qual é o nome comum?
+Fémur|Fémur|Femore|Fêmur
+Muslo;hueso del muslo|Cuisse;os de la cuisse|Coscia;osso della coscia|Coxa;osso da coxa
+Clavícula|Clavicule|Clavicola|Clavícula
+Hombro;paletilla;hueso del hombro|Épaule;os de l’épaule|Spalla;paletta;osso della spalla|Ombro;pá;osso do ombro
+Pecho;hueso del pecho|Poitrine;os de la poitrine|Petto;osso del petto|Peito;osso do peito
+Costilla|Côte|Costola|Costela
+Calavera;cabeza;cráneo|Crâne;tête|Cranio;teschio;testa|Crânio;caveira;cabeça
+Mandíbula|Mandibule|Mandibola|Mandíbula
+Quijada;mandíbula inferior|Mâchoire inférieure;mâchoire;menton|Mascella inferiore;mascella;mento|Queixo;maxilar inferior;queixada
+Espinilla;canilla;hueso de la espinilla|Os du tibia;devant de la jambe;jambe|Stinco;osso dello stinco|Canela;osso da canela
+Cóccix|Coccyx|Coccige|Cóccix
+Rabadilla;hueso de la cola|Os de la queue;croupion|Osso della coda;codino|Osso do rabo;osso da cauda;rabinho
+Hueso de la cadera;cadera|Os de la hanche;hanche|Osso dell’anca;anca|Osso do quadril;quadril;bacia
+#x-vitamin-c
+¿Es rico en vitamina C? (crudo)|Est-ce riche en vitamine C ? (cru)|È ricco di vitamina C? (crudo)|É rico em vitamina C? (cru)
+Pimiento|Poivron|Peperone|Pimentão
+Escaramujo|Cynorrhodon (églantier)|Rosa canina|Rosa-mosqueta (fruto)
+Perejil|Persil|Prezzemolo|Salsinha
+Espino amarillo|Argousier|Olivello spinoso|Espinheiro-marítimo
+Grosella negra|Cassis|Ribes nero|Groselha-preta
+Avena|Avoine|Avena|Aveia
+Aceite de oliva|Huile d’olive|Olio d’oliva|Azeite de oliva
+Huevo de gallina|Œuf de poule|Uovo di gallina|Ovo de galinha
+#x-rank-medicine
+Ordena los hitos de la medicina.|Classe les grandes étapes de la médecine.|Metti in ordine le tappe della medicina.|Coloque os marcos da medicina em ordem.
+Primera vacuna contra la viruela|Première vaccination contre la variole|Prima vaccinazione contro il vaiolo|Primeira vacinação contra a varíola
+Estetoscopio|Stéthoscope|Stetoscopio|Estetoscópio
+Primera operación pública con éter|Première opération publique sous éther|Prima operazione pubblica con l’etere|Primeira operação pública com éter
+Descubrimiento de los rayos X|Découverte des rayons X|Scoperta dei raggi X|Descoberta dos raios X
+Sale a la venta la aspirina|L’aspirine est mise en vente|L’aspirina è messa in vendita|A aspirina é posta à venda
+Descubrimiento de los grupos sanguíneos|Découverte des groupes sanguins|Scoperta dei gruppi sanguigni|Descoberta dos grupos sanguíneos
+Primer tratamiento con insulina|Premier traitement à l’insuline|Prima cura con l’insulina|Primeiro tratamento com insulina
+Descubrimiento de la penicilina|Découverte de la pénicilline|Scoperta della penicillina|Descoberta da penicilina
+Primer trasplante de corazón humano|Première greffe de cœur humain|Primo trapianto di cuore umano|Primeiro transplante de coração humano
+Primer «bebé probeta»|Premier « bébé-éprouvette »|Primo «bambino in provetta»|Primeiro “bebê de proveta”
+La oveja clonada Dolly|Dolly, la brebis clonée|Dolly, la pecora clonata|Dolly, a ovelha clonada
+#x-real-names
+¿Con qué nombre es famosa esta persona?|Sous quel nom cette personne est-elle célèbre ?|Con quale nome è famosa questa persona?|Com que nome esta pessoa é famosa?
+Papa Francisco;Francisco|Pape François;François|Papa Francesco;Francesco|Papa Francisco;Francisco
+#x-born-where
+¿En qué país actual nació esta persona?|Dans quel pays actuel cette personne est-elle née ?|In quale paese attuale è nata questa persona?|Em que país atual nasceu esta pessoa?
+en Zanzíbar|à Zanzibar|a Zanzibar|em Zanzibar
+Madre Teresa|Mère Teresa|Madre Teresa|Madre Teresa
+en Varsovia|à Varsovie|a Varsavia|em Varsóvia
+Cristóbal Colón|Christophe Colomb|Cristoforo Colombo|Cristóvão Colombo
+en Génova|à Gênes|a Genova|em Gênova
+#x-rank-height
+Ordena por estatura (aproximada).|Classe par taille (environ).|Ordina per altezza (circa).|Ordene pela altura (aproximada).
+1 = la persona más baja|1 = la personne la plus petite|1 = la persona più bassa|1 = a pessoa mais baixa
+#x-who-was-it
+¿Quién es?|Qui est-ce ?|Chi è?|Quem é?
+Escribió el primer programa informático hacia 1843|A écrit le premier programme informatique vers 1843|Scrisse il primo programma per computer verso il 1843|Escreveu o primeiro programa de computador por volta de 1843
+No cedió su asiento en el autobús en 1955|A refusé de céder sa place dans le bus en 1955|Rifiutò di cedere il posto sull’autobus nel 1955|Recusou-se a ceder o assento no ônibus em 1955
+Primera mujer que cruzó sola el Atlántico en avión (1932)|Première femme à traverser seule l’Atlantique en avion (1932)|Prima donna a sorvolare da sola l’Atlantico (1932)|Primeira mulher a cruzar o Atlântico sozinha de avião (1932)
+Primer vuelo en solitario sin escalas sobre el Atlántico (1927)|Premier vol en solitaire sans escale sur l’Atlantique (1927)|Primo volo in solitaria senza scalo sull’Atlantico (1927)|Primeiro voo solo sem escalas sobre o Atlântico (1927)
+27 años en la cárcel, luego presidente|27 ans de prison, puis président|27 anni in carcere, poi presidente|27 anos na prisão, depois presidente
+Premio Nobel más joven de la historia|Plus jeune prix Nobel de l’histoire|Premio Nobel più giovane della storia|Prêmio Nobel mais jovem da história
+Vivió con chimpancés y los estudió|A vécu avec des chimpanzés et les a étudiés|Visse con gli scimpanzé e li studiò|Viveu com chimpanzés e os estudou
+«La dama de la lámpara», pionera de la enfermería|« La dame à la lampe », pionnière des soins infirmiers|«La signora con la lampada», pioniera dell’infermieristica|“A dama da lâmpada”, pioneira da enfermagem
+Empezó sola una huelga escolar por el clima en 2018|A lancé seule une grève scolaire pour le climat en 2018|Iniziò da sola lo sciopero scolastico per il clima nel 2018|Começou sozinha uma greve escolar pelo clima em 2018
+Explorador del mar con gorro rojo|Explorateur des mers au bonnet rouge|Esploratore dei mari col berretto rosso|Explorador do mar de gorro vermelho
+El escapista más famoso|Le plus célèbre des rois de l’évasion|Il più famoso mago dell’escapologia|O mais famoso mestre das fugas
+#x-under-40
+¿Murió esta persona antes de cumplir los 40?|Cette personne est-elle morte avant 40 ans ?|Questa persona è morta prima dei 40 anni?|Esta pessoa morreu antes dos 40 anos?
+con 35|à 35 ans|a 35 anni|aos 35
+con 39|à 39 ans|a 39 anni|aos 39
+Princesa Diana|Princesse Diana|Principessa Diana|Princesa Diana
+con 36|à 36 ans|a 36 anni|aos 36
+con 42|à 42 ans|a 42 anni|aos 42
+con 46|à 46 ans|a 46 anni|aos 46
+con 45|à 45 ans|a 45 anni|aos 45
+con 50|à 50 ans|a 50 anni|aos 50
+con 56|à 56 ans|a 56 anni|aos 56
+#x-siblings
+¿Quién es el hermano o la hermana famosa?|Qui est le frère ou la sœur célèbre ?|Chi è il fratello o la sorella famosa?|Quem é o irmão ou a irmã famosa?
+#x-nobel-field
+¿En qué categoría ganó esta persona el Nobel?|Dans quelle catégorie cette personne a-t-elle eu le Nobel ?|In quale campo questa persona ha vinto il Nobel?|Em que área esta pessoa ganhou o Nobel?
+Física|Physique|Fisica|Física
+Química|Chimie|Chimica|Química
+Medicina|Médecine|Medicina|Medicina
+Literatura|Littérature|Letteratura|Literatura
+Paz|Paix|Pace|Paz
+Economía|Économie|Economia|Economia
+por «Una mente maravillosa»|connu par « Un homme d’exception »|noto da «A Beautiful Mind»|conhecido por “Uma Mente Brilhante”
+#x-num-people
+Números famosos: ¿cuántos?|Chiffres célèbres : combien ?|Numeri famosi: quanti?|Números famosos: quantos?
+Esposas de Enrique VIII|Épouses d’Henri VIII|Mogli di Enrico VIII|Esposas de Henrique VIII
+Títulos mundiales de Michael Schumacher|Titres mondiaux de Michael Schumacher|Titoli mondiali di Michael Schumacher|Títulos mundiais de Michael Schumacher
+Oros olímpicos de Michael Phelps|Médailles d’or olympiques de Michael Phelps|Ori olimpici di Michael Phelps|Ouros olímpicos de Michael Phelps
+Hijos de Johann Sebastian Bach|Enfants de Jean-Sébastien Bach|Figli di Johann Sebastian Bach|Filhos de Johann Sebastian Bach
+Elecciones presidenciales ganadas por F. D. Roosevelt|Présidentielles gagnées par F. D. Roosevelt|Elezioni presidenziali vinte da F. D. Roosevelt|Eleições presidenciais vencidas por F. D. Roosevelt
+Premios Nobel de Marie Curie|Prix Nobel de Marie Curie|Premi Nobel di Marie Curie|Prêmios Nobel de Marie Curie
+Años de cárcel de Nelson Mandela|Années de prison de Nelson Mandela|Anni di carcere di Nelson Mandela|Anos de prisão de Nelson Mandela
+Títulos individuales de Roger Federer en Wimbledon|Titres de Roger Federer à Wimbledon en simple|Titoli di Roger Federer a Wimbledon in singolare|Títulos de simples de Roger Federer em Wimbledon
+Años completos de Isabel II como reina|Années complètes de règne d’Élisabeth II|Anni interi di regno di Elisabetta II|Anos completos de Elizabeth II como rainha
+Sinfonías de Beethoven|Symphonies de Beethoven|Sinfonie di Beethoven|Sinfonias de Beethoven
+Balones de Oro de Lionel Messi|Ballons d’Or de Lionel Messi|Palloni d’Oro di Lionel Messi|Bolas de Ouro de Lionel Messi
+#x-video-games
+¿De qué videojuego es?|De quel jeu vidéo est-ce tiré ?|Da quale videogioco viene?|De que videogame é?
+«Victory Royale»|« Victory Royale »|«Victory Royale»|“Victory Royale”
+«The cake is a lie»|« The cake is a lie »|«The cake is a lie»|“The cake is a lie”
+Rombo verde sobre la cabeza|Losange vert au-dessus de la tête|Rombo verde sopra la testa|Losango verde sobre a cabeça
+Ciudad de Los Santos|Ville de Los Santos|Città di Los Santos|Cidade de Los Santos
+Impostor en una nave espacial|Imposteur dans un vaisseau spatial|Impostore su un’astronave|Impostor em uma nave espacial
+«Finish him!»|« Finish him! »|«Finish him!»|“Finish him!”
+#x-tabletop
+¿Qué juego es?|De quel jeu s’agit-il ?|Di quale gioco si tratta?|Que jogo é?
+Cambiar madera por ovejas|Échanger du bois contre des moutons|Scambiare legno con pecore|Trocar madeira por ovelhas
+Catan;Los colonos de Catán;Catán;colonos de Catan|Catan;Les Colons de Catane;Catane;colons de Catan|Catan;I coloni di Catan;coloni di Catan|Catan;Colonizadores de Catan;Os Colonizadores de Catan
+Formar palabras con fichas de letras|Former des mots avec des lettres|Formare parole con tessere di lettere|Formar palavras com peças de letras
+Sacar un bloque de la torre|Retirer un bloc de la tour|Togliere un blocco dalla torre|Tirar um bloco da torre
+«¡Hundido!»|« Coulé ! »|«Colpito e affondato!»|“Afundou!”
+Hundir la flota;batalla naval;guerra de barcos;barquitos|Bataille navale;touché-coulé|Battaglia navale|Batalha naval
+«+4» y cambio de color|« +4 » et changement de couleur|«+4» e cambio colore|“+4” e troca de cor
+Conseguir rutas con trenes de colores|Prendre des lignes avec des trains colorés|Conquistare tratte con treni colorati|Conquistar rotas com trens coloridos
+¡Aventureros al Tren!;Aventureros al tren;Ticket to Ride|Les Aventuriers du Rail;Aventuriers du Rail;Ticket to Ride|Ticket to Ride|Ticket to Ride
+Explicar sin decir las palabras prohibidas|Faire deviner sans les mots interdits|Far indovinare senza le parole vietate|Explicar sem as palavras proibidas
+Tabú|Taboo;Tabou|Taboo;Tabù|Tabu
+Poner «meeples» en ciudades y campos|Poser des « meeples » sur des villes et des champs|Mettere «meeple» su città e campi|Pôr “meeples” em cidades e campos
+Dibujar palabras para que las adivinen|Dessiner des mots à faire deviner|Disegnare parole da indovinare|Desenhar palavras para adivinharem
+Cinco dados iguales valen 50 puntos|Cinq dés identiques valent 50 points|Cinque dadi uguali valgono 50 punti|Cinco dados iguais valem 50 pontos
+Yahtzee;yatzy;generala|Yams;Yahtzee;yatzy|Yahtzee;yatzy|Yahtzee;yatzy;General;ioiô;Bozó;Yam
+Tres en línea: el rival pierde una pieza|Trois en ligne : l’adversaire perd un pion|Tre in fila: l’avversario perde una pedina|Três em linha: o adversário perde uma peça
+Molino;juego del molino;nueve hombres de Morris|Jeu du moulin;moulin;marelle|Mulino;gioco del mulino;tris;filetto;tria|Trilha;moinho
+#x-comic-countries
+¿De qué país es el cómic?|De quel pays vient la BD ?|Da quale paese viene il fumetto?|De que país é o quadrinho?
+Los Pitufos|Les Schtroumpfs|I Puffi|Os Smurfs
+Tintín|Tintin|Tintin|Tintim
+^
+Los Mumin|Les Moumines|I Mumin|Os Moomins
+#x-rank-comics
+Ordena los personajes por su primera aparición.|Classe les personnages par première apparition.|Ordina i personaggi per prima apparizione.|Ordene os personagens pela primeira aparição.
+^
+Snoopy y Carlitos (Peanuts)|Snoopy et les Peanuts|Peanuts|Peanuts (Snoopy)
+#x-logos
+¿De qué marca es el logo?|À quelle marque appartient le logo ?|A quale marca appartiene il logo?|De que marca é o logo?
+Cuatro aros|Quatre anneaux|Quattro anelli|Quatro argolas
+Dos caballos tirando de un pantalón|Deux chevaux qui tirent sur un pantalon|Due cavalli che tirano un paio di pantaloni|Dois cavalos puxando uma calça
+Sirena con dos colas|Sirène à deux queues|Sirena con due code|Sereia com duas caudas
+Rayo en un círculo (coche)|Éclair dans un cercle (voiture)|Fulmine in un cerchio (auto)|Raio em um círculo (carro)
+Tridente|Trident|Tridente|Tridente
+Seis estrellas|Six étoiles|Sei stelle|Seis estrelas
+Doble galón (coche)|Double chevron (voiture)|Doppia freccia (auto)|Duas divisas (carro)
+Cocodrilo en la camisa|Crocodile sur la chemise|Coccodrillo sulla maglietta|Jacaré na camisa
+Hombre hecho de neumáticos blancos|Homme fait de pneus blancs|Omino fatto di pneumatici bianchi|Boneco feito de pneus brancos
+Tres diamantes que se tocan en el centro|Trois losanges qui se touchent au centre|Tre diamanti che si toccano al centro|Três losangos que se tocam no centro
+#x-owners
+¿A qué empresa pertenece la marca?|À quelle entreprise appartient la marque ?|A quale azienda appartiene il marchio?|A que empresa pertence a marca?
+Rolls-Royce (coches)|Rolls-Royce (voitures)|Rolls-Royce (auto)|Rolls-Royce (carros)
+=
+Beats (auriculares)|Beats (casques)|Beats (cuffie)|Beats (fones de ouvido)
+=
+#x-old-brand-names
+¿Cómo se llama hoy la marca?|Comment s’appelle la marque aujourd’hui ?|Come si chiama oggi il marchio?|Como a marca se chama hoje?
+=
+#x-transport-facts
+Transporte: ¿es verdad?|Transports : est-ce vrai ?|Trasporti: è vero?|Transporte: é verdade?
+En Suecia se condujo por la izquierda hasta 1967|La Suède roulait à gauche jusqu’en 1967|In Svezia si guidava a sinistra fino al 1967|Na Suécia se dirigia pela esquerda até 1967
+Londres tiene el metro más antiguo|Londres a le plus vieux métro|Londra ha la metropolitana più antica|Londres tem o metrô mais antigo
+desde 1863|depuis 1863|dal 1863|desde 1863
+El Airbus A380 tiene cuatro motores|L’Airbus A380 a quatre réacteurs|L’Airbus A380 ha quattro motori|O Airbus A380 tem quatro motores
+Un TGV ha superado los 570 km/h|Un TGV a dépassé les 570 km/h|Un TGV ha superato i 570 km/h|Um TGV já passou de 570 km/h
+574,8 km/h en 2007|574,8 km/h en 2007|574,8 km/h nel 2007|574,8 km/h em 2007
+En Luxemburgo los buses y trenes son gratis|Bus et trains sont gratuits au Luxembourg|In Lussemburgo bus e treni sono gratis|Em Luxemburgo, ônibus e trens são grátis
+desde 2020 (2.ª clase)|depuis 2020 (2e classe)|dal 2020 (2ª classe)|desde 2020 (2ª classe)
+La línea de tren más larga está en Rusia|La plus longue ligne de train est en Russie|La linea ferroviaria più lunga è in Russia|A linha de trem mais longa fica na Rússia
+Moscú–Vladivostok|Moscou–Vladivostok|Mosca–Vladivostok|Moscou–Vladivostok
+Los coches eléctricos existen solo desde 1990|Les voitures électriques n’existent que depuis 1990|Le auto elettriche esistono solo dal 1990|Carros elétricos só existem desde 1990
+ya en el siglo XIX|déjà au XIXe siècle|già nell’Ottocento|já no século XIX
+El Concorde aún volaba en 2010|Le Concorde volait encore en 2010|Il Concorde volava ancora nel 2010|O Concorde ainda voava em 2010
+hasta 2003|jusqu’en 2003|fino al 2003|até 2003
+Venecia tiene metro|Venise a un métro|Venezia ha la metropolitana|Veneza tem metrô
+El canal de Panamá es más largo que el de Suez|Le canal de Panama est plus long que celui de Suez|Il canale di Panama è più lungo di quello di Suez|O canal do Panamá é mais longo que o de Suez
+La caja negra de un avión es negra|La boîte noire d’un avion est noire|La scatola nera di un aereo è nera|A caixa-preta de um avião é preta
+naranja vivo|orange vif|arancione vivo|laranja vivo
+#x-rank-cars
+Ordena los coches por lanzamiento.|Classe les voitures par lancement.|Ordina le auto per lancio.|Ordene os carros pelo lançamento.
+^
+VW Escarabajo|VW Coccinelle|VW Maggiolino|Fusca (VW)
+Citroën 2CV
+#x-tech-abbr
+¿Qué significa la sigla?|Que signifie le sigle ?|Che cosa significa la sigla?|O que significa a sigla?
+#x-chat-abbr
+Lenguaje de chat (inglés): ¿qué significa?|Langage SMS (anglais) : que veut dire… ?|Gergo delle chat (inglese): che cosa significa?|Linguagem de chat (inglês): o que significa?
+#x-tech-founders
+¿Quién está detrás? (basta una persona)|Qui est derrière ? (une personne suffit)|Chi c’è dietro? (basta una persona)|Quem está por trás? (basta uma pessoa)
+Pável Dúrov;Durov|Pavel Dourov;Dourov;Durov|Pavel Durov;Durov|Pavel Durov;Durov
+Alekséi Pázhitnov;Pajitnov;Pazhitnov|Alekseï Pajitnov;Pajitnov|Aleksej Pažitnov;Pažitnov;Pajitnov|Alexey Pajitnov;Pajitnov
+Python (lenguaje de programación)|Python (langage de programmation)|Python (linguaggio di programmazione)|Python (linguagem de programação)
+#x-file-types
+¿Qué contiene normalmente el archivo?|Que contient d’habitude le fichier ?|Che cosa contiene di solito il file?|O que o arquivo costuma conter?
+Imagen|Image|Immagine|Imagem
+Audio|Audio|Audio|Áudio
+Comprimido|Archive|Archivio|Compactado
+#x-tech-facts
+Internet y tecnología: ¿es verdad?|Internet et technique : est-ce vrai ?|Internet e tecnologia: è vero?|Internet e tecnologia: é verdade?
+El primer iPhone no tenía App Store|Le premier iPhone n’avait pas d’App Store|Il primo iPhone non aveva l’App Store|O primeiro iPhone não tinha App Store
+llegó en 2008|arrivé en 2008|arrivò nel 2008|chegou em 2008
+La World Wide Web nació en el CERN|Le World Wide Web est né au CERN|Il World Wide Web è nato al CERN|A World Wide Web nasceu no CERN
+El Bluetooth lleva el nombre de un rey|Le Bluetooth porte le nom d’un roi|Il Bluetooth prende il nome da un re|O Bluetooth tem o nome de um rei
+Harald Blåtand («Diente Azul»)|Harald à la Dent bleue|Harald Dente Azzurro|Haroldo Dente-Azul
+El correo electrónico es anterior a la web|L’e-mail existait avant le web|L’e-mail esisteva prima del web|O e-mail existia antes da web
+desde 1971|depuis 1971|dal 1971|desde 1971
+El primer vídeo de YouTube se grabó en un zoo|La première vidéo YouTube a été tournée dans un zoo|Il primo video di YouTube fu girato in uno zoo|O primeiro vídeo do YouTube foi filmado em um zoológico
+«Me at the zoo» (2005)|« Me at the zoo » (2005)|«Me at the zoo» (2005)|“Me at the zoo” (2005)
+Los códigos QR vienen de Japón|Les codes QR viennent du Japon|I codici QR vengono dal Giappone|Os códigos QR vêm do Japão
+1994, para piezas de coche|1994, pour des pièces auto|1994, per pezzi di auto|1994, para peças de carro
+Un kilobit es más que un kilobyte|Un kilobit, c’est plus qu’un kilo-octet|Un kilobit è più di un kilobyte|Um kilobit é mais que um kilobyte
+Casi todo internet pasa por satélites|L’essentiel d’internet passe par des satellites|Quasi tutto internet passa per i satelliti|Quase toda a internet passa por satélites
+por cables, también bajo el mar|par des câbles, aussi sous la mer|via cavo, anche sotto il mare|por cabos, também sob o mar
+El modo incógnito te hace anónimo|Le mode privé te rend anonyme|La modalità in incognito ti rende anonimo|O modo anônimo te deixa invisível na internet
+La @ se inventó para el correo electrónico|Le @ a été inventé pour l’e-mail|La @ fu inventata per l’e-mail|A @ foi inventada para o e-mail
+es siglos más antigua|il a des siècles de plus|è più antica di secoli|é séculos mais antiga
+Google fue el primer buscador|Google a été le premier moteur de recherche|Google è stato il primo motore di ricerca|O Google foi o primeiro buscador
+#x-rank-tech
+Ordena los hitos de la tecnología.|Classe les grandes étapes de la technologie.|Metti in ordine le tappe della tecnologia.|Coloque os marcos da tecnologia em ordem.
+Primer correo entre dos ordenadores|Premier e-mail entre deux ordinateurs|Prima e-mail tra due computer|Primeiro e-mail entre dois computadores
+Primera llamada con un móvil|Premier appel avec un téléphone portable|Prima chiamata con un cellulare|Primeira ligação de celular
+Salen a la venta los reproductores de CD|Mise en vente des lecteurs CD|In vendita i lettori CD|CD players chegam às lojas
+Primera página web|Premier site web|Primo sito web|Primeiro site
+Primer SMS|Premier SMS|Primo SMS|Primeiro SMS
+#x-tech-terms
+¿Qué término informático es?|Quel est le terme informatique ?|Di quale termine informatico si tratta?|Que termo de informática é?
+Correo falso que roba contraseñas|Faux e-mail qui vole des mots de passe|E-mail falsa che ruba password|E-mail falso que rouba senhas
+Archivo pequeño que las webs guardan en tu navegador|Petit fichier que les sites gardent dans ton navigateur|Piccolo file che i siti salvano nel tuo browser|Pequeno arquivo que sites guardam no seu navegador
+Cifra datos y exige un rescate|Chiffre les données et exige une rançon|Cifra i dati e chiede un riscatto|Criptografa dados e exige resgate
+Barrera contra ataques de la red|Barrière contre les attaques du réseau|Barriera contro gli attacchi dalla rete|Barreira contra ataques da rede
+Cuadrado blanco y negro para escanear|Carré noir et blanc à scanner|Quadrato bianco e nero da scansionare|Quadrado preto e branco para escanear
+Código QR;QR|Code QR;QR code;QR|Codice QR;QR code;QR|Código QR;QR code;QR
+Almacenamiento en internet y no en tu aparato|Stockage sur internet et non sur ton appareil|Spazio su internet invece che sul dispositivo|Armazenamento na internet e não no aparelho
+Correos masivos no deseados|E-mails de masse indésirables|E-mail di massa indesiderate|E-mails em massa indesejados
+«Selecciona todas las imágenes con semáforos»|« Sélectionne toutes les images avec des feux »|«Seleziona tutte le immagini con semafori»|“Selecione todas as imagens com semáforos”
+Imagen graciosa que se difunde por la red|Image drôle qui circule sur internet|Immagine buffa che gira in rete|Imagem engraçada que circula na rede
+Moneda digital de «Satoshi Nakamoto»|Monnaie numérique de « Satoshi Nakamoto »|Valuta digitale di «Satoshi Nakamoto»|Moeda digital de “Satoshi Nakamoto”
+Vídeo realista falsificado con IA|Vidéo réaliste truquée par IA|Video realistico falsificato con l’IA|Vídeo realista falsificado com IA
+#x-num-tech
+La tecnología en números: ¿cuántos o qué número?|La tech en chiffres : combien ou quel nombre ?|La tecnologia in numeri: quanti o che numero?|Tecnologia em números: quantos ou que número?
+Bits de un byte|Bits dans un octet|Bit in un byte|Bits em um byte
+Cifras distintas en hexadecimal|Chiffres différents en hexadécimal|Cifre diverse in esadecimale|Dígitos diferentes em hexadecimal
+FF en hexadecimal|FF en hexadécimal|FF in esadecimale|FF em hexadecimal
+1010 en binario|1010 en binaire|1010 in binario|1010 em binário
+11111 en binario|11111 en binaire|11111 in binario|11111 em binário
+Caracteres de un tuit (hasta 2017)|Caractères dans un tweet (jusqu’en 2017)|Caratteri di un tweet (fino al 2017)|Caracteres de um tuíte (até 2017)
+Caracteres de un SMS|Caractères dans un SMS|Caratteri di un SMS|Caracteres de um SMS
+Bloques de números de una dirección IPv4|Blocs de chiffres d’une adresse IPv4|Blocchi di numeri di un indirizzo IPv4|Blocos de números de um endereço IPv4
+Píxeles de ancho en Full HD|Pixels en largeur en Full HD|Pixel in larghezza in Full HD|Pixels de largura em Full HD
+Píxeles de alto en Full HD|Pixels en hauteur en Full HD|Pixel in altezza in Full HD|Pixels de altura em Full HD
+Valores posibles de un byte|Valeurs possibles d’un octet|Valori possibili di un byte|Valores possíveis de um byte
+#x-tech-countries
+¿De qué país es la empresa?|De quel pays vient l’entreprise ?|Da quale paese viene l’azienda?|De que país é a empresa?
+^
+#x-odd-food
+Comida y bebida: ¿es verdad?|À manger et à boire : est-ce vrai ?|Cibo e bevande: è vero?|Comida e bebida: é verdade?
+La miel casi nunca se estropea|Le miel ne se gâte presque jamais|Il miele non va quasi mai a male|O mel quase nunca estraga
+Los cacahuetes son legumbres|Les cacahuètes sont des légumineuses|Le arachidi sono legumi|Amendoim é uma leguminosa
+El kétchup se vendió como medicina|Le ketchup a été vendu comme médicament|Il ketchup fu venduto come medicina|O ketchup já foi vendido como remédio
+en EE. UU., década de 1830|aux États-Unis, années 1830|negli USA, anni 1830|nos EUA, anos 1830
+La pizza hawaiana se inventó en Canadá|La pizza hawaïenne a été inventée au Canada|La pizza hawaiana fu inventata in Canada|A pizza havaiana foi inventada no Canadá
+Mucha nuez moscada es tóxica|Beaucoup de noix de muscade est toxique|Tanta noce moscata è velenosa|Muita noz-moscada é tóxica
+El té negro y el verde vienen de la misma planta|Thé noir et thé vert viennent de la même plante|Tè nero e tè verde vengono dalla stessa pianta|Chá preto e chá verde vêm da mesma planta
+Las zanahorias siempre fueron naranjas|Les carottes ont toujours été orange|Le carote sono sempre state arancioni|As cenouras sempre foram laranja
+antes solían ser moradas o amarillas|avant, surtout violettes ou jaunes|prima erano per lo più viola o gialle|antes eram quase sempre roxas ou amarelas
+Las galletas de la suerte son una vieja tradición china|Les biscuits chinois sont une vieille tradition chinoise|I biscotti della fortuna sono un’antica tradizione cinese|O biscoito da sorte é uma antiga tradição chinesa
+se hicieron populares en California|devenus populaires en Californie|divennero popolari in California|ficaram populares na Califórnia
+La ensalada César se llama así por Julio César|La salade César vient de Jules César|La Caesar salad prende il nome da Giulio Cesare|A salada Caesar tem o nome de Júlio César
+por el cocinero Caesar Cardini|du cuisinier Caesar Cardini|dallo chef Caesar Cardini|do chef Caesar Cardini
+La pimienta rosa es pimienta negra sin madurar|Le poivre rose est du poivre noir pas mûr|Il pepe rosa è pepe nero acerbo|A pimenta-rosa é pimenta-do-reino verde
+otra planta|une autre plante|un’altra pianta|outra planta
+El alcohol se evapora del todo al instante al cocinar|L’alcool s’évapore entièrement dès la cuisson|In cottura l’alcol evapora subito del tutto|O álcool evapora todo na hora ao cozinhar
+#x-odd-countries
+Países del mundo: ¿es verdad?|Pays du monde : est-ce vrai ?|Paesi del mondo: è vero?|Países do mundo: é verdade?
+Francia tiene más husos horarios que nadie|La France a le plus de fuseaux horaires|La Francia ha più fusi orari di tutti|A França tem o maior número de fusos horários
+12, por sus territorios de ultramar|12, grâce à l’outre-mer|12, grazie ai territori d’oltremare|12, graças aos territórios ultramarinos
+Canadá tiene más lagos que ningún otro país|Le Canada a plus de lacs que tout autre pays|Il Canada ha più laghi di ogni altro paese|O Canadá tem mais lagos que qualquer outro país
+Australia es más ancha que la Luna|L’Australie est plus large que la Lune|L’Australia è più larga della Luna|A Austrália é mais larga que a Lua
+unos 4.000 frente a 3.474 km|env. 4 000 contre 3 474 km|circa 4.000 contro 3.474 km|cerca de 4.000 contra 3.474 km
+Groenlandia es geográficamente parte de Norteamérica|Le Groenland fait géographiquement partie de l’Amérique du Nord|La Groenlandia fa geograficamente parte del Nord America|A Groenlândia é geograficamente parte da América do Norte
+Islandia no tiene ejército|L’Islande n’a pas d’armée|L’Islanda non ha un esercito|A Islândia não tem exército
+Noruega limita con Rusia|La Norvège a une frontière avec la Russie|La Norvegia confina con la Russia|A Noruega faz fronteira com a Rússia
+China tiene cinco husos horarios|La Chine a cinq fuseaux horaires|La Cina ha cinque fusi orari|A China tem cinco fusos horários
+oficialmente solo uno|officiellement un seul|ufficialmente solo uno|oficialmente só um
+África tiene 34 países|L’Afrique compte 34 pays|L’Africa ha 34 paesi|A África tem 34 países
+Turquía está entera en Asia|La Turquie est entièrement en Asie|La Turchia è interamente in Asia|A Turquia fica toda na Ásia
+En Brasil se habla sobre todo español|Au Brésil, on parle surtout espagnol|In Brasile si parla soprattutto spagnolo|No Brasil se fala principalmente espanhol
+El Nilo fluye hacia el sur|Le Nil coule vers le sud|Il Nilo scorre verso sud|O Nilo corre para o sul
+hacia el norte|vers le nord|verso nord|para o norte
+#x-odd-festivals
+¿En qué país se celebra?|Dans quel pays cela a-t-il lieu ?|In quale paese si svolge?|Em que país acontece?
+Batalla de tomates «La Tomatina»|Bataille de tomates « La Tomatina »|Battaglia di pomodori «La Tomatina»|Guerra de tomates “La Tomatina”
+Mundial de carreras con la esposa a cuestas|Championnat du monde de porter d’épouse|Mondiale di trasporto della moglie|Mundial de carregamento de esposa
+Carrera del queso de Cooper’s Hill|Course au fromage de Cooper’s Hill|Corsa del formaggio di Cooper’s Hill|Corrida do queijo de Cooper’s Hill
+«Hadaka Matsuri», el festival casi desnudo|« Hadaka Matsuri », la fête presque nue|«Hadaka Matsuri», la festa quasi nuda|“Hadaka Matsuri”, o festival quase nu
+Lucha de camellos|Combats de chameaux|Lotta dei cammelli|Luta de camelos
+Batalla de las naranjas de Ivrea|Bataille des oranges d’Ivrée|Battaglia delle arance di Ivrea|Batalha das laranjas de Ivrea
+Festival del barro de Boryeong|Festival de la boue de Boryeong|Festival del fango di Boryeong|Festival da Lama de Boryeong
+Bufé para los monos de Lopburi|Buffet pour les singes de Lopburi|Buffet per le scimmie di Lopburi|Bufê para os macacos de Lopburi
+Festival de los colores «Holi» (origen)|Fête des couleurs « Holi » (origine)|Festa dei colori «Holi» (origine)|Festival das cores “Holi” (origem)
+Regata en un río seco|Course de bateaux dans un lit de rivière à sec|Regata nel letto asciutto di un fiume|Regata no leito seco de um rio
+Día de Muertos|Jour des morts (Día de Muertos)|Giorno dei morti (Día de Muertos)|Dia dos Mortos (Día de Muertos)
+#x-odd-animals
+¿Qué animal es así de raro?|Quel animal est aussi bizarre ?|Quale animale è così strano?|Que animal é tão estranho assim?
+Hace caca en forma de cubo|Fait des crottes en forme de cube|Fa la cacca a cubetti|Faz cocô em forma de cubo
+Tiene tres corazones y sangre azul|A trois cœurs et le sang bleu|Ha tre cuori e il sangue blu|Tem três corações e sangue azul
+Pulpo;calamar;sepia|Pieuvre;poulpe;calmar;seiche|Polpo;polipo;piovra;calamaro;seppia|Polvo;lula
+Duerme agarrada de la pata para no separarse|Se tient la patte en dormant pour ne pas dériver|Si tiene per zampa dormendo per non allontanarsi|Dorme de patas dadas para não se separar
+Nutria marina;nutria|Loutre de mer;loutre|Lontra marina;lontra|Lontra-marinha;lontra
+Puede girar la cabeza 270 grados|Peut tourner la tête de 270 degrés|Può girare la testa di 270 gradi|Pode girar a cabeça 270 graus
+Tiene huellas dactilares casi humanas|A des empreintes digitales presque humaines|Ha impronte digitali quasi umane|Tem impressões digitais quase humanas
+Aquí pare el macho|C’est le mâle qui accouche|Qui partorisce il maschio|É o macho que dá à luz
+Su lengua es más larga que su cuerpo|Sa langue est plus longue que son corps|Ha la lingua più lunga del corpo|A língua é mais comprida que o corpo
+Pone huevos, pero da leche|Pond des œufs mais donne du lait|Depone uova ma allatta|Põe ovos, mas dá leite
+Diminuto, sobrevive incluso en el espacio|Minuscule, survit même dans l’espace|Minuscolo, sopravvive anche nello spazio|Minúsculo, sobrevive até no espaço
+Tardígrado;oso de agua|Tardigrade;ourson d’eau|Tardigrado;orso d’acqua;orsetto d’acqua|Tardígrado;urso-d’água
+Duerme cabeza abajo|Dort la tête en bas|Dorme a testa in giù|Dorme de cabeça para baixo
+Se congela en invierno y revive al deshelarse|Gèle en hiver et dégèle vivante|Si congela d’inverno e si scongela viva|Congela no inverno e descongela viva
+Rana de bosque;rana|Grenouille des bois;grenouille|Rana dei boschi;rana|Rã-da-floresta;rã;sapo
+#x-record-countries
+¿Qué país tiene el récord?|Quel pays détient le record ?|Quale paese detiene il record?|Que país tem o recorde?
+Más pirámides|Le plus de pyramides|Più piramidi|Mais pirâmides
+más que Egipto|plus que l’Égypte|più dell’Egitto|mais que o Egito
+Costa más larga|Plus long littoral|Costa più lunga|Litoral mais longo
+Más islas|Le plus d’îles|Più isole|Mais ilhas
+más de 220.000|plus de 220 000|più di 220.000|mais de 220.000
+Sede del gobierno más alta|Siège du gouvernement le plus élevé|Sede di governo più alta|Sede de governo mais alta
+Más premios Nobel|Le plus de prix Nobel|Più premi Nobel|Mais prêmios Nobel
+Menor superficie|Plus petite superficie|Superficie minore|Menor área
+Más idiomas|Le plus de langues|Più lingue|Mais línguas
+Único en todos los Mundiales masculinos de fútbol|Seul pays présent à toutes les Coupes du monde masculines|Unico a tutti i Mondiali maschili di calcio|Único em todas as Copas do Mundo masculinas
+Mayor población|Plus grande population|Popolazione maggiore|Maior população
+por delante de China desde 2023|devant la Chine depuis 2023|davanti alla Cina dal 2023|à frente da China desde 2023
+Más turistas al año|Le plus de touristes par an|Più turisti all’anno|Mais turistas por ano
+Desierto no polar más seco|Désert non polaire le plus sec|Deserto non polare più arido|Deserto não polar mais seco
+#x-odd-history
+Historia: ¿es verdad?|Histoire : est-ce vrai ?|Storia: è vero?|História: é verdade?
+Cleopatra vivió más cerca del alunizaje que de la construcción de la Gran Pirámide|Cléopâtre est plus proche de l’alunissage que de la construction de la Grande Pyramide|Cleopatra visse più vicina allo sbarco sulla Luna che alla costruzione della Grande Piramide|Cleópatra viveu mais perto do pouso na Lua que da construção da Grande Pirâmide
+La guerra más corta duró menos de una hora|La guerre la plus courte a duré moins d’une heure|La guerra più breve durò meno di un’ora|A guerra mais curta durou menos de uma hora
+Guerra anglo-zanzibariana, 1896|Guerre anglo-zanzibarite, 1896|Guerra anglo-zanzibariana, 1896|Guerra Anglo-Zanzibari, 1896
+Australia perdió una «guerra» contra los emús en 1932|L’Australie a perdu une « guerre » contre les émeus en 1932|L’Australia perse una «guerra» contro gli emù nel 1932|A Austrália perdeu uma “guerra” contra emus em 1932
+Aún había mamuts cuando se construyeron las pirámides|Il y avait encore des mammouths à l’époque des pyramides|C’erano ancora mammut quando si costruirono le piramidi|Ainda havia mamutes quando as pirâmides foram construídas
+en la isla de Wrangel|sur l’île Wrangel|sull’isola di Wrangel|na ilha de Wrangel
+La Torre Eiffel iba a desmontarse a los 20 años|La tour Eiffel devait disparaître au bout de 20 ans|La Torre Eiffel doveva sparire dopo 20 anni|A Torre Eiffel deveria ser desmontada após 20 anos
+La Estatua de la Libertad fue un regalo de Francia|La statue de la Liberté est un cadeau de la France|La Statua della Libertà fu un dono della Francia|A Estátua da Liberdade foi um presente da França
+Los vikingos llevaban cascos con cuernos|Les Vikings portaient des casques à cornes|I vichinghi portavano elmi con le corna|Os vikings usavam capacetes com chifres
+Colón pisó uno de los actuales 50 estados de EE. UU.|Colomb a posé le pied dans l’un des 50 États américains actuels|Colombo mise piede in uno degli attuali 50 Stati USA|Colombo pisou em um dos atuais 50 estados dos EUA
+La guerra de los Cien Años duró 100 años|La guerre de Cent Ans a duré 100 ans|La guerra dei cent’anni durò 100 anni|A Guerra dos Cem Anos durou 100 anos
+Napoleón murió en Elba|Napoléon est mort sur l’île d’Elbe|Napoleone morì all’Elba|Napoleão morreu em Elba
+en Santa Elena|à Sainte-Hélène|a Sant’Elena|em Santa Helena
+Los sabios medievales creían que la Tierra era plana|Les savants du Moyen Âge croyaient la Terre plate|I dotti medievali credevano la Terra piatta|Os sábios medievais achavam que a Terra era plana
+#x-odd-numbers
+Números curiosos: ¿cuántos?|Chiffres insolites : combien ?|Numeri strani: quanti?|Números curiosos: quantos?
+Corazones de un pulpo|Cœurs d’une pieuvre|Cuori di un polpo|Corações de um polvo
+Cavidades del estómago de una vaca|Poches de l’estomac d’une vache|Cavità dello stomaco di una mucca|Cavidades do estômago de uma vaca
+Vértebras del cuello de una jirafa|Vertèbres du cou d’une girafe|Vertebre del collo di una giraffa|Vértebras do pescoço de uma girafa
+Patas de un bogavante (con pinzas)|Pattes d’un homard (pinces comprises)|Zampe di un astice (chele comprese)|Patas de uma lagosta-americana (com pinças)
+Husos horarios de Francia|Fuseaux horaires de la France|Fusi orari della Francia|Fusos horários da França
+Esquinas de una señal de stop|Côtés d’un panneau stop|Angoli di un segnale di stop|Cantos de uma placa de pare
+Agujeros para los dedos de una bola de bolos|Trous pour les doigts d’une boule de bowling|Fori per le dita di una palla da bowling|Furos para os dedos de uma bola de boliche
+Puntas de la corona de la Estatua de la Libertad|Pointes de la couronne de la statue de la Liberté|Punte della corona della Statua della Libertà|Pontas da coroa da Estátua da Liberdade
+Teclas de un piano|Touches d’un piano|Tasti di un pianoforte|Teclas de um piano
+Esquinas (piezas) de un cubo de Rubik|Pièces de coin d’un Rubik’s Cube|Pezzi d’angolo di un cubo di Rubik|Peças de canto de um cubo mágico
+#x-by-accident
+Descubierto por casualidad: ¿qué es?|Découvert par hasard : qu’est-ce que c’est ?|Scoperto per caso: che cos’è?|Descoberto por acaso: o que é?
+Una chocolatina se derritió junto a un radar|Une barre chocolatée a fondu près d’un radar|Una barretta di cioccolato si sciolse vicino a un radar|Uma barra de chocolate derreteu perto de um radar
+Microondas;horno microondas|Micro-ondes;four à micro-ondes|Microonde;forno a microonde|Micro-ondas;forno de micro-ondas
+Moho en una placa de Petri|Moisissure dans une boîte de Petri|Muffa in una piastra di Petri|Mofo em uma placa de Petri
+Cardos pegados al pelo de un perro|Fruits de bardane dans le poil d’un chien|Bardane nel pelo di un cane|Carrapichos no pelo de um cachorro
+Velcro;cierre de velcro|Velcro;scratch;bande Velcro|Velcro;chiusura a strappo;strappo|Velcro
+Pegamento que no pegaba bien|Colle qui ne collait pas bien|Colla che non attaccava bene|Cola que não colava direito
+Medicina del corazón con un efecto inesperado|Médicament pour le cœur à l’effet inattendu|Farmaco per il cuore con un effetto inatteso|Remédio do coração com efeito inesperado
+Jarabe de Atlanta contra el dolor de cabeza|Sirop d’Atlanta contre le mal de tête|Sciroppo di Atlanta contro il mal di testa|Xarope de Atlanta contra dor de cabeça
+Limpiador de papel pintado|Nettoyant pour papier peint|Pulitore per carta da parati|Limpador de papel de parede
+Un muelle cayó de un estante y siguió «andando»|Un ressort tombé d’une étagère a continué à « marcher »|Una molla cadde da uno scaffale e continuò a «camminare»|Uma mola caiu da prateleira e saiu “andando”
+Estudiantes lanzaban moldes de tarta vacíos|Des étudiants lançaient des moules à tarte vides|Studenti lanciavano teglie da torta vuote|Estudantes jogavam formas de torta vazias
+Caucho y azufre sobre una estufa caliente|Caoutchouc et soufre sur un poêle chaud|Gomma e zolfo su una stufa calda|Borracha e enxofre sobre um fogão quente
+Caucho vulcanizado;goma;caucho;vulcanización|Caoutchouc vulcanisé;caoutchouc;vulcanisation;gomme|Gomma vulcanizzata;gomma;vulcanizzazione|Borracha vulcanizada;borracha;vulcanização
+Refresco con un palito olvidado fuera de noche|Soda avec un bâtonnet oublié dehors la nuit|Bibita con un bastoncino lasciata fuori la notte|Refrigerante com um palito esquecido fora à noite
+Polo;helado de palo;paleta;helado;polo de hielo|Glace à l’eau;esquimau;bâtonnet glacé;glace|Ghiacciolo;gelato|Picolé;sorvete;gelado
+#x-rank-lifespan
+Ordena por duración típica de vida.|Classe par durée de vie typique.|Ordina per durata tipica della vita.|Ordene pela duração típica de vida.
+1 = vive menos|1 = vit le moins longtemps|1 = vive meno|1 = vive menos
+Efímera (adulta)|Éphémère (adulte)|Effimera (adulta)|Efêmera (adulta)
+1 día más o menos|env. 1 jour|circa 1 giorno|cerca de 1 dia
+Abeja en verano|Abeille en été|Ape in estate|Abelha no verão
+unas 6 semanas|env. 6 semaines|circa 6 settimane|cerca de 6 semanas
+Ratón doméstico|Souris domestique|Topo domestico|Camundongo
+Cobaya|Cochon d’Inde|Porcellino d’India|Porquinho-da-índia
+unos 6 años|env. 6 ans|circa 6 anni|cerca de 6 anos
+unos 12 años|env. 12 ans|circa 12 anni|cerca de 12 anos
+unos 28 años|env. 28 ans|circa 28 anni|cerca de 28 anos
+unos 65 años|env. 65 ans|circa 65 anni|cerca de 65 anos
+Tortuga gigante|Tortue géante|Tartaruga gigante|Tartaruga-gigante
+más de 100 años|plus de 100 ans|più di 100 anni|mais de 100 anos
+Tiburón de Groenlandia|Requin du Groenland|Squalo della Groenlandia|Tubarão-da-groenlândia
+más de 250 años|plus de 250 ans|più di 250 anni|mais de 250 anos
+Pino longevo|Pin de Bristlecone|Pino dai coni setolosi|Pinheiro bristlecone
+#x-more-than-people
+¿Hay más que personas en la Tierra?|Y en a-t-il plus que d’humains sur Terre ?|Ce ne sono più delle persone sulla Terra?|Há mais disso que pessoas na Terra?
+Gallinas|Poules|Galline|Galinhas
+unos 25.000 millones|env. 25 milliards|circa 25 miliardi|cerca de 25 bilhões
+Árboles|Arbres|Alberi|Árvores
+unos 3 billones|env. 3 000 milliards|circa 3.000 miliardi|cerca de 3 trilhões
+Piezas de Lego|Briques Lego|Mattoncini Lego|Peças de Lego
+cientos de miles de millones|plusieurs centaines de milliards|centinaia di miliardi|centenas de bilhões
+Estrellas de la Vía Láctea|Étoiles de la Voie lactée|Stelle della Via Lattea|Estrelas da Via Láctea
+al menos 100.000 millones|au moins 100 milliards|almeno 100 miliardi|pelo menos 100 bilhões
+Hormigas|Fourmis|Formiche|Formigas
+unos 20.000 billones|env. 20 millions de milliards|circa 20 milioni di miliardi|cerca de 20 quatrilhões
+Células de una sola persona|Cellules d’un seul être humain|Cellule di una sola persona|Células de uma só pessoa
+unos 30 billones|env. 30 000 milliards|circa 30.000 miliardi|cerca de 30 trilhões
+Perros|Chiens|Cani|Cachorros
+Vacas y toros|Bovins|Bovini|Bois e vacas
+unos 1.500 millones|env. 1,5 milliard|circa 1,5 miliardi|cerca de 1,5 bilhão
+Coches|Voitures|Auto|Carros
+Ovejas|Moutons|Pecore|Ovelhas
+unos 1.300 millones|env. 1,3 milliard|circa 1,3 miliardi|cerca de 1,3 bilhão
+Cerdos|Cochons|Maiali|Porcos
+casi 1.000 millones|un peu moins d’un milliard|poco meno di 1 miliardo|quase 1 bilhão
+#x-before-1889
+¿Existía ya al inaugurarse la Torre Eiffel? (1889)|Existait-il à l’inauguration de la tour Eiffel ? (1889)|Esisteva già all’apertura della Torre Eiffel? (1889)|Já existia quando a Torre Eiffel abriu? (1889)
+Vaqueros Levi’s|Jean Levi’s|Jeans Levi’s|Jeans Levi’s
+Coche de gasolina|Voiture à essence|Auto a benzina|Carro a gasolina
+Cine|Cinéma|Cinema|Cinema
+Osito de peluche|Ours en peluche|Orsacchiotto|Ursinho de pelúcia

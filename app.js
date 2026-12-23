@@ -2,24 +2,28 @@
   /* ================================================================ data & helpers */
   const ROOT = document.currentScript ? document.currentScript.src.replace(/[^/]*$/, '') : ''; // folder of the app, also for the page in /en/
   const CARDS = window.CARDS;
-  const BY = Object.fromEntries(CARDS.map(c => [c.id, c]));
+  const PARTY = window.C11Party || { packs: {}, cards: [] }; // party mode: prompts without a fixed answer, the other players decide
+  const BY = Object.fromEntries([...CARDS, ...PARTY.cards].map(c => [c.id, c]));
   const M = window.C11Match;
   const N = 11;
   const SLICE = ['#ff6b6b', '#ffa94d', '#ffd43b', '#c0eb75', '#69db7c', '#38d9a9', '#3bc9db', '#74c0fc', '#91a7ff', '#b197fc', '#f783ac'];
   const PCOL = ['#e8590c', '#1971c2', '#c2255c', '#2b8a3e', '#7048e8', '#e67700', '#0c8599', '#5f3dc4'];
   const col = i => PCOL[i % PCOL.length] || PCOL[0];
 
-  const flatAns = a => a.flatMap(x => (Array.isArray(x) ? x : [x]));
-  const chWords = ch => [ch[1], ch[2], ...(ch[4] || [])];
+  const flatAns = a => a.flatMap(x => (Array.isArray(x) ? x : [x])).filter(Boolean);
+  const chWords = ch => [ch[1], ch[2], ...(ch[4] || []), ...Object.values(ch[5] || {}).flat()];
   const choiceAnswers = (card, keys) => [].concat(keys).flatMap(k => { const ch = card.ch.find(x => x[0] === k); return ch ? chWords(ch) : []; });
-  {
+  const PACK = {}; // the languages that are loaded, see localize
+  function learnWords() { // every name the game knows, so that a typo never turns one into another
     const words = [...(window.CONFUSABLES || [])];
     for (const c of CARDS) {
       if (c.type === 'text') for (const o of c.o) words.push(...flatAns(o[1]));
       if (c.type === 'choice') for (const ch of c.ch) words.push(...chWords(ch));
     }
+    for (const l in PACK) { const has = new Set(words.map(x => x.toLowerCase())), { w } = PACK[l]; for (const k in w) if (has.has(k.replace(/^[^|]*\|/, '').toLowerCase())) words.push(...[].concat(w[k]).map(x => x.replace(/^~/, ''))); }
     M.setDictionary(words);
   }
+  learnWords();
   const esc = s => String(s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
   const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
@@ -38,34 +42,34 @@
       yes: 'Ja, neues Spiel', no: 'Nein', tf: 'Wahr oder falsch?', choice: 'Wähle die passende Antwort', rankT: 'Bringe in die richtige Reihenfolge',
       text: 'Freie Antwort', num: 'Zahl', total: 'Gesamt', lost: 'alles verloren', banked: 'gesichert', yours: 'Du bist dran',
       typoNote: 'Groß-/Kleinschreibung egal, kleine Tippfehler werden verziehen.', photo: 'Foto', flagsSrc: 'Flaggen: flagcdn.com (gemeinfrei)',
-      photosSrc: 'Fotos: Wikimedia Commons. Lizenzen siehe Links.', leader: 'Spitze', cardsLeft: 'Karten im Stapel', resetDeck: 'Kartenstapel neu mischen',
-      deckReset: 'Alle Karten sind wieder im Stapel.', tapHint: 'Antippen, um zu antworten',
-      gameSum: 'Spielzusammenfassung', roundsPlayed: 'Runden gespielt', roundPlayed: 'Runde gespielt', historyGap: 'Runden aus der Zeit vor diesem Update fehlen.',
+      photosSrc: 'Fotos: Wikimedia Commons. Lizenzen siehe Links.', leader: 'Spitze', cardsLeft: 'neu', resetDeck: 'Alle Fragen neu mischen',
+      deckReset: 'Alle Fragen sind wieder dabei.', tapHint: 'Antippen, um zu antworten',
+      questions: 'Fragen', qN: 'Fragen', point1: 'Punkt', mixAll: 'Normal', mixPick: 'Kategorien wählen', mixNote: 'Bunt gemischt aus allen {n} Kategorien', cat1: 'Kategorie', catN: 'Kategorien', catNone: 'Wähle mindestens eine Kategorie.', gAvg: 'Ø Antwortzeit', gQuick: 'Schnellste richtige', gRun: 'Richtige in Folge', gTop: 'Beste Kategorie', gFlop: 'Angstkategorie', facts: 'Zahlen und Kurioses', fAll: 'Antworten insgesamt', fAvg: 'Durchschnittliche Antwortzeit', fSum: 'zusammen', fOf: 'davon', fQuick: 'Schnellste richtige Antwort', fSlow: 'Längste Denkpause', fDear: 'Teuerster Fehler', fHard: 'Schwerste Frage', fEasy: 'Leichteste Frage', fCat: 'Eure beste Kategorie', once: 'einmal', nTimes: '-mal', perAnswer: 'pro Antwort', aRight: 'richtig', aLost: '{n} Punkte verzockt', aPassed: '{n} gepasst', aWrong: '{n} danebengelegt', aFlipped: '{n} doch noch recht bekommen', aTypo: '{n} trotz Tippfehler richtig', aStreak: '{n} richtige Antworten in Folge', aBest: '{n} Punkte in einer einzigen Runde', aHasty: 'falsch nach nur {n}', aCool: '{n} richtig, als fast nichts mehr frei war', aLate: '{n} % der Punkte erst in der zweiten Hälfte', aEarly: '{n} % der Punkte schon in der ersten Hälfte', aNerd: '{n} richtig bei „{c}“', aSafe: 'keinen einzigen Punkt verloren', aSlip: '{n} gleich mit der ersten Antwort raus', aTf: '{n} richtig bei Wahr oder Falsch', aSpare1: 'was drin steckt, weiß niemand', aSpare2: 'hat sich nichts anmerken lassen', aSpare3: 'angenehm unauffällig', aSpare4: 'das Glück kommt nächstes Mal', aSpare5: 'ganz ohne Stress', aSpare6: 'einfach einzigartig', aSpare7: 'passt in keine Schublade', aSpare8: 'mit eigener Logik', mode: 'Spielart', quiz: 'Quiz', party: 'Party', quizNote: 'Fragen mit festen Antworten.', partyNote: 'Keine festen Antworten: Lass dir etwas einfallen, die anderen entscheiden, ob es zählt.', limitL: 'Zeitlimit pro Antwort', limOff: 'aus', limNote: 'Wer nicht rechtzeitig antwortet, hat gepasst.', timeUp: 'Zeit abgelaufen', partyT: 'Die anderen entscheiden', topics: 'Themen', prompts: 'Aufgaben', topicNone: 'Wähle mindestens ein Thema.', said: 'Antwort steht', sayPh: 'Laut sagen oder eintippen', judgeNet: 'Abstimmen lassen', judgeQ: 'Zählt das?', judgeNote: 'Die anderen entscheiden gemeinsam.', counts: 'Zählt', countsNot: 'Zählt nicht', judgeTie: 'Bei Gleichstand zählt die Antwort.', judgeWait: 'Die anderen stimmen ab …', jRes: '{y} dafür, {n} dagegen', loud: '(laut gesagt)', hall: 'Eure besten Antworten', aCrowd: '{n} % der Antworten kamen durch', aBooed: '{n} abgelehnt', aLong: 'eine Antwort mit {n} Zeichen', aSleep: '{n} die Zeit verschlafen', sWrongP: 'Abgelehnt', allMistakesP: 'Abgelehnte Antworten', noMistakesP: 'Alles kam durch!', aRightP: 'angenommen', sAccP: 'Erfolgsquote', gQuickP: 'Schnellste, die zählte', gRunP: 'Angenommen in Folge', gTopP: 'Bestes Thema', gFlopP: 'Angstthema', fQuickP: 'Schnellste angenommene Antwort', fDearP: 'Teuerster Reinfall', fCatP: 'Euer bestes Thema', aStreakP: '{n} angenommen in Folge', aCoolP: '{n} angenommen, als fast nichts mehr frei war', aNerdP: '{n} angenommen bei „{c}“', aSlipP: '{n} gleich mit der ersten Antwort raus', gameSum: 'Spielzusammenfassung', roundsPlayed: 'Runden gespielt', roundPlayed: 'Runde gespielt', historyGap: 'Runden aus der Zeit vor diesem Update fehlen.',
       sEarned: 'erspielt', sLost: 'verloren', sEarnedL: 'Erspielt (inkl. verlorener)', sLostL: 'Verlorene Punkte', sWrong: 'Fehler',
       sPass: 'Gepasst', sAcc: 'Trefferquote', sBest: 'Beste Runde', allMistakes: 'Alle Fehler', noMistakes: 'Keine Fehler – stark!',
       recap: 'Rückblick: alle Runden', passesAct: 'passt', history: 'Spielverlauf',
-      dailyTitle: 'Das Clever11 des Tages', dailyNo: 'Nr.', dailyLead: 'Eine Karte, elf Felder, fünfeinhalb Minuten. Heute bekommen alle dieselbe.', spin: 'Rad drehen', spinMe: 'Dreh mich!', oneTry: 'Ein Versuch. Die Uhr startet, sobald das Rad steht.', goOn: 'Weiterspielen', seeResult: 'Ergebnis ansehen', done: 'geschafft', nextWheel: 'Nächstes Rad in',
+      dailyTitle: 'Tages-Challenge', dailyNo: 'Nr.', spin: 'Tages-Challenge starten', spinMe: 'Dreh mich!', oneTry: 'Ein Versuch, fünfeinhalb Minuten', goOn: 'Weiter', seeResult: 'Ergebnis ansehen', done: 'geschafft', nextWheel: 'Nächste Challenge in',
       onlineSub: 'Mit Code oder Link', localSub: '2 bis 8 Personen, ein Handy', backToRoom: 'Zurück in den Raum', voteNow: 'Abstimmung läuft!', day: 'Tag', days: 'Tage', dPick: 'Tippe ein Feld an. Die Reihenfolge ist egal.', dontKnow: 'Weiß ich nicht', noAnswer: 'nicht beantwortet',
       praise: ['Perfekt!', 'Richtig stark!', 'Gut gemacht!', 'Solide!', 'Harte Nuss heute.'], dScore: '{s} von 11 richtig in {t} Minuten.', dStreak: 'Dein {n}. Tag in Folge!', shareResult: 'Ergebnis teilen', resultCopied: 'Ergebnis kopiert!', rankSoon: 'Die Rangliste gegen alle anderen folgt mit dem Login.', dQuestion: 'Die Frage', yourAnswer: 'Deine Antwort', dRunning: 'Deine Uhr läuft schon, auch wenn du hier bist.',
-      profile: 'Profil', namePh: 'Wie heißt du?', dailyStats: 'Deine Tagesrad-Statistik', sPlayed: 'Gespielt', sAvg: 'Schnitt', sTop: 'Bestes Ergebnis', sStreak: 'Serie', sLongest: 'Längste Serie', sTime: 'Ø Zeit', sDist: 'Deine Ergebnisse', distNote: 'Links: richtige Antworten. Rechts: an wie vielen Tagen.', noDaily: 'Noch kein Tagesrad gespielt. Danach siehst du hier deine Serie, deinen Schnitt und deine Ergebnisse.', toDaily: 'Zum Rad des Tages', onlyHere: 'Name und Statistik sind im Moment nur auf diesem Gerät gespeichert.',
+      profile: 'Profil', namePh: 'Wie heißt du?', dailyStats: 'Deine Challenge-Statistik', sPlayed: 'Gespielt', sAvg: 'Schnitt', sTop: 'Bestes Ergebnis', sStreak: 'Serie', sLongest: 'Längste Serie', sTime: 'Ø Zeit', sDist: 'Deine Ergebnisse', distNote: 'Links: richtige Antworten. Rechts: an wie vielen Tagen.', noDaily: 'Noch keine Tages-Challenge gespielt. Danach siehst du hier deine Serie, deinen Schnitt und deine Ergebnisse.', toDaily: 'Zur Tages-Challenge', onlyHere: 'Deine Statistik ist nur auf diesem Gerät gespeichert.',
       oneDevice: 'An einem Gerät', online: 'Online mit Freunden', yourName: 'Dein Name', create: 'Raum erstellen', orJoin: 'oder einem Raum beitreten', codePh: 'Code oder Link', join: 'Beitreten',
       onlineHint: 'Jede Person spielt auf dem eigenen Gerät. Du bekommst einen Code und einen Link zum Verschicken.', needName: 'Bitte gib deinen Namen ein.', badCode: 'Das ist kein gültiger Code. Er hat 6 Zeichen, z. B. K7M-2QX.',
       room: 'Raum', roomCode: 'Raumcode', copyLink: 'Link kopieren', copied: 'Link kopiert!', share: 'Teilen', shareText: 'Spiel mit mir Clever11!', seats: 'Spielerzahl', free: 'frei', host: 'Host', you: 'du', offline: 'offline',
       allowBack: 'Wieder zulassen', kick: 'Entfernen', kickSure: 'Wirklich entfernen?', needTwo: 'Mindestens zwei Personen müssen im Raum sein.', waitHostStart: 'Warte, bis der Host das Spiel startet …', waitHost: 'Warte auf den Host …', waitFor: 'Weiter geht’s, sobald {n} oder der Host auf „Weiter“ tippt.',
-      otherTab: 'Dein Raum ist schon in einem anderen Tab geöffnet.', connecting: 'Verbinde …', noNet: 'Keine Verbindung zu den Spielservern. Prüfe dein Internet. Online spielen geht auf clever11-quiz.web.app.', noCard: 'Das Rad des Tages lässt sich gerade nicht laden. Prüfe dein Internet und versuch es noch mal.', noRoom: 'Der Raum antwortet nicht. Stimmt der Code? Der Host muss die Seite geöffnet haben.', hostGone: 'Host nicht erreichbar – das Spiel wartet, bis er zurück ist.', lostNet: 'Verbindung unterbrochen – verbinde neu …',
+      otherTab: 'Dein Raum ist schon in einem anderen Tab geöffnet.', connecting: 'Verbinde …', noNet: 'Keine Verbindung zu den Spielservern. Prüfe dein Internet. Online spielen geht auf clever11-quiz.web.app.', noCard: 'Die Tages-Challenge lässt sich gerade nicht laden. Prüfe dein Internet und versuch es noch mal.', noRoom: 'Der Raum antwortet nicht. Stimmt der Code? Der Host muss die Seite geöffnet haben.', hostGone: 'Host nicht erreichbar – das Spiel wartet, bis er zurück ist.', lostNet: 'Verbindung unterbrochen – verbinde neu …',
       full: 'Der Raum ist voll. Der Host kann die Spielerzahl erhöhen.', banned: 'Der Host hat dich aus dem Raum entfernt.', version: 'Ihr habt verschiedene Versionen. Bitte ladet beide die Seite neu.', closed: 'Der Host hat den Raum geschlossen.', leave: 'Raum verlassen', leaveSure: 'Den Raum wirklich verlassen?', leaveHost: 'Wenn du gehst, wird der Raum für alle geschlossen. Wirklich verlassen?',
       yesLeave: 'Ja, verlassen', toLobby: 'Zurück zur Lobby', thinking: 'überlegt …', looksAt: 'überlegt bei', forcePass: 'Passen lassen', nextIn: 'ab nächster Runde', watching: 'Du spielst ab der nächsten Runde mit.', sending: 'Wird gesendet …', notSent: 'Das kam nicht an. Bitte versuch es noch mal.', left: 'hat den Raum verlassen', byVote: 'Abstimmung',
       vote: 'Abstimmung', vFlipOk: '{a} möchte: Die Antwort von {b} soll doch als richtig zählen.', vFlipBad: '{a} möchte: Die Antwort von {b} soll doch als falsch zählen.', vUndo: '{a} möchte die letzte Aktion rückgängig machen.', vSkip: '{a} möchte diese Karte überspringen.',
       vYes: 'Ja', vNo: 'Nein', vNeed: '{k} von {n} müssen zustimmen', vMine: 'Deine Stimme ist gezählt.', vPassed: 'Angenommen', vFailed: 'Abgelehnt', lastAct: 'Letzte Aktion', secs: 's',
-      aLogin: 'Anmelden', aCreate: 'Konto erstellen', aOpen: 'Anmelden oder Konto erstellen', aWhy: 'Mit Login kommst du in die Rangliste des Tages und hast deine Statistik auf jedem Gerät.', aGoogle: 'Mit Google anmelden', aOr: 'oder mit E-Mail',
+      aLogin: 'Anmelden', aCreate: 'Konto erstellen', aOpen: 'Anmelden oder Konto erstellen', aWhy: 'Mit einem Konto hast du deinen Namen und deine Statistik auf jedem Gerät. In die Rangliste kommst du auch ohne.', aGoogle: 'Mit Google anmelden', aOr: 'oder mit E-Mail',
       aMail: 'E-Mail', aPw: 'Passwort', aPwNew: 'Passwort (mindestens 8 Zeichen)', aToNew: 'Neu hier? Konto erstellen', aToIn: 'Schon ein Konto? Anmelden', aForgot: 'Passwort vergessen?', aResetSent: 'Falls es dieses Konto gibt, ist eine E-Mail unterwegs.', aWait: 'Einen Moment …',
       aName: 'Dein Name in der Rangliste', aNameNote: 'Diesen Namen sehen alle. Es muss nicht dein echter sein.', aPrivacy: 'Datenschutz', aWelcome: 'Fast fertig!', aGuestQ: 'Auf diesem Gerät wurde schon ohne Login gespielt ({n}). Gehören diese Ergebnisse dir?', aGuestToday: 'heute: {s} von 11', aGuestRun: 'heute: läuft gerade',
       aMine: 'Ja, übernehmen', aNotMine: 'Nein', aDone: 'Fertig', aHello: 'Hallo, {n}!', aBye: 'Du bist abgemeldet.', aOut: 'Abmelden', aAs: 'Angemeldet als {m}', aSaved: 'Name gespeichert.', aKept: 'Deine Ergebnisse sind in deinem Konto gespeichert und auf jedem Gerät da.',
       aDel: 'Konto löschen', aDelSure: 'Konto wirklich löschen? Dein Name, deine Statistik und deine Plätze in allen Ranglisten werden endgültig gelöscht.', aDelPw: 'Gib zur Sicherheit dein Passwort ein.', aDelGoogle: 'Google fragt dich gleich noch einmal, ob du es bist.', aDelGo: 'Endgültig löschen', aDeleted: 'Dein Konto ist gelöscht.',
       eLogin: 'E-Mail oder Passwort stimmt nicht.', eUsed: 'Zu dieser E-Mail gibt es schon ein Konto. Melde dich an.', eWeak: 'Das Passwort braucht mindestens 8 Zeichen.', eMail: 'Diese E-Mail-Adresse stimmt nicht.', eMany: 'Zu viele Versuche. Warte ein paar Minuten.', eNet: 'Keine Verbindung. Prüfe dein Internet und versuch es noch einmal.', ePopup: 'Dein Browser hat das Google-Fenster blockiert. Erlaube Pop-ups oder nimm deine E-Mail.', eOther: 'Melde dich mit E-Mail und Passwort an, so hast du das Konto erstellt.', eAny: 'Das hat nicht geklappt. Versuch es noch einmal.', eName: 'Bitte gib einen Namen ein.', eUser: 'Das ist ein anderes Google-Konto.',
       ranking: 'Rangliste', rkSub: 'Wer war heute am besten?', rkToday: 'Heute', rkYest: 'Gestern', rkPrev: 'Tag davor', rkNext: 'Tag danach', rkPlace: 'Platz {p} von {n}', rkBetter: 'Besser als {x} % der anderen.', rkTop: 'Niemand war besser!', rkOnly: 'Du bist bisher allein in der Rangliste.', rkGuest: 'Damit wärst du auf Platz {p} von {n}.',
-      rkIn: 'Anmelden und eintragen', rkAll: 'Ganze Rangliste', rkLoad: 'Rangliste lädt …', rkSend: 'Dein Ergebnis wird eingetragen …', rkOff: 'Keine Verbindung. Dein Ergebnis wird eingetragen, sobald du wieder online bist.', rkLate: 'Dieses Ergebnis steht nicht in der Rangliste, weil es nicht am selben Tag angekommen ist.', rkErr: 'Die Rangliste lässt sich gerade nicht laden.', rkRetry: 'Noch einmal versuchen',
-      rkNone: 'An diesem Tag steht noch niemand in der Rangliste.', rkCount1: '1 Person in der Rangliste', rkCount: '{n} Personen in der Rangliste', rkNote: 'Mehr richtige Antworten zählen zuerst, dann die schnellere Zeit.', rkNeed: 'Nur mit Login kommst du in die Rangliste.', rkPlay: 'Heute spielen',
+      rkIn: 'Eintragen', rkAll: 'Ganze Rangliste', rkLoad: 'Rangliste lädt …', rkSend: 'Dein Ergebnis wird eingetragen …', rkOff: 'Keine Verbindung. Dein Ergebnis wird eingetragen, sobald du wieder online bist.', rkLate: 'Dieses Ergebnis steht nicht in der Rangliste, weil es nicht am selben Tag angekommen ist.', rkErr: 'Die Rangliste lässt sich gerade nicht laden.', rkRetry: 'Noch einmal versuchen',
+      rkNone: 'An diesem Tag steht noch niemand in der Rangliste.', rkCount1: '1 Person in der Rangliste', rkCount: '{n} Personen in der Rangliste', guest: 'Gast', gAs: 'Dort stehst du als {n}.', gPick: 'Namen wählen', gChange: 'Namen ändern', gHide: 'Mich nicht in der Rangliste zeigen', gHidden: 'Dein Ergebnis steht nicht in der Rangliste.', rkNote: 'Mehr richtige Antworten zählen immer zuerst. Bei gleich vielen entscheidet die schnellere Zeit.', rkPlay: 'Heute spielen',
       allSol: 'Alle gültigen Antworten', typosToo: 'Jede dieser Schreibweisen zählt – kleine Tippfehler darin werden zusätzlich verziehen.'
     },
     en: {
@@ -82,40 +86,40 @@
       yes: 'Yes, new game', no: 'No', tf: 'True or false?', choice: 'Pick the right answer', rankT: 'Put them in the right order',
       text: 'Free answer', num: 'Number', total: 'Total', lost: 'lost everything', banked: 'banked', yours: 'Your turn',
       typoNote: 'Case doesn’t matter, small typos are forgiven.', photo: 'Photo', flagsSrc: 'Flags: flagcdn.com (public domain)',
-      photosSrc: 'Photos: Wikimedia Commons. See links for licences.', leader: 'Leader', cardsLeft: 'cards left in the deck', resetDeck: 'Reshuffle the full deck',
-      deckReset: 'All cards are back in the deck.', tapHint: 'Tap to answer',
-      gameSum: 'Game summary', roundsPlayed: 'rounds played', roundPlayed: 'round played', historyGap: 'Rounds from before this update are missing.',
+      photosSrc: 'Photos: Wikimedia Commons. See links for licences.', leader: 'Leader', cardsLeft: 'new', resetDeck: 'Reshuffle all questions',
+      deckReset: 'All questions are back in.', tapHint: 'Tap to answer',
+      questions: 'Questions', qN: 'questions', point1: 'point', mixAll: 'Normal', mixPick: 'Pick categories', mixNote: 'A mix of all {n} categories', cat1: 'category', catN: 'categories', catNone: 'Pick at least one category.', gAvg: 'Avg. answer time', gQuick: 'Fastest correct', gRun: 'Best streak', gTop: 'Best category', gFlop: 'Dreaded category', facts: 'Fun facts', fAll: 'Answers in total', fAvg: 'Average answer time', fSum: 'together', fOf: 'of which', fQuick: 'Fastest correct answer', fSlow: 'Longest think', fDear: 'Most expensive mistake', fHard: 'Hardest question', fEasy: 'Easiest question', fCat: 'Your best category as a group', once: 'once', nTimes: ' times', perAnswer: 'per answer', aRight: 'correct', aLost: 'gambled away {n} points', aPassed: 'passed {n}', aWrong: 'wrong {n}', aFlipped: 'talked a wrong answer right {n}', aTypo: 'right {n} despite a typo', aStreak: '{n} correct answers in a row', aBest: '{n} points in a single round', aHasty: 'wrong after just {n}', aCool: 'right {n} with almost nothing left', aLate: '{n}% of the points came in the second half', aEarly: '{n}% of the points came in the first half', aNerd: 'right {n} in “{c}”', aSafe: 'didn’t lose a single point', aSlip: 'out on the very first answer {n}', aTf: 'right {n} at true or false', aSpare1: 'nobody knows what’s inside', aSpare2: 'gave nothing away', aSpare3: 'pleasantly low-key', aSpare4: 'luck comes next time', aSpare5: 'no stress at all', aSpare6: 'simply one of a kind', aSpare7: 'doesn’t fit any drawer', aSpare8: 'with a logic of their own', mode: 'Game type', quiz: 'Quiz', party: 'Party', quizNote: 'Questions with fixed answers.', partyNote: 'No fixed answers: come up with something and the others decide whether it counts.', limitL: 'Time limit per answer', limOff: 'off', limNote: 'If you don’t answer in time, you have passed.', timeUp: 'Time’s up', partyT: 'The others decide', topics: 'Topics', prompts: 'prompts', topicNone: 'Pick at least one topic.', said: 'That’s my answer', sayPh: 'Say it out loud or type it', judgeNet: 'Put it to the vote', judgeQ: 'Does it count?', judgeNote: 'The others decide together.', counts: 'Counts', countsNot: 'Doesn’t count', judgeTie: 'If the vote is tied, the answer counts.', judgeWait: 'The others are voting …', jRes: '{y} for, {n} against', loud: '(said out loud)', hall: 'Your best answers', aCrowd: '{n}% of the answers were accepted', aBooed: 'turned down {n}', aLong: 'an answer with {n} characters', aSleep: 'ran out of time {n}', sWrongP: 'Turned down', allMistakesP: 'Answers turned down', noMistakesP: 'Everything got through!', aRightP: 'accepted', sAccP: 'Success rate', gQuickP: 'Fastest that counted', gRunP: 'Accepted in a row', gTopP: 'Best topic', gFlopP: 'Nightmare topic', fQuickP: 'Fastest accepted answer', fDearP: 'Most expensive flop', fCatP: 'Your best topic', aStreakP: '{n} accepted in a row', aCoolP: 'accepted {n} when hardly anything was left', aNerdP: 'accepted {n} in “{c}”', aSlipP: 'out with the very first answer {n}', gameSum: 'Game summary', roundsPlayed: 'rounds played', roundPlayed: 'round played', historyGap: 'Rounds from before this update are missing.',
       sEarned: 'earned', sLost: 'lost', sEarnedL: 'Earned (incl. lost)', sLostL: 'Points lost', sWrong: 'Mistakes',
       sPass: 'Passes', sAcc: 'Accuracy', sBest: 'Best round', allMistakes: 'All mistakes', noMistakes: 'No mistakes – impressive!',
       recap: 'Recap: every round', passesAct: 'passes', history: 'Game so far',
-      dailyTitle: 'Today’s Clever11', dailyNo: 'No.', dailyLead: 'One card, eleven slices, five and a half minutes. Everyone gets the same one today.', spin: 'Spin the wheel', spinMe: 'Spin me!', oneTry: 'One try. The clock starts when the wheel stops.', goOn: 'Continue', seeResult: 'See your result', done: 'done', nextWheel: 'Next wheel in',
+      dailyTitle: 'Daily Challenge', dailyNo: 'No.', spin: 'Start the Daily Challenge', spinMe: 'Spin me!', oneTry: 'One try, five and a half minutes', goOn: 'Continue', seeResult: 'See your result', done: 'done', nextWheel: 'Next challenge in',
       onlineSub: 'With a code or link', localSub: '2 to 8 people, one phone', backToRoom: 'Back to the room', voteNow: 'Vote in progress!', day: 'day', days: 'days', dPick: 'Tap a slice. The order doesn’t matter.', dontKnow: 'I don’t know', noAnswer: 'not answered',
       praise: ['Perfect!', 'Really strong!', 'Well done!', 'Solid!', 'Tough one today.'], dScore: '{s} out of 11 correct in {t}.', dStreak: 'Day {n} in a row!', shareResult: 'Share result', resultCopied: 'Result copied!', rankSoon: 'The ranking against everyone else comes with the login.', dQuestion: 'The question', yourAnswer: 'Your answer', dRunning: 'Your clock is already running, even while you are here.',
-      profile: 'Profile', namePh: 'What’s your name?', dailyStats: 'Your daily wheel stats', sPlayed: 'Played', sAvg: 'Average', sTop: 'Best result', sStreak: 'Streak', sLongest: 'Longest streak', sTime: 'Avg. time', sDist: 'Your results', distNote: 'Left: correct answers. Right: on how many days.', noDaily: 'No daily wheel played yet. Afterwards you’ll see your streak, average and results here.', toDaily: 'To today’s wheel', onlyHere: 'Your name and stats are only stored on this device for now.',
+      profile: 'Profile', namePh: 'What’s your name?', dailyStats: 'Your challenge stats', sPlayed: 'Played', sAvg: 'Average', sTop: 'Best result', sStreak: 'Streak', sLongest: 'Longest streak', sTime: 'Avg. time', sDist: 'Your results', distNote: 'Left: correct answers. Right: on how many days.', noDaily: 'No Daily Challenge played yet. Afterwards you’ll see your streak, average and results here.', toDaily: 'To today’s challenge', onlyHere: 'Your stats are only stored on this device.',
       oneDevice: 'On one device', online: 'Online with friends', yourName: 'Your name', create: 'Create room', orJoin: 'or join a room', codePh: 'Code or link', join: 'Join',
       onlineHint: 'Everyone plays on their own device. You get a code and a link to send around.', needName: 'Please enter your name.', badCode: 'That is not a valid code. It has 6 characters, e.g. K7M-2QX.',
       room: 'Room', roomCode: 'Room code', copyLink: 'Copy link', copied: 'Link copied!', share: 'Share', shareText: 'Play Clever11 with me!', seats: 'Number of players', free: 'free', host: 'Host', you: 'you', offline: 'offline',
       allowBack: 'Let back in', kick: 'Remove', kickSure: 'Really remove?', needTwo: 'At least two people must be in the room.', waitHostStart: 'Waiting for the host to start …', waitHost: 'Waiting for the host …', waitFor: 'Continues as soon as {n} or the host taps “Continue”.',
-      otherTab: 'Your room is already open in another tab.', connecting: 'Connecting …', noNet: 'No connection to the game servers. Check your internet. Online play works at clever11-quiz.web.app.', noCard: 'Today’s wheel can’t be loaded right now. Check your internet and try again.', noRoom: 'The room is not answering. Is the code right? The host must have the page open.', hostGone: 'Host unreachable – the game waits until they are back.', lostNet: 'Connection lost – reconnecting …',
+      otherTab: 'Your room is already open in another tab.', connecting: 'Connecting …', noNet: 'No connection to the game servers. Check your internet. Online play works at clever11-quiz.web.app.', noCard: 'Today’s challenge can’t be loaded right now. Check your internet and try again.', noRoom: 'The room is not answering. Is the code right? The host must have the page open.', hostGone: 'Host unreachable – the game waits until they are back.', lostNet: 'Connection lost – reconnecting …',
       full: 'The room is full. The host can raise the number of players.', banned: 'The host removed you from the room.', version: 'You have different versions. Please both reload the page.', closed: 'The host closed the room.', leave: 'Leave room', leaveSure: 'Really leave the room?', leaveHost: 'If you leave, the room closes for everyone. Really leave?',
       yesLeave: 'Yes, leave', toLobby: 'Back to the lobby', thinking: 'is thinking …', looksAt: 'is looking at', forcePass: 'Make them pass', nextIn: 'from next round', watching: 'You join in from the next round.', sending: 'Sending …', notSent: 'That didn’t get through. Please try again.', left: 'left the room', byVote: 'vote',
       vote: 'Vote', vFlipOk: '{a} says: {b}’s answer should count as correct.', vFlipBad: '{a} says: {b}’s answer should count as wrong.', vUndo: '{a} wants to undo the last action.', vSkip: '{a} wants to skip this card.',
       vYes: 'Yes', vNo: 'No', vNeed: '{k} of {n} must agree', vMine: 'Your vote is counted.', vPassed: 'Accepted', vFailed: 'Rejected', lastAct: 'Last action', secs: 's',
-      aLogin: 'Log in', aCreate: 'Create account', aOpen: 'Log in or create an account', aWhy: 'With a login you join the daily ranking and have your stats on every device.', aGoogle: 'Continue with Google', aOr: 'or with email',
+      aLogin: 'Log in', aCreate: 'Create account', aOpen: 'Log in or create an account', aWhy: 'With an account you have your name and stats on every device. You’re in the ranking without one, too.', aGoogle: 'Continue with Google', aOr: 'or with email',
       aMail: 'Email', aPw: 'Password', aPwNew: 'Password (at least 8 characters)', aToNew: 'New here? Create an account', aToIn: 'Already have an account? Log in', aForgot: 'Forgot your password?', aResetSent: 'If that account exists, an email is on its way.', aWait: 'One moment …',
       aName: 'Your name in the ranking', aNameNote: 'Everyone can see this name. It doesn’t have to be your real one.', aPrivacy: 'Privacy', aWelcome: 'Almost done!', aGuestQ: 'Someone already played on this device without a login ({n}). Are these results yours?', aGuestToday: 'today: {s} out of 11', aGuestRun: 'today: in progress',
       aMine: 'Yes, keep them', aNotMine: 'No', aDone: 'Done', aHello: 'Hello, {n}!', aBye: 'You are logged out.', aOut: 'Log out', aAs: 'Logged in as {m}', aSaved: 'Name saved.', aKept: 'Your results are saved in your account and available on every device.',
       aDel: 'Delete account', aDelSure: 'Really delete your account? Your name, your stats and your places in all rankings will be erased for good.', aDelPw: 'Enter your password to confirm.', aDelGoogle: 'Google will ask you once more if it’s you.', aDelGo: 'Delete for good', aDeleted: 'Your account is deleted.',
       eLogin: 'Email or password is wrong.', eUsed: 'There is already an account with this email. Please log in.', eWeak: 'The password needs at least 8 characters.', eMail: 'This email address isn’t valid.', eMany: 'Too many attempts. Wait a few minutes.', eNet: 'No connection. Check your internet and try again.', ePopup: 'Your browser blocked the Google window. Allow pop-ups or use your email.', eOther: 'Log in with email and password, that’s how you created the account.', eAny: 'That didn’t work. Please try again.', eName: 'Please enter a name.', eUser: 'That is a different Google account.',
       ranking: 'Ranking', rkSub: 'Who did best today?', rkToday: 'Today', rkYest: 'Yesterday', rkPrev: 'Day before', rkNext: 'Day after', rkPlace: 'Place {p} of {n}', rkBetter: 'Better than {x}% of the others.', rkTop: 'Nobody did better!', rkOnly: 'You’re the only one in the ranking so far.', rkGuest: 'That would be place {p} of {n}.',
-      rkIn: 'Log in and join', rkAll: 'Full ranking', rkLoad: 'Loading the ranking …', rkSend: 'Adding your result …', rkOff: 'No connection. Your result will be added as soon as you’re back online.', rkLate: 'This result isn’t in the ranking because it didn’t arrive on the same day.', rkErr: 'The ranking can’t be loaded right now.', rkRetry: 'Try again',
-      rkNone: 'Nobody is in the ranking for this day yet.', rkCount1: '1 person in the ranking', rkCount: '{n} people in the ranking', rkNote: 'More correct answers count first, then the faster time.', rkNeed: 'You need a login to join the ranking.', rkPlay: 'Play today',
+      rkIn: 'Add me', rkAll: 'Full ranking', rkLoad: 'Loading the ranking …', rkSend: 'Adding your result …', rkOff: 'No connection. Your result will be added as soon as you’re back online.', rkLate: 'This result isn’t in the ranking because it didn’t arrive on the same day.', rkErr: 'The ranking can’t be loaded right now.', rkRetry: 'Try again',
+      rkNone: 'Nobody is in the ranking for this day yet.', rkCount1: '1 person in the ranking', rkCount: '{n} people in the ranking', guest: 'Guest', gAs: 'You appear there as {n}.', gPick: 'Choose a name', gChange: 'Change name', gHide: 'Don’t show me in the ranking', gHidden: 'Your result isn’t in the ranking.', rkNote: 'More correct answers always come first. With the same number, the faster time wins.', rkPlay: 'Play today',
       allSol: 'All accepted answers', typosToo: 'Each of these spellings counts – small typos in them are forgiven on top.'
     }
   };
   const RULES = {
     de: `<h2>Spielregeln</h2>
-      <p><b>Das Clever11 des Tages</b>: jeden Tag um Mitternacht (deutsche Zeit) eine neue Karte, für alle dieselbe. Du beantwortest alle 11 Felder allein, jede richtige Antwort zählt einen Punkt, Fehler kosten nichts. Du hast einen Versuch und insgesamt 5:30 Minuten, die Uhr läuft auch bei geschlossener Seite weiter. Bei gleicher Punktzahl ist die schnellere Zeit besser. Mit Login kommst du in die Rangliste des Tages, ohne Login bleibt dein Ergebnis nur auf diesem Gerät.</p>
+      <p><b>Tages-Challenge</b>: jeden Tag um Mitternacht (deutsche Zeit) eine neue Karte, für alle dieselbe. Du beantwortest alle 11 Felder allein, jede richtige Antwort zählt einen Punkt, Fehler kosten nichts. Du hast einen Versuch und insgesamt 5:30 Minuten, die Uhr läuft auch bei geschlossener Seite weiter. Danach siehst du deinen Platz in der Rangliste: Mehr richtige Antworten zählen immer zuerst, bei gleich vielen entscheidet die schnellere Zeit. Ein Konto brauchst du dafür nicht.</p>
       <h3>Zusammen spielen</h3>
       <p>Jede Karte hat eine Frage und <b>11 Antwortfelder</b> auf dem Rad.</p>
       <ol>
@@ -126,13 +130,15 @@
         <li>Die Runde endet, wenn alle Felder beantwortet sind oder niemand mehr im Spiel ist. Wer noch drin ist, sichert seine Punkte.</li>
         <li>Wer nach einer Runde das Punkteziel erreicht und vorne liegt, gewinnt.</li>
       </ol>
+      <p><b>Partymodus:</b> Hier gibt es keine festen Antworten. Du wählst ein Feld und lässt dir etwas dazu einfallen, die anderen entscheiden, ob es zählt. An einem Gerät tippt ihr das Ergebnis gemeinsam ein, online stimmt jeder für sich ab. Bei Gleichstand zählt die Antwort.</p>
+      <p><b>Zeitlimit:</b> Vor dem Spiel lässt sich eine Zeit pro Antwort einstellen. Ist sie abgelaufen, gilt das als Passen: Die Punkte der Runde bleiben.</p>
       <p><b>Kartentypen:</b> Wahr/Falsch und Reihenfolge (Platz 1 bis 11) per Knopf; alles andere – Farben, Länder, Namen, Zahlen – wird frei eingetippt.</p>
       <p><b>Freie Antworten</b>: Groß-/Kleinschreibung egal, Umlaute dürfen als ae/oe/ue geschrieben werden, Tippfehler werden verziehen (ab 6 Buchstaben bis zu 2, bei 4–5 Buchstaben einer, kürzere Antworten müssen stimmen). Deutsche und englische Namen sowie gängige Synonyme zählen.</p>
       <p><b>Entscheidung ändern</b>: Seid ihr euch einig, dass die Wertung unfair ist, dreht „Doch richtig/falsch werten“ sie um – direkt nach der Antwort oder am Rundenende in der Übersicht. <b>Rückgängig</b> nimmt die letzte Aktion zurück.</p>
       <p><b>Karte überspringen</b> geht, solange in der Runde noch niemand geantwortet hat.</p>
       <p><b>Online mit Freunden</b>: Der Host erstellt einen Raum und verschickt Code oder Link. Er legt die Spielerzahl fest (2 bis 8), kann sie auch während des Spiels ändern und Personen entfernen. Wer später dazukommt, spielt ab der nächsten Runde mit. „Doch richtig/falsch werten“, „Rückgängig“ und „Karte überspringen“ starten online eine <b>Abstimmung</b>: Mehr als die Hälfte aller Mitspielenden muss zustimmen, zu zweit also beide. Nach 30 Sekunden zählen fehlende Stimmen als Nein. Überspringen könnt ihr bis zur ersten Antwort: Wer in den ersten 5 Sekunden einer Karte antwortet, dessen Antwort wird erst nach Ablauf dieser Zeit gezeigt. Stimmt die Mehrheit fürs Überspringen, verfällt sie.</p>`,
     en: `<h2>Rules</h2>
-      <p><b>Today’s Clever11</b>: a new card every day at midnight (German time), the same for everyone. You answer all 11 slices on your own; each correct answer is one point and mistakes cost nothing. You get one try and 5:30 minutes in total, and the clock keeps running if you close the page. With equal points, the faster time is better. With a login you join the daily ranking; without one, your result stays on this device only.</p>
+      <p><b>Daily Challenge</b>: a new card every day at midnight (German time), the same for everyone. You answer all 11 slices on your own; each correct answer is one point and mistakes cost nothing. You get one try and 5:30 minutes in total, and the clock keeps running if you close the page. Then you see your place in the ranking: more correct answers always come first, and with the same number the faster time wins. You don’t need an account for this.</p>
       <h3>Playing together</h3>
       <p>Every card has a question and <b>11 answer slices</b> on the wheel.</p>
       <ol>
@@ -143,6 +149,8 @@
         <li>The round ends when all slices are answered or nobody is left in. Everyone still in banks their points.</li>
         <li>Whoever has reached the target after a round and is in the lead wins.</li>
       </ol>
+      <p><b>Party mode:</b> there are no fixed answers. You pick a slice and come up with something, and the others decide whether it counts. On one device you tap in the result together; online everyone votes for themselves. If the vote is tied, the answer counts.</p>
+      <p><b>Time limit:</b> before the game you can set a time per answer. When it runs out, that counts as passing: you keep your points of the round.</p>
       <p><b>Card types:</b> true/false and ranking (place 1 to 11) use buttons; everything else – colours, countries, names, numbers – is typed freely.</p>
       <p><b>Free answers</b>: case doesn’t matter, accents are optional, typos are forgiven (up to 2 for 6+ letters, 1 for 4–5 letters, shorter answers must be exact). German and English names and common synonyms count.</p>
       <p><b>Override</b>: if you agree a call was unfair, “Count as correct/wrong” flips it – right after the answer or in the summary at the end of the round. <b>Undo</b> takes back the last action.</p>
@@ -164,21 +172,61 @@
     } catch (e) { /* nothing usable */ }
     history.replaceState(history.state, '', location.pathname);
   }
-  /* "/" is the German page, "/en/" the English one; search engines get the language of the page */
-  const TITLE = document.title, PAGE = document.documentElement.lang === 'en' ? 'en' : 'de';
-  const navLang = PAGE === 'en' || (!/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent) && !(navigator.language || 'de').toLowerCase().startsWith('de')) ? 'en' : 'de';
+  /* German and English are part of the cards; the other languages come as a pack (lang/es.js …), loaded when somebody uses them:
+   *   C11Lang('es', { ui: {…}, rules: '…', w: { 'English text': 'texto' | ['texto', 'other accepted name', '~accepted but not listed'] } })
+   * A key "card-id|English text" is for that card only. */
+  const LANGS = { de: ['Deutsch', 'de-DE'], en: ['English', 'en-GB'], es: ['Español', 'es-ES'], fr: ['Français', 'fr-FR'], it: ['Italiano', 'it-IT'], pt: ['Português', 'pt-BR'] };
+  const CODES = Object.keys(LANGS), LANGV = 1;
+  function localize(card, code) {
+    const { w } = PACK[code], own = (card.l || {})[code] || {}, n = CODES.indexOf(code), get = v => { const e = Array.isArray(v) ? v[1] ?? v[0] : v, k = card.id + '|' + e, x = own[k] ?? own[e] ?? w[k] ?? w[e]; return x == null ? null : [].concat(x); };
+    const put = v => { const x = v == null ? null : get(v); if (!x) return v; const a = Array.isArray(v) ? v : [v, v]; a[n] = x[0]; return a; };
+    card.q = put(card.q); if (card.hint) card.hint = put(card.hint);
+    if (card.ch) for (const c of card.ch) { const x = get([c[1], c[2]]); if (x) (c[5] = c[5] || {})[code] = x.map(y => y.replace(/^~/, '')); }
+    for (const o of card.o) {
+      if (o[0] && typeof o[0] === 'object' && !Array.isArray(o[0])) { if (o[0].name) o[0] = { ...o[0], name: put(o[0].name) }; } else o[0] = put(o[0]);
+      if (card.type === 'rank') o[1] = put(o[1]); else if (o[2]) o[2] = put(o[2]);
+      if (card.type !== 'text') continue;
+      o[1] = o[1].filter(y => !(Array.isArray(y) && y[0] == null && y[1] == null && (y[n] ?? y[n + CODES.length]) != null)); // a saved card brings the names of an earlier visit along
+      const x = get(o[1][0]);
+      if (x) { o[1] = [put(o[1][0]), ...o[1].slice(1), ...x.slice(1).map(y => { const a = []; if (y[0] === '~') a[n + CODES.length] = y.slice(1); else a[n] = y; return a; })]; if (o.length) M.forget?.(card); }
+    }
+  }
+  const packs = {};
+  window.C11Lang = (code, p) => { PACK[code] = p; for (const id in BY) localize(BY[id], code); learnWords(); };
+  function loadLang(code) { // true as soon as everything can be shown in this language
+    if (code === 'de' || code === 'en' || PACK[code]) return Promise.resolve(true);
+    return packs[code] || (packs[code] = new Promise(done => {
+      const el = document.createElement('script');
+      el.onload = el.onerror = () => { el.remove(); delete packs[code]; done(!!PACK[code]); };
+      el.src = `${ROOT}lang/${code}.js?v=${LANGV}`;
+      document.head.appendChild(el);
+    }));
+  }
+  async function setLang(code) {
+    if (code === S.lang) return;
+    if (!await loadLang(code)) { toast(t('eNet')); return; }
+    S.lang = code; save(); if (CLOUD) CLOUD.lang(code); if (net && net.role === 'client') hello(); render();
+  }
+  /* "/" is the German page, "/en/", "/es/" … the others; search engines get the language of the page */
+  const TITLE = document.title, PAGE = LANGS[document.documentElement.lang] ? document.documentElement.lang : 'de';
+  const browserLang = (navigator.languages || [navigator.language || 'de']).map(x => x.slice(0, 2).toLowerCase()).find(x => LANGS[x]) || 'en';
+  const navLang = PAGE !== 'de' || /bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent) ? PAGE : browserLang;
   let S = store.get(KEY);
   if (!S || !S.setup) S = { lang: navLang, setup: { n: 2, names: ['', ''], target: 30 }, game: null };
   if (S.game && S.game.round && !BY[S.game.round.cardId]) S.game = null; // card removed in an update
-  if (PAGE === 'en') try { if (sessionStorage.getItem('clever11.page') !== 'en') S.lang = 'en'; sessionStorage.setItem('clever11.page', 'en'); } catch (e) { S.lang = 'en'; }
+  if (!LANGS[S.lang]) S.lang = navLang;
+  if (PAGE !== 'de') try { if (sessionStorage.getItem('clever11.page') !== PAGE) S.lang = PAGE; sessionStorage.setItem('clever11.page', PAGE); } catch (e) { S.lang = PAGE; }
   let modal = null;           // transient: {type, ...}
   let view = 'home';          // home | daily | online | play | profile
   let net = null;             // online room, see "online" below
   let stash = null;           // the one-device game, parked while online
   const save = () => { store.set(KEY, net ? { ...S, game: stash } : S); if (net) netSave(); };
 
-  const t = k => UI[S.lang][k];
-  const tx = v => (v == null ? '' : Array.isArray(v) ? (S.lang === 'de' ? v[0] : (v[1] ?? v[0])) : String(v));
+  const PWORDS = new Set(['sWrong', 'allMistakes', 'noMistakes', 'aRight', 'sAcc', 'gQuick', 'gRun', 'gTop', 'gFlop', 'fQuick', 'fDear', 'fCat', 'aStreak', 'aCool', 'aNerd', 'aSlip']); // nothing is right or wrong in the party mode
+  const t = k0 => { const k = view === 'play' && S.game && S.game.mode === 'party' && PWORDS.has(k0) ? k0 + 'P' : k0; return (UI[S.lang] || (PACK[S.lang] || {}).ui || UI.en)[k] ?? UI.en[k]; };
+  const QUOTES = { de: '„“', es: '«»', fr: ['«\u202f', '\u202f»'], it: '«»' }, quote = x => { const [a, b] = QUOTES[S.lang] || '“”'; return a + x + b; };
+  const tx = v => { const x = v == null ? '' : Array.isArray(v) ? v[CODES.indexOf(S.lang)] ?? ((PACK[S.lang] || {}).w || {})['ui|' + v[1]] ?? v[1] ?? v[0] : String(v); return S.lang !== 'de' && x.includes('„') ? x.replace(/„([^“”]*)[“”]/g, (m, y) => quote(y)) : x; };
+  const locale = () => LANGS[S.lang][1];
   const pname = i => S.game.players[i].name;
 
   /* ================================================================ card logic */
@@ -188,7 +236,8 @@
     return tx(l);
   }
   const labelImg = o => (o[0] && typeof o[0] === 'object' && !Array.isArray(o[0]) ? o[0] : null);
-  const chLabel = (card, key) => { const c = card.ch.find(x => x[0] === key); return c ? (S.lang === 'de' ? c[1] : c[2]) : key; };
+  const chLabel = (card, key) => { const c = card.ch.find(x => x[0] === key); return c ? chName(c) : key; };
+  const chName = c => ((c[5] || {})[S.lang] || [S.lang === 'de' ? c[1] : c[2]])[0];
 
   function solution(card, i) {
     const o = card.o[i];
@@ -199,12 +248,13 @@
       case 'num': return String(o[1]);
       case 'text': { const a = o[1][0]; return Array.isArray(a) ? tx(a) : a; }
     }
+    return '';
   }
   const info = (card, i) => (card.type === 'rank' ? tx(card.o[i][1]) : tx(card.o[i][2]));
   function givenText(card, g) {
     if (card.type === 'tf') return g ? t('tTrue') : t('tFalse');
     if (card.type === 'rank') return `${t('rank')} ${g}`;
-    return String(g);
+    return String(g) || t('loud');
   }
   const isDay = card => card.id.startsWith('day-'); // scheduled daily cards have the most forgiving check, nobody can overrule it there
   function judge(card, i, g) {
@@ -241,11 +291,31 @@
   function derive(r) { return analyze(r.log, S.game.players.length, r.absent); }
   const okOf = e => (e.ov ? !e.auto : e.auto);
 
+  /* cards about German words, TV or places: fine in German and English, left out in the other languages */
+  const HOME = new Set((window.C11Words || {}).home || []);
   function seenList() { return store.get(SEEN) || []; }
+  /* categories (cats.js); no choice = all of them mixed */
+  const CATS = { ...(window.C11Cats || {}) }, CKEYS = Object.keys(CATS), CAT = {};
+  for (const k of CKEYS) for (const id of CATS[k][3].split(/\s+/)) if (id) CAT[id] = k;
+  const PKEYS = Object.keys(PARTY.packs); // topics of the party mode work like categories
+  Object.assign(CATS, PARTY.packs);
+  for (const c of PARTY.cards) CAT[c.id] = c.pack;
+  const catName = k => tx([CATS[k][0], CATS[k][1]]), catTag = id => (CAT[id] ? `${CATS[CAT[id]][2]} ${catName(CAT[id])}` : '');
+  const cleanCats = v => (Array.isArray(v) ? [...CKEYS, ...PKEYS].filter(k => v.includes(k)) : []);
+  const homey = () => [S.lang, ...(net ? net.room.members.map(m => m.lang) : [])].every(l => !l || l === 'de' || l === 'en');
+  const deckFor = (cats, mode) => (mode === 'party' ? PARTY.cards.filter(c => !cats || !cats.length || cats.includes(c.pack)) : CARDS).filter(c => (homey() || !HOME.has(c.id)) && (!cats || !cats.length || cats.includes(CAT[c.id])));
+  const liveCats = () => CKEYS.filter(k => deckFor([k]).length); // some categories have no cards in some languages
+  /* what the setup form or the lobby says: game type, categories or topics, seconds per answer (0 = no limit) */
+  const cleanMode = v => (v === 'party' && PKEYS.length ? 'party' : 'quiz'), cleanLimit = v => Math.max(0, Math.min(600, Math.trunc(Number(v)) || 0));
+  const packKeys = online => PKEYS.filter(k => !(online && CATS[k][5])); // acting things out needs everybody in one room
+  const myPacks = online => cleanCats(S.setup.packs || PKEYS.filter(k => !CATS[k][4])).filter(k => packKeys(online).includes(k)); // adult topics only when chosen
+  const chosen = (online = !!net) => (cleanMode(S.setup.mode) === 'party' ? myPacks(online) : S.setup.pick ? cleanCats(S.setup.cats).filter(k => liveCats().includes(k)) : []);
+  const opts = online => ({ mode: cleanMode(S.setup.mode), cats: chosen(online), limit: cleanLimit(S.setup.limit) });
   function drawCard(avoid) {
     let seen = seenList().filter(id => BY[id]);
-    let pool = CARDS.filter(c => !seen.includes(c.id) && c.id !== avoid);
-    if (!pool.length) { seen = []; pool = CARDS.filter(c => c.id !== avoid); }
+    const fits = deckFor(S.game && S.game.cats, S.game && S.game.mode).filter(c => c.id !== avoid);
+    let pool = fits.filter(c => !seen.includes(c.id));
+    if (!pool.length) { seen = seen.filter(id => !fits.some(c => c.id === id)); pool = fits; }
     const c = pool[Math.floor(Math.random() * pool.length)];
     seen.push(c.id); store.set(SEEN, seen);
     return c;
@@ -258,11 +328,11 @@
     g.starter = g.round ? (g.starter + 1) % g.players.length : g.starter;
     for (let k = 0; k < g.players.length && absent.includes(g.starter); k++) g.starter = (g.starter + 1) % g.players.length;
     const c = drawCard(prev);
-    g.round = { cardId: c.id, pos: shuffle([...Array(N).keys()]), log: [], turn: g.starter, base: g.players.map(p => p.score), done: false, pending: null, absent };
+    g.round = { cardId: c.id, pos: shuffle([...Array(N).keys()]), log: [], turn: g.starter, base: g.players.map(p => p.score), done: false, pending: null, absent, since: Date.now() };
     if (net) g.round.openAt = Date.now() + SKIP_MS;
   }
   function startGame(names) {
-    S.game = { players: names.map(name => ({ name, score: 0 })), target: S.setup.target, roundNo: 0, starter: Math.floor(Math.random() * names.length), round: null, over: false };
+    S.game = { players: names.map(name => ({ name, score: 0 })), target: S.setup.target, ...opts(), roundNo: 0, starter: Math.floor(Math.random() * names.length), round: null, over: false };
     newRound();
     save(); render();
   }
@@ -275,10 +345,55 @@
     const r = S.game.round, d = derive(r);
     if (d.over) { r.done = true; r.turn = -1; }
     else r.turn = nextIn(d.st, from);
+    r.since = Date.now();
   }
-  function doAnswer(i, g) {
+  /* how long somebody thought about an answer; r.since = when their turn began. Very long means the game was left lying around: not counted */
+  const thought = r => { const ms = Date.now() - r.since; return ms >= 0 && ms <= 300000 ? ms : null; };
+  let away = 0;
+  function clock() { // the clock of the one-device game stands still while nobody is looking at it
+    const r = !net && S.game && S.game.round;
+    if (document.hidden || view !== 'play') away = away || Date.now();
+    else if (away) { if (r && r.since) r.since += Math.max(0, Date.now() - Math.max(away, r.since)); away = 0; }
+  }
+  /* time limit: who takes too long has passed. Guests get the time left from the host, clocks differ. */
+  function timeLeft() {
+    const g = S.game, r = g && g.round;
+    if (!r || g.over || !g.limit || r.done || r.pending != null || g.vote || r.held || (modal && modal.said)) return null;
+    if (net && net.role !== 'host') return net.dead ? net.dead - Date.now() : null;
+    return g.limit * 1000 - ((!net && away ? away : Date.now()) - r.since);
+  }
+  const tlHtml = () => (S.game.limit ? '<div class="tl" data-tl hidden><i></i><b></b></div>' : '');
+  function limitTick() {
+    const g = S.game, ms = timeLeft();
+    document.querySelectorAll('[data-tl]').forEach(el => {
+      el.hidden = ms == null; if (ms == null) return;
+      const n = Math.max(0, Math.ceil(ms / 1000));
+      el.firstChild.style.width = Math.max(0, Math.min(100, ms / g.limit / 10)) + '%'; el.lastChild.textContent = `${n} s`; el.classList.toggle('hurry', n <= 5);
+    });
+    if (ms == null || ms > 0 || (!net && away)) return;
+    const mine = net && g.round.turn === myP();
+    if (net && net.role !== 'host') { if (mine && net.late !== stamp()) { net.late = stamp(); if (modal && modal.type === 'answer') modal = null; render(); } return; }
+    if (net && !mine && ms > -1500) return; // the answer may still be on its way
+    const r = g.round;
+    if (modal && modal.type === 'answer') modal = null;
+    r.look = null; r.log.push({ t: 'p', p: r.turn, turn: r.turn, out: true });
+    advance(r.turn); save(); render();
+    if (r.done) setTimeout(() => document.getElementById('summary')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
+  }
+  setInterval(limitTick, 200);
+  let outSeen = '';
+  function outToast() {
+    const g = S.game, r = g && g.round, e = r && r.log[r.log.length - 1], key = e && e.out ? [g.gid || '', g.roundNo, r.log.length].join() : '';
+    if (key && key !== outSeen) toast(`⌛ ${pname(e.p)}: ${t('timeUp')}`);
+    outSeen = key;
+  }
+  function judged(a) { // party mode on one device: the group has decided, no extra dialog
+    const p = S.game.round.turn; doAnswer(a.i, a.g, a.ok, a.ms); closeVerdict();
+    toast(a.ok ? `👍 ${pname(p)}: +1` : `👎 ${pname(p)}: ${t('out')}`);
+  }
+  function doAnswer(i, g, ok, ms) {
     const r = S.game.round, card = BY[r.cardId];
-    r.log.push({ t: 'a', p: r.turn, i, g, auto: judge(card, i, g), ov: false, turn: r.turn });
+    r.log.push({ t: 'a', p: r.turn, i, g, auto: judge(card, i, g) || ok === true, ov: false, turn: r.turn, ms: ms === undefined ? thought(r) : ms });
     r.pending = r.log.length - 1;
     modal = { type: 'verdict' };
     save(); render();
@@ -302,7 +417,7 @@
     const r = S.game && S.game.round;
     if (!r || !r.log.length) return;
     const e = r.log.pop();
-    r.turn = e.turn; r.done = false; r.pending = null; modal = null;
+    r.turn = e.turn; r.done = false; r.pending = null; r.since = Date.now(); modal = null;
     derive(r);
     save(); render();
   }
@@ -310,7 +425,7 @@
     const r = S.game.round;
     if (r.log.length) return;
     const c = drawCard(r.cardId);
-    r.cardId = c.id; r.pos = shuffle([...Array(N).keys()]);
+    r.cardId = c.id; r.pos = shuffle([...Array(N).keys()]); r.since = Date.now();
     save(); render();
   }
   function finishRound() {
@@ -332,9 +447,10 @@
   const ov = document.getElementById('modal');
 
   function render() {
+    clock();
     document.documentElement.lang = S.lang;
-    document.getElementById('bLang').textContent = S.lang === 'de' ? 'EN' : 'DE';
-    document.getElementById('bLang').setAttribute('aria-label', S.lang === 'de' ? 'Switch to English' : 'Auf Deutsch umschalten');
+    document.getElementById('bLang').textContent = S.lang.toUpperCase();
+    document.getElementById('bLang').setAttribute('aria-label', `${t('lang')}: ${LANGS[S.lang][0]}`);
     document.getElementById('bMenu').textContent = t('menu');
     const bU = document.getElementById('bUndo'), daily0 = view === 'daily' && !spinning && !dRec(dDay());
     if (daily0) view = 'home';
@@ -361,6 +477,7 @@
     else if (g.over) { meta.textContent = ''; renderWinner(); }
     else renderGame();
     if (net && net.fast) setTimeout(() => net && fastTick());
+    if (view === 'play' && g) { limitTick(); outToast(); }
     if (net) { app.querySelectorAll('.recap details').forEach((d, i) => { d.open = !!openRecap[i]; }); netRendered(); }
     dSeen = dKey();
     document.title = net && g && !g.over && canPlay() ? '▶ ' + t('yours') + ' – Clever11' : TITLE;
@@ -370,7 +487,7 @@
   function renderSetup(online) {
     const s = S.setup;
     while (s.names.length < s.n) s.names.push('');
-    const left = CARDS.length - seenList().filter(id => BY[id]).length;
+    const deck = online ? deckFor() : deckFor(chosen(), cleanMode(S.setup.mode)), seen = new Set(seenList()), left = deck.filter(c => !seen.has(c.id)).length;
     app.innerHTML = `
       <section>
         <form class="panel lobby" id="setupForm">
@@ -384,15 +501,17 @@
           <div class="row"><span class="lbl">${t('target')}</span>
             <div class="chips">${[10, 15, 20, 30, 50].map(v => `<button type="button" class="chip" data-target="${v}" aria-pressed="${s.target === v}">${v}</button>`).join('')}
               <input type="number" id="tCustom" min="3" max="500" value="${s.target}" aria-label="${t('target')}"> <span>${t('points')}</span></div></div>
-          <button class="go" type="submit">${t('start')}</button>`}
+          ${optsHtml(true, opts())}
+          <button class="go" type="submit" ${noneChosen() ? 'disabled' : ''}>${t('start')}</button>`}
           <div class="sub"><button type="button" class="link" data-open="rules">${t('rules')}</button>
-            <span>${CARDS.length - left}/${CARDS.length} · ${left} ${t('cardsLeft')}</span>
+            <span>${left} / ${deck.length} ${t('cardsLeft')}</span>
             <button type="button" class="link" id="resetDeck">${t('resetDeck')}</button></div>
         </form>
       </section>`;
     app.querySelector('#resetDeck').onclick = () => { store.set(SEEN, []); render(); toast(t('deckReset')); };
     app.querySelectorAll('[data-open]').forEach(b => b.onclick = () => { modal = { type: b.dataset.open }; renderModal(); });
     if (online) return wireOnlineForm();
+    wireCats();
     app.querySelector('#pMinus').onclick = () => { if (s.n > 2) { s.n--; s.names.length = s.n; save(); render(); } };
     app.querySelector('#pPlus').onclick = () => { if (s.n < 8) { s.n++; save(); render(); } };
     app.querySelectorAll('.names input').forEach(inp => inp.oninput = () => { s.names[+inp.dataset.i] = inp.value; save(); });
@@ -400,10 +519,46 @@
     app.querySelector('#tCustom').onchange = e => { s.target = clampTarget(e.target.value); save(); render(); };
     app.querySelector('#setupForm').onsubmit = e => {
       e.preventDefault();
+      if (noneChosen()) return;
       const names = Array.from({ length: s.n }, (_, i) => (s.names[i] || '').trim() || `${t('player')} ${i + 1}`);
       startGame(names);
     };
   }
+
+  /* game type, questions, time limit; edit = false: just say what the host picked */
+  const LIMITS = [0, 10, 15, 20, 30, 45, 60];
+  function optsHtml(edit, R) {
+    const mode = cleanMode(R.mode), lim = cleanLimit(R.limit), name = v => (v ? `${v} s` : t('limOff'));
+    if (!edit) return `<div class="row"><span class="lbl">${t('mode')}</span><b>${t(mode)}</b></div>${catsHtml(false, cleanCats(R.cats), mode)}<div class="row"><span class="lbl">${t('limitL')}</span><b>${name(lim)}</b></div>`;
+    return `${PKEYS.length ? `<div class="row"><span class="lbl">${t('mode')}</span><div class="seg mix" role="group" aria-label="${t('mode')}">${['quiz', 'party'].map(m => `<button type="button" data-mode="${m}" aria-pressed="${m === mode}">${t(m)}</button>`).join('')}</div></div>
+      <p class="note catsum">${t(mode + 'Note')}</p>` : ''}
+      ${catsHtml(true, null, mode)}
+      <div class="row"><span class="lbl">${t('limitL')}</span><div class="chips">${LIMITS.map(v => `<button type="button" class="chip" data-lim="${v}" aria-pressed="${v === lim}">${name(v)}</button>`).join('')}</div></div>
+      ${lim ? `<p class="note catsum">${t('limNote')}</p>` : ''}`;
+  }
+  function catsHtml(edit, now, mode) {
+    const chips = (keys, mine) => `<div class="cats">${keys.map(k => `<button type="button" class="cat" data-cat="${k}" aria-pressed="${mine.includes(k)}"><span aria-hidden="true">${CATS[k][2]}</span><b>${esc(catName(k))}</b><small>${deckFor([k], mode).length}</small></button>`).join('')}</div>`;
+    if (mode === 'party') {
+      if (!edit) return `<div class="row"><span class="lbl">${t('topics')}</span><b>${now.map(k => `<span class="cattag">${CATS[k][2]} ${esc(catName(k))}</span>`).join(' ')}</b></div>`;
+      const mine = myPacks(!!net);
+      return `<span class="lbl">${t('topics')}</span>${chips(packKeys(!!net), mine)}<p class="note catsum" role="status">${mine.length ? `${deckFor(mine, mode).length} ${t('prompts')}` : t('topicNone')}</p>`;
+    }
+    const n = l => deckFor(l).length, q = l => `${n(l)} ${t('qN')}`;
+    if (!edit) return `<div class="row"><span class="lbl">${t('questions')}</span><b>${now.length ? now.map(k => `<span class="cattag">${CATS[k][2]} ${esc(catName(k))}</span>`).join(' ') : t('mixAll')}</b></div>`;
+    const pick = !!S.setup.pick, mine = cleanCats(S.setup.cats);
+    return `<div class="row"><span class="lbl">${t('questions')}</span>
+        <div class="seg mix" role="group" aria-label="${t('questions')}"><button type="button" data-mix="" aria-pressed="${!pick}">${t('mixAll')}</button><button type="button" data-mix="1" aria-pressed="${pick}">${t('mixPick')}</button></div></div>
+      ${pick ? chips(liveCats(), mine) : ''}
+      <p class="note catsum" role="status">${pick ? (mine.length ? `${mine.length} ${t(mine.length === 1 ? 'cat1' : 'catN')} · ${q(mine)}` : t('catNone')) : `${t('mixNote').replace('{n}', liveCats().length)} · ${q()}`}</p>`;
+  }
+  function wireCats(done) {
+    const set = (sel, change) => { change(); if (done) done(); save(); render(); app.querySelector(sel)?.focus({ preventScroll: true }); };
+    app.querySelectorAll('[data-mix]').forEach(b => b.onclick = () => set(`[data-mix="${b.dataset.mix}"]`, () => { S.setup.pick = !!b.dataset.mix; }));
+    app.querySelectorAll('[data-cat]').forEach(b => b.onclick = () => set(`[data-cat="${b.dataset.cat}"]`, () => { const k = b.dataset.cat, party = PKEYS.includes(k), l = party ? myPacks() : cleanCats(S.setup.cats); S.setup[party ? 'packs' : 'cats'] = l.includes(k) ? l.filter(x => x !== k) : [...l, k]; }));
+    app.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => set(`[data-mode="${b.dataset.mode}"]`, () => { S.setup.mode = b.dataset.mode; }));
+    app.querySelectorAll('[data-lim]').forEach(b => b.onclick = () => set(`[data-lim="${b.dataset.lim}"]`, () => { S.setup.limit = +b.dataset.lim; }));
+  }
+  const noneChosen = () => (cleanMode(S.setup.mode) === 'party' || !!S.setup.pick) && !chosen().length;
 
   const clampTarget = v => Math.max(3, Math.min(500, parseInt(v, 10) || 30));
   function heroWheel() {
@@ -419,7 +574,7 @@
   function renderGame() {
     const g = S.game, r = g.round, card = BY[r.cardId], d = derive(r);
     meta.innerHTML = `${t('round')} ${g.roundNo} · ${t('goal')} ${g.target}`;
-    const typeLabel = { tf: t('tf'), choice: t('text'), rank: t('rankT'), text: t('text'), num: t('num') }[card.type];
+    const typeLabel = { tf: t('tf'), choice: t('text'), rank: t('rankT'), text: t('text'), num: t('num'), party: t('partyT') }[card.type], party = card.type === 'party';
     const alone = !r.done && d.st.filter(x => x === 'in').length === 1 && g.players.length > 1;
 
     const waitChip = m => `<li class="pl out" style="--pc:var(--line)"><span class="pn">${esc(m.name)}</span><span class="pb">${t('nextIn')}</span></li>`;
@@ -442,8 +597,8 @@
 
     const wheel = wheelHtml(card, r.pos, oi => {
       const e = d.ans[oi];
-      return { e: e && { ok: okOf(e), void: e.void, who: e.p }, click: play && !e, sol: !!e || r.done,
-        cls: e ? (e.void ? 'void' : okOf(e) ? 'ok' : 'bad') : r.done ? 'rev' : (play ? 'open' : 'idle') + (net && r.look === oi ? ' look' : '') };
+      return { e: e && { ok: okOf(e), void: e.void, who: e.p }, click: play && !e, sol: party ? !!(e && e.g) : !!e || r.done, say: e && e.g,
+        cls: e ? (e.void ? 'void' : okOf(e) ? 'ok' : 'bad') : r.done ? (party ? 'idle' : 'rev') : (play ? 'open' : 'idle') + (net && r.look === oi ? ' look' : '') };
     });
 
     let hub;
@@ -467,9 +622,10 @@
       <section class="game">
         <ul class="players">${chips}</ul>
         <div class="qcard">
-          <p class="qtype">${esc(typeLabel)}</p>
+          <p class="qtype">${CAT[card.id] ? `<span class="qcat">${esc(catTag(card.id))}</span>` : ''}${esc(typeLabel)}</p>
           <h2 class="q">${esc(tx(card.q))}</h2>
           ${card.hint ? `<p class="hint">${esc(tx(card.hint))}</p>` : ''}
+          ${r.done ? '' : tlHtml()}
           ${(net ? mayPropose('skip') : !r.log.length && !r.done) ? `<button class="skip" id="bSkip" title="${esc(t('skipHint'))}">${t('skip')}${net ? ` (${t('byVote')})<span id="skLeft"></span>` : ''}</button>` : ''}
         </div>
         <div class="wheelwrap"><div class="wheel" id="wheel">
@@ -497,7 +653,7 @@
       const mark = !e || e.void ? '' : e.ok ? '<b class="mk ok">✓</b>' : '<b class="mk bad">✗</b>';
       const who = e && e.who != null ? `<i class="who" style="background:${col(e.who)}" title="${esc(pname(e.who))}"></i>` : '';
       const body = img ? `<img src="${ROOT}${esc(img.img)}" alt="" class="${img.img.includes('flag-') ? 'flag' : 'photo'}" draggable="false">` : `<span class="lt" style="font-size:${fit(txt)}em">${esc(txt)}</span>`;
-      return `<div class="lab ${sol ? 'has' : ''}${/just/.test(cls) ? ' just' : ''}" style="left:${x}%;top:${y}%;--k:${k}">${who}${mark}${body}${sol ? `<span class="sol">${solHtml(card, oi)}</span>` : ''}</div>`;
+      return `<div class="lab ${sol ? 'has' : ''}${/just/.test(cls) ? ' just' : ''}" style="left:${x}%;top:${y}%;--k:${k}">${who}${mark}${body}${sol ? `<span class="sol">${card.type === 'party' ? esc(at[k].say.length > 26 ? at[k].say.slice(0, 25) + '…' : at[k].say) : solHtml(card, oi)}</span>` : ''}</div>`;
     }).join('');
     return `<svg viewBox="-100 -100 200 200" class="wsvg">${slices}<circle r="33" class="hubbg"/>${extra || ''}</svg>${labels}`;
   }
@@ -523,7 +679,7 @@
   }
   function solHtml(card, i) {
     if (card.type === 'choice' && card.ch[0][3]) {
-      return [].concat(card.o[i][1]).map(k => { const c = card.ch.find(x => x[0] === k); return `<i class="sw" style="background:${c[3]}"></i>${esc(S.lang === 'de' ? c[1] : c[2])}`; }).join(' ');
+      return [].concat(card.o[i][1]).map(k => { const c = card.ch.find(x => x[0] === k); return `<i class="sw" style="background:${c[3]}"></i>${esc(chName(c))}`; }).join(' ');
     }
     const s = card.type === 'rank' ? `#${i + 1}` : solution(card, i);
     const inf = card.type === 'rank' ? ` · ${tx(card.o[i][1])}` : '';
@@ -538,8 +694,9 @@
     sizeWheel.ro.disconnect(); sizeWheel.ro.observe(w);
   }
 
+  const votesText = e => (e.y ? ` · ${t('jRes').replace('{y}', e.y[0]).replace('{n}', e.y[1])}` : '');
   function summaryHtml(card, d) {
-    const g = S.game, r = g.round;
+    const g = S.game, r = g.round, party = card.type === 'party';
     const rows = g.players.map((p, i) => {
       const st = d.st[i];
       if (st === 'absent') return '';
@@ -552,7 +709,7 @@
       return `<li class="${e.void ? 'void' : ok ? 'ok' : 'bad'}">
         <span class="dot" style="background:${col(e.p)}"></span>
         <span class="aw"><b>${esc(pname(e.p))}</b> – ${esc(labelText(card.o[e.i]) || '#' + (r.pos.indexOf(e.i) + 1))}<br>
-        <small>${t('given')}: ${esc(givenText(card, e.g))} · ${t('solution')}: ${esc(solution(card, e.i))}${e.ov ? ' · ' + t('overridden') : ''}</small></span>
+        <small>${t('given')}: ${esc(givenText(card, e.g))}${party ? votesText(e) : ` · ${t('solution')}: ${esc(solution(card, e.i))}`}${e.ov ? ' · ' + t('overridden') : ''}</small></span>
         ${e.void || (net && !mayPropose('flip', idx)) ? '' : `<button class="flip" data-flip="${idx}">${ok ? t('flipToBad') : t('flipToOk')}${net ? ` (${t('byVote')})` : ''}</button>`}</li>`;
     }).join('');
     return `<section class="summary" id="summary">
@@ -560,26 +717,25 @@
       <ul class="sumrows">${rows}</ul>
       <h4>${t('answers')}</h4>
       ${ans ? `<ul class="anslist">${ans}</ul>` : `<p>${t('none')}</p>`}
-      <h4>${t('allSol')}</h4>
+      ${party ? '' : `<h4>${t('allSol')}</h4>
       ${card.type === 'text' || card.type === 'choice' ? `<p class="note">${t('typosToo')}</p>` : ''}
-      <ul class="sollist">${card.o.map((o, i) => solRow(card, i)).join('')}</ul>
+      <ul class="sollist">${card.o.map((o, i) => solRow(card, i)).join('')}</ul>`}
       ${isHost() ? `<button class="go" id="sumNext">${t('nextRound')}</button>` : `<p class="big center">${t('waitHost')}</p>`}
     </section>`;
   }
 
-  /* every answer that counts for option i (exact spellings; typos are accepted on top) */
+  const WORDS = window.C11Words || {}, ONLY = Object.fromEntries(['de', 'en'].map(k => [k, new Set([...(WORDS[k] || []), ...(WORDS.nat || [])])])); // words of one language, not shown in the other
+  /* every answer that counts for option i, in the language on screen (other languages and typos are accepted on top) */
   function acceptedList(card, i) {
     const o = card.o[i];
+    const uniq = list => { const seen = new Set(); return list.filter(a => { const k = String(a).toLowerCase(); if (!a || seen.has(k)) return false; seen.add(k); return true; }); };
     if (card.type === 'text') {
-      let list = card.k ? flatAns(o[1].slice(0, card.k[i])) : flatAns(o[1]); // k: how many spellings are worth showing
-      if (Array.isArray(o[1][0]) && S.lang === 'en') list = [o[1][0][1], o[1][0][0], ...list.slice(2)];
-      const seen = new Set();
-      return list.filter(a => { const k = a.toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; });
+      const n = CODES.indexOf(S.lang), own = n < 2, first = o[1][0], other = Array.isArray(first) ? String(first[1 - n] ?? '').toLowerCase() : '', foreign = own ? ONLY[n ? 'de' : 'en'] : null;
+      const rest = o[1].slice(1, card.k ? card.k[i] + (own ? 0 : 1e3) : undefined).map(a => (Array.isArray(a) ? a[n] : own && a.toLowerCase() !== other && !foreign.has(a.toLowerCase()) ? a : ''));
+      return uniq([tx(first), ...rest]);
     }
     if (card.type === 'choice') {
-      const seen = new Set();
-      return [].concat(o[1]).flatMap(k => { const ch = card.ch.find(x => x[0] === k); return S.lang === 'de' ? chWords(ch) : [ch[2], ch[1], ...(ch[4] || [])]; })
-        .filter(a => { const k = a.toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; });
+      return uniq([].concat(o[1]).flatMap(k => { const ch = card.ch.find(x => x[0] === k), x = (ch[5] || {})[S.lang]; if (x) return x; const n = S.lang === 'de' ? 1 : 2; return [ch[n], ...(ch[4] || []).filter(a => !ONLY[n === 1 ? 'en' : 'de'].has(a.toLowerCase()))]; }));
     }
     return [solution(card, i)];
   }
@@ -591,15 +747,17 @@
       <span class="sa">${acc}${inf ? `<small>${esc(inf)}</small>` : ''}</span></li>`;
   }
 
+  let cheered = ''; // the titles pop in once per game
   function renderWinner() {
-    const g = S.game;
+    const g = S.game, stats = gameStats(g), aw = awards(g, stats.tot), key = [g.gid || '', g.roundNo, g.players.map(p => p.name + p.score).join()].join('|'), pop = cheered !== key;
+    cheered = key;
     const ranked = g.players.map((p, i) => ({ ...p, i })).sort((a, b) => b.score - a.score);
     app.innerHTML = `<section class="winner">
       ${heroWheel()}
       <h2><span style="color:${col(g.winner)}">${esc(g.players[g.winner].name)}</span> ${t('wins')}</h2>
-      <ol class="final">${ranked.map(p => `<li style="--pc:${col(p.i)}"><span class="dot"></span><b>${esc(p.name)}</b><span>${p.score} ${t('points')}</span></li>`).join('')}</ol>
+      <ol class="final ${pop ? 'pop' : ''}">${ranked.map((p, k) => `<li style="--pc:${col(p.i)};--d:${(.5 + k * .45).toFixed(2)}s"><span class="aemo" aria-hidden="true">${aw[p.i].e}</span><span class="awho"><b>${esc(p.name)}</b><em>${esc(aw[p.i].title)}</em><small>${esc(aw[p.i].why)}</small></span><span class="apts">${p.score} ${t(p.score === 1 ? 'point1' : 'points')}</span></li>`).join('')}</ol>
       ${isHost() ? `<div class="btns"><button class="go" id="bRematch">${t('rematch')}</button><button class="ghost" id="bNew">${net ? t('toLobby') : t('newGame')}</button></div>` : `<p class="big">${t('waitHost')}</p>`}
-      <section class="summary gsum">${gameSummaryHtml(g)}</section>
+      <section class="summary gsum">${gameSummaryHtml(g, stats)}</section>
     </section>`;
     if (!isHost()) return;
     app.querySelector('#bRematch').onclick = () => (net ? startOnline() : startGame(g.players.map(p => p.name)));
@@ -611,20 +769,122 @@
     const o = card.o[i], img = labelImg(o), txt = labelText(o);
     return (img ? `<img src="${ROOT}${esc(img.img)}" alt="" class="mini-${img.img.includes('flag-') ? 'flag' : 'photo'}">` : '') + (txt ? esc(txt) : '');
   }
-  function gameSummaryHtml(g) {
-    const n = g.players.length;
-    const H = (g.history || []).filter(h => BY[h.cardId]);
-    const tot = g.players.map(() => ({ right: 0, wrong: 0, lost: 0, passes: 0, best: 0, bestNo: 0 }));
-    const mistakes = [];
-    const rounds = H.map(h => {
-      const card = BY[h.cardId], a = analyze(h.log, n, [...(h.absent || []), ...g.players.map((p, i) => i).filter(i => i >= (h.n ?? n))]);
+  const secs = ms => `${(ms / 1000).toLocaleString(locale(), { maximumFractionDigits: 1, minimumFractionDigits: 1 })} s`;
+  /* everything the end of the game knows: numbers per player, finished rounds, mistakes, group facts */
+  function gameStats(g) {
+    const n = g.players.length, H = (g.history || []).filter(h => BY[h.cardId]), mistakes = [], every = [];
+    const tot = g.players.map(() => ({ right: 0, wrong: 0, lost: 0, passes: 0, best: 0, bestNo: 0, bank: 0, late: 0, flips: 0, typos: 0, cool: 0, slips: 0, outs: 0, long: 0, run: 0, streak: 0, tf: 0, times: [], quick: null, hasty: null, cats: {} }));
+    const rounds = H.map((h, no) => {
+      const card = BY[h.cardId], a = analyze(h.log, n, [...(h.absent || []), ...g.players.map((p, i) => i).filter(i => i >= (h.n ?? n))]), k = CAT[card.id];
+      let taken = 0, ok = 0;
       tot.forEach((s, p) => {
-        s.right += a.right[p]; s.wrong += a.wrong[p]; s.lost += a.lost[p]; s.passes += a.passes[p];
+        s.right += a.right[p]; s.wrong += a.wrong[p]; s.lost += a.lost[p]; s.passes += a.passes[p]; s.bank += a.banked[p];
         if (a.banked[p] > s.best) { s.best = a.banked[p]; s.bestNo = h.no; }
+        if (a.st[p] === 'out' && !a.lost[p] && !a.right[p]) s.slips++; // out with the very first answer
+        if (no >= H.length / 2) s.late += a.banked[p];
       });
-      h.log.forEach((e, idx) => { if (e.t === 'a' && !e.void && !okOf(e)) mistakes.push({ h, card, e, lost: a.lostAt[idx] || 0 }); });
-      return { h, card, a };
+      h.log.forEach((e, idx) => {
+        if (e.out) tot[e.p].outs++;
+        if (e.t !== 'a' || e.void) return;
+        if (card.type === 'party') tot[e.p].long = Math.max(tot[e.p].long, e.g.length);
+        const s = tot[e.p], good = okOf(e), c = k ? (s.cats[k] = s.cats[k] || { r: 0, w: 0 }) : null, x = { p: e.p, h, card, e, good };
+        every.push(x); if (good) ok++;
+        if (c) c[good ? 'r' : 'w']++;
+        s.run = good ? s.run + 1 : 0; s.streak = Math.max(s.streak, s.run);
+        if (good && taken >= N - 3) s.cool++; // only the last fields were left
+        if (good && card.type === 'tf') s.tf++;
+        if (good && e.ov) s.flips++;
+        if (good && !e.ov && (card.type === 'text' || card.type === 'choice')) { const m = M.check(e.g, card.type === 'text' ? flatAns(card.o[e.i][1]) : choiceAnswers(card, card.o[e.i][1])); if (m.ok && !m.exact) s.typos++; }
+        if (e.ms != null) { s.times.push(e.ms); if (good && (!s.quick || e.ms < s.quick.e.ms)) s.quick = x; if (!good && (!s.hasty || e.ms < s.hasty.e.ms)) s.hasty = x; }
+        if (!good) mistakes.push({ h, card, e, lost: a.lostAt[idx] || 0 });
+        taken++;
+      });
+      return { h, card, a, taken, ok };
     });
+    for (const s of tot) {
+      const l = Object.entries(s.cats), pct = c => c.r / (c.r + c.w);
+      s.tries = s.right + s.wrong; s.acc = s.tries ? s.right / s.tries : 0;
+      s.avg = s.times.length ? s.times.reduce((a, b) => a + b, 0) / s.times.length : null;
+      s.top = l.filter(([, c]) => c.r > 0).sort(([, a], [, b]) => (b.r - b.w) - (a.r - a.w) || pct(b) - pct(a) || b.r - a.r)[0] || null;
+      s.flop = l.filter(([k, c]) => c.w > 0 && (!s.top || k !== s.top[0])).sort(([, a], [, b]) => (b.w - b.r) - (a.w - a.r) || pct(a) - pct(b))[0] || null;
+    }
+    return { tot, rounds, mistakes, every, H };
+  }
+
+  /* Funny titles for the end: everybody gets exactly one, the one that sets them apart most from the others.
+   * [emoji, title, weight, value (the highest gets it), at least, reason] */
+  const times = n => (n === 1 ? t('once') : `${n}${t('nTimes')}`);
+  const AWARDS = [
+    ['⚡', ['Blitzbirne', 'Lightning Brain'], 1.2, s => (s.times.length > 2 ? 1000 / Math.max(s.avg, 300) : 0), 0.05, s => `Ø ${secs(s.avg)} ${t('perAnswer')}`],
+    ['🦥', ['Denkfaultier', 'Deep-Thinking Sloth'], 1, s => (s.times.length > 2 ? s.avg / 1000 : 0), 6, s => `Ø ${secs(s.avg)} ${t('perAnswer')}`],
+    ['📖', ['Wandelndes Lexikon', 'Walking Encyclopedia'], 3, s => (s.tries > 4 ? s.acc : 0), 0.6, s => `${Math.round(s.acc * 100)} % ${t('aRight')}`, 'quiz'],
+    ['🎤', ['Publikumsliebling', 'Crowd Favourite'], 3, s => (s.tries > 2 ? s.acc : 0), 0.6, s => t('aCrowd').replace('{n}', Math.round(s.acc * 100)), 'party'],
+    ['🍅', ['Tomatenmagnet', 'Tough Crowd'], 1, s => s.wrong, 2, s => t('aBooed').replace('{n}', times(s.wrong)), 'party'],
+    ['📜', ['Halber Roman', 'Half a Novel'], 0.9, s => s.long, 25, s => t('aLong').replace('{n}', s.long), 'party'],
+    ['😴', ['Schlafmütze', 'Sleepyhead'], 1.2, s => s.outs, 1, s => t('aSleep').replace('{n}', times(s.outs))],
+    ['🎰', ['Zockerseele', 'Born Gambler'], 1, s => s.lost, 3, s => t('aLost').replace('{n}', s.lost)],
+    ['🐔', ['Angsthase', 'Scaredy-Cat'], 1, s => s.passes, 2, s => t('aPassed').replace('{n}', times(s.passes))],
+    ['💥', ['Bruchlandung', 'Crash Landing'], 0.9, s => s.wrong, 3, s => t('aWrong').replace('{n}', times(s.wrong)), 'quiz'],
+    ['⚖️', ['Glück vor Gericht', 'Courtroom Charmer'], 1.1, s => s.flips, 1, s => t('aFlipped').replace('{n}', times(s.flips))],
+    ['🌭', ['Wurstfinger', 'Butterfingers'], 1, s => s.typos, 2, s => t('aTypo').replace('{n}', times(s.typos))],
+    ['🔥', ['Heißgelaufen', 'On Fire'], 1.1, s => s.streak, 4, s => t('aStreak').replace('{n}', s.streak)],
+    ['🧹', ['Staubsauger', 'Vacuum Cleaner'], 1, s => s.best, 3, s => t('aBest').replace('{n}', s.best)],
+    ['🤠', ['Schneller als das Hirn', 'Faster Than Their Brain'], 0.8, s => (s.hasty && s.hasty.e.ms < 5000 ? 5000 / Math.max(s.hasty.e.ms, 300) : 0), 1.2, s => t('aHasty').replace('{n}', secs(s.hasty.e.ms))],
+    ['🧊', ['Eiskalt', 'Ice Cold'], 1, s => s.cool, 2, s => t('aCool').replace('{n}', times(s.cool))],
+    ['🚀', ['Spätzünder', 'Late Bloomer'], 1, s => (s.bank > 4 ? s.late / s.bank : 0), 0.65, s => t('aLate').replace('{n}', Math.round(s.late / s.bank * 100))],
+    ['🌅', ['Frühstart', 'Early Bird'], 0.8, s => (s.bank > 4 ? 1 - s.late / s.bank : 0), 0.65, s => t('aEarly').replace('{n}', Math.round((1 - s.late / s.bank) * 100))],
+    ['🤓', ['Nerd-Alarm', 'Certified Nerd'], 1, s => (s.top ? s.top[1].r : 0), 4, s => t('aNerd').replace('{n}', times(s.top[1].r)).replace('{c}', catName(s.top[0]))],
+    ['🐿️', ['Sparhörnchen', 'Penny-Pinching Squirrel'], 1.2, s => (s.lost ? 0 : s.bank), 4, () => t('aSafe')],
+    ['🍌', ['Bananenschale', 'Banana Peel'], 1, s => s.slips, 2, s => t('aSlip').replace('{n}', times(s.slips))],
+    ['🔮', ['Orakel', 'Oracle'], 0.9, s => s.tf, 4, s => t('aTf').replace('{n}', times(s.tf))]
+  ];
+  const ONLYBEST = ['⚡', '🦥', '📖', '🎤', '🧹', '🔥'];
+  const SPARE = [['🎁', ['Wundertüte', 'Mystery Box'], 'aSpare1'], ['🥷', ['Unter dem Radar', 'Under the Radar'], 'aSpare2'], ['🛋️', ['Sofakissen', 'Couch Cushion'], 'aSpare3'], ['🍀', ['Kleeblatt', 'Four-Leaf Clover'], 'aSpare4'], ['🥔', ['Gemütliche Kartoffel', 'Comfy Potato'], 'aSpare5'], ['🦄', ['Einhorn', 'Unicorn'], 'aSpare6'], ['🧦', ['Einzelne Socke', 'Odd Sock'], 'aSpare7'], ['🛸', ['Von einem anderen Stern', 'From Another Planet'], 'aSpare8']];
+  function awards(g, tot) {
+    const out = g.players.map(() => null), used = new Set(), give = (p, k) => { const A = AWARDS[k]; used.add(k); out[p] = { e: A[0], title: tx(A[1]), why: A[5](tot[p]) }; };
+    const val = AWARDS.map(A => tot.map(s => { const v = (s.tries || s.outs) && (!A[6] || A[6] === cleanMode(g.mode)) ? A[3](s) : 0; return v >= A[4] ? v : 0; }));
+    const list = [];
+    val.forEach((v, k) => v.forEach((x, p) => {
+      if (!x) return;
+      const next = Math.max(0, ...v.filter((y, q) => q !== p)), raw = Math.max(0, ...tot.filter((s, q) => q !== p && s.tries).map(AWARDS[k][3])); // how far ahead of the next one
+      if (x >= next) list.push([AWARDS[k][2] * (x - Math.min(x, raw)) / x + 0.001, p, k]); else if (!ONLYBEST.includes(AWARDS[k][0])) list.push([(x - next) / next, p, k]); // second best: only if nothing better is left
+    }));
+    list.sort((a, b) => b[0] - a[0] || a[2] - b[2]);
+    for (const [, p, k] of list) if (!out[p] && !used.has(k)) give(p, k);
+    let i = g.roundNo || 0;
+    out.forEach((x, p) => { if (!x) { const A = SPARE[i++ % SPARE.length]; out[p] = { e: A[0], title: tx(A[1]), why: t(A[2]) }; } });
+    return out;
+  }
+
+  function factsHtml({ tot, rounds, every, mistakes }) {
+    if (every.length < 3) return '';
+    const li = (e, name, text) => `<li><span aria-hidden="true">${e}</span><span><small>${t(name)}</small><br>${text}</span></li>`, who = p => `<b style="--pc:${col(p)}">${esc(pname(p))}</b>`, out = [];
+    const asked = x => `<i>${esc(tx(x.card.q))}</i> ${optLabelHtml(x.card, x.e.i)}: ${quote(esc(givenText(x.card, x.e.g)))}`;
+    const right = every.filter(x => x.good).length, timed = every.filter(x => x.e.ms != null), sum = timed.reduce((a, x) => a + x.e.ms, 0), by = (l, f) => l.slice().sort((a, b) => f(a) - f(b))[0];
+    out.push(li('🧮', 'fAll', `<b>${every.length}</b>, ${t('fOf')} ${Math.round(right / every.length * 100)} % ${t('aRight')}`));
+    if (timed.length) {
+      out.push(li('⏱️', 'fAvg', `<b>${secs(sum / timed.length)}</b> · ${t('fSum')} ${mmss(sum)} min`));
+      const q = by(timed.filter(x => x.good), x => x.e.ms), l = by(timed, x => -x.e.ms);
+      if (q) out.push(li('⚡', 'fQuick', `${who(q.p)}, <b>${secs(q.e.ms)}</b> · ${asked(q)}`));
+      if (l && timed.length > 3) out.push(li('🐢', 'fSlow', `${who(l.p)}, <b>${secs(l.e.ms)}</b> · ${asked(l)}`));
+    }
+    const m = by(mistakes.filter(x => x.lost > 1), x => -x.lost);
+    if (m) out.push(li('💸', 'fDear', `${who(m.e.p)}, <b class="neg">−${m.lost}</b> · ${asked(m)}`));
+    const pc = x => x.ok / x.taken, R = rounds.filter(x => x.taken > 2), hard = by(R, pc), easy = by(R, x => -pc(x) - x.taken / 1000);
+    if (hard && pc(hard) < 1) out.push(li('🗿', 'fHard', `${esc(tx(hard.card.q))} <b>${hard.ok} / ${hard.taken}</b> ${t('aRight')}`));
+    if (easy && easy !== hard) out.push(li('🍰', 'fEasy', `${esc(tx(easy.card.q))} <b>${easy.ok} / ${easy.taken}</b> ${t('aRight')}`));
+    const all = {}; for (const s of tot) for (const k in s.cats) { all[k] = all[k] || [0, 0]; all[k][0] += s.cats[k].r; all[k][1] += s.cats[k].r + s.cats[k].w; }
+    const C = Object.entries(all).filter(([, v]) => v[1] > 2), best = by(C, ([, v]) => -v[0] / v[1] - v[1] / 1000);
+    if (C.length > 1) out.push(li('🤝', 'fCat', `<b>${esc(`${CATS[best[0]][2]} ${catName(best[0])}`)}</b>, ${Math.round(best[1][0] / best[1][1] * 100)} % ${t('aRight')}`));
+    return `<h4>${t('facts')}</h4><ul class="facts">${out.join('')}</ul>`;
+  }
+
+  function hallHtml({ every }) { // party mode: what the group liked, clearest votes first
+    const l = every.filter(x => x.good && x.e.g).sort((a, b) => (b.e.y ? b.e.y[0] - b.e.y[1] : 0) - (a.e.y ? a.e.y[0] - a.e.y[1] : 0)).slice(0, 12);
+    return l.length ? `<h4>${t('hall')}</h4><ul class="facts">${l.map(x => `<li><span aria-hidden="true">👍</span><span><small>${esc(tx(x.card.q))} · ${optLabelHtml(x.card, x.e.i)}</small><br><b>${esc(x.e.g)}</b> (${esc(pname(x.p))})</span></li>`).join('')}</ul>` : '';
+  }
+  function gameSummaryHtml(g, stats = gameStats(g)) {
+    const { tot, rounds, mistakes, H } = stats;
     const finished = g.over ? g.roundNo : g.roundNo - 1;
     const order = g.players.map((p, i) => i).sort((a, b) => g.players[b].score - g.players[a].score);
 
@@ -637,18 +897,23 @@
         <p class="calc">${s.right} ${t('sEarned')} − ${s.lost} ${t('sLost')}</p>
         <dl class="tiles">
           <div><dt>${t('sEarnedL')}</dt><dd>${s.right}</dd></div>
-          <div><dt>${t('sLostL')}</dt><dd class="neg">−${s.lost}</dd></div>
+          <div><dt>${t('sLostL')}</dt><dd class="${s.lost ? 'neg' : ''}">${s.lost ? '−' + s.lost : 0}</dd></div>
           <div><dt>${t('sWrong')}</dt><dd>${s.wrong}</dd></div>
           <div><dt>${t('sPass')}</dt><dd>${s.passes}</dd></div>
           <div><dt>${t('sAcc')}</dt><dd>${tries ? pct + ' %' : '–'}</dd></div>
           <div><dt>${t('sBest')}</dt><dd>${s.best ? `+${s.best} <small>(${t('round')} ${s.bestNo})</small>` : '–'}</dd></div>
+          <div><dt>${t('gAvg')}</dt><dd>${s.avg == null ? '–' : secs(s.avg)}</dd></div>
+          <div><dt>${t('gQuick')}</dt><dd>${s.quick ? secs(s.quick.e.ms) : '–'}</dd></div>
+          <div><dt>${t('gRun')}</dt><dd>${s.streak || '–'}</dd></div>
+          ${s.top ? `<div class="wide"><dt>${t('gTop')}</dt><dd>${CATS[s.top[0]][2]} ${esc(catName(s.top[0]))} <small>${s.top[1].r} ✓${s.top[1].w ? ` · ${s.top[1].w} ✗` : ''}</small></dd></div>` : ''}
+          ${s.flop ? `<div class="wide"><dt>${t('gFlop')}</dt><dd>${CATS[s.flop[0]][2]} ${esc(catName(s.flop[0]))} <small>${s.flop[1].r ? `${s.flop[1].r} ✓ · ` : ''}${s.flop[1].w} ✗</small></dd></div>` : ''}
         </dl></article>`;
     }).join('');
 
     const mist = mistakes.map(({ h, card, e, lost }) => `<li style="--pc:${col(e.p)}">
         <span class="dot"></span>
         <span><small>${t('round')} ${h.no} · ${esc(tx(card.q))}</small><br>
-        <b>${esc(pname(e.p))}</b> – ${optLabelHtml(card, e.i)}: „${esc(givenText(card, e.g))}“ · ${t('solution')}: <b>${esc(solution(card, e.i))}</b>
+        <b>${esc(pname(e.p))}</b> – ${optLabelHtml(card, e.i)}: ${quote(esc(givenText(card, e.g)))}${card.type === 'party' ? votesText(e) : ` · ${t('solution')}: <b>${esc(solution(card, e.i))}</b>`}
         ${lost ? `<em class="neg">−${lost}</em>` : ''}${e.ov ? ` <small>(${t('overridden')})</small>` : ''}</span></li>`).join('');
 
     const recap = rounds.map(({ h, card, a }) => {
@@ -659,10 +924,10 @@
         return `<span class="rc ${st}" style="--pc:${col(i)}">${esc(p.name)} ${v}</span>`;
       }).join('');
       const ev = h.log.map(e => {
-        if (e.t === 'p') return `<li class="pass"><span class="dot" style="background:${col(e.p)}"></span><span><b>${esc(pname(e.p))}</b> ${e.gone ? t('left') : t('passesAct')}</span></li>`;
+        if (e.t === 'p') return `<li class="pass"><span class="dot" style="background:${col(e.p)}"></span><span><b>${esc(pname(e.p))}</b> ${e.gone ? t('left') : e.out ? `⌛ ${t('timeUp')}` : t('passesAct')}</span></li>`;
         const ok = okOf(e);
         return `<li class="${e.void ? 'void' : ok ? 'ok' : 'bad'}"><span class="dot" style="background:${col(e.p)}"></span>
-          <span><b>${esc(pname(e.p))}</b> – ${optLabelHtml(card, e.i)}: „${esc(givenText(card, e.g))}“ ${e.void ? '' : ok ? '✓' : `✗ · ${esc(solution(card, e.i))}`}${e.ov ? ` <small>(${t('overridden')})</small>` : ''}</span></li>`;
+          <span><b>${esc(pname(e.p))}</b> – ${optLabelHtml(card, e.i)}: ${quote(esc(givenText(card, e.g)))} ${e.void ? '' : ok ? '✓' : card.type === 'party' ? '✗' : `✗ · ${esc(solution(card, e.i))}`}${votesText(e)}${e.ov ? ` <small>(${t('overridden')})</small>` : ''}</span></li>`;
       }).join('');
       return `<details><summary><b>${t('round')} ${h.no}</b> · ${esc(tx(card.q))}<span class="rcs">${res}</span></summary>
         ${ev ? `<ul class="anslist">${ev}</ul>` : `<p>${t('none')}</p>`}</details>`;
@@ -671,6 +936,8 @@
     return `<h3>${t('gameSum')}</h3>
       <p class="note">${finished} ${finished === 1 ? t('roundPlayed') : t('roundsPlayed')}${H.length < finished ? ` · ${t('historyGap')}` : ''}</p>
       <div class="pstats">${cards}</div>
+      ${g.mode === 'party' ? hallHtml(stats) : ''}
+      ${factsHtml(stats)}
       <h4>${t('allMistakes')} (${mistakes.length})</h4>
       ${mist ? `<ul class="mist">${mist}</ul>` : `<p>${t('noMistakes')}</p>`}
       <h4>${t('recap')}</h4>
@@ -690,7 +957,7 @@
     const sheet = ov.querySelector('.sheet');
     ov.hidden = false; document.body.classList.add('locked');
     // news from other players must not rebuild the answer box somebody is typing in
-    const r = g && g.round, key = shown === 'answer' ? ['a', r.cardId, modal.i, r.log.length, S.lang].join('|') : shown === 'verdict' ? ['v', g.roundNo, r.pending].join('|') : shown === 'dAnswer' ? ['d', modal.day, modal.i, S.lang].join('|') : ACCM[shown] ? [shown, modal.mode, modal.err, modal.busy, S.lang].join('|') : shown;
+    const r = g && g.round, key = shown === 'answer' ? ['a', r.cardId, modal.i, r.log.length, modal.said ? 's' : '', S.lang].join('|') : shown === 'verdict' ? ['v', g.roundNo, r.pending].join('|') : shown === 'dAnswer' ? ['d', modal.day, modal.i, S.lang].join('|') : ACCM[shown] ? [shown, modal.mode, modal.err, modal.busy, S.lang].join('|') : shown;
     const fresh = ov.dataset.key !== key;
     ov.dataset.key = key;
     if ((shown === 'answer' || shown === 'dAnswer' || ACCM[shown]) && !fresh) return;
@@ -705,7 +972,8 @@
       sheet.innerHTML = `<p class="big">${net && net.role === 'host' ? t('leaveHost') : t('leaveSure')}</p><div class="btns"><button class="go" id="yesLeave">${t('yesLeave')}</button><button class="ghost" data-close>${t('no')}</button></div>`;
       sheet.querySelector('#yesLeave').onclick = () => leaveRoom();
     }
-    else if (modal.type === 'rules') { sheet.innerHTML = `<div class="rules">${RULES[S.lang]}</div><button class="go" data-close>${t('close')}</button>`; }
+    else if (modal.type === 'lang') langModal(sheet);
+    else if (modal.type === 'rules') { sheet.innerHTML = `<div class="rules">${RULES[S.lang] || (PACK[S.lang] || {}).rules || RULES.en}</div><button class="go" data-close>${t('close')}</button>`; }
     else if (modal.type === 'credits') creditsModal(sheet);
     else if (modal.type === 'history') sheet.innerHTML = `<div class="gsum">${gameSummaryHtml(S.game)}</div><button class="go" data-close>${t('close')}</button>`;
     else if (modal.type === 'menu') menuModal(sheet);
@@ -749,11 +1017,30 @@
     inp.value = modal.draft || '';
     inp.oninput = () => { if (modal) modal.draft = inp.value; };
   }
+  /* party mode: online you type and the others vote; on one device you say it and the group taps the result.
+   * With a time limit "said" stops the clock before the discussion starts. */
+  function partyModal(sheet) {
+    const g = S.game, r = g.round, card = BY[r.cardId], i = modal.i, said = modal.said, talk = !net && (said || !g.limit);
+    sheet.innerHTML = `<p class="who2" style="--pc:${col(r.turn)}">${esc(pname(r.turn))} · ${t('yours')}</p>${said ? '' : tlHtml()}${optionHead(card, i)}
+      ${said ? (said.g ? `<p class="say">${esc(said.g)}</p>` : '') : `<form class="tin" id="tin"><input id="ansIn" maxlength="80" autocomplete="off" enterkeyhint="done" placeholder="${t(net ? 'placeholder' : 'sayPh')}">${talk ? '' : `<button class="go" type="submit">${t(net ? 'judgeNet' : 'said')}</button>`}</form>`}
+      ${talk ? `<p class="big center">${t('judgeQ')}</p><div class="tfb"><button class="tt" data-j="1">👍 ${t('counts')}</button><button class="tff" data-j="0">👎 ${t('countsNot')}</button></div><p class="note">${t('judgeNote')}</p>` : ''}
+      <button class="ghost" data-close>${t('cancel')}</button>`;
+    const f = sheet.querySelector('#tin'), inp = sheet.querySelector('#ansIn');
+    if (inp) { inp.value = modal.draft || ''; inp.oninput = () => { if (modal) modal.draft = inp.value; }; if (net) setTimeout(() => inp.focus(), 30); }
+    if (f) f.onsubmit = e => {
+      e.preventDefault(); const v = inp.value.trim();
+      if (net) { if (!v) { inp.focus(); return; } if (net.role === 'client') modal = null; act({ k: 'answer', i, g: v }); } else if (!talk) { modal.said = { g: v, ms: thought(r) }; renderModal(); limitTick(); }
+    };
+    sheet.querySelectorAll('[data-j]').forEach(b => b.onclick = () => act({ k: 'judge', i, g: said ? said.g : inp.value.trim(), ok: b.dataset.j === '1', ms: said ? said.ms : thought(r) }));
+    limitTick();
+  }
   function answerModal(sheet) {
     const g = S.game, r = g.round, card = BY[r.cardId], i = modal.i, d = derive(r);
-    sheet.innerHTML = `<p class="who2" style="--pc:${col(r.turn)}">${esc(pname(r.turn))} · ${t('yours')}</p>${optionHead(card, i)}${answerInput(card, new Set(Object.values(d.ans).map(e => e.i + 1)))}
+    if (card.type === 'party') { partyModal(sheet); return; }
+    setTimeout(limitTick);
+    sheet.innerHTML = `<p class="who2" style="--pc:${col(r.turn)}">${esc(pname(r.turn))} · ${t('yours')}</p>${tlHtml()}${optionHead(card, i)}${answerInput(card, new Set(Object.values(d.ans).map(e => e.i + 1)))}
       <button class="ghost" data-close>${t('cancel')}</button>`;
-    wireAnswer(sheet, card, v => { if (net && net.role === 'client') modal = null; act({ k: 'answer', i, g: v }); });
+    wireAnswer(sheet, card, v => { if (net && net.role === 'client') modal = null; act({ k: 'answer', i, g: v, ok: judge(card, i, v) }); });
   }
   function dailyAnswerModal(sheet) {
     const r = dRec(modal.day), card = BY[r.card], i = modal.i;
@@ -765,15 +1052,15 @@
 
   function verdictModal(sheet, fresh) {
     const r = S.game.round, card = BY[r.cardId], e = r.log[r.pending];
-    const ok = okOf(e), inf = info(card, e.i);
+    const ok = okOf(e), party = card.type === 'party', inf = party ? '' : info(card, e.i);
     const mayNext = !net || isHost() || e.p === myP(), mayFlip = !net || mayPropose('flip', r.pending);
     sheet.innerHTML = `<div class="verdict ${ok ? 'ok' : 'bad'}">
-        <p class="vbig">${ok ? '✓ ' + t('correct') : '✗ ' + t('wrong')}</p>
+        <p class="vbig">${party ? (ok ? '👍 ' + t('counts') : '👎 ' + t('countsNot')) : ok ? '✓ ' + t('correct') : '✗ ' + t('wrong')}</p>
         <p class="who2" style="--pc:${col(e.p)}">${esc(pname(e.p))}</p>
       </div>
       ${optionHead(card, e.i, true)}
       <dl class="vd"><dt>${t('given')}</dt><dd>${esc(givenText(card, e.g))}</dd>
-        <dt>${t('solution')}</dt><dd><b>${esc(solution(card, e.i))}</b>${inf ? `<br><small>${esc(inf)}</small>` : ''}</dd></dl>
+        ${party ? (e.y ? `<dt>${t('vote')}</dt><dd>${esc(votesText(e).slice(3))}</dd>` : '') : `<dt>${t('solution')}</dt><dd><b>${esc(solution(card, e.i))}</b>${inf ? `<br><small>${esc(inf)}</small>` : ''}</dd>`}</dl>
       ${e.ov ? `<p class="note">${t('overridden')}</p>` : ''}
       ${mayNext ? '' : `<p class="note">${esc(t('waitFor').replace('{n}', pname(e.p)))}</p>`}
       <div class="btns">${mayNext ? `<button class="go" id="vNext">${t('next')}</button>` : ''}${mayFlip ? `<button class="ghost" id="vFlip">${ok ? t('flipToBad') : t('flipToOk')}${net ? ` (${t('byVote')})` : ''}</button>` : ''}</div>`;
@@ -782,22 +1069,27 @@
     if (fresh) setTimeout(() => sheet.querySelector('#vNext')?.focus(), 30);
   }
 
+  const langPick = () => `<select id="langSel" class="langsel" aria-label="${t('lang')}">${CODES.map(c => `<option value="${c}" ${c === S.lang ? 'selected' : ''}>${LANGS[c][0]}</option>`).join('')}</select>`;
+  function langModal(sheet) {
+    sheet.innerHTML = `<h2>${t('lang')}</h2><div class="langs">${CODES.map(c => `<button class="${c === S.lang ? 'go' : 'ghost'}" data-lang="${c}" lang="${c}">${LANGS[c][0]}</button>`).join('')}</div><button class="ghost" data-close>${t('close')}</button>`;
+    sheet.querySelectorAll('[data-lang]').forEach(b => b.onclick = async () => { modal = null; renderModal(); await setLang(b.dataset.lang); });
+  }
   function menuModal(sheet) {
     const g = S.game;
     const wire = () => sheet.querySelector('#mRank')?.addEventListener('click', () => { modal = null; rkDay = ''; go('rank'); });
     setTimeout(wire);
     sheet.innerHTML = `<h2>${t('menu')}</h2><div class="menu">
-      <div class="seg wide" role="group"><button type="button" data-lang="de" aria-pressed="${S.lang === 'de'}">Deutsch</button><button type="button" data-lang="en" aria-pressed="${S.lang === 'en'}">English</button></div>
+      ${langPick()}
       ${view === 'play' && g && g.history && g.history.length ? `<button class="ghost" data-open="history">${t('history')}</button>` : ''}
       <button class="ghost" data-open="rules">${t('rules')}</button>
       ${CLOUD ? `<button class="ghost" id="mRank">${t('ranking')}</button>` : ''}
       <button class="ghost" data-open="credits">${t('credits')}</button>
-      ${CLOUD ? `<a class="ghost" href="${ROOT}datenschutz.html">${t('aPrivacy')}</a>` : ''}
+      ${CLOUD ? `<a class="ghost" href="${ROOT}datenschutz.html${S.lang === 'de' ? '' : '#en'}">${t('aPrivacy')}</a>` : ''}
       ${view === 'play' && g && !net ? `<button class="ghost" data-open="confirmNew">${t('newGame')}</button>` : ''}
       ${view === 'play' && net && g && isHost() ? `<button class="ghost" id="mLobby">${t('toLobby')}</button>` : ''}
       ${net ? `<button class="ghost" data-open="confirmLeave">${t('leave')}</button>` : ''}
       <button class="go" data-close>${t('close')}</button></div>`;
-    sheet.querySelectorAll('[data-lang]').forEach(b => b.onclick = () => { S.lang = b.dataset.lang; save(); render(); });
+    sheet.querySelector('#langSel').onchange = e => setLang(e.target.value);
     const ml = sheet.querySelector('#mLobby');
     if (ml) ml.onclick = () => { S.game = null; modal = null; save(); render(); };
   }
@@ -820,7 +1112,7 @@
   /* ================================================================ online rooms
    * The host's browser runs the game: the others send wishes ("act"), the host checks them, applies
    * them and sends the whole state back. net.js carries the encrypted messages. */
-  const NKEY = 'clever11.online.v1', NETV = 1, VOTE_SECS = 30, SKIP_MS = 5000, MAXP = 8;
+  const NKEY = 'clever11.online.v1', NETV = 2, VOTE_SECS = 30, SKIP_MS = 5000, MAXP = 8;
   const rid = () => [...crypto.getRandomValues(new Uint8Array(9))].map(b => b.toString(36).padStart(2, '0')).join('');
   const isHost = () => !net || net.role === 'host';
   const member = id => net.room.members.find(m => m.id === id);
@@ -833,13 +1125,13 @@
   function canPlay() {
     const g = S.game, r = g && g.round;
     if (!r || g.over || r.done) return false;
-    return !net || (r.turn === myP() && r.pending == null && !g.vote && !net.out && !r.held);
+    return !net || (r.turn === myP() && r.pending == null && !g.vote && !net.out && !r.held && net.late !== stamp());
   }
   const unanswered = r => !r.log.some(e => e.t === 'a');
   function mayPropose(v, x) {
     const g = S.game, r = g && g.round;
     if (!r || g.over || g.vote || net.out || myP() < 0) return false;
-    if (v === 'flip') { const e = r.log[x]; return !!e && e.t === 'a' && !e.void && !e.locked && (r.done || r.pending === x); }
+    if (v === 'flip') { const e = r.log[x]; return BY[r.cardId].type !== 'party' && !!e && e.t === 'a' && !e.void && !e.locked && (r.done || r.pending === x); }
     if (v === 'skip') return unanswered(r) && !r.done && !r.noSkip;
     const last = r.log[r.log.length - 1];
     return !!last && r.pending == null && !last.gone && isMember(last.p) && r.noUndo !== r.log.length;
@@ -850,6 +1142,7 @@
   function act(a) {
     if (!net) {
       if (a.k === 'answer') doAnswer(a.i, a.g);
+      else if (a.k === 'judge') judged(a);
       else if (a.k === 'pass') doPass();
       else if (a.k === 'next') closeVerdict();
       else if (a.k === 'round') finishRound();
@@ -890,8 +1183,9 @@
       else if (card.type === 'rank') { v = Number(v); if (!(v >= 1 && v <= N && Number.isInteger(v))) return; }
       else { v = String(v ?? '').trim().slice(0, 80); if (!v) return; }
       r.look = null;
-      if (unanswered(r) && Date.now() < r.openAt) { r.held = { p, i: a.i, g: v }; if (boss) modal = null; save(); render(); } // time to ask for a skip
-      else doAnswer(a.i, v);
+      if (unanswered(r) && Date.now() < r.openAt) { r.held = { p, i: a.i, g: v, ok: a.ok === true, ms: thought(r) }; if (boss) modal = null; save(); render(); } // time to ask for a skip
+      else if (card.type === 'party') openJudge(p, a.i, v, thought(r));
+      else doAnswer(a.i, v, a.ok);
     }
     else if (a.k === 'pass') { if (mine) { r.look = null; doPass(); } }
     else if (a.k === 'force') { if (boss && !r.done && r.pending == null && !memberOf(r.turn)?.on) { r.look = null; doPass(); } }
@@ -908,21 +1202,38 @@
     else if (a.v === 'undo') { if (!last || r.pending != null || last.gone || !isMember(last.p) || r.noUndo === r.log.length) return; }
     else return;
     r.look = null;
-    g.vote = { id: rid(), v: a.v, x: a.v === 'flip' ? a.x : null, by: p, yes: [p], no: [] };
+    g.vote = { id: rid(), v: a.v, x: a.v === 'flip' ? a.x : null, by: p, yes: [p], no: [], at: Date.now() };
     tally();
   }
+  function openJudge(p, i, g, ms) { // party mode: does the answer count? Everybody but its author votes
+    if (modal && modal.type === 'answer') modal = null;
+    S.game.round.look = null;
+    S.game.vote = { id: rid(), v: 'judge', x: null, by: p, i, g, ms, yes: [], no: [], at: Date.now() };
+    tally();
+  }
+  const jury = () => voters().filter(i => i !== S.game.vote.by);
   function castVote(p, a) {
     const v = S.game.vote;
+    if (v && v.v === 'judge' && v.by === p) return;
     if (!v || v.id !== a.id || v.yes.includes(p) || v.no.includes(p)) return;
     (a.y === true ? v.yes : v.no).push(p);
     tally();
   }
   function tally(timeUp) {
+    if (S.game.vote.v === 'judge') { // half of the votes are enough; after 30 seconds only the votes cast count
+      const g = S.game, v = g.vote, all = jury(), n = all.length, y = v.yes.filter(i => all.includes(i)).length, x = v.no.filter(i => all.includes(i)).length;
+      if (!timeUp && y * 2 < n && x * 2 <= n) { save(); render(); return; }
+      const ok = timeUp ? y >= x : y * 2 >= n;
+      delete g.vote; doAnswer(v.i, v.g, ok, v.ms);
+      const r = g.round; r.log[r.pending].y = [y, x]; save(); render();
+      return;
+    }
     const g = S.game, r = g.round, v = g.vote, all = voters(), n = all.length, need = needYes(n);
     v.yes = v.yes.filter(i => all.includes(i)); v.no = v.no.filter(i => all.includes(i));
     const pass = v.yes.length >= need;
     if (!pass && !timeUp && n - v.no.length >= need) { save(); render(); return; }
     delete g.vote;
+    if (r.since && v.at) r.since += Date.now() - v.at; // voting is not thinking time
     g.lastVote = { id: v.id, ok: pass, yes: v.yes.length, n };
     if (pass && v.v === 'flip') { const e = r.log[v.x]; e.ov = !e.ov; }
     else if (pass && v.v === 'undo') { undo(); return; }
@@ -935,7 +1246,7 @@
   function skipOnline() { // fresh card, fresh start: whoever had passed is back in
     const g = S.game, r = g.round, gone = r.log.filter(e => e.gone).map(e => e.p), c = drawCard(r.cardId);
     r.absent = [...new Set([...r.absent, ...gone])];
-    Object.assign(r, { cardId: c.id, pos: shuffle([...Array(N).keys()]), log: [], held: null, look: null, noSkip: false, noUndo: null, openAt: Date.now() + SKIP_MS });
+    Object.assign(r, { cardId: c.id, pos: shuffle([...Array(N).keys()]), log: [], held: null, look: null, noSkip: false, noUndo: null, since: Date.now(), openAt: Date.now() + SKIP_MS });
     const st = derive(r).st;
     r.turn = st[g.starter] === 'in' ? g.starter : nextIn(st, g.starter);
     modal = null; save(); render();
@@ -943,7 +1254,7 @@
   function release() { // host: show the first answer once the skip time is over
     const g = S.game, r = g && g.round;
     if (!r || !r.held || g.vote || Date.now() < r.openAt) return;
-    const h = r.held; r.held = null; doAnswer(h.i, h.g);
+    const h = r.held; r.held = null; if (BY[r.cardId].type === 'party') openJudge(h.p, h.i, h.g, h.ms); else doAnswer(h.i, h.g, h.ok, h.ms);
   }
   const waitSecs = () => Math.max(0, Math.ceil(((net.role === 'host' ? S.game.round.openAt : net.openAt) - Date.now()) / 1000)) || 0;
   function fastTick() {
@@ -959,7 +1270,7 @@
   function startOnline() {
     const ms = net.room.members;
     if (ms.length < 2) return;
-    S.game = { gid: rid(), players: ms.map(m => ({ id: m.id, name: m.name, score: 0 })), target: net.room.target, roundNo: 0, starter: Math.floor(Math.random() * ms.length), round: null, over: false };
+    S.game = { gid: rid(), players: ms.map(m => ({ id: m.id, name: m.name, score: 0 })), target: net.room.target, mode: cleanMode(net.room.mode), cats: cleanCats(net.room.cats), limit: cleanLimit(net.room.limit), roundNo: 0, starter: Math.floor(Math.random() * ms.length), round: null, over: false };
     modal = null; newRound(); save(); render();
     window.scrollTo({ top: 0 });
   }
@@ -970,6 +1281,7 @@
     net.room.members = net.room.members.filter(m => m.id !== id);
 
     const r = g && !g.over && p >= 0 ? g.round : null;
+    if (g && g.vote && g.vote.v === 'judge' && g.vote.by === p) delete g.vote;
     if (r && !r.done) {
       const turn = r.turn === p;
       if (r.held && r.held.p === p) r.held = null;
@@ -984,11 +1296,13 @@
   }
 
   /* ---------------- host: messages */
+  /* the host's device judges the answers, so it needs the languages of all the others too */
+  function speaks(m, lang) { if (typeof lang === 'string' && Object.hasOwn(LANGS, lang) && m.lang !== lang) { m.lang = lang; save(); } if (m.lang) loadLang(m.lang); }
   function hostMsg(kind, o) {
     if (kind !== 'u' || !o || typeof o.id !== 'string') return;
     const id = o.id.slice(0, 40), m = member(id), deny = err => net.link.send('h', { to: id, err });
     if (id === net.id) return;
-    if (m) { net.seen[id] = Date.now(); if (!m.on) { m.on = true; save(); render(); } }
+    if (m) { net.seen[id] = Date.now(); if (!m.on) { m.on = true; save(); render(); } speaks(m, o.lang); }
     if (o.m === 'join') {
       if (o.v !== NETV) return deny('version');
       if (net.banned.some(b => b.id === id)) return deny('banned');
@@ -998,7 +1312,7 @@
         const base = name.slice(0, 15), old = S.game && S.game.players.find(p => p.id === id);
         while (net.room.members.some(x => x.name === name)) name = base + ' ' + k++;
         net.seen[id] = Date.now();
-        net.room.members.push({ id, name: old ? old.name : name, on: true });
+        const neu = { id, name: old ? old.name : name, on: true }; net.room.members.push(neu); speaks(neu, o.lang);
         save(); render();
       } else broadcast();
     } else if (!m) return;
@@ -1013,7 +1327,7 @@
     const g = S.game, r = g && g.round;
     if (!r) return { game: g };
     const { held, openAt, ...round } = r;
-    return { wait: Math.max(0, openAt - Date.now()), game: { ...g, round: held ? { ...round, held: { p: held.p } } : round } };
+    return { wait: Math.max(0, openAt - Date.now()), left: g.limit ? timeLeft() : null, game: { ...g, round: held ? { ...round, held: { p: held.p } } : round } };
   }
   function broadcast() {
     if (!net || net.role !== 'host' || net.bc) return;
@@ -1044,6 +1358,7 @@
     if (!st) return;
     const was = S.game && S.game.round, wasNo = S.game && S.game.roundNo, wasDone = was && was.done;
     net.openAt = Date.now() + Math.max(0, Math.min(SKIP_MS, Number(o.wait) || 0));
+    net.dead = o.left == null || !Number.isFinite(+o.left) ? 0 : Date.now() + Math.max(-2000, Math.min(600000, +o.left));
     net.seq = o.seq; net.hostId = String(o.host);
     const inNow = st.room.members.some(m => m.id === net.id);
     if (!inNow) { if (net.in) leaveRoom(t('banned'), true); return; } // not registered yet, or removed
@@ -1060,7 +1375,7 @@
     else if (view === 'play' && r && S.game.roundNo !== wasNo) window.scrollTo({ top: 0, behavior: 'smooth' });
   }
   function sawHost() { net.hostSeen = Date.now(); if (net.quiet) { net.quiet = false; netbar(); } }
-  const hello = () => net && net.link && net.link.send('u', { m: 'join', id: net.id, name: net.name, v: NETV });
+  const hello = () => net && net.link && net.link.send('u', { m: 'join', id: net.id, name: net.name, v: NETV, lang: S.lang });
 
   /* the state comes from another person's browser: keep only what the game expects */
   function cleanState(o) {
@@ -1069,26 +1384,27 @@
       const s = (v, n) => String(v ?? '').slice(0, n), arr = (v, n) => { if (!Array.isArray(v)) throw 0; return v.slice(0, n); };
       const ints = (v, n) => arr(v || [], n).map(int), opt = v => (v == null ? null : int(v));
       const members = arr(o.room.members, MAXP).map(m => ({ id: s(m.id, 40), name: s(m.name, 24), on: !!m.on }));
-      const room = { max: int(o.room.max), target: int(o.room.target), members };
+      const room = { max: int(o.room.max), target: int(o.room.target), mode: cleanMode(o.room.mode), cats: cleanCats(o.room.cats), limit: cleanLimit(o.room.limit), members };
       if (!o.game) return { room, game: null };
       const G = o.game, players = arr(G.players, 60).map(p => ({ id: s(p.id, 40), name: s(p.name, 24), score: int(p.score) })), n = players.length;
       const who = v => { v = int(v); if (v < 0 || v >= n) throw 0; return v; };
       const log = (l, card) => arr(l, 200).map(e => {
         const b = { t: e.t === 'a' ? 'a' : 'p', p: who(e.p), turn: int(e.turn) };
-        if (b.t === 'p') { if (e.gone) b.gone = true; return b; }
+        if (b.t === 'p') { if (e.gone) b.gone = true; if (e.out) b.out = true; return b; }
         const i = int(e.i); if (!card.o[i]) throw 0;
-        return { ...b, i, g: typeof e.g === 'boolean' || typeof e.g === 'number' ? e.g : s(e.g, 80), auto: !!e.auto, ov: !!e.ov, void: !!e.void, locked: !!e.locked };
+        return { ...b, i, g: typeof e.g === 'boolean' || typeof e.g === 'number' ? e.g : s(e.g, 80), auto: !!e.auto, ov: !!e.ov, ms: opt(e.ms), void: !!e.void, locked: !!e.locked, ...(e.y ? { y: ints(e.y, 2) } : {}) };
       });
       const cardOf = id => { const c = BY[id]; if (!c) throw 0; return c; };
       const R = G.round, card = cardOf(R.cardId), rlog = log(R.log, card), pos = ints(R.pos, N);
       if (pos.length !== N || new Set(pos).size !== N || pos.some(i => !card.o[i])) throw 0;
       const round = { cardId: card.id, pos, log: rlog, done: !!R.done, turn: R.done ? -1 : who(R.turn), base: ints(R.base, 60), absent: ints(R.absent, 60), pending: opt(R.pending), look: opt(R.look), held: R.held ? { p: who(R.held.p) } : null, noSkip: !!R.noSkip, noUndo: opt(R.noUndo) };
       if (round.pending != null && rlog[round.pending]?.t !== 'a') throw 0;
-      const game = { gid: s(G.gid, 40), players, target: int(G.target), roundNo: int(G.roundNo), over: !!G.over, winner: G.over ? who(G.winner) : null, tieNote: !!G.tieNote, round,
+      const game = { gid: s(G.gid, 40), players, target: int(G.target), mode: cleanMode(G.mode), cats: cleanCats(G.cats), limit: cleanLimit(G.limit), roundNo: int(G.roundNo), over: !!G.over, winner: G.over ? who(G.winner) : null, tieNote: !!G.tieNote, round,
         history: arr(G.history || [], 500).filter(h => BY[h.cardId]).map(h => ({ no: int(h.no), cardId: s(h.cardId, 60), log: log(h.log, BY[h.cardId]), n: int(h.n), absent: ints(h.absent, 60) })) };
       if (G.vote) {
         const v = G.vote, x = opt(v.x); if (v.v === 'flip' && rlog[x]?.t !== 'a') throw 0;
         game.vote = { id: s(v.id, 40), v: s(v.v, 8), x, by: who(v.by), yes: ints(v.yes, 60), no: ints(v.no, 60) };
+        if (v.v === 'judge') { game.vote.i = int(v.i); game.vote.g = s(v.g, 80); if (!card.o[game.vote.i]) throw 0; }
       }
       if (G.lastVote) game.lastVote = { id: s(G.lastVote.id, 40), ok: !!G.lastVote.ok, yes: int(G.lastVote.yes), n: int(G.lastVote.n) };
       return { room, game };
@@ -1110,8 +1426,8 @@
     const h = o.role === 'host', me = { id: o.id || (S.device = S.device || rid()), name: o.name };
     stash = S.game;
     net = { role: o.role, code: o.code, ...me, seq: 0, out: null, up: false, in: h, born: Date.now(), hostSeen: 0, looks: {}, seen: {}, banned: o.banned || [], ack: o.ack || {},
-      room: o.room || { max: Math.max(2, Math.min(MAXP, S.setup.seats || 4)), target: S.setup.target, members: h ? [{ ...me, on: true }] : [] } };
-    if (h) for (const m of net.room.members) net.seen[m.id] = Date.now();
+      room: o.room || { max: Math.max(2, Math.min(MAXP, S.setup.seats || 4)), target: S.setup.target, ...opts(true), members: h ? [{ ...me, on: true }] : [] } };
+    if (h) for (const m of net.room.members) { net.seen[m.id] = Date.now(); if (m.lang) loadLang(m.lang); }
     S.game = h ? o.game || null : null;
     modal = null;
     history.replaceState(history.state, '', '#' + net.code);
@@ -1139,7 +1455,7 @@
       if (ch) { save(); render(); }
       if (g && g.vote && voteLeft() <= 0) tally(true);
     } else {
-      if (net.in) { if (net.n % 6 === 0) net.link.send('u', { m: 'ping', id: net.id }); } else if (net.n % 4 === 0) hello();
+      if (net.in) { if (net.n % 6 === 0) net.link.send('u', { m: 'ping', id: net.id, lang: S.lang }); } else if (net.n % 4 === 0) hello();
       if (net.out && now - net.out.last > 2500) { if (net.out.tries < 6) sendOut(); else { net.out = null; net.sig = ''; hello(); toast(t('notSent')); render(); } }
       const quiet = net.in && now - net.hostSeen > 20000 && !nap;
       if (quiet !== !!net.quiet) { net.quiet = quiet; netbar(); }
@@ -1259,11 +1575,13 @@
     app.innerHTML = `<section class="panel lobby">${roomHtml()}
         <div class="row"><span class="lbl">${t('target')}</span>${h ? `<div class="chips">${[10, 15, 20, 30, 50].map(v => `<button type="button" class="chip" data-target="${v}" aria-pressed="${R.target === v}">${v}</button>`).join('')}
           <input type="number" id="lTarget" min="3" max="500" value="${R.target}" aria-label="${t('target')}" style="width:84px"> <span>${t('points')}</span></div>` : `<b>${R.target} ${t('points')}</b>`}</div>
-        ${h ? `<button class="go" id="lStart" ${R.members.length < 2 ? 'disabled' : ''}>${t('start')}</button>${R.members.length < 2 ? `<p class="note">${t('needTwo')}</p>` : ''}` : `<p class="big center">${t('waitHostStart')}</p>`}
+        ${optsHtml(h, h ? opts() : R)}
+        ${h ? `<button class="go" id="lStart" ${R.members.length < 2 || noneChosen() ? 'disabled' : ''}>${t('start')}</button>${R.members.length < 2 ? `<p class="note">${t('needTwo')}</p>` : ''}` : `<p class="big center">${t('waitHostStart')}</p>`}
         <button class="ghost" id="lLeave">${t('leave')}</button></section>`;
     wireRoom(app);
     app.querySelector('#lLeave').onclick = () => { modal = { type: 'confirmLeave' }; renderModal(); };
     if (!h) return;
+    wireCats(() => { Object.assign(net.room, opts()); });
     const setT = v => { net.room.target = S.setup.target = clampTarget(v); save(); render(); };
     app.querySelectorAll('[data-target]').forEach(b => b.onclick = () => setT(b.dataset.target));
     const tf = app.querySelector('#lTarget'); tf.onchange = () => setT(tf.value);
@@ -1275,13 +1593,24 @@
     wireRoom(sheet);
   }
   function voteModal(sheet) {
-    const g = S.game, r = g.round, v = g.vote, card = BY[r.cardId], me = myP(), all = voters(), e = v.v === 'flip' ? r.log[v.x] : null;
+    const g = S.game, r = g.round, v = g.vote, card = BY[r.cardId], me = myP();
+    if (v.v === 'judge') {
+      const voted = v.yes.includes(me) || v.no.includes(me), all = jury();
+      sheet.innerHTML = `<div class="vtop"><h2>${t('judgeQ')}</h2><b id="vLeft">${Math.max(0, voteLeft())} ${t('secs')}</b></div>
+        <p class="who2" style="--pc:${col(v.by)}">${esc(pname(v.by))}</p>${optionHead(card, v.i)}<p class="say">${esc(v.g)}</p>
+        <ul class="votes">${all.map(i => `<li style="--pc:${col(i)}">${v.yes.includes(i) || v.no.includes(i) ? '✉️' : '…'} ${esc(pname(i))}</li>`).join('')}</ul>
+        ${me === v.by || me < 0 ? `<p class="big center">${t('judgeWait')}</p>` : voted || net.out ? `<p class="big center">${t('vMine')}</p>` : `<div class="tfb"><button class="tt" data-y="1">👍 ${t('counts')}</button><button class="tff" data-y="0">👎 ${t('countsNot')}</button></div>`}
+        <p class="note">${t('judgeTie')}</p>`;
+      sheet.querySelectorAll('[data-y]').forEach(b => b.onclick = () => act({ k: 'vote', id: v.id, y: b.dataset.y === '1' }));
+      return;
+    }
+    const all = voters(), e = v.v === 'flip' ? r.log[v.x] : null;
     const key = v.v === 'undo' ? 'vUndo' : v.v === 'skip' ? 'vSkip' : okOf(e) ? 'vFlipBad' : 'vFlipOk';
     const title = t(key).replace('{a}', () => pname(v.by)).replace('{b}', () => (e ? pname(e.p) : ''));
     const last = r.log[r.log.length - 1];
     let ctx = '';
     if (e) ctx = `${optionHead(card, e.i, true)}<dl class="vd"><dt>${t('given')}</dt><dd>${esc(givenText(card, e.g))}</dd><dt>${t('solution')}</dt><dd><b>${esc(solution(card, e.i))}</b></dd></dl>`;
-    else if (v.v === 'undo' && last) ctx = `<p class="mq">${t('lastAct')}: ${esc(pname(last.p))} ${last.t === 'p' ? t('passesAct') : `– ${esc(labelText(card.o[last.i]))}: „${esc(givenText(card, last.g))}“`}</p>`;
+    else if (v.v === 'undo' && last) ctx = `<p class="mq">${t('lastAct')}: ${esc(pname(last.p))} ${last.t === 'p' ? t('passesAct') : `– ${esc(labelText(card.o[last.i]))}: ${quote(esc(givenText(card, last.g)))}`}</p>`;
     else ctx = `<p class="mq">${esc(tx(card.q))}</p>`;
     const voted = v.yes.includes(me) || v.no.includes(me);
     sheet.innerHTML = `<div class="vtop"><h2>${t('vote')}</h2><b id="vLeft">${Math.max(0, voteLeft())} ${t('secs')}</b></div>
@@ -1298,7 +1627,7 @@
   /* ================================================================ daily game
    * One card per day (German time), the same for everyone, one attempt, one clock for all 11 slices.
    * Without a login everything stays on this device; with one, account.js keeps a copy in the account and enters the ranking. */
-  const DKEY = 'clever11.daily.v1', AKEY = 'clever11.account.v1', DAY1 = '2026-12-23', LIMIT = N * 30000;
+  const DKEY = 'clever11.daily.v1', AKEY = 'clever11.account.v1', GKEY = 'clever11.guest.v1', DAY1 = '2026-12-23', LIMIT = N * 30000;
   const CLOUD = window.C11Acc && window.C11Acc.on ? window.C11Acc : null;
   let acc = CLOUD ? store.get(AKEY) : null; // {uid, mail, pw, name}: who is logged in on this device
   let D = null;
@@ -1316,14 +1645,14 @@
   const berlin = () => Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Berlin', hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' }).formatToParts(new Date()).map(p => [p.type, p.value]));
   const today = () => { const b = berlin(); return `${b.year}-${b.month}-${b.day}`; };
   const toMidnight = () => { const b = berlin(); return 86400 - (+b.hour * 3600 + +b.minute * 60 + +b.second); };
-  const dayText = (d, o) => new Intl.DateTimeFormat(S.lang === 'de' ? 'de-DE' : 'en-GB', { timeZone: 'UTC', ...(o || { weekday: 'long', day: 'numeric', month: 'long' }) }).format(dayMs(d));
+  const dayText = (d, o) => new Intl.DateTimeFormat(locale(), { timeZone: 'UTC', ...(o || { weekday: 'long', day: 'numeric', month: 'long' }) }).format(dayMs(d));
   const hash = s => { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.codePointAt(0), 16777619); h = Math.imul(h ^ h >>> 15, 2246822507); return (h ^ h >>> 13) >>> 0; };
   /* The first days have cards of their own (daily/001.js …), loaded only when their day has come; after that the deck is used. */
-  const PLANNED = 100, DAYV = 1, planned = d => dayNo(d) >= 1 && dayNo(d) <= PLANNED, DC = {}, asked = {};
+  const PLANNED = 100, DAYV = 2, planned = d => dayNo(d) >= 1 && dayNo(d) <= PLANNED, DC = {}, asked = {};
   window.C11Day = (n, code) => {
     const b = Uint8Array.from(atob(code), (c, i) => c.charCodeAt(0) ^ 'Clever11'.charCodeAt(i % 8) ^ (i & 63));
     const c = JSON.parse(new TextDecoder().decode(b));
-    DC[n] = c; BY[c.id] = c;
+    DC[n] = c; BY[c.id] = c; for (const l in PACK) localize(c, l);
   };
   function loadDay(d) { // true as soon as the day's card is there, false if it can't be loaded
     const n = dayNo(d);
@@ -1337,7 +1666,7 @@
     }));
   }
   function dailyPick(d) { // same card and same slice order on every device; null while the card isn't loaded
-    const ids = CARDS.map(c => c.id).sort((a, b) => hash('d11' + a) - hash('d11' + b) || (a < b ? -1 : 1)), L = ids.length;
+    const ids = CARDS.map(c => c.id).filter(id => !HOME.has(id)).sort((a, b) => hash('d11' + a) - hash('d11' + b) || (a < b ? -1 : 1)), L = ids.length;
     let x = hash('pos' + d) || 1;
     const rnd = () => { x ^= x << 13; x ^= x >>> 17; x ^= x << 5; return (x >>> 0) / 4294967296; };
     const pos = [...Array(N).keys()];
@@ -1374,7 +1703,7 @@
     const avg = f => (n ? rs.reduce((a, r) => a + f(r), 0) / n : 0);
     return { n, streak: now, longest: best, avg: avg(r => r.score), time: avg(r => r.ms), top: n ? Math.max(...rs.map(r => r.score)) : 0, dist };
   }
-  const oneDigit = v => v.toLocaleString(S.lang === 'de' ? 'de-DE' : 'en-GB', { maximumFractionDigits: 1 });
+  const oneDigit = v => v.toLocaleString(locale(), { maximumFractionDigits: 1 });
   const days = n => `${n} ${n === 1 ? t('day') : t('days')}`;
 
   function dAnswer(i, g) { // g === null: "I don't know"
@@ -1412,7 +1741,7 @@
       </section>`;
     if (r) r.last = null; // announce each result once
     sizeWheel();
-    wireSlices(i => { modal = { type: 'dAnswer', i, day: d }; renderModal(); });
+    wireSlices(i => { if (!dRec(d)) return; modal = { type: 'dAnswer', i, day: d }; renderModal(); }); // not while the wheel is still spinning
     dailyClock();
   }
   function dailyClock() {
@@ -1427,7 +1756,7 @@
   const praise = s => t('praise')[s === N ? 0 : s >= 9 ? 1 : s >= 7 ? 2 : s >= 5 ? 3 : 4];
   function shareText(d, r) {
     const grid = r.pos.map(i => (r.a[i] && r.a[i].ok ? '🟩' : r.a[i] ? '🟥' : '⬜')).join('');
-    return `Clever11 #${dayNo(d)} · ${r.score}/${N} · ${mmss(r.ms)}\n${grid}\n${location.href.split(/[?#]/)[0]}`;
+    return `Clever11 ${t('dailyTitle')} #${dayNo(d)}: ${r.score}/${N}\n${grid}\n${ROOT}`; // the start page opens in the reader's own language
   }
   async function shareDaily(d) {
     const text = shareText(d, dRec(d));
@@ -1471,6 +1800,7 @@
   const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
   const device = (x, y, rot, s) => `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})"><rect x="-26" y="-42" width="52" height="84" rx="9" fill="#17172b"/><rect x="-21" y="-35" width="42" height="68" rx="4" fill="#fff"/><g transform="scale(.19)">${SLICE.map((c, k) => `<path d="${slicePath(k, 98, 34)}" fill="${c}"/>`).join('')}</g></g>`;
   const ART = {
+    share: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3.500M7.500 7.500 12 3l4.500 4.500M5 12v7.500h14V12" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     online: `<svg viewBox="0 0 150 90" aria-hidden="true">${device(28, 50, -14, .8)}${device(122, 50, 14, .8)}${device(75, 45, 0, .98)}</svg>`,
     local: `<svg viewBox="0 0 150 90" aria-hidden="true">${device(75, 47, 90, 1.5)}</svg>`,
     rank: '<svg viewBox="0 0 72 48" aria-hidden="true"><g stroke="#17172b" stroke-width="3" stroke-linejoin="round"><path d="M3 24h22v22H3z" fill="#fff"/><path d="M47 30h22v16H47z" fill="#fff"/><path d="M25 12h22v34H25z" fill="#ffd43b"/></g><path d="M33 24.5 37 22v16" fill="none" stroke="#17172b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'
@@ -1485,29 +1815,30 @@
   function renderHome() {
     const d = dDay(), r = dRec(d), st = dStats(), g = S.game, run = r && !r.end, end = r && r.end;
     meta.textContent = '';
-    const hub = end ? `<b>${r.score}<small>/${N}</small></b><span>${t('done')}</span>` : run ? `<b class="t" id="dLeft">${mmss(LIMIT - (Date.now() - r.start))}</b><span>${t('goOn')}</span>` : `<span>${esc(t('dailyNo'))} ${dayNo(d)}</span><b class="w">${t('spinMe')}</b>`;
-    const bd = end && acc && r.rk === 1 ? board(d) : null, place = bd && bd.at && bd.all ? t('rkPlace').replace('{p}', bd.place).replace('{n}', Math.max(bd.all, bd.place)) : '';
+    const hub = end ? `<b>${r.score}<small>/${N}</small></b>` : run ? `<b class="t" id="dLeft">${mmss(LIMIT - (Date.now() - r.start))}</b><span>${t('goOn')}</span>` : `<b class="w">${t('spinMe')}</b>`;
+    const bd = end && CLOUD && entered(r) === 1 ? board(d) : null, place = bd && bd.at && bd.all ? t('rkPlace').replace('{p}', bd.place).replace('{n}', Math.max(bd.all, bd.place)) : '';
     const names = g && !net ? g.players.map(p => `${p.name} ${p.score}`).join(' · ') : '';
     const tiles = net
       ? `<button class="tile room" id="hRoom">${ART.online}<span><b>${t('room')} ${niceCode(net.code)}</b><small>${g && g.vote ? t('voteNow') : g && canPlay() ? t('yours') + '!' : t('backToRoom')}</small></span></button>`
       : `<button class="tile off" id="hLocal">${ART.local}<span><b>${t('oneDevice')}</b><small>${g ? esc(g.over ? t('seeResult') : `${t('goOn')}: ${names}`) : t('localSub')}</small></span></button>
          <button class="tile on" id="hOnline">${ART.online}<span><b>${t('online')}</b><small>${t('onlineSub')}</small></span></button>`;
-    const rank = CLOUD ? `<button class="tile rank" id="hRank">${ART.rank}<span><b>${t('ranking')}</b><small>${esc(place || t('rkSub'))}</small></span></button>` : '';
+    const streak = st.streak > 1 ? `${t('sStreak')}: <b>${days(st.streak)}</b>` : '';
+    const line = end ? `${t('nextWheel')} <b id="dNext">${hms(toMidnight())}</b>` : run ? t('dRunning') : streak || t('oneTry');
     app.innerHTML = `
       <section class="home">
-        <div class="htop"><p class="hdate">${esc(dayText(d))}</p><h2>${t('dailyTitle')}</h2></div>
-        <button class="dw" id="dWheel" aria-label="${esc(end ? t('seeResult') : run ? t('goOn') : t('spin'))}">${bigWheel(r)}<span class="dwhub">${hub}</span></button>
-        <div class="hcta">
-          <p class="lead">${end ? `${t('nextWheel')} <b id="dNext">${hms(toMidnight())}</b>` : run ? t('dRunning') : t('dailyLead')}</p>
-          <button class="go" id="dGo">${end ? t('seeResult') : run ? t('goOn') : t('spin')}</button>
-          <p class="fine">${st.streak ? `${t('sStreak')}: <b>${days(st.streak)}</b> · ` : ''}${end ? `${t('sAvg')}: <b>${oneDigit(st.avg)}</b>` : run ? `${Object.keys(r.a).length} / ${N}` : t('oneTry')}</p>
-        </div>
-        <div class="tilesrow">${tiles}${rank}</div>
+        <div class="modes">${tiles}</div>
+        <section class="dbox">
+          <div class="dbhead"><h2>${t('dailyTitle')}</h2><p>${esc(t('dailyNo'))} ${dayNo(d)} · ${esc(dayText(d))}</p></div>
+          <button class="dw" id="dWheel" aria-label="${esc(end ? t('seeResult') : run ? t('goOn') : t('spin'))}">${bigWheel(r)}<span class="dwhub">${hub}</span></button>
+          <p class="fine">${line}</p>
+          <div class="dbrow">${CLOUD ? `<button class="dbrank" id="hRank">${ART.rank}<span>${esc(place || t('ranking'))}</span></button>` : ''}${end ? `<button class="dbrank" id="hShare">${ART.share}<span>${t('shareResult')}</span></button>` : ''}</div>
+        </section>
       </section>`;
     if (!r) loadDay(d);
     const open = () => (r ? go('daily') : spinIn());
-    app.querySelector('#dWheel').onclick = app.querySelector('#dGo').onclick = open;
+    app.querySelector('#dWheel').onclick = open;
     app.querySelector('#hRank')?.addEventListener('click', () => { rkDay = ''; go('rank'); });
+    app.querySelector('#hShare')?.addEventListener('click', () => shareDaily(d));
     if (net) app.querySelector('#hRoom').onclick = () => go('play');
     else {
       app.querySelector('#hOnline').onclick = () => { oErr = ''; go('online'); };
@@ -1515,7 +1846,7 @@
     }
   }
 
-  /* the wheel leaves the menu, fills the screen while spinning, and lands on today's question */
+  /* the wheel grows out of its box, spins, and settles at its normal size around today's question */
   async function spinIn() {
     if (spinning) return;
     spinning = true;
@@ -1526,23 +1857,23 @@
     const src = app.querySelector('.dwsvg'), quick = still() || !src || !src.animate, wait = ms => new Promise(r => setTimeout(r, ms));
     let lay = null;
     if (!quick) {
-      const m = new DOMMatrixReadOnly(getComputedStyle(src).transform), a = Math.atan2(m.b, m.a) * 180 / Math.PI, box = src.parentNode.getBoundingClientRect(), size = Math.min(1100, Math.max(innerWidth, innerHeight));
+      const m = new DOMMatrixReadOnly(getComputedStyle(src).transform), a = Math.atan2(m.b, m.a) * 180 / Math.PI, box = src.parentNode.getBoundingClientRect(), size = Math.min(1100, Math.min(innerWidth, innerHeight) * 1.5);
       const at = (b, s) => `translate(${b.left + b.width / 2 - size / 2}px, ${b.top + b.height / 2 - size / 2}px) scale(${s})`;
       lay = document.createElement('div'); lay.className = 'spinlay';
       lay.innerHTML = `<div class="spinback"></div><div class="spinner" style="width:${size}px;height:${size}px">${src.outerHTML}<b>11</b></div>`;
       document.body.appendChild(lay); document.body.classList.add('locked');
-      const sp = lay.querySelector('.spinner'), wheel = sp.querySelector('svg'), full = Math.hypot(innerWidth, innerHeight) * 1.08 / size;
+      const sp = lay.querySelector('.spinner'), wheel = sp.querySelector('svg'), full = Math.min(innerWidth * 1.3, innerHeight * 1.12, 1100) / size;
       const mid = at({ left: 0, top: 0, width: innerWidth, height: innerHeight }, full);
       src.parentNode.style.visibility = 'hidden';
-      wheel.animate([{ transform: `rotate(${a}deg)` }, { transform: 'rotate(1440deg)' }], { duration: 2700, easing: 'cubic-bezier(.45,.05,.2,1)', fill: 'forwards' });
+      wheel.animate([{ transform: `rotate(${a}deg)` }, { transform: 'rotate(1440deg)' }], { duration: 2400, easing: 'cubic-bezier(.45,.05,.2,1)', fill: 'forwards' });
       lay.querySelector('.spinback').animate([{ opacity: 0 }, { opacity: 1 }], { duration: 450, fill: 'forwards' });
-      sp.animate([{ transform: at(box, box.width / size) }, { transform: mid }], { duration: 850, easing: 'cubic-bezier(.6,0,.3,1)', fill: 'forwards' });
-      await wait(900);
+      sp.animate([{ transform: at(box, box.width / size) }, { transform: mid }], { duration: 800, easing: 'cubic-bezier(.5,0,.3,1)', fill: 'forwards' });
+      await wait(850);
       go('daily');
-      await wait(450);
+      await wait(300);
       const end = document.getElementById('wheel').getBoundingClientRect();
-      sp.animate([{ transform: mid }, { transform: at(end, end.width / size) }], { duration: 1250, easing: 'cubic-bezier(.5,0,.15,1)', fill: 'forwards' });
-      await wait(1330);
+      sp.animate([{ transform: mid }, { transform: at(end, end.width / size) }], { duration: 1200, easing: 'cubic-bezier(.5,0,.15,1)', fill: 'forwards' });
+      await wait(1280);
     } else go('daily');
     if (!D.days[d]) {
       for (const k in D.days) if (k < shiftDay(d, -2)) delete D.days[k].c; // old cards aren't needed any more
@@ -1565,8 +1896,7 @@
       <section class="panel lobby prof">
         <div class="phead"><span class="ava big">${esc(initial()) || PERSON}</span><label class="field">${t(acc ? 'aName' : 'yourName')}<input id="pName" maxlength="18" autocomplete="off" value="${esc(myName())}" placeholder="${t('namePh')}"></label></div>
         ${CLOUD && !acc ? `<div class="accbox"><p>${t('aWhy')}</p><button class="go" id="aOpen">${t('aOpen')}</button></div>` : ''}
-        <div class="row"><span class="lbl">${t('lang')}</span><div class="seg" role="group">
-          <button type="button" data-lang="de" aria-pressed="${S.lang === 'de'}">Deutsch</button><button type="button" data-lang="en" aria-pressed="${S.lang === 'en'}">English</button></div></div>
+        <div class="row"><span class="lbl">${t('lang')}</span>${langPick()}</div>
         <h2>${t('dailyStats')}</h2>
         ${st.n ? `<dl class="tiles stats">${tile('sPlayed', st.n)}${tile('sAvg', oneDigit(st.avg))}${tile('sTop', `${st.top}<small>/${N}</small>`)}${tile('sStreak', days(st.streak))}${tile('sLongest', days(st.longest))}${tile('sTime', mmss(st.time))}</dl>
         <h3>${t('sDist')}</h3>
@@ -1586,7 +1916,7 @@
     app.querySelector('#aOpen')?.addEventListener('click', openLogin);
     app.querySelector('#pRank')?.addEventListener('click', () => { rkDay = ''; go('rank'); });
     if (acc) { app.querySelector('#aOut').onclick = aOut; app.querySelector('#aDel').onclick = () => { modal = { type: 'aDel' }; renderModal(); }; }
-    app.querySelectorAll('[data-lang]').forEach(b => b.onclick = () => { S.lang = b.dataset.lang; save(); render(); });
+    app.querySelector('#langSel').onchange = e => setLang(e.target.value);
     app.querySelector('#pDaily')?.addEventListener('click', goHome);
   }
   const PERSON = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c.6-5 4-7.4 8.5-7.4s7.900 2.400 8.500 7.400z"/></svg>';
@@ -1610,10 +1940,28 @@
   /* what the account keeps: everything for the last days, later only points and time */
   const slim = (d, r) => (d < shiftDay(today(), -2) ? { start: r.start, end: r.end, score: r.score, ms: r.ms } : { card: r.card, pos: r.pos, start: r.start, end: r.end || 0, a: r.a, ...(r.end ? { score: r.score, ms: r.ms } : {}) });
 
+  /* guests: a random number as their name until they pick one */
+  let G = store.get(GKEY) || {};
+  const gKeep = () => store.set(GKEY, G);
+  const gName = () => { if (!G.name) { G.name = '#' + String(Math.floor(Math.random() * 9000) + 1000); gKeep(); } return G.name; };
+  const shownName = n => (/^#\d{4}$/.test(n) ? `${t('guest')} ${n.slice(1)}` : n);
+  const entered = r => (acc ? r.rk : r.gk); // 1: in the ranking, 0: came too late, null: not sent yet
+  async function gOnce() {
+    if (G.hide) return;
+    for (const d of [shiftDay(today(), -1), today()]) {
+      const r = D.days[d];
+      if (acc || !r || !r.end || r.gk != null) continue;
+      const x = await CLOUD.guest.submit(d, gName(), r.score, r.ms);
+      G.uid = x.uid; gKeep();
+      if (acc || !D.days[d]) return;
+      D.days[d].gk = x.ok ? 1 : 0; delete RK[d]; dSave();
+    }
+  }
+
   function aSync() { // one at a time; if asked again meanwhile, once more afterwards
-    if (!acc) return Promise.resolve();
+    if (!CLOUD) return Promise.resolve();
     if (aRun) { aAgain = true; return aRun; }
-    aRun = aOnce().then(() => { aFail = false; aLast = Date.now(); }, () => { aFail = true; }).then(() => {
+    aRun = (acc ? aOnce() : gOnce()).then(() => { aFail = false; aLast = Date.now(); }, () => { aFail = true; }).then(() => {
       aRun = null; aDraw();
       if (aAgain) { aAgain = false; return aFail ? null : aSync(); }
     });
@@ -1622,7 +1970,7 @@
   async function aOnce() {
     const uid = acc.uid, mine = () => acc && acc.uid === uid, doc = await CLOUD.read(uid);
     if (!mine()) return;
-    if (!doc) { if (!modal || modal.type !== 'welcome') { modal = { type: 'welcome', isNew: true, name: S.setup.me, guest: [] }; } return; }
+    if (!doc || acc.ask) { if (!modal || modal.type !== 'welcome') modal = { type: 'welcome', isNew: !doc, name: S.setup.me, guest: hereDays() }; return; } // the page was closed before the questions were answered
     const rem = doc.days || {}, up = {}, old = shiftDay(today(), -2);
     for (const d in rem) if (rem[d].card && !BY[rem[d].card]) await loadDay(d);
     if (!mine()) return;
@@ -1648,11 +1996,12 @@
   function aBoot() {
     if (!CLOUD) return;
     CLOUD.watch(u => { if (acc && !aLeaving && (!u || u.uid !== acc.uid)) aGone(); }); // the login ended elsewhere
-    if (acc) CLOUD.restore().then(u => { if (acc && u && u.uid === acc.uid) { CLOUD.lang(S.lang); return aSync(); } }, () => { aFail = true; });
+    if (!acc) aSync(); // a guest's result that could not be sent yet
+    else CLOUD.restore().then(u => { if (acc && u && u.uid === acc.uid) { CLOUD.lang(S.lang); return aSync(); } }, () => { aFail = true; });
     window.addEventListener('online', () => aSync());
     document.addEventListener('visibilitychange', () => {
-      const r = acc && D.days[dDay()];
-      if (document.hidden ? r && !r.end : Date.now() - aLast > 60000) aSync(); // leaving during a wheel: another device can go on; coming back: fetch news
+      const r = D.days[dDay()];
+      if (acc ? (document.hidden ? r && !r.end : Date.now() - aLast > 60000) : !document.hidden && aFail) aSync(); // leaving during a wheel: another device can go on; coming back: fetch news
     });
   }
   function aGone(msg) { // logged out: back to what guests did on this device
@@ -1675,10 +2024,11 @@
     aKeep();
     try { await CLOUD.rename(acc.uid, n, r && r.rk === 1 ? d : ''); delete RK[d]; toast(t('aSaved')); } catch (e) { toast(t('eNet')); }
   }
+  const hereDays = () => { const g = store.get(DKEY); return Object.keys((g && g.days) || {}); }; // played on this device without a login
   async function aIn(u, name) { // right after a login: name and guest results, then sync
-    const g = store.get(DKEY), guest = Object.keys((g && g.days) || {});
+    const guest = hereDays();
     aBack = view === 'daily';
-    acc = { ...u, name: '' }; aKeep(); store.set(AKEY + '.known', 1); RK = {}; dOpen(); aFail = false;
+    acc = { ...u, name: '', ...(guest.length ? { ask: 1 } : {}) }; aKeep(); store.set(AKEY + '.known', 1); RK = {}; dOpen(); aFail = false;
     const doc = await CLOUD.read(u.uid);
     if (!doc && name && !guest.length) await CLOUD.create(u.uid, name, {});
     else if (!doc || guest.length) { modal = { type: 'welcome', isNew: !doc, name: name || S.setup.me || '', guest }; render(); return; }
@@ -1727,7 +2077,7 @@
           ${m.err ? `<p class="aerr" role="alert">${t(m.err)}</p>` : ''}
           <button class="go" type="submit" ${off}>${t(m.busy ? 'aWait' : neu ? 'aCreate' : 'aLogin')}</button>
         </form>
-        <div class="links"><button class="link" id="aMode" ${off}>${t(neu ? 'aToIn' : 'aToNew')}</button>${neu ? '' : `<button class="link" id="aLost" ${off}>${t('aForgot')}</button>`}<a class="link" href="${ROOT}datenschutz.html" target="_blank" rel="noopener">${t('aPrivacy')}</a></div>
+        <div class="links"><button class="link" id="aMode" ${off}>${t(neu ? 'aToIn' : 'aToNew')}</button>${neu ? '' : `<button class="link" id="aLost" ${off}>${t('aForgot')}</button>`}<a class="link" href="${ROOT}datenschutz.html${S.lang === 'de' ? '' : '#en'}" target="_blank" rel="noopener">${t('aPrivacy')}</a></div>
         <button class="ghost" data-close>${t('cancel')}</button>`;
       const $ = q => sheet.querySelector(q), keep = () => { m.mail = $('#aMl').value.trim(); if (neu) m.name = $('#aNm').value; };
       const fail = (err, q) => { m.err = err; renderModal(); ov.querySelector(q)?.focus(); };
@@ -1757,16 +2107,33 @@
         aTry(async () => {
           if (m.isNew) { await CLOUD.create(acc.uid, name, {}); m.isNew = false; }
           if (take) { // they move into the account and leave the guest's list
-            for (const d of m.guest) if (days0[d]) D.days[d] = D.days[d] ? oneOf(days0[d], D.days[d]) : days0[d];
+            for (const d of m.guest) if (days0[d]) { const x = { ...days0[d] }; delete x.gk; D.days[d] = D.days[d] ? oneOf(x, D.days[d]) : x; }
+            for (const d of m.guest) if (days0[d] && days0[d].gk === 1) { await CLOUD.guest.drop(d); delete RK[d]; } // one person, one place
             dSave(); dOpen(); store.set(DKEY, { v: 1, days: {} });
           }
-          modal = null; render();
+          delete acc.ask; aKeep(); modal = null; render();
           await aSync();
           aWelcomed();
         });
       };
       sheet.querySelector('#aForm').onsubmit = e => { e.preventDefault(); done(true); };
       sheet.querySelector('#aNo')?.addEventListener('click', () => done(false));
+    },
+    gName(sheet) {
+      const m = modal, off = m.busy ? 'disabled' : '', d = today(), r = D.days[d], on = r && r.gk === 1;
+      sheet.innerHTML = `<h2>${t('aName')}</h2><form class="aform" id="aForm">
+        <label class="field">${t('gPick')}<input id="aNm" maxlength="18" autocomplete="nickname" value="${esc(m.name || '')}" ${off}><small>${t('aNameNote')}</small></label>
+        ${m.err ? `<p class="aerr" role="alert">${t(m.err)}</p>` : ''}
+        <div class="btns"><button class="go" type="submit" ${off}>${t(m.busy ? 'aWait' : 'aDone')}</button><button class="ghost" type="button" data-close ${off}>${t('cancel')}</button></div></form>
+        <div class="links">${on ? `<button class="link" id="gHide" ${off}>${t('gHide')}</button>` : ''}<button class="link" id="aOpen" ${off}>${t('aOpen')}</button></div>`;
+      sheet.querySelector('#aForm').onsubmit = e => {
+        e.preventDefault();
+        const inp = sheet.querySelector('#aNm'), name = cleanName(inp.value); m.name = inp.value;
+        if (!name) { m.err = 'eName'; renderModal(); ov.querySelector('#aNm').focus(); return; }
+        aTry(async () => { if (on) await CLOUD.guest.rename(d, name); G.name = name; G.hide = false; gKeep(); delete RK[d]; modal = null; render(); if (!on) await aSync(); });
+      };
+      sheet.querySelector('#gHide')?.addEventListener('click', () => { m.name = sheet.querySelector('#aNm').value; aTry(async () => { await CLOUD.guest.drop(d); G.hide = true; gKeep(); delete r.gk; delete RK[d]; dSave(); modal = null; render(); }); });
+      sheet.querySelector('#aOpen').onclick = openLogin;
     },
     aDel(sheet) {
       const m = modal, off = m.busy ? 'disabled' : '';
@@ -1800,33 +2167,34 @@
   }
   function rankBox(d, r) { // below a finished wheel
     if (!CLOUD) return '';
-    const link = `<button class="ghost" id="rAll">${t('rkAll')}</button>`;
-    if (acc && r.rk == null) return `<div class="rbox"><p>${t(aFail ? 'rkOff' : 'rkSend')}</p></div>`;
-    if (acc && !r.rk) return `<div class="rbox"><p>${t('rkLate')}</p>${link}</div>`;
+    const link = `<button class="ghost" id="rAll">${t('rkAll')}</button>`, hidden = !acc && G.hide && r.gk !== 1;
+    if (!hidden && entered(r) == null) return `<div class="rbox"><p>${t(aFail ? 'rkOff' : 'rkSend')}</p></div>`;
+    if (!hidden && !entered(r)) return `<div class="rbox"><p>${t('rkLate')}</p>${link}</div>`;
     const k = board(d);
     if (!k.at || k.err) return `<div class="rbox"><p>${t(k.err ? 'rkErr' : 'rkLoad')}</p>${k.err ? `<button class="ghost" id="rRetry">${t('rkRetry')}</button>` : ''}</div>`;
-    const s = standing(k, !!acc);
-    return `<div class="rbox"><p class="rplace">${esc(s.text)}</p>${s.sub ? `<p>${esc(s.sub)}</p>` : ''}${acc ? '' : d === today() ? `<button class="ghost" id="rIn">${t('rkIn')}</button>` : ''}${link}</div>`;
+    const s = standing(k, !hidden);
+    return `<div class="rbox"><p class="rplace">${esc(s.text)}</p>${s.sub ? `<p>${esc(s.sub)}</p>` : ''}${d === today() ? asGuest(hidden) : ''}${link}</div>`;
   }
+  /* how a guest appears in the ranking, and the way to change it */
+  const asGuest = hidden => (acc ? '' : `<p class="asg">${hidden ? t('gHidden') : t('gAs').replace('{n}', () => `<b>${esc(shownName(gName()))}</b>`)} <button class="link" id="rName">${t(hidden ? 'rkIn' : /^#/.test(gName()) ? 'gPick' : 'gChange')}</button></p>`);
   function wireRank(d) {
     app.querySelector('#rAll')?.addEventListener('click', () => { rkDay = d === today() ? '' : d; go('rank'); });
-    app.querySelector('#rIn')?.addEventListener('click', openLogin);
+    app.querySelector('#rName')?.addEventListener('click', () => { modal = { type: 'gName', name: /^#/.test(gName()) ? S.setup.me || '' : gName() }; renderModal(); });
     app.querySelector('#rRetry')?.addEventListener('click', () => { delete RK[d]; render(); });
   }
   function renderRank() {
-    const now = today(), d = rkDay || now, r = D.days[d], done = r && r.end, inIt = !!(acc && done && r.rk === 1), k = board(d), s = done && k.at && !k.err && (inIt || !acc) ? standing(k, inIt) : null;
+    const now = today(), d = rkDay || now, r = D.days[d], done = r && r.end, inIt = !!(done && entered(r) === 1), k = board(d), s = done && k.at && !k.err && inIt ? standing(k, inIt) : null, myId = acc ? acc.uid : G.uid;
     const label = d === now ? t('rkToday') : d === shiftDay(now, -1) ? t('rkYest') : dayText(d, { day: 'numeric', month: 'long' });
-    const line = (x, pl, me) => `<li class="${me ? 'me' : ''}"><b class="pl p${pl}">${pl}</b><span class="nm">${esc(x.name)}${me ? ` <small>(${t('you')})</small>` : ''}</span><b class="sc">${x.score}<small>/${N}</small></b><span class="tm">${mmss(x.ms)}</span></li>`;
+    const line = (x, pl, me) => `<li class="${me ? 'me' : ''}"><b class="rkp p${pl}">${pl}</b><span class="nm">${esc(shownName(x.name))}${me ? ` <small>(${t('you')})</small>` : ''}</span><b class="sc">${x.score}<small>/${N}</small></b><span class="tm">${mmss(x.ms)}</span></li>`;
     let list = '', seen = false, pl = 0, last = null;
-    (k.top || []).forEach((x, i) => { if (x.p !== last) { pl = i + 1; last = x.p; } const me = !!acc && x.uid === acc.uid; seen = seen || me; list += line(x, pl, me); });
-    if (inIt && !seen && k.at) list += (k.top.length ? '<li class="gap" aria-hidden="true">…</li>' : '') + line({ name: acc.name, score: r.score, ms: r.ms }, k.place, true);
+    (k.top || []).forEach((x, i) => { if (x.p !== last) { pl = i + 1; last = x.p; } const me = !!myId && x.uid === myId; seen = seen || me; list += line(x, pl, me); });
+    if (inIt && !seen && k.at) list += (k.top.length ? '<li class="gap" aria-hidden="true">…</li>' : '') + line({ name: acc ? acc.name : gName(), score: r.score, ms: r.ms }, k.place, true);
     meta.textContent = '';
     app.innerHTML = `
       <section class="panel lobby rankp">
         <h2>${t('ranking')}</h2>
         <div class="dsw"><button id="rPrev" aria-label="${t('rkPrev')}" ${dayNo(d) <= 1 ? 'disabled' : ''}>‹</button><p><b>${esc(label)}</b><span>${esc(t('dailyNo'))} ${dayNo(d)}</span></p><button id="rNext" aria-label="${t('rkNext')}" ${d >= now ? 'disabled' : ''}>›</button></div>
-        ${s ? `<div class="mybox"><p class="rplace">${esc(s.text)}</p>${s.sub ? `<p>${esc(s.sub)}</p>` : ''}</div>` : ''}
-        ${!acc && (d === now || !done) ? `<div class="accbox"><p>${t('rkNeed')}</p><button class="${done ? 'go' : 'ghost'}" id="rIn">${t(done ? 'rkIn' : 'aOpen')}</button></div>` : ''}
+        ${s ? `<div class="mybox"><p class="rplace">${esc(s.text)}</p>${s.sub ? `<p>${esc(s.sub)}</p>` : ''}${d === now ? asGuest(false) : ''}</div>` : ''}
         ${d === now && !done ? `<button class="go" id="rPlay">${t('rkPlay')}</button>` : ''}
         ${k.err ? `<p role="alert">${t('rkErr')}</p><button class="ghost" id="rRetry">${t('rkRetry')}</button>` : !k.at ? `<p>${t('rkLoad')}</p>` : list ? `<p class="lbl">${k.all === 1 ? t('rkCount1') : t('rkCount').replace('{n}', k.all)}</p><ol class="board">${list}</ol><p class="note">${t('rkNote')}</p>` : `<p>${t('rkNone')}</p>`}
       </section>`;
@@ -1861,6 +2229,7 @@
     if (e.key === dStore()) { dOpen(); if (modal && modal.type === 'dAnswer') modal = null; render(); }
     if (CLOUD && e.key === AKEY) { const a = store.get(AKEY); if ((a && a.uid) !== (acc && acc.uid)) { acc = a; RK = {}; if (acc) S.setup.me = acc.name || S.setup.me; dOpen(); modal = null; render(); aSync(); } }
   });
+  document.addEventListener('visibilitychange', clock);
   window.addEventListener('popstate', () => { if (view !== 'home' && !spinning) go('home'); });
   setInterval(() => { // clocks on screen, and the change of day at midnight
     if (document.hidden || spinning) return;
@@ -1874,7 +2243,7 @@
   }, 250);
 
   /* ================================================================ wiring */
-  document.getElementById('bLang').onclick = () => { S.lang = S.lang === 'de' ? 'en' : 'de'; save(); render(); };
+  document.getElementById('bLang').onclick = () => { modal = { type: 'lang' }; renderModal(); };
   document.getElementById('bMenu').onclick = () => { modal = { type: 'menu' }; renderModal(); };
   document.getElementById('bUndo').onclick = () => act({ k: 'propose', v: 'undo' });
   document.getElementById('bRoom').onclick = () => { modal = { type: 'room' }; renderModal(); };
@@ -1892,7 +2261,7 @@
   try { const v = sessionStorage.getItem('clever11.view'); if (['daily', 'online', 'play', 'profile', ...(CLOUD ? ['rank'] : [])].includes(v)) view = v; } catch (e) { /* storage unavailable */ }
   if (view === 'play' && !S.game && !store.get(NKEY)) view = 'home';
   readHash();
-  render();
-  aBoot();
+  if (S.game && S.game.round) S.game.round.since = Date.now(); // the time the page was closed does not count
+  loadLang(S.lang).then(ok => { if (!ok) S.lang = 'en'; render(); aBoot(); });
   window.__c11 = { acc: () => acc, aSync, RK: () => RK, wheelHtml, D: () => D, dailyPick, loadDay, planned: () => DC, today, view: () => view, S: () => S, judge, derive, BY, net: () => net };
 }

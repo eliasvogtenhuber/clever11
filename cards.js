@@ -27,25 +27,31 @@
 
   window.CARDS = [
     /* ------------------------------------------------------------ TRUE / FALSE */
-    { id: 'eu-capitals', type: 'tf', q: ['Ist die Hauptstadt eines europäischen Landes?', 'Is the capital of a European country?'], o: [
-      [['Athen', 'Athens'], 1, ['Griechenland', 'Greece']],
-      ['Berlin', 1],
-      ['Málaga', 0, ['Spaniens Hauptstadt ist Madrid', 'Spain’s capital is Madrid']],
-      [['Tokio', 'Tokyo'], 0, ['Hauptstadt von Japan (Asien)', 'Capital of Japan (Asia)']],
-      [['Lissabon', 'Lisbon'], 1, ['Portugal', 'Portugal']],
-      [['Zürich', 'Zurich'], 0, ['Schweizer Bundesstadt ist Bern', 'Switzerland’s capital is Bern']],
-      ['Ljubljana', 1, ['Slowenien', 'Slovenia']],
-      ['Barcelona', 0, ['Spaniens Hauptstadt ist Madrid', 'Spain’s capital is Madrid']],
-      ['Valletta', 1, ['Malta', 'Malta']],
-      ['Istanbul', 0, ['Die Hauptstadt der Türkei ist Ankara', 'Turkey’s capital is Ankara']],
-      [['Kiew', 'Kyiv'], 1, ['Ukraine', 'Ukraine']]
+    { id: 'eu-capitals', type: 'tf', q: ["Ist die Hauptstadt eines europäischen Landes?","Is the capital of a European country?"], o: [
+      ["Ljubljana",1,["Slowenien","Slovenia"]],
+      ["Valletta",1,["Malta","Malta"]],
+      [["Zürich","Zurich"],0,["Hauptstadt: Bern","Capital: Bern"]],
+      ["Istanbul",0,["Hauptstadt: Ankara","Capital: Ankara"]],
+      ["Podgorica",1,["Montenegro","Montenegro"]],
+      [["Antwerpen","Antwerp"],0,["Hauptstadt: Brüssel","Capital: Brussels"]],
+      ["Vaduz",1,["Liechtenstein","Liechtenstein"]],
+      [["Genf","Geneva"],0,["Hauptstadt: Bern","Capital: Bern"]],
+      ["Skopje",1,["Nordmazedonien","North Macedonia"]],
+      ["Split",0,["Hauptstadt: Zagreb","Capital: Zagreb"]],
+      ["Tirana",1,["Albanien","Albania"]]
     ] },
-    { id: 'mammals', type: 'tf', q: ['Ist ein Säugetier?', 'Is a mammal?'], o: [
-      [['Delfin', 'Dolphin'], 1], [['Fledermaus', 'Bat'], 1], [['Pinguin', 'Penguin'], 0, ['Vogel', 'Bird']],
-      [['Wal', 'Whale'], 1], [['Schnabeltier', 'Platypus'], 1, ['Legt Eier, ist aber ein Säugetier', 'Lays eggs but is a mammal']],
-      [['Hai', 'Shark'], 0, ['Fisch', 'Fish']], [['Krokodil', 'Crocodile'], 0, ['Reptil', 'Reptile']],
-      [['Igel', 'Hedgehog'], 1], [['Seepferdchen', 'Seahorse'], 0, ['Fisch', 'Fish']],
-      [['Strauß', 'Ostrich'], 0, ['Vogel', 'Bird']], [['Seekuh', 'Manatee'], 1]
+    { id: 'mammals', type: 'tf', q: ["Ist ein Säugetier?","Is a mammal?"], o: [
+      [["Schnabeltier","Platypus"],1,["Legt Eier, ist aber ein Säugetier","Lays eggs but is a mammal"]],
+      [["Ameisenigel","Echidna"],1,["Legt Eier, ist aber ein Säugetier","Lays eggs but is a mammal"]],
+      [["Walhai","Whale shark"],0,["Der größte Fisch der Welt","The largest fish in the world"]],
+      [["Narwal","Narwhal"],1],
+      ["Axolotl",0,["Amphibie","Amphibian"]],
+      [["Gürteltier","Armadillo"],1],
+      [["Seepferdchen","Seahorse"],0,["Fisch","Fish"]],
+      [["Seekuh","Manatee"],1],
+      [["Flughahn","Flying gurnard"],0,["Fisch","Fish"]],
+      [["Flughund","Flying fox"],1,["Eine Fledermausart","A kind of bat"]],
+      [["Seegurke","Sea cucumber"],0,["Mit Seesternen verwandt","Related to starfish"]]
     ] },
     { id: 'primes', type: 'tf', q: ['Ist eine Primzahl?', 'Is a prime number?'], o: [
       ['2', 1, ['Die einzige gerade Primzahl', 'The only even prime']], ['9', 0, '3 × 3'], ['13', 1], ['21', 0, '3 × 7'],
@@ -98,10 +104,18 @@
       ['Karate', 0, ['Nur 2021 in Tokio', 'Only in Tokyo 2021']], ['Baseball', 0, ['Nicht 2024, wieder 2028', 'Not in 2024, back in 2028']],
       [['Surfen', 'Surfing'], 1, ['Auf Tahiti', 'Held in Tahiti']], ['Skateboarding', 1], [['Tischtennis', 'Table tennis'], 1], ['Darts', 0]
     ] },
-    { id: 'germany-neighbours', type: 'tf', q: ['Grenzt an Deutschland?', 'Borders Germany?'], o: [
-      [['Österreich', 'Austria'], 1], [['Polen', 'Poland'], 1], [['Tschechien', 'Czechia'], 1], [['Italien', 'Italy'], 0],
-      [['Luxemburg', 'Luxembourg'], 1], [['Ungarn', 'Hungary'], 0], [['Belgien', 'Belgium'], 1], ['Liechtenstein', 0],
-      [['Slowakei', 'Slovakia'], 0], [['Dänemark', 'Denmark'], 1], [['Schweden', 'Sweden'], 0, ['Nur über die Ostsee', 'Only across the Baltic Sea']]
+    { id: 'germany-neighbours', type: 'tf', q: ["Grenzt an Frankreich (auch Überseegebiete)?","Borders France (including overseas)?"], o: [
+      ["Andorra",1],
+      ["Monaco",1],
+      ["Portugal",0],
+      [["Luxemburg","Luxembourg"],1],
+      [["Brasilien","Brazil"],1,["An Französisch-Guayana","At French Guiana"]],
+      ["Liechtenstein",0],
+      ["Suriname",1,["An Französisch-Guayana","At French Guiana"]],
+      [["Österreich","Austria"],0],
+      [["Spanien","Spain"],1],
+      ["Guyana",0,["Nicht zu verwechseln mit Französisch-Guayana","Not to be confused with French Guiana"]],
+      [["Slowenien","Slovenia"],0]
     ] },
     { id: 'van-gogh', type: 'tf', q: ['Ist ein Gemälde von Vincent van Gogh?', 'Is a painting by Vincent van Gogh?'], o: [
       [['Sternennacht', 'The Starry Night'], 1], [['Sonnenblumen', 'Sunflowers'], 1], [['Die Kartoffelesser', 'The Potato Eaters'], 1],
@@ -141,23 +155,36 @@
       ['Oboe', 0, ['Holzblasinstrument', 'Woodwind']], [['Flügelhorn', 'Flugelhorn'], 1],
       [['Fagott', 'Bassoon'], 0, ['Holzblasinstrument', 'Woodwind']]
     ] },
-    { id: 'harry-potter', type: 'tf', q: ['Ist eine Figur aus „Harry Potter“?', 'Is a character from “Harry Potter”?'], o: [
-      [['Hermine Granger', 'Hermione Granger'], 1], ['Gandalf', 0, ['Der Herr der Ringe', 'The Lord of the Rings']], ['Dobby', 1],
-      ['Severus Snape', 1], [['Frodo Beutlin', 'Frodo Baggins'], 0, ['Der Herr der Ringe', 'The Lord of the Rings']], ['Rubeus Hagrid', 1],
-      ['Legolas', 0, ['Der Herr der Ringe', 'The Lord of the Rings']], ['Sirius Black', 1],
-      ['Saruman', 0, ['Der Herr der Ringe', 'The Lord of the Rings']], ['Luna Lovegood', 1],
-      ['Galadriel', 0, ['Der Herr der Ringe', 'The Lord of the Rings']]
+    { id: 'harry-potter', type: 'tf', q: ["Ist eine Figur aus „Harry Potter“?","Is a character from “Harry Potter”?"], o: [
+      ["Cornelius Fudge",1,["Zaubereiminister","Minister for Magic"]],
+      ["Radagast",0,["Der Herr der Ringe / Der Hobbit","The Lord of the Rings / The Hobbit"]],
+      ["Cho Chang",1],
+      ["Faramir",0,["Der Herr der Ringe","The Lord of the Rings"]],
+      ["Gellert Grindelwald",1],
+      ["Théoden",0,["Der Herr der Ringe","The Lord of the Rings"]],
+      ["Kingsley Shacklebolt",1],
+      ["Haldir",0,["Der Herr der Ringe","The Lord of the Rings"]],
+      ["Regulus Black",1],
+      ["Éowyn",0,["Der Herr der Ringe","The Lord of the Rings"]],
+      ["Horace Slughorn",1]
     ] },
     { id: 'southern-hemisphere', type: 'tf', q: ['Liegt auf der Südhalbkugel?', 'Is in the Southern Hemisphere?'], o: [
       ['Sydney', 1], [['Kapstadt', 'Cape Town'], 1], ['Buenos Aires', 1], [['Singapur', 'Singapore'], 0, ['ca. 1° nördlich', 'about 1° north']],
       ['Nairobi', 1, ['ca. 1° südlich', 'about 1° south']], ['Lima', 1], ['Bangkok', 0], ['Jakarta', 1, ['ca. 6° südlich', 'about 6° south']],
       [['Mexiko-Stadt', 'Mexico City'], 0], ['Bogotá', 0, ['ca. 5° nördlich', 'about 5° north']], [['Kairo', 'Cairo'], 0]
     ] },
-    { id: 'dog-breeds', type: 'tf', q: ['Ist eine Hunderasse?', 'Is a dog breed?'], o: [
-      ['Beagle', 1], [['Siam', 'Siamese'], 0, ['Katzenrasse', 'Cat breed']], [['Dackel', 'Dachshund'], 1],
-      ['Maine Coon', 0, ['Katzenrasse', 'Cat breed']], [['Pudel', 'Poodle'], 1], ['Haflinger', 0, ['Pferderasse', 'Horse breed']],
-      ['Shiba Inu', 1], ['Ragdoll', 0, ['Katzenrasse', 'Cat breed']], ['Weimaraner', 1],
-      [['Merinoschaf', 'Merino'], 0, ['Schafrasse', 'Sheep breed']], ['Chihuahua', 1]
+    { id: 'dog-breeds', type: 'tf', q: ["Ist eine Hunderasse?","Is a dog breed?"], o: [
+      ["Basenji",1,["Bellt kaum","Hardly ever barks"]],
+      ["Savannah",0,["Katze","Cat"]],
+      ["Komondor",1,["Sein Fell sieht aus wie ein Wischmopp","Its coat looks like a mop"]],
+      ["Haflinger",0,["Pferd","Horse"]],
+      ["Affenpinscher",1],
+      ["Ragdoll",0,["Katze","Cat"]],
+      ["Azawakh",1],
+      ["Korat",0,["Katze","Cat"]],
+      ["Xoloitzcuintle",1,["Mexikanischer Nackthund","Mexican hairless dog"]],
+      [["Lipizzaner","Lipizzan"],0,["Pferd","Horse"]],
+      ["Manx",0,["Katze ohne Schwanz","Cat without a tail"]]
     ] },
     { id: 'programming', type: 'tf', q: ['Ist eine Programmiersprache?', 'Is a programming language?'], o: [
       ['Python', 1], ['Java', 1], ['HTML', 0, ['Auszeichnungssprache', 'Markup language']], ['Excel', 0, ['Tabellenkalkulation', 'Spreadsheet program']],
@@ -182,14 +209,31 @@
       ['Erfurt', 1, ['Thüringen', 'Thuringia']], [['Nürnberg', 'Nuremberg'], 0, ['Bayern: München', 'Bavaria: Munich']],
       ['Kiel', 1, ['Schleswig-Holstein', 'Schleswig-Holstein']], ['Dortmund', 0, ['NRW: Düsseldorf', 'NRW: Düsseldorf']]
     ] },
-    { id: 'german-companies', type: 'tf', q: ['Ist ein deutsches Unternehmen?', 'Is a German company?'], o: [
-      ['Adidas', 1], ['Nike', 0, 'USA'], ['Siemens', 1], ['Nokia', 0, ['Finnland', 'Finland']], ['SAP', 1],
-      ['Lego', 0, ['Dänemark', 'Denmark']], ['Haribo', 1], ['IKEA', 0, ['Schweden (gegründet)', 'Sweden (founded)']], ['Bosch', 1],
-      ['Nestlé', 0, ['Schweiz', 'Switzerland']], ['Puma', 1]
+    { id: 'german-companies', type: 'tf', q: ["Ist ein deutsches Unternehmen?","Is a German company?"], o: [
+      ["SAP",1],
+      ["Birkenstock",1],
+      ["Swarovski",0,["Österreich","Austria"]],
+      ["Steiff",1],
+      ["Philips",0,["Niederlande","Netherlands"]],
+      ["Miele",1],
+      ["Red Bull",0,["Österreich","Austria"]],
+      ["Electrolux",0,["Schweden","Sweden"]],
+      ["Henkel",1],
+      ["Victorinox",0,["Schweiz","Switzerland"]],
+      ["Faber-Castell",1]
     ] },
-    { id: 'marvel', type: 'tf', q: ['Ist ein Superheld von Marvel?', 'Is a Marvel superhero?'], o: [
-      ['Iron Man', 1], ['Batman', 0, 'DC'], ['Spider-Man', 1], ['Superman', 0, 'DC'], ['Thor', 1], ['Wonder Woman', 0, 'DC'],
-      ['Black Panther', 1], ['Aquaman', 0, 'DC'], ['Hulk', 1], ['The Flash', 0, 'DC'], ['Wolverine', 1]
+    { id: 'marvel', type: 'tf', q: ["Ist ein Superheld von Marvel?","Is a Marvel superhero?"], o: [
+      ["Doctor Strange",1],
+      ["Green Lantern",0,["DC","DC"]],
+      ["Daredevil",1],
+      ["Cyborg",0,["DC","DC"]],
+      ["Ant-Man",1],
+      ["Shazam",0,["DC","DC"]],
+      ["Shang-Chi",1],
+      ["Green Arrow",0,["DC","DC"]],
+      ["Moon Knight",1],
+      ["Nightwing",0,["DC","DC"]],
+      ["Vision",1]
     ] },
     { id: 'africa', type: 'tf', q: ['Liegt in Afrika?', 'Is in Africa?'], o: [
       [['Ägypten', 'Egypt'], 1], [['Madagaskar', 'Madagascar'], 1], [['Jemen', 'Yemen'], 0, ['Asien', 'Asia']],
@@ -209,11 +253,18 @@
       [['Themse', 'Thames'], 0, ['England', 'England']], [['Weichsel', 'Vistula'], 0, ['Polen', 'Poland']], ['Main', 1],
       [['Moldau', 'Vltava'], 0, ['Tschechien (mündet in die Elbe)', 'Czechia (flows into the Elbe)']], ['Weser', 1], ['Po', 0, ['Italien', 'Italy']]
     ] },
-    { id: 'italian-dishes', type: 'tf', q: ['Ist ein italienisches Gericht?', 'Is an Italian dish?'], o: [
-      ['Risotto', 1], [['Lasagne', 'Lasagna'], 1], ['Ossobuco', 1], ['Tiramisu', 1], ['Saltimbocca', 1], [['Spaghetti Carbonara', 'Spaghetti carbonara'], 1],
-      ['Pierogi', 0, ['Polen', 'Poland']], ['Baklava', 0, ['Türkei / Naher Osten', 'Turkey / Middle East']],
-      ['Fondue', 0, ['Schweiz', 'Switzerland']], [['Borschtsch', 'Borscht'], 0, ['Osteuropa', 'Eastern Europe']],
-      ['Fish and Chips', 0, ['England', 'England']]
+    { id: 'italian-dishes', type: 'tf', q: ["Ist ein italienisches Gericht?","Is an Italian dish?"], o: [
+      ["Vitello tonnato",1,["Kalb mit Thunfischsoße","Veal with tuna sauce"]],
+      ["Ribollita",1,["Brotsuppe aus der Toskana","Bread soup from Tuscany"]],
+      ["Moussaka",0,["Griechenland","Greece"]],
+      ["Arancini",1,["Gefüllte Reisbällchen","Stuffed rice balls"]],
+      ["Gazpacho",0,["Spanien","Spain"]],
+      ["Saltimbocca",1],
+      ["Spanakopita",0,["Griechenland","Greece"]],
+      ["Caponata",1,["Sizilien","Sicily"]],
+      ["Bouillabaisse",0,["Frankreich","France"]],
+      ["Ćevapčići",0,["Balkan","Balkans"]],
+      ["Panzanella",1,["Brotsalat aus der Toskana","Bread salad from Tuscany"]]
     ] },
     { id: 'constellations', type: 'tf', q: ['Ist ein Sternbild?', 'Is a constellation?'], o: [
       ['Orion', 1], [['Großer Bär', 'Great Bear (Ursa Major)'], 1], [['Kassiopeia', 'Cassiopeia'], 1],
@@ -229,11 +280,18 @@
       [['Zeus-Statue von Olympia', 'Statue of Zeus at Olympia'], 1], [['Kolosseum', 'Colosseum'], 0], ['Stonehenge', 0],
       [['Akropolis', 'Acropolis'], 0], [['Chinesische Mauer', 'Great Wall of China'], 0]
     ] },
-    { id: 'oceans', type: 'tf', q: ['Ist ein Ozean?', 'Is an ocean?'], o: [
-      [['Atlantik', 'Atlantic'], 1], [['Pazifik', 'Pacific'], 1], [['Indischer Ozean', 'Indian Ocean'], 1],
-      [['Arktischer Ozean', 'Arctic Ocean'], 1], [['Südlicher Ozean', 'Southern Ocean'], 1, ['Rund um die Antarktis', 'Around Antarctica']],
-      [['Mittelmeer', 'Mediterranean Sea'], 0], [['Karibisches Meer', 'Caribbean Sea'], 0], [['Nordsee', 'North Sea'], 0],
-      [['Rotes Meer', 'Red Sea'], 0], [['Kaspisches Meer', 'Caspian Sea'], 0, ['Binnensee', 'Inland lake']], [['Ostsee', 'Baltic Sea'], 0]
+    { id: 'oceans', type: 'tf', q: ["Hat keinen Zugang zum Meer?","Has no access to the sea?"], o: [
+      [["Bolivien","Bolivia"],1,["Hat trotzdem eine Marine","Has a navy anyway"]],
+      ["Laos",1],
+      [["Kambodscha","Cambodia"],0],
+      [["Serbien","Serbia"],1],
+      [["Bosnien und Herzegowina","Bosnia and Herzegovina"],0,["Rund 20 km Küste","About 20 km of coast"]],
+      [["Ruanda","Rwanda"],1],
+      ["Eritrea",0],
+      [["Moldau","Moldova"],1,["Wenige hundert Meter vom Donauufer, aber kein Meer","A few hundred metres of the Danube, but no sea"]],
+      ["Uruguay",0],
+      [["Armenien","Armenia"],1],
+      [["Slowenien","Slovenia"],0,["Rund 47 km Küste","About 47 km of coast"]]
     ] },
 
     /* ------------------------------------------------------------ CHOICE */
@@ -263,20 +321,44 @@
       [['Vergissmeinnicht', 'Forget-me-not'], 'blue'], [['Ringelblume', 'Marigold'], 'orange'], [['Schneeglöckchen', 'Snowdrop'], 'white'],
       [['Kirschblüte', 'Cherry blossom'], ['pink', 'white']], [['Flieder', 'Lilac'], ['purple', 'white']]
     ] },
-    { id: 'continent-countries', type: 'choice', q: ['Auf welchem Kontinent liegt das Land?', 'On which continent is the country?'], ch: CONT, o: [
-      ['Uruguay', 'sa'], [['Mongolei', 'Mongolia'], 'as'], ['Botswana', 'af'], [['Fidschi', 'Fiji'], 'oc'], ['Laos', 'as'],
-      ['Suriname', 'sa'], [['Albanien', 'Albania'], 'eu'], ['Burkina Faso', 'af'], [['Kanada', 'Canada'], 'na'],
-      ['Bhutan', 'as'], ['Belarus', 'eu']
+    { id: 'continent-countries', type: 'choice', q: ["Auf welchem Kontinent liegt das Land?","On which continent is the country?"], ch: CONT, o: [
+      ["Eritrea","af"],
+      ["Brunei","as"],
+      ["Vanuatu","oc"],
+      ["Belize","na",["Zentralamerika gehört zu Nordamerika","Central America is part of North America"]],
+      ["Guyana","sa"],
+      ["Kiribati","oc"],
+      ["Lesotho","af"],
+      [["Moldau","Moldova"],"eu"],
+      ["Bahrain","as"],
+      ["Dominica","na",["Insel in der Karibik","Island in the Caribbean"]],
+      [["Komoren","Comoros"],"af"]
     ] },
-    { id: 'continent-cities', type: 'choice', q: ['Auf welchem Kontinent liegt die Stadt?', 'On which continent is the city?'], ch: CONT, o: [
-      ['Casablanca', 'af'], ['Lima', 'sa'], ['Vancouver', 'na'], ['Kathmandu', 'as'], ['Auckland', 'oc'], ['Dakar', 'af'],
-      ['Montevideo', 'sa'], ['Edinburgh', 'eu'], ['Perth', 'oc', ['Australien', 'Australia']], [['Ulan Bator', 'Ulaanbaatar'], 'as'], ['Chicago', 'na']
+    { id: 'continent-cities', type: 'choice', q: ["Auf welchem Kontinent liegt die Stadt?","On which continent is the city?"], ch: CONT, o: [
+      ["Windhoek","af",["Namibia","Namibia"]],
+      ["Asunción","sa",["Paraguay","Paraguay"]],
+      ["Halifax","na",["Kanada","Canada"]],
+      [["Taschkent","Tashkent"],"as",["Usbekistan","Uzbekistan"]],
+      ["Suva","oc",["Fidschi","Fiji"]],
+      ["Lomé","af",["Togo","Togo"]],
+      ["Guayaquil","sa",["Ecuador","Ecuador"]],
+      ["Tirana","eu",["Albanien","Albania"]],
+      ["Christchurch","oc",["Neuseeland","New Zealand"]],
+      [["Karatschi","Karachi"],"as",["Pakistan","Pakistan"]],
+      ["Managua","na",["Nicaragua, Zentralamerika gehört zu Nordamerika","Nicaragua, Central America is part of North America"]]
     ] },
-    { id: 'legs', type: 'num', q: ['Wie viele Beine hat das Tier?', 'How many legs does the animal have?'], o: [
-      [['Spinne', 'Spider'], 8], [['Ameise', 'Ant'], 6], [['Hummer', 'Lobster'], 10, ['inkl. Scherenbeine', 'incl. claw legs']],
-      [['Strauß', 'Ostrich'], 2], [['Schlange', 'Snake'], 0], [['Skorpion', 'Scorpion'], 8],
-      [['Krabbe', 'Crab'], 10, ['inkl. Scherenbeine', 'incl. claw legs']], [['Pferd', 'Horse'], 4],
-      [['Zecke (erwachsen)', 'Tick (adult)'], 8], [['Biene', 'Bee'], 6], [['Pinguin', 'Penguin'], 2]
+    { id: 'legs', type: 'num', q: ["Wie viele Beine hat das Tier?","How many legs does the animal have?"], o: [
+      [["Hummer","Lobster"],10,["inkl. Scherenbeine","incl. claw legs"]],
+      [["Kellerassel","Woodlouse"],14,["7 Paare","7 pairs"]],
+      [["Zecke (erwachsen)","Tick (adult)"],8],
+      [["Zecke (Larve)","Tick (larva)"],6,["Das vierte Paar kommt erst später","The fourth pair only comes later"]],
+      [["Weberknecht","Harvestman"],8],
+      [["Blindschleiche","Slow worm"],0,["Eine Echse ohne Beine","A lizard without legs"]],
+      [["Skorpion","Scorpion"],8,["Die Scheren zählen nicht als Beine","The pincers are not legs"]],
+      [["Floh","Flea"],6],
+      [["Strauß","Ostrich"],2],
+      [["Krabbe","Crab"],10,["inkl. Scherenbeine","incl. claw legs"]],
+      [["Libelle","Dragonfly"],6]
     ] },
     { id: 'team-size', type: 'num', q: ['Wie viele Spieler einer Mannschaft stehen gleichzeitig auf dem Feld?', 'How many players per team are on the field at once?'],
       o: [
@@ -298,18 +380,18 @@
       [['Brünn (Brno)', 'Brno'], [['Tschechien', 'Czechia'], 'Tschechische Republik', 'Czech Republic']],
       ['Split', [['Kroatien', 'Croatia'], 'Hrvatska']]
     ] },
-    { id: 'dish-origin', type: 'text', q: ['Aus welchem Land stammt das Gericht?', 'Which country does the dish come from?'], o: [
-      ['Sushi', ['Japan']],
-      ['Paella', [['Spanien', 'Spain'], 'España'], ['Ursprünglich aus Valencia', 'Originally from Valencia']],
-      ['Tacos', [['Mexiko', 'Mexico'], 'México']],
-      ['Moussaka', [['Griechenland', 'Greece']]],
-      [['Gulasch', 'Goulash'], [['Ungarn', 'Hungary']]],
-      ['Kimchi', [['Korea', 'Korea'], 'Südkorea', 'South Korea', 'Nordkorea', 'North Korea']],
-      [['Käsefondue', 'Cheese fondue'], [['Schweiz', 'Switzerland'], 'Suisse', 'Svizzera']],
-      ['Kaiserschmarrn', [['Österreich', 'Austria']]],
-      ['Poutine', [['Kanada', 'Canada'], 'Québec', 'Quebec'], ['Aus der Provinz Québec', 'From the province of Quebec']],
-      ['Ceviche', ['Peru', 'Perú'], ['Gilt als Nationalgericht Perus', 'Considered Peru’s national dish']],
-      ['Pastéis de Nata', ['Portugal'], ['Ursprünglich aus Lissabon (Belém)', 'Originally from Lisbon (Belém)']]
+    { id: 'dish-origin', type: 'text', q: ["Aus welchem Land stammt das Gericht?","Which country does the dish come from?"], o: [
+      ["Bibimbap",["Korea",["Südkorea","South Korea"],["Nordkorea","North Korea"]],["Reis mit Gemüse, Fleisch und Ei","Rice with vegetables, meat and egg"]],
+      ["Moussaka",[["Griechenland","Greece"]]],
+      ["Poutine",[["Kanada","Canada"],["Québec","Quebec"]],["Pommes mit Käse und Bratensoße","Chips with cheese curds and gravy"]],
+      ["Ceviche",["Peru","Perú","Ecuador"],["Roher Fisch in Limettensaft","Raw fish in lime juice"]],
+      ["Pastéis de Nata",["Portugal"],["Blätterteigtörtchen mit Pudding","Custard tarts"]],
+      ["Rendang",[["Indonesien","Indonesia"],"Malaysia"],["Lange geschmortes Rindfleisch mit Kokosmilch","Slow-cooked beef with coconut milk"]],
+      ["Injera",[["Äthiopien","Ethiopia"],"Eritrea"],["Fladen aus Teffmehl","Flatbread made from teff"]],
+      ["Khachapuri",[["Georgien","Georgia"]],["Käsebrot, oft mit Ei","Cheese bread, often with an egg"]],
+      ["Tajine",[["Marokko","Morocco"],["Algerien","Algeria"],["Tunesien","Tunisia"]],["Schmorgericht aus dem Tontopf","Stew from a clay pot"]],
+      ["Arepas",["Venezuela",["Kolumbien","Colombia"]],["Gefüllte Maisfladen","Stuffed corn cakes"]],
+      ["Raclette",[["Schweiz","Switzerland"],"Suisse","Svizzera",["Frankreich","France"]]]
     ] },
     { id: 'animal-class', type: 'choice', q: ['Zu welcher Tierklasse gehört das Tier?', 'Which class does the animal belong to?'],
       ch: [['mam', 'Säugetier', 'Mammal', null, ['Säuger', 'Säugetiere', 'Mammals']], ['bird', 'Vogel', 'Bird', null, ['Vögel', 'Birds']],
@@ -392,12 +474,21 @@
       [['10. Juni', '10 June'], 'gem'], [['4. Juli', '4 July'], 'can'], [['1. August', '1 August'], 'leo'], [['1. September', '1 September'], 'vir'],
       [['10. Oktober', '10 October'], 'lib'], [['5. November', '5 November'], 'sco'], [['24. Dezember', '24 December'], 'cap']
     ] },
-    { id: 'mythology', type: 'choice', q: ['Aus welcher Mythologie stammt die Gottheit?', 'Which mythology is the deity from?'],
+    { id: 'mythology', type: 'choice', q: ["Aus welcher Mythologie stammt die Gottheit?","Which mythology is the deity from?"],
       ch: [['gr', 'Griechisch', 'Greek', null, ['Griechische', 'Griechenland', 'Greece', 'Ancient Greek']], ['ro', 'Römisch', 'Roman', null, ['Römische', 'Rom', 'Rome', 'Ancient Roman']],
         ['no', 'Nordisch', 'Norse', null, ['Nordische', 'Germanisch', 'Germanische', 'Wikinger', 'Skandinavisch', 'Nordic', 'Viking', 'Germanic', 'Scandinavian']],
         ['eg', 'Ägyptisch', 'Egyptian', null, ['Ägyptische', 'Ägypten', 'Egypt', 'Altägyptisch', 'Ancient Egyptian']]], o: [
-      ['Zeus', 'gr'], ['Jupiter', 'ro'], ['Odin', 'no'], ['Ra', 'eg'], ['Thor', 'no'], [['Athene', 'Athena'], 'gr'], ['Mars', 'ro'],
-      ['Anubis', 'eg'], ['Loki', 'no'], ['Venus', 'ro'], ['Poseidon', 'gr']
+      [["Hephaistos","Hephaestus"],"gr",["Gott der Schmiede","God of the forge"]],
+      [["Vulcanus","Vulcan"],"ro",["Gott des Feuers","God of fire"]],
+      ["Freya","no",["Göttin der Liebe","Goddess of love"]],
+      ["Bastet","eg",["Göttin mit Katzenkopf","Goddess with a cat’s head"]],
+      [["Baldur","Baldr"],"no",["Gott des Lichts","God of light"]],
+      ["Minerva","ro",["Göttin der Weisheit","Goddess of wisdom"]],
+      [["Thot","Thoth"],"eg",["Gott der Schrift","God of writing"]],
+      ["Heimdall","no",["Wächter der Götter","Watchman of the gods"]],
+      ["Demeter","gr",["Göttin der Ernte","Goddess of the harvest"]],
+      ["Janus","ro",["Gott mit zwei Gesichtern","God with two faces"]],
+      ["Hestia","gr",["Göttin des Herdfeuers","Goddess of the hearth"]]
     ] },
     { id: 'official-language', type: 'text', q: ['Welche Sprache ist dort Amtssprache?', 'What is the official language there?'], o: [
       [['Brasilien', 'Brazil'], [['Portugiesisch', 'Portuguese']]],
@@ -539,31 +630,31 @@
     ] },
 
     /* ------------------------------------------------------------ PICTURE CARDS */
-    { id: 'flags-1', type: 'text', q: ['Zu welchem Land gehört die Flagge?', 'Which country does this flag belong to?'], o: [
-      [{ img: 'img/flag-de.png' }, [['Deutschland', 'Germany'], 'BRD', 'Bundesrepublik Deutschland']],
-      [{ img: 'img/flag-fr.png' }, [['Frankreich', 'France']]],
-      [{ img: 'img/flag-it.png' }, [['Italien', 'Italy'], 'Italia']],
-      [{ img: 'img/flag-jp.png' }, ['Japan', 'Nippon']],
-      [{ img: 'img/flag-br.png' }, [['Brasilien', 'Brazil'], 'Brasil']],
-      [{ img: 'img/flag-ca.png' }, [['Kanada', 'Canada']]],
-      [{ img: 'img/flag-ch.png' }, [['Schweiz', 'Switzerland'], 'Suisse', 'Svizzera']],
-      [{ img: 'img/flag-se.png' }, [['Schweden', 'Sweden'], 'Sverige']],
-      [{ img: 'img/flag-gr.png' }, [['Griechenland', 'Greece']]],
-      [{ img: 'img/flag-kr.png' }, [['Südkorea', 'South Korea'], 'Korea', 'Republik Korea', 'Republic of Korea']],
-      [{ img: 'img/flag-ar.png' }, [['Argentinien', 'Argentina']]]
+    { id: 'flags-1', type: 'text', q: ["Zu welchem Land gehört die Flagge?","Which country does this flag belong to?"], o: [
+      [{"img":"img/flag-lv.svg"},[["Lettland","Latvia"]]],
+      [{"img":"img/flag-lt.svg"},[["Litauen","Lithuania"]]],
+      [{"img":"img/flag-bg.svg"},[["Bulgarien","Bulgaria"]]],
+      [{"img":"img/flag-am.svg"},[["Armenien","Armenia"]]],
+      [{"img":"img/flag-ci.svg"},[["Elfenbeinküste","Ivory Coast"],["","Côte d’Ivoire"],["","Cote d Ivoire"]]],
+      [{"img":"img/flag-tz.svg"},[["Tansania","Tanzania"],["Tanzanien",""]]],
+      [{"img":"img/flag-bd.svg"},[["Bangladesch","Bangladesh"]]],
+      [{"img":"img/flag-la.svg"},["Laos"]],
+      [{"img":"img/flag-ge.svg"},[["Georgien","Georgia"]]],
+      [{"img":"img/flag-qa.svg"},[["Katar","Qatar"]]],
+      [{"img":"img/flag-mg.svg"},[["Madagaskar","Madagascar"]]]
     ] },
-    { id: 'flags-2', type: 'text', q: ['Zu welchem Land gehört die Flagge?', 'Which country does this flag belong to?'], o: [
-      [{ img: 'img/flag-es.png' }, [['Spanien', 'Spain'], 'España']],
-      [{ img: 'img/flag-nl.png' }, [['Niederlande', 'Netherlands'], 'Holland', 'The Netherlands']],
-      [{ img: 'img/flag-in.png' }, [['Indien', 'India']]],
-      [{ img: 'img/flag-mx.png' }, [['Mexiko', 'Mexico']]],
-      [{ img: 'img/flag-tr.png' }, [['Türkei', 'Turkey'], 'Türkiye', 'Turkiye']],
-      [{ img: 'img/flag-za.png' }, [['Südafrika', 'South Africa']]],
-      [{ img: 'img/flag-ie.png' }, [['Irland', 'Ireland'], 'Eire', 'Éire']],
-      [{ img: 'img/flag-no.png' }, [['Norwegen', 'Norway'], 'Norge']],
-      [{ img: 'img/flag-pt.png' }, ['Portugal']],
-      [{ img: 'img/flag-au.png' }, [['Australien', 'Australia']]],
-      [{ img: 'img/flag-be.png' }, [['Belgien', 'Belgium'], 'Belgique', 'België']]
+    { id: 'flags-2', type: 'text', q: ["Zu welchem Land gehört die Flagge?","Which country does this flag belong to?"], o: [
+      [{"img":"img/flag-kr.png"},[["Südkorea","South Korea"],"Korea",["Republik Korea","Republic of Korea"]]],
+      [{"img":"img/flag-ar.png"},[["Argentinien","Argentina"]]],
+      [{"img":"img/flag-gr.png"},[["Griechenland","Greece"]]],
+      [{"img":"img/flag-za.png"},[["Südafrika","South Africa"]]],
+      [{"img":"img/flag-ie.png"},[["Irland","Ireland"],"Eire","Éire"]],
+      [{"img":"img/flag-no.png"},[["Norwegen","Norway"],"Norge"]],
+      [{"img":"img/flag-pt.png"},["Portugal"]],
+      [{"img":"img/flag-au.png"},[["Australien","Australia"]]],
+      [{"img":"img/flag-be.png"},[["Belgien","Belgium"],"Belgique","België"]],
+      [{"img":"img/flag-mx.png"},[["Mexiko","Mexico"],"México"]],
+      [{"img":"img/flag-in.png"},[["Indien","India"]]]
     ] },
     { id: 'landmark-city', type: 'text', q: ['In welcher Stadt steht dieses Wahrzeichen?', 'In which city is this landmark?'], o: [
       [{ img: 'img/lm-eiffel.jpg', name: ['Eiffelturm', 'Eiffel Tower'], credit: 'eiffel' }, ['Paris']],
@@ -612,24 +703,44 @@
       [['Ägypten', 'Egypt'], [['Kairo', 'Cairo']]], [['Norwegen', 'Norway'], ['Oslo']], [['Polen', 'Poland'], [['Warschau', 'Warsaw'], 'Warszawa']],
       [['Kenia', 'Kenya'], ['Nairobi']], [['Argentinien', 'Argentina'], ['Buenos Aires']]
     ] },
-    { id: 'capitals-2', type: 'text', q: ['Wie heißt die Hauptstadt?', 'What is the capital?'], o: [
-      [['Spanien', 'Spain'], ['Madrid']], [['Irland', 'Ireland'], ['Dublin']], [['Ungarn', 'Hungary'], ['Budapest']], ['Peru', ['Lima']],
-      ['Thailand', ['Bangkok', 'Krung Thep']], ['Vietnam', ['Hanoi', 'Hà Nội', 'Ha Noi']], [['Marokko', 'Morocco'], ['Rabat']],
-      [['Kroatien', 'Croatia'], ['Zagreb']], [['Südkorea', 'South Korea'], ['Seoul']], [['Island', 'Iceland'], ['Reykjavík', 'Reykjavik']],
-      [['Schweden', 'Sweden'], ['Stockholm']]
+    { id: 'capitals-2', type: 'text', q: ["Wie heißt die Hauptstadt?","What is the capital?"], o: [
+      [["Slowenien","Slovenia"],["Ljubljana",["Laibach",""]]],
+      [["Moldau","Moldova"],["Chișinău","Chisinau",["Kischinau",""],["Kischinew",""],["Kischinjow",""]]],
+      ["Uruguay",["Montevideo"]],
+      ["Senegal",["Dakar"]],
+      ["Nepal",["Kathmandu","Katmandu"]],
+      ["Paraguay",["Asunción","Asuncion"]],
+      [["Georgien","Georgia"],[["Tiflis","Tbilisi"],["Tbilissi",""]]],
+      ["Laos",["Vientiane","Viangchan","Viang Chan"]],
+      ["Montenegro",["Podgorica"]],
+      ["Uganda",["Kampala"]],
+      [["Libanon","Lebanon"],["Beirut"]]
     ] },
-    { id: 'capital-to-country', type: 'text', q: ['Von welchem Land ist das die Hauptstadt?', 'Which country is this the capital of?'], o: [
-      [['Kopenhagen', 'Copenhagen'], [['Dänemark', 'Denmark'], 'Danmark']], ['Helsinki', [['Finnland', 'Finland'], 'Suomi']],
-      [['Prag', 'Prague'], [['Tschechien', 'Czechia'], 'Tschechische Republik', 'Czech Republic']], [['Bukarest', 'Bucharest'], [['Rumänien', 'Romania']]],
-      ['Manila', [['Philippinen', 'Philippines'], 'Die Philippinen', 'The Philippines']], ['Caracas', ['Venezuela']],
-      ['Bogotá', [['Kolumbien', 'Colombia']]], [['Addis Abeba', 'Addis Ababa'], [['Äthiopien', 'Ethiopia']]],
-      [['Teheran', 'Tehran'], ['Iran', 'Persien', 'Persia']], [['Havanna', 'Havana'], [['Kuba', 'Cuba']]],
-      ['Bratislava', [['Slowakei', 'Slovakia'], 'Slowakische Republik', 'Slovak Republic']]
+    { id: 'capital-to-country', type: 'text', q: ["Von welchem Land ist das die Hauptstadt?","Which country is this the capital of?"], o: [
+      ["Baku",[["Aserbaidschan","Azerbaijan"]]],
+      ["Minsk",["Belarus",["Weißrussland",""],["Weissrussland",""],["","Byelorussia"]]],
+      [["Bukarest","Bucharest"],[["Rumänien","Romania"]]],
+      ["Harare",[["Simbabwe","Zimbabwe"]]],
+      ["Quito",["Ecuador"]],
+      ["Bogotá",[["Kolumbien","Colombia"]]],
+      [["Addis Abeba","Addis Ababa"],[["Äthiopien","Ethiopia"]]],
+      [["Eriwan","Yerevan"],[["Armenien","Armenia"]]],
+      ["Maputo",[["Mosambik","Mozambique"],"Moçambique"]],
+      ["Phnom Penh",[["Kambodscha","Cambodia"]]],
+      ["Lusaka",[["Sambia","Zambia"]]]
     ] },
-    { id: 'element-symbols', type: 'text', q: ['Welches chemische Element hat dieses Symbol?', 'Which chemical element has this symbol?'], o: [
-      ['Fe', [['Eisen', 'Iron']]], ['Au', ['Gold']], ['Ag', [['Silber', 'Silver']]], ['Na', [['Natrium', 'Sodium']]], ['K', [['Kalium', 'Potassium']]],
-      ['Pb', [['Blei', 'Lead']]], ['Hg', [['Quecksilber', 'Mercury']]], ['O', [['Sauerstoff', 'Oxygen']]], ['H', [['Wasserstoff', 'Hydrogen']]],
-      ['C', [['Kohlenstoff', 'Carbon']]], ['Cu', [['Kupfer', 'Copper']]]
+    { id: 'element-symbols', type: 'text', q: ["Welches chemische Element hat dieses Symbol?","Which chemical element has this symbol?"], o: [
+      ["Sb",[["Antimon","Antimony"]],["Von lateinisch „stibium“","From Latin “stibium”"]],
+      ["W",[["Wolfram","Tungsten"],"Wolfram"]],
+      ["Pb",[["Blei","Lead"]],["Von lateinisch „plumbum“","From Latin “plumbum”"]],
+      ["Hg",[["Quecksilber","Mercury"]],["Von griechisch „hydrargyros“, flüssiges Silber","From Greek “hydrargyros”, liquid silver"]],
+      ["K",[["Kalium","Potassium"]]],
+      ["Na",[["Natrium","Sodium"]]],
+      ["P",[["Phosphor","Phosphorus"]]],
+      ["Mn",[["Mangan","Manganese"]]],
+      ["Si",[["Silizium","Silicon"],"Silicium"]],
+      ["B",[["Bor","Boron"]]],
+      ["As",[["Arsen","Arsenic"]]]
     ] },
     { id: 'authors', type: 'text', q: ['Wer hat das Buch geschrieben?', 'Who wrote the book?'], o: [
       ['Faust', ['Johann Wolfgang von Goethe', 'Goethe', 'J. W. von Goethe', 'Johann Wolfgang Goethe']],
@@ -703,28 +814,31 @@
       ['Gollum', [['Der Herr der Ringe', 'The Lord of the Rings'], 'Herr der Ringe', 'Lord of the Rings', 'Der Hobbit', 'The Hobbit', 'Hobbit']],
       ['Vito Corleone', [['Der Pate', 'The Godfather'], 'Pate', 'Godfather']]
     ] },
-    { id: 'planets-clues', type: 'text', q: ['Welcher Planet ist gemeint?', 'Which planet is meant?'], o: [
-      [['Der „Rote Planet“', 'The “Red Planet”'], ['Mars']], [['Der größte Planet', 'The largest planet'], ['Jupiter']],
-      [['Hat die auffälligsten Ringe', 'Has the most striking rings'], ['Saturn']], [['Der sonnennächste Planet', 'The planet closest to the Sun'], [['Merkur', 'Mercury']]],
-      [['Der heißeste Planet', 'The hottest planet'], ['Venus']], [['Unser Heimatplanet', 'Our home planet'], [['Erde', 'Earth'], 'Terra']],
-      [['Der sonnenfernste Planet', 'The planet farthest from the Sun'], [['Neptun', 'Neptune']]],
-      [['Rotiert „liegend“ (Achse ca. 98° geneigt)', 'Rotates “on its side” (axis tilted about 98°)'], ['Uranus']],
-      [['Wird auch Morgen- und Abendstern genannt', 'Also called the morning and evening star'], ['Venus']],
-      [['Hier steht der Vulkan Olympus Mons', 'Home of the volcano Olympus Mons'], ['Mars']],
-      [['Hat den „Großen Roten Fleck“', 'Has the “Great Red Spot”'], ['Jupiter']]
+    { id: 'planets-clues', type: 'text', q: ["Welcher Planet ist gemeint?","Which planet is meant?"], o: [
+      [["In seinen Wolken steckt Schwefelsäure","Its clouds contain sulphuric acid"],["Venus"],["Mit rund 465 °C auch der heißeste Planet","At about 465 °C also the hottest planet"]],
+      [["Schwankt zwischen +430 und −180 °C","Swings between +430 and −180 °C"],[["Merkur","Mercury"]]],
+      [["Würde auf Wasser schwimmen","Would float on water"],["Saturn"],["Er hat die geringste Dichte","It has the lowest density"]],
+      [["1846 dank Berechnungen entdeckt","Discovered in 1846 thanks to calculations"],[["Neptun","Neptune"]]],
+      [["1781 von Wilhelm Herschel entdeckt","Discovered by William Herschel in 1781"],["Uranus"]],
+      [["Seine Monde: Phobos und Deimos","Its moons: Phobos and Deimos"],["Mars"]],
+      [["Hat den größten Mond des Sonnensystems","Has the largest moon in the solar system"],["Jupiter"],["Ganymed","Ganymede"]],
+      [["Hat die höchste Dichte","Has the highest density"],[["Erde","Earth"],"Terra"],["Merkur folgt knapp dahinter","Mercury comes a close second"]],
+      [["Dreht sich „liegend“ um die Sonne","Orbits the Sun “lying on its side”"],["Uranus"],["Die Achse ist um rund 98° geneigt","Its axis is tilted by about 98°"]],
+      [["Hier wehen die schnellsten Winde","Has the fastest winds"],[["Neptun","Neptune"]],["Bis zu etwa 2.000 km/h","Up to about 2,000 km/h"]],
+      [["Hier steht der Vulkan Olympus Mons","Home of the volcano Olympus Mons"],["Mars"],["Rund 22 km hoch","About 22 km high"]]
     ] },
-    { id: 'animal-records', type: 'text', q: ['Welches Tier ist gemeint?', 'Which animal is meant?'], o: [
-      [['Das größte Tier der Erde', 'The largest animal on Earth'], [['Blauwal', 'Blue whale']]],
-      [['Das schnellste Landtier', 'The fastest land animal'], [['Gepard', 'Cheetah']]],
-      [['Der größte lebende Vogel', 'The largest living bird'], [['Strauß', 'Ostrich'], 'Afrikanischer Strauß', 'Vogel Strauß']],
-      [['Das höchste (größte) Landtier', 'The tallest land animal'], ['Giraffe']],
-      [['Das schwerste Landtier', 'The heaviest land animal'], [['Afrikanischer Elefant', 'African elephant'], 'Elefant', 'Elephant', 'Afrikanischer Steppenelefant', 'African bush elephant']],
-      [['Die größte Raubkatze', 'The largest big cat'], ['Tiger', 'Sibirischer Tiger', 'Amurtiger', 'Siberian tiger']],
-      [['Das größte Reptil', 'The largest reptile'], [['Leistenkrokodil', 'Saltwater crocodile'], 'Salzwasserkrokodil', 'Krokodil', 'Crocodile', 'Estuarine crocodile']],
-      [['Das einzige Säugetier, das aktiv fliegen kann', 'The only mammal capable of true flight'], [['Fledermaus', 'Bat'], 'Fledermäuse', 'Bats', 'Flughund', 'Flughunde', 'Fruit bat', 'Flying fox']],
-      [['Baut Dämme aus Holz', 'Builds dams out of wood'], [['Biber', 'Beaver']]],
-      [['Frisst fast nur Eukalyptusblätter', 'Eats almost nothing but eucalyptus leaves'], ['Koala', 'Koalabär', 'Koala bear']],
-      [['Wappenvogel der USA', 'National bird of the USA'], [['Weißkopfseeadler', 'Bald eagle'], 'Adler', 'Eagle', 'Seeadler']]
+    { id: 'animal-records', type: 'text', q: ["Welches Tier ist gemeint?","Which animal is meant?"], o: [
+      [["Der größte Fisch","The largest fish"],[["Walhai","Whale shark"]]],
+      [["Das größte Nagetier","The largest rodent"],[["Wasserschwein","Capybara"],"Capybara",["Wasserschweine","Capybaras"]]],
+      [["Der kleinste Vogel","The smallest bird"],[["Kolibri","Hummingbird"],["Bienenelfe","Bee hummingbird"],["Bienenkolibri",""],["Elfenkolibri",""],["Hummelelfe",""],["Hummelkolibri",""]]],
+      [["Säugetier mit der längsten Tragzeit","Mammal with the longest pregnancy"],[["Elefant","Elephant"],["Afrikanischer Elefant","African elephant"],["Asiatischer Elefant","Asian elephant"],["Elefanten","Elephants"]],["Rund 22 Monate","About 22 months"]],
+      [["Die größte Robbe","The largest seal"],[["See-Elefant","Elephant seal"],["Seeelefant","Southern elephant seal"],["Südlicher See-Elefant",""],["Südlicher Seeelefant",""]]],
+      [["Der größte Hirsch","The largest deer"],[["Elch","Moose"],["Elche","Elk"]],["Bis über 700 kg schwer","Can weigh more than 700 kg"]],
+      [["Die größte Flügelspannweite","The largest wingspan"],[["Albatros","Albatross"],["Wanderalbatros","Wandering albatross"]],["Bis zu etwa 3,5 m","Up to about 3.5 m"]],
+      [["Die schwerste Schlange","The heaviest snake"],[["Anakonda","Anaconda"],["Große Anakonda","Green anaconda"],["Grüne Anakonda",""]]],
+      [["Der größte Menschenaffe","The largest ape"],["Gorilla",["Östlicher Gorilla","Eastern gorilla"],["Berggorilla","Mountain gorilla"],["Flachlandgorilla","Lowland gorilla"]]],
+      [["Die größte Raubkatze","The largest big cat"],["Tiger",["Sibirischer Tiger","Siberian tiger"],["Amurtiger","Amur tiger"]]],
+      [["Das größte Reptil","The largest reptile"],[["Leistenkrokodil","Saltwater crocodile"],["Salzwasserkrokodil","Estuarine crocodile"],["Krokodil","Crocodile"]]]
     ] },
     { id: 'organs', type: 'text', q: ['Welches Organ bzw. Körperteil ist gemeint?', 'Which organ or body part is meant?'], o: [
       [['Pumpt das Blut durch den Körper', 'Pumps blood through the body'], [['Herz', 'Heart']]],
@@ -739,12 +853,18 @@
       [['Bildet Salzsäure zur Verdauung', 'Produces hydrochloric acid for digestion'], [['Magen', 'Stomach']]],
       [['Enthält rund 86 Milliarden Nervenzellen', 'Contains about 86 billion nerve cells'], [['Gehirn', 'Brain'], 'Hirn']]
     ] },
-    { id: 'thank-you', type: 'text', q: ['In welcher Sprache heißt das „Danke“?', 'In which language does this mean “thank you”?'], o: [
-      ['Gracias', [['Spanisch', 'Spanish'], 'Español', 'Kastilisch', 'Castilian']], ['Merci', [['Französisch', 'French']]],
-      ['Grazie', [['Italienisch', 'Italian']]], ['Obrigado', [['Portugiesisch', 'Portuguese']]], ['Arigatō', [['Japanisch', 'Japanese']]],
-      ['Spasibo (Спасибо)', [['Russisch', 'Russian']]], ['Dziękuję', [['Polnisch', 'Polish']]], ['Tack', [['Schwedisch', 'Swedish']]],
-      ['Efcharistó (Ευχαριστώ)', [['Griechisch', 'Greek']]], ['Teşekkürler', [['Türkisch', 'Turkish']]],
-      ['Dank je', [['Niederländisch', 'Dutch'], 'Holländisch', 'Flämisch', 'Flemish']]
+    { id: 'thank-you', type: 'text', q: ["In welcher Sprache heißt das „Danke“?","In which language does this mean “thank you”?"], o: [
+      ["Köszönöm",[["Ungarisch","Hungarian"],"Magyar"]],
+      ["Kiitos",[["Finnisch","Finnish"],"Suomi"]],
+      ["Toda (תודה)",[["Hebräisch","Hebrew"],"Ivrit",["Iwrit",""]]],
+      ["Shukran (شكرا)",[["Arabisch","Arabic"]]],
+      ["Kamsahamnida (감사합니다)",[["Koreanisch","Korean"]]],
+      ["Cảm ơn",[["Vietnamesisch","Vietnamese"]]],
+      ["Děkuji",[["Tschechisch","Czech"]]],
+      ["Tak",[["Dänisch","Danish"]]],
+      ["Hvala",[["Kroatisch","Croatian"],["Serbisch","Serbian"],["Slowenisch","Slovene"],["Bosnisch","Bosnian"],["Montenegrinisch","Montenegrin"],["","Slovenian"],["Serbokroatisch","Serbo-Croatian"]],["Auch auf Serbisch, Bosnisch und Slowenisch","Also in Serbian, Bosnian and Slovene"]],
+      ["Mulțumesc",[["Rumänisch","Romanian"],["Moldauisch","Moldovan"]]],
+      ["Aitäh",[["Estnisch","Estonian"]]]
     ] },
     { id: 'country-nicknames', type: 'text', q: ['Welches Land trägt diesen Beinamen?', 'Which country has this nickname?'], o: [
       [['Land der aufgehenden Sonne', 'Land of the Rising Sun'], ['Japan']],
@@ -772,18 +892,18 @@
       [['Der Alte Fritz', 'Old Fritz'], [['Friedrich der Große', 'Frederick the Great'], 'Friedrich II', 'Friedrich II.', 'Friedrich 2', 'Frederick II']],
       [['Der Bomber der Nation', '“Bomber der Nation” (football)'], ['Gerd Müller', 'Müller']]
     ] },
-    { id: 'fairy-tales', type: 'text', q: ['Aus welchem Märchen stammt das?', 'Which fairy tale is this from?'], o: [
-      [['Der Wolf frisst die Großmutter', 'The wolf eats the grandmother'], [['Rotkäppchen', 'Little Red Riding Hood'], 'Red Riding Hood']],
-      [['Eine Hexe wohnt im Lebkuchenhaus', 'A witch lives in a gingerbread house'], [['Hänsel und Gretel', 'Hansel and Gretel'], 'Hänsel & Gretel', 'Hansel & Gretel']],
-      [['„Lass dein Haar herunter!“', '“Let down your hair!”'], ['Rapunzel']],
-      [['Sie verliert auf der Treppe ihren Schuh', 'She loses her shoe on the stairs'], [['Aschenputtel', 'Cinderella'], 'Aschenbrödel', 'Cendrillon']],
-      [['Ein vergifteter Apfel', 'A poisoned apple'], [['Schneewittchen', 'Snow White'], 'Schneewittchen und die sieben Zwerge', 'Snow White and the Seven Dwarfs']],
-      [['Sie sticht sich an einer Spindel', 'She pricks her finger on a spindle'], [['Dornröschen', 'Sleeping Beauty'], 'Briar Rose']],
-      [['Er spinnt Stroh zu Gold', 'He spins straw into gold'], [['Rumpelstilzchen', 'Rumpelstiltskin']]],
-      [['Esel, Hund, Katze und Hahn', 'Donkey, dog, cat and rooster'], [['Die Bremer Stadtmusikanten', 'The Town Musicians of Bremen'], 'Bremer Stadtmusikanten', 'Bremen Town Musicians']],
-      [['Eine goldene Kugel fällt in den Brunnen', 'A golden ball falls into the well'], [['Der Froschkönig', 'The Frog Prince'], 'Froschkönig', 'Frog Prince', 'The Frog King']],
-      [['Eine Erbse unter zwanzig Matratzen', 'A pea under twenty mattresses'], [['Die Prinzessin auf der Erbse', 'The Princess and the Pea'], 'Prinzessin auf der Erbse', 'Princess and the Pea']],
-      [['Unsichtbare Kleider', 'Invisible clothes'], [['Des Kaisers neue Kleider', 'The Emperor’s New Clothes'], 'Kaisers neue Kleider', 'Emperor’s New Clothes']]
+    { id: 'fairy-tales', type: 'text', q: ["Aus welchem Märchen stammt das?","Which fairy tale is this from?"], o: [
+      [["Beim Bettenschütteln fällt Schnee","Shaking the beds makes it snow"],[["Frau Holle","Mother Holle"],["","Mother Hulda"],["","Old Mother Frost"],["Goldmarie und Pechmarie",""],["Goldmarie",""],["Pechmarie",""]]],
+      [["Ein Fisch erfüllt immer größere Wünsche","A fish grants bigger and bigger wishes"],[["Der Fischer und seine Frau","The Fisherman and His Wife"],["Vom Fischer und seiner Frau",""],["Von dem Fischer un syner Fru",""],["Fischer und seine Frau","Fisherman and His Wife"],["","The Golden Fish"],["Der goldene Fisch",""],["Der Fischer und der Fisch","The Fisherman and the Fish"]]],
+      [["„Sieben auf einen Streich!“","“Seven at one blow!”"],[["Das tapfere Schneiderlein","The Brave Little Tailor"],["Tapferes Schneiderlein","Brave Little Tailor"],["Das Schneiderlein","The Valiant Little Tailor"],["Schneiderlein","Valiant Little Tailor"],["","The Gallant Tailor"]]],
+      [["Ein Wettlauf mit einem Doppelgänger","A race with a lookalike"],[["Der Hase und der Igel","The Hare and the Hedgehog"],["Hase und Igel","Hare and Hedgehog"],["Der Igel und der Hase",""]]],
+      [["Er frisst Kreide, um sanft zu klingen","He eats chalk to sound gentle"],[["Der Wolf und die sieben Geißlein","The Wolf and the Seven Young Goats"],["Der Wolf und die sieben jungen Geißlein","The Wolf and the Seven Little Kids"],["Die sieben Geißlein","The Wolf and the Seven Young Kids"],["Wolf und die sieben Geißlein","The Wolf and the Seven Kids"],["","The Wolf and the Seven Little Goats"],["","The Wolf and the Seven Goats"]]],
+      [["Er tauscht Gold, bis nichts übrig ist","He swaps gold until nothing is left"],[["Hans im Glück","Hans in Luck"],["","Lucky Hans"]]],
+      [["Drei Söhne erhalten Tisch, Esel und Sack","Three sons get a table, a donkey and a sack"],[["Tischlein deck dich","The Wishing-Table"],["Tischchen deck dich","The Wishing Table"],["Tischlein, deck dich","The Magic Table"],["Knüppel aus dem Sack","Table-Be-Set"],["Goldesel","The Table, the Ass, and the Stick"],["Tischlein deck dich, Goldesel und Knüppel aus dem Sack","The Table, the Donkey and the Stick"]]],
+      [["Sie gibt ihre Stimme für Beine","She gives her voice for legs"],[["Die kleine Meerjungfrau","The Little Mermaid"],["Kleine Meerjungfrau","Little Mermaid"],["Arielle","Ariel"],["Arielle, die Meerjungfrau",""],["Die kleine Seejungfrau",""],["Meerjungfrau","Mermaid"]]],
+      [["Am Ende ist es ein Schwan","In the end it is a swan"],[["Das hässliche Entlein","The Ugly Duckling"],["Hässliches Entlein","Ugly Duckling"],["Das hässliche junge Entlein",""]]],
+      [["Ein Glassplitter im Auge macht ihn böse","A splinter in his eye turns him cruel"],[["Die Schneekönigin","The Snow Queen"],["Schneekönigin","Snow Queen"]]],
+      [["Niemand kennt seinen Namen","Nobody knows his name"],[["Rumpelstilzchen","Rumpelstiltskin"]]]
     ] },
     { id: 'city-rivers', type: 'text', q: ['Welcher Fluss fließt durch die Stadt?', 'Which river flows through the city?'], o: [
       ['Paris', ['Seine']], ['London', [['Themse', 'Thames']]], [['Rom', 'Rome'], ['Tiber', 'Tevere']], [['Wien', 'Vienna'], [['Donau', 'Danube']]],

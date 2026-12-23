@@ -1,0 +1,60 @@
+@ 21 categories, party topics and titles
+Countries & Flags|Países y banderas|Pays et drapeaux|Paesi e bandiere|Países e bandeiras
+Cities & Landmarks|Ciudades y monumentos|Villes et monuments|Città e monumenti|Cidades e monumentos
+Mountains, Seas & Islands|Montañas, mares e islas|Montagnes, mers et îles|Monti, mari e isole|Montanhas, mares e ilhas
+Germany, Austria, Switzerland|Alemania, Austria, Suiza|Allemagne, Autriche, Suisse|Germania, Austria, Svizzera|Alemanha, Áustria, Suíça
+Animals & Plants|Animales y plantas|Animaux et plantes|Animali e piante|Animais e plantas
+Science & Inventions|Ciencia e inventos|Sciences et inventions|Scienza e invenzioni|Ciência e invenções
+Space|Espacio|Espace|Spazio|Espaço
+Body & Health|Cuerpo y salud|Corps et santé|Corpo e salute|Corpo e saúde
+Numbers & Measures|Números y medidas|Nombres et mesures|Numeri e misure|Números e medidas
+History & Politics|Historia y política|Histoire et politique|Storia e politica|História e política
+Famous People|Gente famosa|Célébrités|Personaggi famosi|Gente famosa
+Films & Series|Cine y series|Films et séries|Film e serie|Filmes e séries
+Music|Música|Musique|Musica|Música
+Books & Language|Libros e idiomas|Livres et langues|Libri e lingue|Livros e línguas
+Art, Myths & Holidays|Arte, mitos y fiestas|Art, mythes et fêtes|Arte, miti e feste|Arte, mitos e festas
+Sport|Deporte|Sport|Sport|Esporte
+Food & Drink|Comida y bebida|Manger et boire|Cibo e bevande|Comida e bebida
+Games & Comics|Juegos y cómics|Jeux et BD|Giochi e fumetti|Jogos e quadrinhos
+Brands & Transport|Marcas y transporte|Marques et transports|Marche e trasporti|Marcas e transportes
+Internet & Tech|Internet y tecnología|Internet et tech|Internet e tecnologia|Internet e tecnologia
+Weird but True?|¿Raro pero cierto?|Bizarre mais vrai ?|Strano ma vero?|Estranho, mas verdade?
+Titles & Names|Títulos y nombres|Titres et noms|Titoli e nomi|Títulos e nomes
+Excuses|Excusas|Excuses|Scuse|Desculpas
+Complaints|Quejas|Réclamations|Lamentele|Reclamações
+One-Liners|Frases|Répliques|Battute|Frases
+Bad Ideas|Malas ideas|Mauvaises idées|Pessime idee|Más ideias
+Think Fast|Piensa rápido|Vite, vite !|Pensa in fretta|Pense rápido
+Act It Out|A escena|À toi de jouer|Recita|Encene
+Adults Only|Solo adultos|Réservé aux adultes|Solo adulti|Só para adultos
+Lightning Brain|Mente relámpago|Cerveau éclair|Mente fulminea|Mente relâmpago
+Deep-Thinking Sloth|Perezoso pensador|Paresseux penseur|Bradipo pensatore|Preguiça pensadora
+Walking Encyclopedia|Enciclopedia andante|Encyclopédie vivante|Enciclopedia vivente|Enciclopédia ambulante
+Crowd Favourite|Favorito del público|Chouchou du public|Beniamino del pubblico|Queridinho do público
+Tough Crowd|Imán de tomates|Aimant à tomates|Calamita di pomodori|Ímã de tomates
+Half a Novel|Media novela|Un demi-roman|Mezzo romanzo|Meio romance
+Sleepyhead|Marmota|Marmotte|Dormiglione|Dorminhoco
+Born Gambler|Alma de apostador|Âme de flambeur|Anima da giocatore|Alma de apostador
+Scaredy-Cat|Gallina|Poule mouillée|Fifone|Medroso
+Crash Landing|Aterrizaje forzoso|Crash à l’atterrissage|Atterraggio di fortuna|Pouso forçado
+Courtroom Charmer|Abogado de oro|Avocat de choc|Avvocato di grido|Advogado de ouro
+Butterfingers|Dedos de mantequilla|Doigts de beurre|Dita di burro|Dedos de manteiga
+On Fire|En racha|En feu|Inarrestabile|Pegando fogo
+Vacuum Cleaner|Aspiradora|Aspirateur|Aspirapolvere|Aspirador
+Faster Than Their Brain|Más rápido que su cerebro|Plus rapide que son cerveau|Più veloce del cervello|Mais rápido que o cérebro
+Ice Cold|Sangre fría|Sang-froid|Sangue freddo|Sangue-frio
+Late Bloomer|Remontada final|Démarrage tardif|Rimonta finale|Virada no fim
+Early Bird|Madrugador|Lève-tôt|Partenza lampo|Largada relâmpago
+Certified Nerd|Friki certificado|Nerd certifié|Nerd certificato|Nerd certificado
+Penny-Pinching Squirrel|Ardilla ahorradora|Écureuil économe|Scoiattolo risparmiatore|Esquilo econômico
+Banana Peel|Piel de plátano|Peau de banane|Buccia di banana|Casca de banana
+Oracle|Oráculo|Oracle|Oracolo|Oráculo
+Mystery Box|Caja sorpresa|Pochette-surprise|Scatola a sorpresa|Caixa-surpresa
+Under the Radar|Bajo el radar|Sous le radar|Sotto il radar|Fora do radar
+Couch Cushion|Cojín de sofá|Coussin de canapé|Cuscino da divano|Almofada de sofá
+Four-Leaf Clover|Trébol de cuatro hojas|Trèfle à quatre feuilles|Quadrifoglio|Trevo de quatro folhas
+Comfy Potato|Patata feliz|Patate tranquille|Patata pacifica|Batata tranquila
+Unicorn|Unicornio|Licorne|Unicorno|Unicórnio
+Odd Sock|Calcetín suelto|Chaussette orpheline|Calzino spaiato|Meia sem par
+From Another Planet|De otro planeta|Venu d’une autre planète|Da un altro pianeta|De outro planeta

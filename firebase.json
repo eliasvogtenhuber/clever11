@@ -12,7 +12,8 @@
       "firestore.*",
       "tests/**",
       "*.log",
-      "*.vorlage.html"
+      "*.vorlage.html",
+      "lang-source/**"
     ],
     "headers": [
       {
@@ -72,6 +73,42 @@
             "value": "no-cache"
           }
         ]
+      },
+      {
+        "source": "/pt/",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      },
+      {
+        "source": "/it/",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      },
+      {
+        "source": "/fr/",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      },
+      {
+        "source": "/es/",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
       }
     ],
     "predeploy": [
@@ -100,6 +137,7 @@
   },
   "auth": {
     "providers": {
+      "anonymous": true,
       "emailPassword": true
     }
   }

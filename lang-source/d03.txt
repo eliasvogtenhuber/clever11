@@ -1,0 +1,695 @@
+#n-landlocked
+¿Es un país sin salida al mar?|Est un pays sans accès à la mer ?|È un paese senza sbocco sul mare?|É um país sem saída para o mar?
+Mongolia|Mongolie|Mongolia|Mongólia
+Desde la independencia de Eritrea en 1993|Depuis l’indépendance de l’Érythrée en 1993|Dall’indipendenza dell’Eritrea nel 1993|Desde a independência da Eritreia em 1993
+#n-sa-capitals
+¿Es la capital de un país sudamericano?|Est la capitale d’un pays sud-américain ?|È la capitale di un paese sudamericano?|É a capital de um país sul-americano?
+La capital de Brasil es Brasilia|La capitale du Brésil est Brasilia|La capitale del Brasile è Brasilia|A capital do Brasil é Brasília
+La capital de Colombia es Bogotá|La capitale de la Colombie est Bogota|La capitale della Colombia è Bogotá|A capital da Colômbia é Bogotá
+La Habana|La Havane|L’Avana|Havana
+Cuba está en el Caribe|Cuba est dans les Caraïbes|Cuba è nei Caraibi|Cuba fica no Caribe
+Ciudad de Panamá|Panama (ville)|Panama (città)|Cidade do Panamá
+Centroamérica|Amérique centrale|America Centrale|América Central
+#n-asia-capitals
+¿Es la capital de un país asiático?|Est la capitale d’un pays asiatique ?|È la capitale di un paese asiatico?|É a capital de um país asiático?
+Capital: Pekín|Capitale : Pékin|Capitale: Pechino|Capital: Pequim
+Capital: Nueva Delhi|Capitale : New Delhi|Capitale: Nuova Delhi|Capital: Nova Délhi
+Ciudad Ho Chi Minh|Hô Chi Minh-Ville|Ho Chi Minh (città)|Cidade de Ho Chi Minh
+Capital de Kazajistán: Astaná|Capitale du Kazakhstan : Astana|Capitale del Kazakistan: Astana|Capital do Cazaquistão: Astana
+#n-volcanoes
+¿Es un volcán?|Est un volcan ?|È un vulcano?|É um vulcão?
+Vesubio|Vésuve|Vesuvio|Vesúvio
+Etna
+#n-legumes
+¿Es una legumbre?|Est une légumineuse ?|È un legume?|É uma leguminosa?
+Lenteja|Lentille|Lenticchia|Lentilha
+Guisante|Petit pois|Pisello|Ervilha
+Garbanzo|Pois chiche|Cece|Grão-de-bico
+Cacahuete|Cacahuète|Arachide|Amendoim
+Botánicamente no es un fruto seco|Botaniquement, pas une noix|Botanicamente non è una noce|Botanicamente não é uma noz
+Soja|Soja|Soia|Soja
+Alubia roja|Haricot rouge|Fagiolo rosso|Feijão-vermelho
+Almendra|Amande|Mandorla|Amêndoa
+Nuez|Noix|Noce|Noz
+Patata|Pomme de terre|Patata|Batata
+Maíz|Maïs|Mais|Milho
+#n-citrus
+¿Es un cítrico?|Est un agrume ?|È un agrume?|É uma fruta cítrica?
+Limón|Citron|Limone|Limão-siciliano
+Lima|Citron vert|Lime|Limão
+Mandarina|Mandarine|Mandarino|Tangerina
+Piña|Ananas|Ananas|Abacaxi
+Granada|Grenade|Melagrana|Romã
+#n-french-cheese
+¿Es un queso de Francia?|Est un fromage français ?|È un formaggio francese?|É um queijo da França?
+Munster (Alsacia)|Munster (Alsace)|Munster (Alsazia)|Munster (Alsácia)
+Emmental
+#n-red-grapes
+¿Es una uva de vino tinto?|Est un cépage rouge ?|È un vitigno a bacca nera?|É uma uva de vinho tinto?
+=
+#n-winter-olympics
+¿Es (actualmente) un deporte olímpico de invierno?|Est (actuellement) un sport olympique d’hiver ?|È (attualmente) uno sport olimpico invernale?|É (atualmente) um esporte olímpico de inverno?
+Luge|Luge|Slittino|Luge
+Salto de esquí|Saut à ski|Salto con gli sci|Salto de esqui
+Curling bávaro (Eisstock)|Curling bavarois (Eisstock)|Birilli su ghiaccio (Eisstock)|Curling bávaro (Eisstock)
+Solo deporte de exhibición (1936, 1964)|Seulement sport de démonstration (1936, 1964)|Solo sport dimostrativo (1936, 1964)|Só esporte de demonstração (1936, 1964)
+Remo|Aviron|Canottaggio|Remo
+Deporte de verano|Sport d’été|Sport estivo|Esporte de verão
+#n-chess-terms
+¿Es un término del ajedrez?|Est un terme d’échecs ?|È un termine degli scacchi?|É um termo do xadrez?
+Enroque|Roque|Arrocco|Roque
+Ahogado|Pat|Stallo|Rei afogado
+Fuera de juego|Hors-jeu|Fuorigioco|Impedimento
+Doble falta|Double faute|Doppio fallo|Dupla falta
+Penalti|Penalty|Calcio di rigore|Pênalti
+#n-star-wars
+¿Es un personaje de «Star Wars»?|Est un personnage de « Star Wars » ?|È un personaggio di «Star Wars»?|É um personagem de “Star Wars”?
+#n-disney
+¿Es un personaje de una película animada de Disney?|Est un personnage d’un film d’animation Disney ?|È un personaggio di un film d’animazione Disney?|É um personagem de um filme de animação da Disney?
+Ariel|Ariel|Ariel|Ariel
+=
+Vaiana|Vaiana|Vaiana|Moana
+Gru (Gru, mi villano favorito)|Gru (Moi, moche et méchant)|Gru (Cattivissimo me)|Gru (Meu Malvado Favorito)
+#n-greek-gods
+¿Es un dios de la mitología griega?|Est un dieu de la mythologie grecque ?|È un dio della mitologia greca?|É um deus da mitologia grega?
+Mercurio|Mercure|Mercurio|Mercúrio
+Azteca|Aztèque|Azteco|Asteca
+Hindú|Hindou|Induista|Hindu
+#n-operas
+¿Es una ópera?|Est un opéra ?|È un’opera lirica?|É uma ópera?
+La flauta mágica|La Flûte enchantée|Il flauto magico|A Flauta Mágica
+El holandés errante|Le Vaisseau fantôme|L’olandese volante|O Navio Fantasma
+El cascanueces|Casse-Noisette|Lo schiaccianoci|O Quebra-Nozes
+=
+El lago de los cisnes|Le Lac des cygnes|Il lago dei cigni|O Lago dos Cisnes
+Las cuatro estaciones|Les Quatre Saisons|Le quattro stagioni|As Quatro Estações
+Conciertos para violín|Concertos pour violon|Concerti per violino|Concertos para violino
+Pieza orquestal|Pièce orchestrale|Pezzo orchestrale|Peça orquestral
+#n-musicals
+¿Es un musical?|Est une comédie musicale ?|È un musical?|É um musical?
+El fantasma de la ópera|Le Fantôme de l’Opéra|Il fantasma dell’Opera|O Fantasma da Ópera
+Ópera (Verdi)|Opéra (Verdi)|Opera (Verdi)|Ópera (Verdi)
+Ópera (Beethoven)|Opéra (Beethoven)|Opera (Beethoven)|Ópera (Beethoven)
+Ópera (R. Strauss)|Opéra (R. Strauss)|Opera (R. Strauss)|Ópera (R. Strauss)
+Opereta (J. Strauss)|Opérette (J. Strauss)|Operetta (J. Strauss)|Opereta (J. Strauss)
+Ópera (Puccini)|Opéra (Puccini)|Opera (Puccini)|Ópera (Puccini)
+#n-mozart
+¿Es una obra de Wolfgang Amadeus Mozart?|Est une œuvre de Wolfgang Amadeus Mozart ?|È un’opera di Wolfgang Amadeus Mozart?|É uma obra de Wolfgang Amadeus Mozart?
+Las bodas de Fígaro|Les Noces de Figaro|Le nozze di Figaro|As Bodas de Fígaro
+El rapto en el serrallo|L’Enlèvement au sérail|Il ratto dal serraglio|O Rapto do Serralho
+El anillo del nibelungo|L’Anneau du Nibelung|L’anello del Nibelungo|O Anel do Nibelungo
+Música acuática|Water Music|Musica sull’acqua|Música Aquática
+Händel|Haendel|Händel|Händel
+Himno a la alegría|Hymne à la joie|Inno alla gioia|Ode à Alegria
+Beethoven (Sinfonía n.º 9)|Beethoven (Symphonie nº 9)|Beethoven (Sinfonia n. 9)|Beethoven (Sinfonia nº 9)
+#n-bigger-than-moon
+¿Tiene mayor diámetro que nuestra Luna (3.474 km)?|A un plus grand diamètre que notre Lune (3 474 km) ?|Ha un diametro maggiore della nostra Luna (3.474 km)?|Tem diâmetro maior que a nossa Lua (3.474 km)?
+Mercurio|Mercure|Mercurio|Mercúrio
+Calisto|Callisto|Callisto|Calisto
+#n-carnivora
+¿Pertenece al orden de los carnívoros?|Appartient à l’ordre des carnivores ?|Appartiene all’ordine dei carnivori?|Pertence à ordem dos carnívoros?
+Panda gigante|Panda géant|Panda gigante|Panda-gigante
+Aunque come casi solo bambú|Même s’il mange presque uniquement du bambou|Anche se mangia quasi solo bambù|Embora coma quase só bambu
+Foca común|Phoque commun|Foca comune|Foca-comum
+Hiena|Hyène|Iena|Hiena
+Mapache|Raton laveur|Procione|Guaxinim
+León|Lion|Leone|Leão
+Tiburón|Requin|Squalo|Tubarão
+No es un mamífero|Pas un mammifère|Non è un mammifero|Não é mamífero
+Canguro|Kangourou|Canguro|Canguru
+#n-primates
+¿Es un primate?|Est un primate ?|È un primate?|É um primata?
+Ser humano|Être humain|Essere umano|Ser humano
+Mono capuchino|Singe capucin|Scimmia cappuccina|Macaco-prego
+Tarsero|Tarsier|Tarsio|Társio
+Perezoso|Paresseux|Bradipo|Bicho-preguiça
+Suricata|Suricate|Suricato|Suricato
+Oso hormiguero|Fourmilier|Formichiere|Tamanduá
+#n-poisonous-plants
+¿Es una planta venenosa para las personas?|Est une plante toxique pour l’humain ?|È una pianta velenosa per l’uomo?|É uma planta venenosa para as pessoas?
+Dedalera|Digitale|Digitale|Dedaleira
+Acónito|Aconit|Aconito|Acônito
+Belladona|Belladone|Belladonna|Beladona
+Lirio de los valles|Muguet|Mughetto|Lírio-do-vale
+Cicuta|Ciguë|Cicuta|Cicuta
+Albahaca|Basilic|Basilico|Manjericão
+Margarita|Pâquerette|Margheritina|Margarida
+Ortiga|Ortie|Ortica|Urtiga
+Pica, pero es comestible|Pique, mais se mange|Punge, ma è commestibile|Queima, mas é comestível
+Manzanilla|Camomille|Camomilla|Camomila
+#n-conifers
+¿Es una conífera?|Est un conifère ?|È una conifera?|É uma conífera?
+Pícea|Épicéa|Abete rosso|Pícea
+Abeto|Sapin|Abete bianco|Abeto
+Pino|Pin|Pino|Pinheiro
+Alerce|Mélèze|Larice|Lariço
+Pierde las agujas en otoño|Perd ses aiguilles en automne|Perde gli aghi in autunno|Perde as agulhas no outono
+Tejo|If|Tasso|Teixo
+Cedro|Cèdre|Cedro|Cedro
+Haya|Hêtre|Faggio|Faia
+Roble|Chêne|Quercia|Carvalho
+Abedul|Bouleau|Betulla|Bétula
+Arce|Érable|Acero|Bordo
+Tilo|Tilleul|Tiglio|Tília
+#n-migratory-birds
+¿Es un ave migratoria en Europa Central (en invierno va al sur)?|Est un oiseau migrateur en Europe centrale (au sud en hiver) ?|È un uccello migratore in Europa centrale (d’inverno va a sud)?|É uma ave migratória na Europa Central (vai para o sul no inverno)?
+Cigüeña blanca|Cigogne blanche|Cicogna bianca|Cegonha-branca
+Cuco|Coucou|Cuculo|Cuco
+Vencejo común|Martinet noir|Rondone|Andorinhão
+Golondrina|Hirondelle|Rondine|Andorinha
+Grulla|Grue|Gru|Grou
+Ruiseñor|Rossignol|Usignolo|Rouxinol
+Gorrión común|Moineau domestique|Passero|Pardal
+Carbonero común|Mésange charbonnière|Cinciallegra|Chapim-real
+Urraca|Pie|Gazza|Pega
+Pico picapinos|Pic épeiche|Picchio rosso maggiore|Pica-pau-malhado
+Corneja negra|Corneille noire|Cornacchia nera|Gralha-preta
+#n-marsupials
+¿Es un marsupial?|Est un marsupial ?|È un marsupiale?|É um marsupial?
+Demonio de Tasmania|Diable de Tasmanie|Diavolo della Tasmania|Diabo-da-tasmânia
+Monotrema|Monotrème|Monotremo|Monotremado
+#n-antarctica
+¿Vive salvaje en la Antártida o el océano Antártico?|Vit à l’état sauvage en Antarctique ou dans l’océan Austral ?|Vive in natura in Antartide o nell’Oceano Antartico?|Vive solto na Antártida ou no Oceano Antártico?
+Pingüino emperador|Manchot empereur|Pinguino imperatore|Pinguim-imperador
+Foca de Weddell|Phoque de Weddell|Foca di Weddell|Foca-de-weddell
+Kril antártico|Krill antarctique|Krill antartico|Krill antártico
+Foca leopardo|Léopard de mer|Foca leopardo|Foca-leopardo
+Pingüino de Adelia|Manchot Adélie|Pinguino di Adelia|Pinguim-de-adélia
+Solo Ártico|Arctique seulement|Solo Artico|Só Ártico
+Morsa|Morse|Tricheco|Morsa
+Ártico|Arctique|Artico|Ártico
+Búho nival|Harfang des neiges|Gufo delle nevi|Coruja-das-neves
+Zorro ártico|Renard polaire|Volpe artica|Raposa-do-ártico
+Buey almizclero|Bœuf musqué|Bue muschiato|Boi-almiscarado
+#n-minerals-diet
+¿Es un mineral u oligoelemento de la dieta?|Est un minéral ou oligo-élément de l’alimentation ?|È un minerale o oligoelemento alimentare?|É um mineral ou oligoelemento da dieta?
+Zinc|Zinc|Zinco|Zinco
+Calcio|Calcium|Calcio|Cálcio
+Selenio|Sélénium|Selenio|Selênio
+Cafeína|Caféine|Caffeina|Cafeína
+Glucosa|Glucose|Glucosio|Glicose
+Colesterol|Cholestérol|Colesterolo|Colesterol
+#n-racket-sports
+¿Se juega con raqueta, bate, palo o stick?|Se joue avec une raquette, une batte, un club ou une crosse ?|Si gioca con racchetta, mazza o bastone?|Joga-se com raquete, taco ou bastão?
+#n-grand-slams
+¿Es uno de los cuatro torneos de Grand Slam de tenis?|Est l’un des quatre tournois du Grand Chelem de tennis ?|È uno dei quattro tornei del Grande Slam di tennis?|É um dos quatro torneios de Grand Slam do tênis?
+Torneo olímpico de tenis|Tournoi olympique de tennis|Torneo olimpico di tennis|Torneio olímpico de tênis
+#n-euro-winners
+¿Ha ganado la Eurocopa masculina?|A gagné l’Euro masculin de football ?|Ha vinto l’Europeo maschile di calcio?|Já ganhou a Eurocopa masculina?
+incl. 2024|2024 compris|2024 incluso|incl. 2024
+incl. 2021|2021 compris|2021 incluso|incl. 2021
+Subcampeón en 2021 y 2024|Finaliste en 2021 et 2024|Finalista nel 2021 e 2024|Vice em 2021 e 2024
+#n-summer-hosts
+¿Ha organizado unos Juegos Olímpicos de verano?|A accueilli des Jeux olympiques d’été ?|Ha ospitato le Olimpiadi estive?|Já sediou Olimpíadas de verão?
+Atenas|Athènes|Atene|Atenas
+Tokio|Tokyo|Tokyo|Tóquio
+#n-metals
+¿Es un metal?|Est un métal ?|È un metallo?|É um metal?
+Estaño|Étain|Stagno|Estanho
+Uranio|Uranium|Uranio|Urânio
+Cromo|Chrome|Cromo|Cromo
+Semimetal|Métalloïde|Semimetallo|Semimetal
+Azufre|Soufre|Zolfo|Enxofre
+Carbono|Carbone|Carbonio|Carbono
+#n-alphabet
+¿Pertenece a Google o a su matriz Alphabet?|Appartient à Google ou à sa maison mère Alphabet ?|Appartiene a Google o alla casa madre Alphabet?|Pertence ao Google ou à controladora Alphabet?
+=
+#n-german-cars
+¿Es una marca de coches fundada en Alemania?|Est une marque automobile fondée en Allemagne ?|È un marchio automobilistico fondato in Germania?|É uma marca de carros fundada na Alemanha?
+Chequia;República Checa|Tchéquie;République tchèque|Cechia;Repubblica Ceca|Tchéquia;República Tcheca;Chéquia
+#n-japanese-brands
+¿Es una marca japonesa?|Est une marque japonaise ?|È un marchio giapponese?|É uma marca japonesa?
+=
+#n-spielberg
+¿La dirigió Steven Spielberg?|Réalisé par Steven Spielberg ?|Diretto da Steven Spielberg?|Foi dirigido por Steven Spielberg?
+Tiburón|Les Dents de la mer|Lo squalo|Tubarão
+La lista de Schindler|La Liste de Schindler|Schindler’s List|A Lista de Schindler
+En busca del arca perdida|Les Aventuriers de l’arche perdue|I predatori dell’arca perduta|Os Caçadores da Arca Perdida
+La guerra de las galaxias (1977)|La Guerre des étoiles (1977)|Guerre stellari (1977)|Guerra nas Estrelas (1977)
+#n-hitchcock
+¿Es una película de Alfred Hitchcock?|Est un film d’Alfred Hitchcock ?|È un film di Alfred Hitchcock?|É um filme de Alfred Hitchcock?
+Los pájaros|Les Oiseaux|Gli uccelli|Os Pássaros
+La ventana indiscreta|Fenêtre sur cour|La finestra sul cortile|Janela Indiscreta
+Con la muerte en los talones|La Mort aux trousses|Intrigo internazionale|Intriga Internacional
+El exorcista|L’Exorciste|L’esorcista|O Exorcista
+El resplandor|Shining|Shining|O Iluminado
+#n-pixar
+¿Es una película de Pixar?|Est un film Pixar ?|È un film Pixar?|É um filme da Pixar?
+Up|Là-haut|Up|Up – Altas Aventuras
+Los Increíbles|Les Indestructibles|Gli Incredibili|Os Incríveis
+=
+Zootrópolis|Zootopie|Zootropolis|Zootopia
+#n-nyc-series
+¿La serie transcurre sobre todo en Nueva York?|La série se passe-t-elle surtout à New York ?|La serie è ambientata soprattutto a New York?|A série se passa principalmente em Nova York?
+Los Simpson|Les Simpson|I Simpson|Os Simpsons
+#n-beatles-songs
+¿Es una canción de los Beatles?|Est une chanson des Beatles ?|È una canzone dei Beatles?|É uma música dos Beatles?
+#n-queen-songs
+¿Es una canción de Queen?|Est une chanson de Queen ?|È una canzone dei Queen?|É uma música do Queen?
+Con David Bowie|Avec David Bowie|Con David Bowie|Com David Bowie
+#n-abba-songs
+¿Es una canción de ABBA?|Est une chanson d’ABBA ?|È una canzone degli ABBA?|É uma música do ABBA?
+#n-strings
+¿Tiene cuerdas el instrumento?|L’instrument a-t-il des cordes ?|Lo strumento ha le corde?|O instrumento tem cordas?
+Arpa|Harpe|Arpa|Harpa
+Mandolina|Mandoline|Mandolino|Bandolim
+Unos martillos golpean cuerdas|Des marteaux frappent les cordes|I martelletti colpiscono le corde|Martelos batem nas cordas
+Xilófono|Xylophone|Xilofono|Xilofone
+Acordeón|Accordéon|Fisarmonica|Acordeão
+Timbales|Timbales|Timpani|Tímpanos
+Flauta de Pan|Flûte de Pan|Flauto di Pan|Flauta de Pã
+#n-us-presidents
+¿Fue presidente de Estados Unidos?|A été président des États-Unis ?|È stato presidente degli Stati Uniti?|Foi presidente dos Estados Unidos?
+Vicepresidente|Vice-président|Vicepresidente|Vice-presidente
+#n-uk-pms
+¿Fue primer ministro británico?|A été Premier ministre britannique ?|È stato primo ministro britannico?|Foi primeiro-ministro britânico?
+Rey Carlos III|Roi Charles III|Re Carlo III|Rei Charles III
+Reina Isabel II|Reine Élisabeth II|Regina Elisabetta II|Rainha Elizabeth II
+Lord protector|Lord-protecteur|Lord protettore|Lorde protetor
+#n-us-states
+¿Es un estado de EE. UU.?|Est un État américain ?|È uno Stato degli USA?|É um estado dos EUA?
+Territorio|Territoire|Territorio|Território
+Distrito federal|District fédéral|Distretto federale|Distrito federal
+#n-arctic-circle
+¿Está al norte del círculo polar ártico?|Se trouve au nord du cercle polaire arctique ?|Si trova a nord del Circolo polare artico?|Fica ao norte do Círculo Polar Ártico?
+#n-on-rhine
+¿Está a orillas del Rin?|Se trouve sur le Rhin ?|Si trova sul Reno?|Fica às margens do Reno?
+Estrasburgo|Strasbourg|Strasburgo|Estrasburgo
+A orillas del Meno|Sur le Main|Sul Meno|Às margens do Meno
+A orillas del Neckar|Sur le Neckar|Sul Neckar|Às margens do Neckar
+A orillas del Isar|Sur l’Isar|Sull’Isar|Às margens do Isar
+Núremberg|Nuremberg|Norimberga|Nuremberg
+#n-on-danube
+¿Está a orillas del Danubio?|Se trouve sur le Danube ?|Si trova sul Danubio?|Fica às margens do Danúbio?
+Belgrado|Belgrade|Belgrado|Belgrado
+A orillas del Moldava|Sur la Vltava|Sulla Moldava|Às margens do Moldava
+A orillas del Salzach|Sur la Salzach|Sul Salzach|Às margens do Salzach
+A orillas del Sava|Sur la Save|Sulla Sava|Às margens do Sava
+#n-france-neighbours
+¿Tiene frontera terrestre con Francia?|A une frontière terrestre avec la France ?|Ha un confine terrestre con la Francia?|Tem fronteira terrestre com a França?
+Por la Guayana Francesa|Via la Guyane française|Tramite la Guyana francese|Pela Guiana Francesa
+^
+Solo separado por el canal de la Mancha|Séparé seulement par la Manche|Separato solo dalla Manica|Separado só pelo Canal da Mancha
+#n-china-neighbours
+¿Limita con China?|Est voisin de la Chine ?|Confina con la Cina?|Faz fronteira com a China?
+Corea del Norte|Corée du Nord|Corea del Nord|Coreia do Norte
+Por el estrecho corredor de Wakhan|Par l’étroit corridor du Wakhan|Tramite lo stretto corridoio del Wakhan|Pelo estreito corredor de Wakhan
+#n-deserts
+¿Es un desierto?|Est un désert ?|È un deserto?|É um deserto?
+Sabana|Savane|Savana|Savana
+Pradera|Prairie|Prateria|Pradaria
+Bosque boreal|Forêt boréale|Foresta boreale|Floresta boreal
+Humedal|Zone humide|Zona umida|Área alagada
+Brezal de Luneburgo|Lande de Lunebourg|Brughiera di Luneburgo|Charneca de Luneburgo
+#n-european-ranges
+¿Es una cordillera de Europa?|Est une chaîne de montagnes en Europe ?|È una catena montuosa in Europa?|É uma cordilheira da Europa?
+Pirineos|Pyrénées|Pirenei|Pireneus
+Cárpatos|Carpates|Carpazi|Cárpatos
+Apeninos|Apennins|Appennini|Apeninos
+Dolomitas|Dolomites|Dolomiti|Dolomitas
+Montes Balcanes|Grand Balkan|Monti Balcani|Montes Bálcãs
+Montes de los Gigantes|Monts des Géants|Monti dei Giganti|Montanhas dos Gigantes
+Andes|Andes|Ande|Andes
+Atlas|Atlas|Atlante|Atlas
+Norte de África|Afrique du Nord|Nord Africa|Norte da África
+Apalaches|Appalaches|Appalachi|Apalaches
+#n-romance-languages
+¿Es una lengua románica?|Est une langue romane ?|È una lingua romanza?|É uma língua românica?
+Italiano|Italien|Italiano|Italiano
+Romanche|Romanche|Romancio|Romanche
+Germánica|Germanique|Germanica|Germânica
+Albanés|Albanais|Albanese|Albanês
+Maltés|Maltais|Maltese|Maltês
+Semítica|Sémitique|Semitica|Semítica
+#n-slavic-languages
+¿Es una lengua eslava?|Est une langue slave ?|È una lingua slava?|É uma língua eslava?
+Polaco|Polonais|Polacco|Polonês;polaco
+Búlgaro|Bulgare|Bulgaro|Búlgaro
+Ucraniano|Ukrainien|Ucraino|Ucraniano
+Esloveno|Slovène|Sloveno|Esloveno
+Lituano|Lituanien|Lituano|Lituano
+Báltica|Balte|Baltica|Báltica
+Románica|Romane|Romanza|Românica
+#n-cyrillic
+¿Se usa allí oficialmente el alfabeto cirílico?|L’alphabet cyrillique y est-il officiel ?|Lì si usa ufficialmente l’alfabeto cirillico?|O alfabeto cirílico é oficial lá?
+Alfabeto griego|Alphabet grec|Alfabeto greco|Alfabeto grego
+^
+#n-left-traffic
+¿Se conduce allí por la izquierda?|Y roule-t-on à gauche ?|Lì si guida a sinistra?|Lá se dirige pela esquerda?
+^
+Por la derecha desde 1967|À droite depuis 1967|A destra dal 1967|Pela direita desde 1967
+#n-star-flags
+¿Tiene la bandera nacional al menos una estrella?|Le drapeau national a-t-il au moins une étoile ?|La bandiera nazionale ha almeno una stella?|A bandeira nacional tem pelo menos uma estrela?
+#n-cross-flags
+¿Tiene la bandera nacional una cruz?|Le drapeau national porte-t-il une croix ?|La bandiera nazionale ha una croce?|A bandeira nacional tem uma cruz?
+^
+#n-monarchies
+¿Es una monarquía?|Est une monarchie ?|È una monarchia?|É uma monarquia?
+#n-div-by-3
+¿Es divisible entre 3?|Est divisible par 3 ?|È divisibile per 3?|É divisível por 3?
+Suma de cifras 10|Somme des chiffres 10|Somma delle cifre 10|Soma dos algarismos 10
+#n-squares
+¿Es un cuadrado perfecto?|Est un carré parfait ?|È un quadrato perfetto?|É um quadrado perfeito?
+#n-minerals-vs-organic
+¿Es un mineral (no una gema de origen animal o vegetal)?|Est un minéral (pas une gemme d’origine animale ou végétale) ?|È un minerale (non una gemma di origine animale o vegetale)?|É um mineral (não uma gema de origem animal ou vegetal)?
+Diamante|Diamant|Diamante|Diamante
+Rubí|Rubis|Rubino|Rubi
+Topacio|Topaze|Topazio|Topázio
+Aguamarina|Aigue-marine|Acquamarina|Água-marinha
+De moluscos|De mollusques|Da molluschi|De moluscos
+Resina fósil|Résine fossile|Resina fossile|Resina fóssil
+Coral|Corail|Corallo|Coral
+Marfil|Ivoire|Avorio|Marfim
+Nácar|Nacre|Madreperla|Madrepérola
+#n-hormones
+¿Es una hormona?|Est une hormone ?|È un ormone?|É um hormônio?
+Adrenalina|Adrénaline|Adrenalina|Adrenalina
+Testosterona|Testostérone|Testosterone|Testosterona
+Estrógeno|Œstrogène|Estrogeno|Estrogênio
+Hemoglobina|Hémoglobine|Emoglobina|Hemoglobina
+Pigmento de la sangre|Pigment du sang|Pigmento del sangue|Pigmento do sangue
+Colágeno|Collagène|Collagene|Colágeno
+Enzima|Enzyme|Enzima|Enzima
+#n-viral
+¿La enfermedad la causa un virus?|La maladie est-elle causée par un virus ?|La malattia è causata da un virus?|A doença é causada por um vírus?
+Gripe|Grippe|Influenza|Gripe
+Sarampión|Rougeole|Morbillo|Sarampo
+Varicela|Varicelle|Varicella|Catapora
+Rabia|Rage|Rabbia|Raiva
+Tuberculosis|Tuberculose|Tubercolosi|Tuberculose
+Bacterias|Bactéries|Batteri|Bactérias
+Parásitos|Parasites|Parassiti|Parasitas
+Peste|Peste|Peste|Peste
+Enfermedad de Lyme|Maladie de Lyme|Malattia di Lyme|Doença de Lyme
+#n-length-units
+¿Es una unidad de longitud?|Est une unité de longueur ?|È un’unità di lunghezza?|É uma unidade de comprimento?
+Milla|Mile|Miglio|Milha
+Pulgada|Pouce|Pollice|Polegada
+Pie|Pied|Piede|Pé
+Milla náutica|Mille marin|Miglio nautico|Milha náutica
+Año luz|Année-lumière|Anno luce|Ano-luz
+Codo|Coudée|Cubito|Côvado
+Nudo|Nœud|Nodo|Nó
+Velocidad|Vitesse|Velocità|Velocidade
+Onza|Once|Oncia|Onça
+Peso|Poids|Peso|Peso
+Superficie|Surface|Superficie|Área
+Volumen|Volume|Volume|Volume
+Libra|Livre|Libbra|Libra
+#n-football-terms
+¿Es un término del fútbol?|Est un terme de football ?|È un termine del calcio?|É um termo do futebol?
+Saque de esquina|Corner|Calcio d’angolo|Escanteio
+Saque de banda|Touche|Rimessa laterale|Lateral
+Chilena|Bicyclette|Rovesciata|Bicicleta
+Hockey (hielo o hierba)|Hockey (glace ou gazon)|Hockey (ghiaccio o prato)|Hóquei (gelo ou grama)
+Ace (saque directo)|Ace|Ace|Ace
+Bola de set|Balle de set|Set point|Set point
+#n-dances
+¿Es un baile?|Est une danse ?|È un ballo?|É uma dança?
+Vals|Valse|Valzer|Valsa
+Foxtrot|Fox-trot|Foxtrot|Foxtrote
+Soneto|Sonnet|Sonetto|Soneto
+Sonata|Sonate|Sonata|Sonata
+Fuga|Fugue|Fuga|Fuga
+Canon (música)|Canon (musique)|Canone (musica)|Cânone (música)
+#n-poem-forms
+¿Es una forma poética?|Est une forme de poésie ?|È una forma poetica?|É uma forma de poesia?
+Balada|Ballade|Ballata|Balada
+Elegía|Élégie|Elegia|Elegia
+Novela corta|Nouvelle (genre)|Novella|Novela (gênero)
+Novela|Roman|Romanzo|Romance
+Cuento|Histoire courte|Racconto breve|Conto
+#n-grammar
+¿Es un término gramatical?|Est un terme de grammaire ?|È un termine grammaticale?|É um termo gramatical?
+Acusativo|Accusatif|Accusativo|Acusativo
+Subjuntivo|Subjonctif|Congiuntivo|Subjuntivo
+Preposición|Préposition|Preposizione|Preposição
+Adjetivo|Adjectif|Aggettivo|Adjetivo
+Pluscuamperfecto|Plus-que-parfait|Trapassato|Mais-que-perfeito
+Genitivo|Génitif|Genitivo|Genitivo
+Fotosíntesis|Photosynthèse|Fotosintesi|Fotossíntese
+Mitosis|Mitose|Mitosi|Mitose
+#n-hibernation
+¿Hiberna de verdad el animal?|L’animal hiberne-t-il vraiment ?|L’animale va davvero in letargo?|O animal hiberna de verdade?
+Erizo|Hérisson|Riccio|Ouriço
+Lirón gris|Loir|Ghiro|Arganaz-cinzento
+Marmota|Marmotte|Marmotta|Marmota
+Murciélago|Chauve-souris|Pipistrello|Morcego
+Muscardino|Muscardin|Moscardino|Arganaz-comum
+Hámster europeo|Grand hamster|Criceto comune|Hamster-europeu
+Ardilla roja|Écureuil roux|Scoiattolo rosso|Esquilo-vermelho
+Solo reposo invernal|Seulement repos hivernal|Solo riposo invernale|Só repouso de inverno
+Tejón|Blaireau|Tasso|Texugo
+Zorro|Renard|Volpe|Raposa
+Corzo|Chevreuil|Capriolo|Corça
+Jabalí|Sanglier|Cinghiale|Javali
+#n-fish
+¿Es un pez?|Est un poisson ?|È un pesce?|É um peixe?
+Atún|Thon|Tonno|Atum
+Raya|Raie|Razza|Raia
+Salmón|Saumon|Salmone|Salmão
+Ballena|Baleine|Balena|Baleia
+Delfín|Dauphin|Delfino|Golfinho
+Calamar|Calmar|Calamaro|Lula
+Molusco|Mollusque|Mollusco|Molusco
+Estrella de mar|Étoile de mer|Stella marina|Estrela-do-mar
+Medusa|Méduse|Medusa|Água-viva
+#n-insects
+¿Es un insecto?|Est un insecte ?|È un insetto?|É um inseto?
+Hormiga|Fourmi|Formica|Formiga
+Saltamontes|Sauterelle|Cavalletta|Gafanhoto
+Mariposa|Papillon|Farfalla|Borboleta
+Araña|Araignée|Ragno|Aranha
+Arácnido|Arachnide|Aracnide|Aracnídeo
+Garrapata|Tique|Zecca|Carrapato
+Milpiés|Mille-pattes|Millepiedi|Piolho-de-cobra
+Cochinilla de humedad|Cloporte|Porcellino di terra|Tatuzinho-de-jardim
+Crustáceo|Crustacé|Crostaceo|Crustáceo
+#n-reptiles
+¿Es un reptil?|Est un reptile ?|È un rettile?|É um réptil?
+Tortuga|Tortue|Tartaruga|Tartaruga
+Cocodrilo|Crocodile|Coccodrillo|Crocodilo
+Iguana|Iguane|Iguana|Iguana
+Camaleón|Caméléon|Camaleonte|Camaleão
+Cobra|Cobra|Cobra|Naja
+Dragón de Komodo|Dragon de Komodo|Drago di Komodo|Dragão-de-komodo
+Rana|Grenouille|Rana|Rã
+Lombriz|Ver de terre|Lombrico|Minhoca
+#n-can-fly
+¿Puede volar de verdad (no solo planear)?|Sait vraiment voler (pas seulement planer) ?|Sa volare davvero (non solo planare)?|Consegue voar de verdade (não só planar)?
+Ardilla voladora|Écureuil volant|Scoiattolo volante|Esquilo-voador
+Solo planea|Plane seulement|Plana soltanto|Só plana
+Pez volador|Poisson volant|Pesce volante|Peixe-voador
+Dragón volador (lagarto)|Dragon volant (lézard)|Drago volante (lucertola)|Dragão-voador (lagarto)
+#n-halogens
+¿Es un halógeno (grupo 17)?|Est un halogène (groupe 17) ?|È un alogeno (gruppo 17)?|É um halogênio (grupo 17)?
+Astato|Astate|Astato|Astato
+Teneso|Tennesse|Tennesso|Tenesso
+Gas noble|Gaz noble|Gas nobile|Gás nobre
+#n-pharaohs
+¿Fue un faraón egipcio?|A été pharaon d’Égypte ?|È stato un faraone egizio?|Foi um faraó egípcio?
+Tutankamón|Toutânkhamon|Tutankhamon|Tutancâmon
+Ramsés II|Ramsès II|Ramses II|Ramsés II
+Keops|Khéops|Cheope|Quéops
+Akenatón|Akhenaton|Akhenaton|Aquenáton
+Hatshepsut|Hatchepsout|Hatshepsut|Hatshepsut
+Tutmosis III|Thoutmôsis III|Thutmose III|Tutmés III
+General cartaginés|Général carthaginois|Generale cartaginese|General cartaginês
+Nabucodonosor II|Nabuchodonosor II|Nabucodonosor II|Nabucodonosor II
+Rey de Babilonia|Roi de Babylone|Re di Babilonia|Rei da Babilônia
+Herodes|Hérode|Erode|Herodes
+Gilgamesh|Gilgamesh|Gilgamesh|Gilgamesh
+Moisés|Moïse|Mosè|Moisés
+#n-roman-emperors
+¿Fue un emperador romano?|A été empereur romain ?|È stato un imperatore romano?|Foi um imperador romano?
+Marco Aurelio|Marc Aurèle|Marco Aurelio|Marco Aurélio
+Constantino el Grande|Constantin le Grand|Costantino il Grande|Constantino, o Grande
+Dictador, no emperador|Dictateur, pas empereur|Dittatore, non imperatore|Ditador, não imperador
+Rey legendario|Roi légendaire|Re leggendario|Rei lendário
+#n-grimm
+¿Es un cuento de los hermanos Grimm?|Est un conte des frères Grimm ?|È una fiaba dei fratelli Grimm?|É um conto dos irmãos Grimm?
+Madre Nieve|Dame Holle|Madama Holle|Dona Ola
+El lobo y las siete cabritillas|Le Loup et les Sept Chevreaux|Il lupo e i sette capretti|O lobo e os sete cabritinhos
+Blancanieves y Rojaflor|Blanche-Neige et Rose-Rouge|Biancaneve e Rosarossa|Branca de Neve e Rosa Vermelha
+La sirenita|La Petite Sirène|La sirenetta|A Pequena Sereia
+#n-nintendo
+¿Es una saga de videojuegos de Nintendo?|Est une série de jeux Nintendo ?|È una serie di giochi Nintendo?|É uma série de jogos da Nintendo?
+#n-board-games
+¿Es un juego de mesa con tablero?|Est un jeu de plateau ?|È un gioco da tavolo?|É um jogo de tabuleiro?
+Catan
+Parchís (Mensch ärgere Dich nicht)|Petits chevaux (Mensch ärgere Dich nicht)|Non t’arrabbiare|Ludo
+Juego de cartas|Jeu de cartes|Gioco di carte|Jogo de cartas
+#n-rum-cocktails
+¿Lleva ron el cóctel clásico?|Le cocktail classique contient-il du rhum ?|Il cocktail classico contiene rum?|O coquetel clássico leva rum?
+=
+#n-pasta
+¿Es un tipo de pasta?|Est une sorte de pâtes ?|È un tipo di pasta?|É um tipo de massa?
+Pan|Pain|Pane|Pão
+#n-dairy
+¿Se hace con leche?|Est fait avec du lait ?|È fatto con il latte?|É feito de leite?
+Nata|Crème|Panna|Creme de leite
+Queso|Fromage|Formaggio|Queijo
+Huevo y aceite|Œuf et huile|Uova e olio|Ovo e óleo
+Soja|Soja|Soia|Soja
+Bebida de avena|Boisson à l’avoine|Bevanda d’avena|Leite de aveia
+#n-caffeine
+¿Contiene cafeína?|Contient de la caféine ?|Contiene caffeina?|Contém cafeína?
+Café|Café|Caffè|Café
+Té negro|Thé noir|Tè nero|Chá preto
+Té verde|Thé vert|Tè verde|Chá verde
+Bebida energética|Boisson énergisante|Energy drink|Bebida energética
+Manzanilla (infusión)|Tisane de camomille|Camomilla (tisana)|Chá de camomila
+Té rooibos|Thé rooibos|Tè rooibos|Chá de rooibos
+Zumo de naranja|Jus d’orange|Succo d’arancia|Suco de laranja
+Infusión de menta|Tisane de menthe|Tisana alla menta|Chá de hortelã
+Zumo de manzana con gas|Jus de pomme gazeux|Succo di mela frizzante|Suco de maçã com gás
+#n-underground
+¿La parte comestible crece bajo tierra?|La partie comestible pousse-t-elle sous terre ?|La parte commestibile cresce sottoterra?|A parte comestível cresce debaixo da terra?
+Zanahoria|Carotte|Carota|Cenoura
+Jengibre|Gingembre|Zenzero|Gengibre
+Rábano|Radis|Ravanello|Rabanete
+Remolacha|Betterave|Barbabietola|Beterraba
+Tomate|Tomate|Pomodoro|Tomate
+Pepino|Concombre|Cetriolo|Pepino
+Brócoli|Brocoli|Broccoli|Brócolis
+#n-operating-systems
+¿Es un sistema operativo?|Est un système d’exploitation ?|È un sistema operativo?|É um sistema operacional?
+#n-geneva
+¿Tiene su sede en Ginebra (ciudad o cantón)?|A son siège à Genève (ville ou canton) ?|Ha sede a Ginevra (città o cantone)?|Tem sede em Genebra (cidade ou cantão)?
+Organización Mundial de la Salud (OMS)|Organisation mondiale de la santé (OMS)|Organizzazione mondiale della sanità (OMS)|Organização Mundial da Saúde (OMS)
+Comité Internacional de la Cruz Roja|Comité international de la Croix-Rouge|Comitato internazionale della Croce Rossa|Comitê Internacional da Cruz Vermelha
+Organización Mundial del Comercio (OMC)|Organisation mondiale du commerce (OMC)|Organizzazione mondiale del commercio (OMC)|Organização Mundial do Comércio (OMC)
+Agencia de la ONU para los Refugiados (ACNUR)|Agence de l’ONU pour les réfugiés (HCR)|Agenzia ONU per i rifugiati (UNHCR)|Agência da ONU para Refugiados (ACNUR)
+Org. Mundial de la Propiedad Intelectual (OMPI)|Org. mondiale de la propriété intellectuelle (OMPI)|Org. mondiale della proprietà intellettuale (OMPI)|Org. Mundial da Propriedade Intelectual (OMPI)
+Comité Olímpico Internacional|Comité international olympique|Comitato olimpico internazionale|Comitê Olímpico Internacional
+Banco Central Europeo|Banque centrale européenne|Banca centrale europea|Banco Central Europeu
+Fráncfort|Francfort|Francoforte|Frankfurt
+#n-nato
+¿Es miembro de la OTAN?|Est membre de l’OTAN ?|È membro della NATO?|É membro da OTAN?
+Desde 2023|Depuis 2023|Dal 2023|Desde 2023
+Desde 2024|Depuis 2024|Dal 2024|Desde 2024
+#n-more-people-than-de
+¿Tiene más habitantes que Alemania (unos 83 millones)?|A plus d’habitants que l’Allemagne (env. 83 millions) ?|Ha più abitanti della Germania (circa 83 milioni)?|Tem mais habitantes que a Alemanha (cerca de 83 milhões)?
+^
+#n-california
+¿Está en California?|Se trouve en Californie ?|Si trova in California?|Fica na Califórnia?
+=
+#n-canada-cities
+¿Está en Canadá?|Se trouve au Canada ?|Si trova in Canada?|Fica no Canadá?
+Quebec (ciudad)|Québec (ville)|Québec (città)|Quebec (cidade)
+#n-australia-cities
+¿Está en Australia?|Se trouve en Australie ?|Si trova in Australia?|Fica na Austrália?
+#n-in-paris
+¿Está en París?|Se trouve à Paris ?|Si trova a Parigi?|Fica em Paris?
+Fontana de Trevi|Fontaine de Trevi|Fontana di Trevi|Fontana di Trevi
+Puente de Rialto|Pont du Rialto|Ponte di Rialto|Ponte de Rialto
+Venecia|Venise|Venezia|Veneza
+#n-in-rome
+¿Está en Roma?|Se trouve à Rome ?|Si trova a Roma?|Fica em Roma?
+Castillo de Sant’Angelo|Château Saint-Ange|Castel Sant’Angelo|Castelo de Sant’Angelo
+Escalinata de la Plaza de España|Escalier de la Trinité-des-Monts|Scalinata di Piazza di Spagna|Escadaria da Praça da Espanha
+Foro Romano|Forum romain|Foro Romano|Fórum Romano
+Torre inclinada|Tour penchée|Torre pendente|Torre inclinada
+Catedral de Milán|Cathédrale de Milan|Duomo di Milano|Catedral de Milão
+Milán|Milan|Milano|Milão
+Basílica de San Marcos|Basilique Saint-Marc|Basilica di San Marco|Basílica de São Marcos
+#n-in-london
+¿Está en Londres?|Se trouve à Londres ?|Si trova a Londra?|Fica em Londres?
+Escocia|Écosse|Scozia|Escócia
+Acantilados blancos de Dover|Falaises blanches de Douvres|Bianche scogliere di Dover|Falésias Brancas de Dover
+Casa de Ana Frank|Maison d’Anne Frank|Casa di Anna Frank|Casa de Anne Frank
+#n-swiss-companies
+¿Es una empresa suiza?|Est une entreprise suisse ?|È un’azienda svizzera?|É uma empresa suíça?
+#n-airlines
+¿Es una aerolínea?|Est une compagnie aérienne ?|È una compagnia aerea?|É uma companhia aérea?
+Fabricante de aviones|Constructeur d’avions|Costruttore di aerei|Fabricante de aviões
+#n-alps
+¿Es una montaña de los Alpes?|Est une montagne des Alpes ?|È una montagna delle Alpi?|É uma montanha dos Alpes?
+Selva Negra|Forêt-Noire|Foresta Nera|Floresta Negra
+Monte Olimpo|Mont Olympe|Monte Olimpo|Monte Olimpo
+#n-potato-dishes
+¿Se hace con patatas?|Est fait avec des pommes de terre ?|È fatto con le patate?|É feito de batata?
+Patatas fritas|Frites|Patatine fritte|Batata frita
+Tortitas de patata|Galettes de pommes de terre|Frittelle di patate|Panquecas de batata
+Croquetas de patata|Croquettes de pommes de terre|Crocchette di patate|Croquetes de batata
+Patatas salteadas|Pommes de terre sautées|Patate saltate in padella|Batatas salteadas
+Puré de patatas|Purée de pommes de terre|Purè di patate|Purê de batata
+Harina y huevo|Farine et œuf|Farina e uova|Farinha e ovo
+Arroz|Riz|Riso|Arroz
+Trigo|Blé|Grano|Trigo
+#n-zodiac-signs
+¿Es un signo del zodiaco occidental?|Est un signe du zodiaque occidental ?|È un segno dello zodiaco occidentale?|É um signo do zodíaco ocidental?
+Dragón|Dragon|Drago|Dragão
+Zodiaco chino|Zodiaque chinois|Zodiaco cinese|Zodíaco chinês
+Rata|Rat|Topo|Rato
+Mono|Singe|Scimmia|Macaco
+Constelación|Constellation|Costellazione|Constelação
+#n-caribbean
+¿Está en el Caribe?|Se trouve dans les Caraïbes ?|Si trova nei Caraibi?|Fica no Caribe?
+=
+Trinidad y Tobago|Trinité-et-Tobago|Trinidad e Tobago|Trinidad e Tobago
+República Dominicana|République dominicaine|Repubblica Dominicana|República Dominicana
+=
+En pleno Atlántico|En plein Atlantique|In pieno Atlantico|Em pleno Atlântico
+#n-central-america
+¿Es un país de América Central?|Est un pays d’Amérique centrale ?|È un paese dell’America Centrale?|É um país da América Central?
+Caribe|Caraïbes|Caraibi|Caribe
+#n-one-neighbour
+¿Tiene frontera terrestre con un solo país?|A une frontière terrestre avec un seul pays ?|Confina via terra con un solo paese?|Tem fronteira terrestre com um só país?
+^
+Noruega y Finlandia|Norvège et Finlande|Norvegia e Finlandia|Noruega e Finlândia
+#n-tennis-terms
+¿Es un término del tenis?|Est un terme de tennis ?|È un termine del tennis?|É um termo do tênis?
+Deuce (iguales)|Égalité|Deuce (parità)|Deuce (iguais)
+#n-pokemon
+¿Es un Pokémon?|Est un Pokémon ?|È un Pokémon?|É um Pokémon?
+Charizard|Dracaufeu|Charizard|Charizard
+Bulbasaur|Bulbizarre|Bulbasaur|Bulbasaur
+Mewtwo
+Snorlax|Ronflex|Snorlax|Snorlax
+Eevee|Évoli|Eevee|Eevee
+#n-rank-us-presidents
+Ordena a los presidentes de EE. UU. por su toma de posesión.|Classe les présidents américains selon leur entrée en fonction.|Ordina i presidenti USA per inizio del mandato.|Ordene os presidentes dos EUA pela posse.
+#n-rank-sun-distance
+Ordena por distancia media al Sol.|Classe par distance moyenne au Soleil.|Ordina per distanza media dal Sole.|Ordene pela distância média do Sol.
+1 = el más cercano|1 = le plus proche|1 = il più vicino|1 = o mais próximo
+Mercurio|Mercure|Mercurio|Mercúrio
+0,39 UA
+0,72 UA
+1 UA
+1,52 UA
+Ceres (planeta enano)|Cérès (planète naine)|Cerere (pianeta nano)|Ceres (planeta anão)
+2,77 UA
+5,2 UA
+9,5 UA
+19,2 UA
+30,1 UA
+Plutón (planeta enano)|Pluton (planète naine)|Plutone (pianeta nano)|Plutão (planeta anão)
+39,5 UA
+Eris (planeta enano)|Éris (planète naine)|Eris (pianeta nano)|Éris (planeta anão)
+67,7 UA
+#n-rank-atomic-number
+Ordena los elementos por número atómico.|Classe les éléments par numéro atomique.|Ordina gli elementi per numero atomico.|Ordene os elementos por número atômico.
+1 = el más bajo|1 = le plus petit|1 = il più basso|1 = o mais baixo
+Plata|Argent|Argento|Prata
+#n-rank-books
+Ordena las obras por fecha de creación.|Classe les œuvres par date de création.|Ordina le opere per data di creazione.|Ordene as obras pela data de criação.
+La Odisea de Homero|L’Odyssée d’Homère|L’Odissea di Omero|A Odisseia de Homero
+hacia el s. VIII a. C.|vers le VIIIe s. av. J.-C.|circa VIII sec. a.C.|c. séc. VIII a.C.
+La Divina comedia de Dante|La Divine Comédie de Dante|La Divina Commedia di Dante|A Divina Comédia de Dante
+Fausto (primera parte) de Goethe|Faust (première partie) de Goethe|Faust (prima parte) di Goethe|Fausto (primeira parte) de Goethe
+La metamorfosis de Kafka|La Métamorphose de Kafka|La metamorfosi di Kafka|A Metamorfose de Kafka
+1984 de Orwell|1984 d’Orwell|1984 di Orwell|1984 de Orwell
+Harry Potter y la piedra filosofal|Harry Potter à l’école des sorciers|Harry Potter e la pietra filosofale|Harry Potter e a Pedra Filosofal
+#n-rank-explorers
+Ordena los descubrimientos y expediciones.|Classe les découvertes et expéditions.|Metti in ordine scoperte e spedizioni.|Coloque as descobertas e expedições em ordem.
+Leif Erikson llega a Norteamérica|Leif Erikson atteint l’Amérique du Nord|Leif Erikson raggiunge il Nord America|Leif Erikson chega à América do Norte
+Marco Polo en la corte de Kublai Kan|Marco Polo à la cour de Kubilaï Khan|Marco Polo alla corte di Kublai Khan|Marco Polo na corte de Kublai Khan
+Vasco da Gama llega a la India|Vasco de Gama atteint l’Inde|Vasco da Gama raggiunge l’India|Vasco da Gama chega à Índia
+Magallanes parte a dar la vuelta al mundo|Magellan part faire le tour du monde|Magellano parte per il giro del mondo|Magalhães parte para a volta ao mundo
+James Cook llega a la costa este de Australia|James Cook atteint la côte est de l’Australie|James Cook raggiunge la costa est dell’Australia|James Cook chega à costa leste da Austrália
+Comienza la expedición de Lewis y Clark|Début de l’expédition Lewis et Clark|Inizia la spedizione di Lewis e Clark|Começa a expedição de Lewis e Clark
+Amundsen en el Polo Sur|Amundsen au pôle Sud|Amundsen al Polo Sud|Amundsen no Polo Sul
+Primera ascensión del Everest|Première ascension de l’Everest|Prima scalata dell’Everest|Primeira escalada do Everest
+Gagarin en el espacio|Gagarine dans l’espace|Gagarin nello spazio|Gagarin no espaço
+Armstrong en la Luna|Armstrong sur la Lune|Armstrong sulla Luna|Armstrong na Lua

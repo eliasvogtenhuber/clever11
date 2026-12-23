@@ -57,11 +57,11 @@
       ['Müritz', '113 km²'], ['Chiemsee', '80 km²'], ['Königssee', '5 km²']
     ] },
     { id: 'n-rank-islands', type: 'rank', q: ['Ordne die Inseln nach Fläche.', 'Order the islands by area.'], hint: ['1 = größte', '1 = largest'], o: [
-      [['Grönland', 'Greenland'], '2,17 Mio. km²'], [['Neuguinea', 'New Guinea'], '786.000 km²'], ['Borneo', '743.000 km²'], [['Madagaskar', 'Madagascar'], '587.000 km²'], [['Großbritannien', 'Great Britain'], '209.000 km²'],
+      [['Grönland', 'Greenland'], ['2,17 Mio. km²', '2.17 m km²']], [['Neuguinea', 'New Guinea'], '786.000 km²'], ['Borneo', '743.000 km²'], [['Madagaskar', 'Madagascar'], '587.000 km²'], [['Großbritannien', 'Great Britain'], '209.000 km²'],
       [['Island', 'Iceland'], '103.000 km²'], [['Irland', 'Ireland'], '84.000 km²'], [['Sizilien', 'Sicily'], '25.700 km²'], ['Mallorca', '3.600 km²'], [['Rügen', 'Rügen'], '926 km²'], ['Sylt', '99 km²']
     ] },
     { id: 'n-rank-europe-area', type: 'rank', q: ['Ordne die Länder nach Fläche.', 'Order the countries by area.'], hint: ['1 = größtes', '1 = largest'], o: [
-      [['Russland', 'Russia'], '17,1 Mio. km²'], [['Frankreich', 'France'], ['552.000 km² (europ. Teil)', '552,000 km² (European part)']], [['Spanien', 'Spain'], '506.000 km²'], [['Schweden', 'Sweden'], '450.000 km²'], [['Deutschland', 'Germany'], '357.600 km²'],
+      [['Russland', 'Russia'], ['17,1 Mio. km²', '17.1 m km²']], [['Frankreich', 'France'], ['552.000 km² (europ. Teil)', '552,000 km² (European part)']], [['Spanien', 'Spain'], '506.000 km²'], [['Schweden', 'Sweden'], '450.000 km²'], [['Deutschland', 'Germany'], '357.600 km²'],
       [['Polen', 'Poland'], '313.000 km²'], [['Rumänien', 'Romania'], '238.000 km²'], [['Griechenland', 'Greece'], '132.000 km²'], ['Portugal', '92.000 km²'], [['Schweiz', 'Switzerland'], '41.300 km²'], ['Malta', '316 km²']
     ] },
     { id: 'n-rank-wc-hosts', type: 'rank', q: ['Ordne die Gastgeber der Fußball-WM der Männer chronologisch.', 'Order the men’s World Cup hosts chronologically.'], hint: EARLY, o: [
@@ -133,8 +133,8 @@
       ['Nairobi', '1° S'], ['Rio de Janeiro', '23° S'], ['Sydney', '34° S'], ['Ushuaia', '55° S']
     ] },
     { id: 'n-rank-west-east', type: 'rank', q: ['Ordne die Städte von West nach Ost.', 'Order the cities from west to east.'], hint: ['1 = westlichste', '1 = westernmost'], o: [
-      ['New York', '74° W'], [['Lissabon', 'Lisbon'], '9° W'], ['Madrid', '4° W'], ['Paris', '2° O'], ['Berlin', '13° O'], [['Warschau', 'Warsaw'], '21° O'], [['Moskau', 'Moscow'], '38° O'],
-      ['Dubai', '55° O'], [['Neu-Delhi', 'New Delhi'], '77° O'], [['Peking', 'Beijing'], '116° O'], [['Tokio', 'Tokyo'], '140° O']
+      ['New York', '74° W'], [['Lissabon', 'Lisbon'], '9° W'], ['Madrid', '4° W'], ['Paris', ['2° O', '2° E']], ['Berlin', ['13° O', '13° E']], [['Warschau', 'Warsaw'], ['21° O', '21° E']], [['Moskau', 'Moscow'], ['38° O', '38° E']],
+      ['Dubai', ['55° O', '55° E']], [['Neu-Delhi', 'New Delhi'], ['77° O', '77° E']], [['Peking', 'Beijing'], ['116° O', '116° E']], [['Tokio', 'Tokyo'], ['140° O', '140° E']]
     ] },
     { id: 'n-rank-german-cities-lat', type: 'rank', q: ['Ordne die deutschen Städte von Nord nach Süd.', 'Order the German cities from north to south.'], hint: ['1 = nördlichste', '1 = northernmost'], o: [
       ['Flensburg', '54,8° N'], ['Kiel', '54,3° N'], ['Hamburg', '53,6° N'], ['Berlin', '52,5° N'], ['Leipzig', '51,3° N'], [['Köln', 'Cologne'], '50,9° N'], ['Frankfurt am Main', '50,1° N'],

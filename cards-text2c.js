@@ -139,7 +139,7 @@ window.CARDS.push(
     ['Pennsylvania', ['Harrisburg']], ['Massachusetts', ['Boston']], ['Georgia', ['Atlanta']], ['Hawaii', ['Honolulu']]
   ] },
   { id: 'n-band-countries', type: 'text', q: ['Aus welchem Land stammt die Band?', 'Which country is the band from?'], o: [
-    ['ABBA', [['Schweden', 'Sweden']]], ['U2', [['Irland', 'Ireland']]], ['AC/DC', [['Australien', 'Australia']]], ['Rammstein', [['Deutschland', 'Germany']]], ['Metallica', ['USA', 'Vereinigte Staaten', 'United States']],
+    ['ABBA', [['Schweden', 'Sweden']]], ['U2', [['Irland', 'Ireland']]], ['AC/DC', [['Australien', 'Australia']]], ['Rammstein', [['Deutschland', 'Germany']]], ['Metallica', ['USA', 'Vereinigte Staaten', 'United States', 'Vereinigte Staaten von Amerika', 'United States of America']],
     ['Daft Punk', [['Frankreich', 'France']]], [['Måneskin', 'Måneskin'], [['Italien', 'Italy']]], ['a-ha', [['Norwegen', 'Norway']]], ['BTS', [['Südkorea', 'South Korea'], 'Korea']], ['Nightwish', [['Finnland', 'Finland']]],
     ['Queen', [['Vereinigtes Königreich', 'United Kingdom'], 'England', 'Großbritannien', 'UK', 'Great Britain']]
   ] },
@@ -257,7 +257,7 @@ window.CARDS.push(
   ] },
   { id: 'n-music-genres', type: 'text', q: ['Aus welchem Land stammt die Musikrichtung?', 'Which country does this music style come from?'], o: [
     ['Reggae', [['Jamaika', 'Jamaica']]], ['K-Pop', [['Südkorea', 'South Korea'], 'Korea']], ['Fado', ['Portugal']], ['Bossa Nova', [['Brasilien', 'Brazil']]], ['Calypso', [['Trinidad und Tobago', 'Trinidad and Tobago'], 'Trinidad']],
-    ['Country', ['USA', 'Vereinigte Staaten', 'United States', 'Amerika']], ['Britpop', ['England', 'Vereinigtes Königreich', 'United Kingdom', 'Großbritannien', 'UK']], ['Chanson', [['Frankreich', 'France']]], ['J-Pop', ['Japan']],
+    ['Country', ['USA', 'Vereinigte Staaten', 'United States', 'Vereinigte Staaten von Amerika', 'United States of America', 'Amerika']], ['Britpop', ['England', 'Vereinigtes Königreich', 'United Kingdom', 'Großbritannien', 'UK']], ['Chanson', [['Frankreich', 'France']]], ['J-Pop', ['Japan']],
     ['Afrobeat', ['Nigeria']], ['Mariachi', [['Mexiko', 'Mexico']]]
   ] }
 );

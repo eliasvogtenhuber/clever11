@@ -1,7 +1,7 @@
 /* Clever11 – extra deck: free-answer cards, part 1 (format as in cards.js) */
 window.CARDS.push(
   { id: 'n-flags-3', type: 'text', q: ['Zu welchem Land gehört die Flagge?', 'Which country does this flag belong to?'], o: [
-    [{ img: 'img/flag-us.png' }, ['USA', 'Vereinigte Staaten', 'United States', 'Amerika', 'America', 'US']],
+    [{ img: 'img/flag-us.png' }, ['USA', 'Vereinigte Staaten', 'United States', 'Vereinigte Staaten von Amerika', 'United States of America', 'Amerika', 'America', 'US']],
     [{ img: 'img/flag-gb.png' }, [['Vereinigtes Königreich', 'United Kingdom'], 'Großbritannien', 'Great Britain', 'UK', 'England', 'Britain']],
     [{ img: 'img/flag-at.png' }, [['Österreich', 'Austria']]],
     [{ img: 'img/flag-dk.png' }, [['Dänemark', 'Denmark'], 'Danmark']],
@@ -29,7 +29,7 @@ window.CARDS.push(
   { id: 'n-flags-5', type: 'text', q: ['Zu welchem Land gehört die Flagge?', 'Which country does this flag belong to?'], o: [
     [{ img: 'img/flag-hu.png' }, [['Ungarn', 'Hungary']]],
     [{ img: 'img/flag-hr.png' }, [['Kroatien', 'Croatia'], 'Hrvatska']],
-    [{ img: 'img/flag-ru.png' }, [['Russland', 'Russia']]],
+    [{ img: 'img/flag-ru.png' }, [['Russland', 'Russia'], 'Russische Föderation', 'Russian Federation']],
     [{ img: 'img/flag-eg.png' }, [['Ägypten', 'Egypt']]],
     [{ img: 'img/flag-ng.png' }, ['Nigeria']],
     [{ img: 'img/flag-ma.png' }, [['Marokko', 'Morocco']]],
@@ -53,7 +53,7 @@ window.CARDS.push(
   { id: 'n-capitals-world', type: 'text', q: ['Wie heißt die Hauptstadt?', 'What is the capital?'], o: [
     ['Nigeria', ['Abuja'], ['Nicht Lagos!', 'Not Lagos!']], [['Südafrika', 'South Africa'], ['Pretoria', 'Kapstadt', 'Cape Town', 'Bloemfontein'], ['Drei Hauptstädte: Pretoria, Kapstadt, Bloemfontein', 'Three capitals: Pretoria, Cape Town, Bloemfontein']],
     [['Tansania', 'Tanzania'], ['Dodoma'], ['Nicht Daressalam!', 'Not Dar es Salaam!']], ['Ghana', ['Accra']], [['Algerien', 'Algeria'], [['Algier', 'Algiers']]], [['Tunesien', 'Tunisia'], ['Tunis']],
-    ['USA', ['Washington, D.C.', 'Washington', 'Washington DC']], [['Mexiko', 'Mexico'], [['Mexiko-Stadt', 'Mexico City'], 'Ciudad de México', 'Mexiko City']], ['Chile', ['Santiago de Chile', 'Santiago']],
+    ['USA', ['Washington, D.C.', 'Washington', 'Washington DC']], [['Mexiko', 'Mexico'], [['Mexiko-Stadt', 'Mexico City'], 'Ciudad de México', 'Mexiko City', 'CDMX']], ['Chile', ['Santiago de Chile', 'Santiago']],
     [['Bolivien', 'Bolivia'], ['Sucre', 'La Paz'], ['Verfassungshauptstadt Sucre, Regierungssitz La Paz', 'Constitutional capital Sucre, seat of government La Paz']], [['Jamaika', 'Jamaica'], ['Kingston']]
   ] },
   { id: 'n-capitals-small', type: 'text', q: ['Wie heißt die Hauptstadt?', 'What is the capital?'], o: [
@@ -87,7 +87,7 @@ window.CARDS.push(
   ] },
   { id: 'n-baby-animals', type: 'text', q: ['Von welchem Tier ist das das Junge?', 'Which animal is this the young of?'], o: [
     [['Welpe', 'Puppy'], [['Hund', 'Dog']]], [['Ferkel', 'Piglet'], [['Schwein', 'Pig'], 'Hausschwein']], [['Lamm', 'Lamb'], [['Schaf', 'Sheep']]], [['Fohlen', 'Foal'], [['Pferd', 'Horse'], 'Esel', 'Donkey', 'Zebra']],
-    [['Küken', 'Chick'], [['Huhn', 'Chicken'], 'Henne', 'Hen', 'Vogel', 'Bird']], [['Kaulquappe', 'Tadpole'], [['Frosch', 'Frog'], 'Kröte', 'Toad']], [['Raupe', 'Caterpillar'], [['Schmetterling', 'Butterfly'], 'Falter', 'Motte', 'Moth']],
+    [['Küken', 'Chick'], [['Huhn', 'Chicken'], 'Henne', 'Hen', 'Hahn', 'Rooster', 'Vogel', 'Bird']], [['Kaulquappe', 'Tadpole'], [['Frosch', 'Frog'], 'Kröte', 'Toad']], [['Raupe', 'Caterpillar'], [['Schmetterling', 'Butterfly'], 'Falter', 'Motte', 'Moth']],
     ['Joey', [['Känguru', 'Kangaroo'], 'Beuteltier', 'Marsupial', 'Koala', 'Wombat', 'Wallaby']], [['Kätzchen', 'Kitten'], [['Katze', 'Cat']]], [['Made', 'Maggot'], [['Fliege', 'Fly'], 'Stubenfliege', 'Housefly']],
     [['Engerling', 'White grub'], [['Maikäfer', 'Cockchafer'], 'May bug', 'Käfer', 'Beetle']]
   ] },

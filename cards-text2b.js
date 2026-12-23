@@ -37,7 +37,7 @@ window.CARDS.push(
   { id: 'n-car-countries', type: 'text', q: ['Aus welchem Land stammt die Automarke?', 'Which country does the car brand come from?'], o: [
     ['Volvo', [['Schweden', 'Sweden']]], ['Škoda', [['Tschechien', 'Czechia'], 'Tschechische Republik', 'Czech Republic']], ['Seat', [['Spanien', 'Spain']]], ['Fiat', [['Italien', 'Italy']]],
     ['Renault', [['Frankreich', 'France']]], ['Toyota', ['Japan']], ['Hyundai', [['Südkorea', 'South Korea'], 'Korea']], ['Tata', [['Indien', 'India']]], ['Dacia', [['Rumänien', 'Romania']]],
-    ['Rolls-Royce', [['Vereinigtes Königreich', 'United Kingdom'], 'Großbritannien', 'Great Britain', 'England', 'UK']], ['Tesla', ['USA', 'Vereinigte Staaten', 'United States', 'Amerika']]
+    ['Rolls-Royce', [['Vereinigtes Königreich', 'United Kingdom'], 'Großbritannien', 'Great Britain', 'England', 'UK']], ['Tesla', ['USA', 'Vereinigte Staaten', 'United States', 'Vereinigte Staaten von Amerika', 'United States of America', 'Amerika']]
   ] },
   { id: 'n-brand-countries', type: 'text', q: ['Aus welchem Land stammt die Marke?', 'Which country does the brand come from?'], o: [
     ['Samsung', [['Südkorea', 'South Korea'], 'Korea']], ['Zara', [['Spanien', 'Spain']]], ['H&M', [['Schweden', 'Sweden']]], ['Rolex', [['Schweiz', 'Switzerland']]], ['Heineken', [['Niederlande', 'Netherlands'], 'Holland']],
@@ -91,7 +91,7 @@ window.CARDS.push(
     ['Las Palmas', ['Gran Canaria']]
   ] },
   { id: 'n-sights-countries', type: 'text', q: ['In welchem Land liegt das?', 'Which country is this in?'], o: [
-    ['Stonehenge', [['England', 'England'], 'Vereinigtes Königreich', 'United Kingdom', 'Großbritannien', 'UK']], ['Mount Rushmore', ['USA', 'Vereinigte Staaten', 'United States']],
+    ['Stonehenge', [['England', 'England'], 'Vereinigtes Königreich', 'United Kingdom', 'Großbritannien', 'UK']], ['Mount Rushmore', ['USA', 'Vereinigte Staaten', 'United States', 'Vereinigte Staaten von Amerika', 'United States of America']],
     [['Tafelberg', 'Table Mountain'], [['Südafrika', 'South Africa']]], ['Uluru (Ayers Rock)', [['Australien', 'Australia']]], [['Iguazú-Wasserfälle', 'Iguazu Falls'], [['Argentinien / Brasilien', 'Argentina / Brazil'], 'Argentinien', 'Argentina', 'Brasilien', 'Brazil']],
     [['Halong-Bucht', 'Ha Long Bay'], ['Vietnam']], [['Blaue Moschee', 'Blue Mosque'], [['Türkei', 'Turkey'], 'Türkiye']], ['Geirangerfjord', [['Norwegen', 'Norway']]], [['Prager Burg', 'Prague Castle'], [['Tschechien', 'Czechia'], 'Czech Republic']],
     [['Schiefer Turm von Pisa', 'Leaning Tower of Pisa'], [['Italien', 'Italy']]], [['Kilimandscharo', 'Kilimanjaro'], [['Tansania', 'Tanzania']]]
@@ -236,8 +236,8 @@ window.CARDS.push(
   { id: 'n-island-owners', type: 'text', q: ['Zu welchem Land gehört die Insel bzw. Inselgruppe?', 'Which country does this island (group) belong to?'], o: [
     [['Grönland', 'Greenland'], [['Dänemark', 'Denmark']]], [['Spitzbergen', 'Svalbard'], [['Norwegen', 'Norway']]], [['Kanarische Inseln', 'Canary Islands'], [['Spanien', 'Spain']]], ['Madeira', ['Portugal']],
     ['Gotland', [['Schweden', 'Sweden']]], [['Sansibar', 'Zanzibar'], [['Tansania', 'Tanzania']]], [['Tasmanien', 'Tasmania'], [['Australien', 'Australia']]],
-    [['Falklandinseln', 'Falkland Islands'], [['Vereinigtes Königreich', 'United Kingdom'], 'Großbritannien', 'UK', 'England'], ['Von Argentinien beansprucht', 'Claimed by Argentina']], ['Hokkaido', ['Japan']], ['Bali', [['Indonesien', 'Indonesia']]],
-    [['Sachalin', 'Sakhalin'], [['Russland', 'Russia']]]
+    [['Falklandinseln', 'Falkland Islands'], [['Vereinigtes Königreich', 'United Kingdom'], 'Großbritannien', 'Great Britain', 'UK', 'England'], ['Von Argentinien beansprucht', 'Claimed by Argentina']], ['Hokkaido', ['Japan']], ['Bali', [['Indonesien', 'Indonesia']]],
+    [['Sachalin', 'Sakhalin'], [['Russland', 'Russia'], 'Russische Föderation', 'Russian Federation']]
   ] },
   { id: 'n-builders', type: 'text', q: ['Welches Volk bzw. welche Kultur hat das erbaut?', 'Which people or civilisation built this?'], o: [
     ['Machu Picchu', [['Inka', 'Inca'], 'Inkas', 'Incas']], [['Chichén Itzá', 'Chichén Itzá'], ['Maya', 'Mayas']], [['Kolosseum', 'Colosseum'], [['Römer', 'Romans'], 'Römisches Reich', 'Roman']],

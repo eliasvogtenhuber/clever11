@@ -2,7 +2,7 @@
  *   node tests/rules.mjs */
 const P = 'demo-clever11', H = 'http://127.0.0.1:8085', ROOT = `projects/${P}/databases/(default)/documents`, B = `${H}/v1/${ROOT}`;
 const b64 = o => Buffer.from(JSON.stringify(o)).toString('base64url');
-const tok = uid => `${b64({ alg: 'none' })}.${b64({ sub: uid, user_id: uid, iss: `https://securetoken.google.com/${P}`, aud: P, iat: 1, auth_time: 1, exp: 9999999999, firebase: { sign_in_provider: 'password' } })}.`;
+const tok = uid => `${b64({ alg: 'none' })}.${b64({ sub: uid, user_id: uid, iss: `https://securetoken.google.com/${P}`, aud: P, iat: 1, auth_time: 1, exp: 9999999999, firebase: { sign_in_provider: uid.startsWith('gast') ? 'anonymous' : 'password' } })}.`;
 const val = v => v === null ? { nullValue: null } : typeof v === 'string' ? { stringValue: v } : typeof v === 'boolean' ? { booleanValue: v } : Number.isInteger(v) ? { integerValue: String(v) } : typeof v === 'number' ? { doubleValue: v } : { mapValue: { fields: fields(v) } };
 const fields = o => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, val(v)]));
 const head = uid => ({ 'Content-Type': 'application/json', ...(uid ? { Authorization: 'Bearer ' + (uid === 'admin' ? 'owner' : tok(uid)) } : {}) });
@@ -51,6 +51,21 @@ is('someone else deletes', await commit('b', del(R(Y2, 'a'))), 403);
 is('delete old day', await commit('a', del(R(Y2, 'a'))), 200);
 is('delete account with today', await commit('a', del(R(T, 'a')), del('users/a')), 200);
 is('someone else deletes account', await commit('c', del('users/b')), 403);
+/* guests: a line in the ranking, no account */
+is('guest line', await commit('gast1', put(R(T, 'gast1'), { ...res(8), name: '#4711' })), 200);
+is('guest: second try', await commit('gast1', put(R(T, 'gast1'), res(11))), 403);
+is('guest: better score later', await commit('gast1', put(R(T, 'gast1'), res(11), { at: false, mask: ['score', 'p'] })), 403);
+is('guest: rename', await commit('gast1', put(R(T, 'gast1'), { name: 'Lena' }, { at: false, mask: ['name'] })), 200);
+is('guest: bad name', await commit('gast1', put(R(T, 'gast1'), { name: ' ' }, { at: false, mask: ['name'] })), 403);
+is('guest: line for someone else', await commit('gast1', put(R(T, 'gast2'), res())), 403);
+is('guest: 12 points', await commit('gast2', put(R(T, 'gast2'), res(12))), 403);
+is('guest: too fast', await commit('gast2', put(R(T, 'gast2'), res(9, 4000))), 403);
+is('guest: other day', await commit('gast2', put(R(Y2, 'gast2'), res())), 403);
+is('guest: account data', await commit('gast1', put('users/gast1', me())), 403);
+is('guest: read an account', await get('gast1', 'users/b'), 403);
+is('guest: delete someone', await commit('gast2', del(R(T, 'gast1'))), 403);
+is('guest: rename someone', await commit('gast2', put(R(T, 'gast1'), { name: 'Doof' }, { at: false, mask: ['name'] })), 403);
+is('guest: hide own line', await commit('gast1', del(R(T, 'gast1'))), 200);
 is('other collections', await commit('a', put('other/x', me())), 403);
 console.log(`${n} checks, ${bad} failed`);
 process.exit(bad ? 1 : 0);

@@ -1,5 +1,6 @@
 /* Login, saved results and the daily ranking, on Firebase (Authentication + Firestore, free plan).
- * The library is only loaded when somebody logs in, is logged in, or looks at a ranking.
+ * The library is only loaded when somebody logs in, is logged in, finishes a daily challenge or looks at a ranking.
+ * Guests are ranked too: their device gets a nameless random id (anonymous sign-in, kept apart from a real login).
  * What may be read and written is decided by firestore.rules, not here. */
 (() => {
   const LOCAL = /(^|\.)localhost$|^127\.0\.0\.1$/.test(location.hostname); // local testing: firebase emulators:start --only auth,firestore --project demo-clever11
@@ -23,7 +24,25 @@
 
   const MAXMS = 330000, MINMS = 5000, msOf = ms => Math.round(Math.min(MAXMS, Math.max(MINMS, ms)));
   const points = (score, ms) => score * 1000000 - msOf(ms); // more right answers first, then the faster time
-  const userRef = uid => F.doc(db, 'users', uid), lineRef = (day, uid) => F.doc(db, 'days', day, 'results', uid), lines = day => F.collection(db, 'days', day, 'results');
+  const userRef = uid => F.doc(db, 'users', uid), lineRef = (day, uid, base = db) => F.doc(base, 'days', day, 'results', uid), lines = day => F.collection(db, 'days', day, 'results');
+
+  let gP = null, gAu = null, gDb = null; // the guest side: its own app, so a login never replaces it
+  const loadGuest = () => gP || (gP = Promise.all([import(SDK + 'app.js'), import(SDK + 'auth.js'), loadDb()]).then(async ([a, m]) => {
+    const g = a.initializeApp(CFG, 'guest');
+    gAu = m.getAuth(g); gDb = F.getFirestore(g);
+    if (LOCAL) { m.connectAuthEmulator(gAu, 'http://127.0.0.1:9099', { disableWarnings: true }); F.connectFirestoreEmulator(gDb, '127.0.0.1', 8085); }
+    await gAu.authStateReady();
+    gAu.enter = () => m.signInAnonymously(gAu);
+  }).catch(e => { gP = null; throw e; }));
+  /* true: in the ranking (now or already before), false: not accepted any more */
+  async function enter(base, uid, day, name, score, ms) {
+    const ref = lineRef(day, uid, base), there = async () => (await F.getDoc(ref)).exists();
+    if (await there()) return true; // entered from another device
+    try { await F.setDoc(ref, { name, score, ms: msOf(ms), p: points(score, ms), at: F.serverTimestamp() }); return true; } catch (e) {
+      if (e.code !== 'permission-denied') throw e;
+      return there();
+    }
+  }
 
   window.C11Acc = {
     on: !!CFG, google: LOCAL, points, // Google login: set to true once it is switched on in Firebase
@@ -64,15 +83,11 @@
       await F.updateDoc(userRef(uid), { name, at: F.serverTimestamp() });
       if (day) await F.updateDoc(lineRef(day, uid), { name });
     },
-    /* true: in the ranking (now or already before), false: not accepted any more */
-    async submit(uid, day, name, score, ms) {
-      await loadAuth();
-      const there = async () => (await F.getDoc(lineRef(day, uid))).exists();
-      if (await there()) return true; // entered from another device
-      try { await F.setDoc(lineRef(day, uid), { name, score, ms: msOf(ms), p: points(score, ms), at: F.serverTimestamp() }); return true; } catch (e) {
-        if (e.code !== 'permission-denied') throw e;
-        return there();
-      }
+    async submit(uid, day, name, score, ms) { await loadAuth(); return enter(db, uid, day, name, score, ms); },
+    guest: {
+      async submit(day, name, score, ms) { await loadGuest(); if (!gAu.currentUser) await gAu.enter(); const uid = gAu.currentUser.uid; return { uid, ok: await enter(gDb, uid, day, name, score, ms) }; },
+      async rename(day, name) { await loadGuest(); if (gAu.currentUser) await F.updateDoc(lineRef(day, gAu.currentUser.uid, gDb), { name }); },
+      async drop(day) { await loadGuest(); if (gAu.currentUser) await F.deleteDoc(lineRef(day, gAu.currentUser.uid, gDb)); }
     },
     /* first places of a day, how many took part, and the place of a result with p points */
     async board(day, n, p) {

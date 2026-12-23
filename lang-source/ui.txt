@@ -1,0 +1,372 @@
+tag|El juego de preguntas con once respuestas en una rueda|Le quiz aux onze réponses sur une roue|Il quiz con undici risposte su una ruota|O quiz com onze respostas em uma roda
+lang|Idioma|Langue|Lingua|Idioma
+players|Jugadores|Joueurs|Giocatori|Jogadores
+player|Jugador|Joueur|Giocatore|Jogador
+names|Nombres|Noms|Nomi|Nomes
+target|Jugar hasta|Jouer jusqu’à|Si gioca fino a|Jogar até
+points|puntos|points|punti|pontos
+start|Empezar partida|Lancer la partie|Inizia la partita|Começar partida
+rules|Reglas|Règles|Regole|Regras
+resume|Seguir la partida|Reprendre la partie|Riprendi la partita|Retomar partida
+round|Ronda|Manche|Round|Rodada
+goal|Meta|Objectif|Obiettivo|Meta
+undo|Deshacer|Annuler|Annulla mossa|Desfazer
+menu|Menú|Menu|Menu|Menu
+pass|Pasar|Passer|Passa|Passar
+skip|Saltar carta|Sauter la carte|Salta la carta|Pular carta
+option|Casilla|Case|Spicchio|Fatia
+heldBy|ya ha respondido. El resultado aparece cuando termine el tiempo para saltar.|a déjà répondu. Le résultat s’affiche quand le temps pour sauter est écoulé.|ha già risposto. Il risultato appare quando scade il tempo per saltare.|já respondeu. O resultado aparece quando acabar o tempo para pular.
+answered|ha respondido|a répondu|ha risposto|respondeu
+skipHint|Solo es posible antes de que alguien responda.|Possible uniquement avant la première réponse.|Possibile solo prima che qualcuno risponda.|Só é possível antes de alguém responder.
+turn|juega|joue|gioca|joga
+alone|es la última persona en juego y puede seguir respondiendo hasta que pase.|est la dernière personne en jeu et peut répondre encore jusqu’à ce qu’elle passe.|è l’ultima persona in gioco e può continuare a rispondere finché non passa.|é a última pessoa em jogo e pode continuar respondendo até passar.
+pick|Toca una casilla o pasa.|Touche une case ou passe.|Tocca uno spicchio o passa.|Toque em uma fatia ou passe.
+tTrue|Verdadero|Vrai|Vero|Verdadeiro
+tFalse|Falso|Faux|Falso|Falso
+submit|Responder|Répondre|Rispondi|Responder
+cancel|Cancelar|Annuler|Annulla|Cancelar
+placeholder|Escribe tu respuesta …|Tape ta réponse …|Scrivi la risposta …|Digite sua resposta …
+numPh|Escribe un número …|Tape un nombre …|Scrivi un numero …|Digite um número …
+correct|¡Correcto!|Correct !|Giusto!|Certo!
+wrong|Lo siento, incorrecto|Dommage, c’est faux|Peccato, sbagliato|Que pena, errado
+given|Respuesta|Réponse|Risposta|Resposta
+solution|Solución|Solution|Soluzione|Solução
+flipToOk|Dar por correcta|Compter comme juste|Conta come giusta|Contar como certa
+flipToBad|Dar por incorrecta|Compter comme fausse|Conta come sbagliata|Contar como errada
+overridden|Cambiado por vosotros|Modifié par vous|Modificato da voi|Alterado por vocês
+next|Continuar|Continuer|Continua|Continuar
+roundOver|Fin de la ronda|Manche terminée|Round finito|Fim da rodada
+nextRound|Siguiente ronda|Manche suivante|Prossimo round|Próxima rodada
+answers|Respuestas de esta ronda|Réponses de cette manche|Risposte di questo round|Respostas desta rodada
+none|Nadie ha respondido.|Personne n’a répondu.|Nessuno ha risposto.|Ninguém respondeu.
+passed|ha pasado|a passé|ha passato|passou
+out|fuera|éliminé|fuori|fora
+inRound|en juego|en jeu|in gioco|em jogo
+rank|Puesto|Place|Posto|Lugar
+wins|¡gana!|gagne !|vince!|venceu!
+winsTie|Empate en cabeza: se sigue jugando hasta que alguien se adelante.|Égalité en tête : on continue jusqu’à ce que quelqu’un mène.|Parità in testa: si continua finché qualcuno passa in vantaggio.|Empate na liderança: o jogo segue até alguém ficar na frente.
+rematch|Revancha|Revanche|Rivincita|Revanche
+newGame|Nueva partida|Nouvelle partie|Nuova partita|Nova partida
+credits|Créditos de las fotos|Crédits photo|Crediti delle foto|Créditos das fotos
+close|Cerrar|Fermer|Chiudi|Fechar
+confirmNew|¿Terminar la partida actual y empezar una nueva?|Terminer la partie en cours et en commencer une nouvelle ?|Terminare la partita in corso e iniziarne una nuova?|Encerrar a partida atual e começar outra?
+yes|Sí, nueva partida|Oui, nouvelle partie|Sì, nuova partita|Sim, nova partida
+no|No|Non|No|Não
+tf|¿Verdadero o falso?|Vrai ou faux ?|Vero o falso?|Verdadeiro ou falso?
+choice|Elige la respuesta correcta|Choisis la bonne réponse|Scegli la risposta giusta|Escolha a resposta certa
+rankT|Pon todo en el orden correcto|Remets tout dans le bon ordre|Metti tutto nell’ordine giusto|Coloque tudo na ordem certa
+text|Respuesta libre|Réponse libre|Risposta libera|Resposta livre
+num|Número|Nombre|Numero|Número
+total|Total|Total|Totale|Total
+lost|lo ha perdido todo|a tout perdu|ha perso tutto|perdeu tudo
+banked|asegurados|assurés|al sicuro|garantidos
+yours|Tu turno|À toi|Tocca a te|Sua vez
+typoNote|Da igual mayúsculas o minúsculas y se perdonan los pequeños errores al escribir.|Majuscules ou non, peu importe, et les petites fautes de frappe sont pardonnées.|Maiuscole e minuscole non contano e i piccoli errori di battitura sono perdonati.|Maiúsculas não importam e pequenos erros de digitação são perdoados.
+photo|Foto|Photo|Foto|Foto
+flagsSrc|Banderas: flagcdn.com (dominio público)|Drapeaux : flagcdn.com (domaine public)|Bandiere: flagcdn.com (pubblico dominio)|Bandeiras: flagcdn.com (domínio público)
+photosSrc|Fotos: Wikimedia Commons. Licencias en los enlaces.|Photos : Wikimedia Commons. Licences dans les liens.|Foto: Wikimedia Commons. Licenze nei link.|Fotos: Wikimedia Commons. Licenças nos links.
+leader|En cabeza|En tête|In testa|Na frente
+cardsLeft|nuevas|nouvelles|nuove|novas
+resetDeck|Volver a mezclar todas las preguntas|Remélanger toutes les questions|Rimescola tutte le domande|Embaralhar todas as perguntas
+deckReset|Todas las preguntas vuelven a estar en juego.|Toutes les questions sont de retour.|Tutte le domande sono di nuovo in gioco.|Todas as perguntas estão de volta.
+tapHint|Toca para responder|Touche pour répondre|Tocca per rispondere|Toque para responder
+questions|Preguntas|Questions|Domande|Perguntas
+qN|preguntas|questions|domande|perguntas
+point1|punto|point|punto|ponto
+mixAll|Normal|Normal|Normale|Normal
+mixPick|Elegir categorías|Choisir les catégories|Scegli le categorie|Escolher categorias
+mixNote|Una mezcla de las {n} categorías|Un mélange des {n} catégories|Un misto di tutte le {n} categorie|Uma mistura das {n} categorias
+cat1|categoría|catégorie|categoria|categoria
+catN|categorías|catégories|categorie|categorias
+catNone|Elige al menos una categoría.|Choisis au moins une catégorie.|Scegli almeno una categoria.|Escolha pelo menos uma categoria.
+gAvg|Tiempo medio por respuesta|Temps de réponse moyen|Tempo medio di risposta|Tempo médio de resposta
+gQuick|Acierto más rápido|Bonne réponse la plus rapide|Risposta giusta più veloce|Acerto mais rápido
+gRun|Mejor racha|Meilleure série|Serie migliore|Melhor sequência
+gTop|Mejor categoría|Meilleure catégorie|Categoria migliore|Melhor categoria
+gFlop|Categoría maldita|Catégorie maudite|Categoria maledetta|Categoria maldita
+facts|Curiosidades|En chiffres|Curiosità|Curiosidades
+fAll|Respuestas en total|Réponses au total|Risposte in totale|Respostas no total
+fAvg|Tiempo medio por respuesta|Temps de réponse moyen|Tempo medio di risposta|Tempo médio de resposta
+fSum|en total|au total|in totale|no total
+fOf|de las cuales|dont|di cui|das quais
+fQuick|Acierto más rápido|Bonne réponse la plus rapide|Risposta giusta più veloce|Acerto mais rápido
+fSlow|Lo que más se ha pensado|La plus longue réflexion|La riflessione più lunga|A que mais fez pensar
+fDear|El error más caro|L’erreur la plus chère|L’errore più caro|O erro mais caro
+fHard|La pregunta más difícil|La question la plus difficile|La domanda più difficile|A pergunta mais difícil
+fEasy|La pregunta más fácil|La question la plus facile|La domanda più facile|A pergunta mais fácil
+fCat|Vuestra mejor categoría|Votre meilleure catégorie|La vostra categoria migliore|A melhor categoria do grupo
+once|una vez|une fois|una volta|uma vez
+nTimes| veces| fois| volte| vezes
+perAnswer|por respuesta|par réponse|per risposta|por resposta
+aRight|de aciertos|de bonnes réponses|di risposte giuste|de acertos
+aLost|{n} puntos perdidos en el juego|{n} points perdus au jeu|{n} punti persi al gioco|{n} pontos perdidos no risco
+aPassed|ha pasado {n}|a passé {n}|ha passato {n}|passou {n}
+aWrong|ha fallado {n}|s’est trompé {n}|ha sbagliato {n}|errou {n}
+aFlipped|ha convertido un fallo en acierto {n}|a fait accepter une réponse fausse {n}|ha fatto valere un errore {n}|transformou erro em acerto {n}
+aTypo|ha acertado {n} pese a una errata|a eu juste {n} malgré une faute de frappe|ha indovinato {n} con un errore di battitura|acertou {n} mesmo com erro de digitação
+aStreak|{n} aciertos seguidos|{n} bonnes réponses d’affilée|{n} risposte giuste di fila|{n} acertos seguidos
+aBest|{n} puntos en una sola ronda|{n} points en une seule manche|{n} punti in un solo round|{n} pontos em uma só rodada
+aHasty|error en solo {n}|erreur en seulement {n}|errore in appena {n}|erro em apenas {n}
+aCool|ha acertado {n} cuando casi no quedaba nada|a eu juste {n} quand il ne restait presque rien|ha indovinato {n} quando non restava quasi nulla|acertou {n} quando quase não restava nada
+aLate|el {n} % de los puntos llegó en la segunda mitad|{n} % des points dans la seconde moitié|il {n}% dei punti è arrivato nella seconda metà|{n}% dos pontos vieram na segunda metade
+aEarly|el {n} % de los puntos llegó en la primera mitad|{n} % des points dans la première moitié|il {n}% dei punti è arrivato nella prima metà|{n}% dos pontos vieram na primeira metade
+aNerd|ha acertado {n} en «{c}»|a eu juste {n} en « {c} »|ha indovinato {n} in «{c}»|acertou {n} em “{c}”
+aSafe|no ha perdido ni un punto|n’a pas perdu un seul point|non ha perso neanche un punto|não perdeu nenhum ponto
+aSlip|fuera con la primera respuesta {n}|éliminé dès la première réponse {n}|fuori alla prima risposta {n}|fora logo na primeira resposta {n}
+aTf|ha acertado {n} en verdadero o falso|a eu juste {n} en vrai ou faux|ha indovinato {n} a vero o falso|acertou {n} em verdadeiro ou falso
+aSpare1|nadie sabe lo que hay dentro|personne ne sait ce qu’il y a dedans|nessuno sa cosa c’è dentro|ninguém sabe o que tem dentro
+aSpare2|no ha dejado ver nada|n’a rien laissé paraître|non ha lasciato trapelare nulla|não deixou transparecer nada
+aSpare3|agradablemente discreto|agréablement discret|piacevolmente discreto|agradavelmente discreto
+aSpare4|la suerte llegará la próxima vez|la chance viendra la prochaine fois|la fortuna arriverà la prossima volta|a sorte vem na próxima
+aSpare5|cero estrés|zéro stress|zero stress|zero estresse
+aSpare6|simplemente único|tout simplement unique|semplicemente unico|simplesmente único
+aSpare7|no encaja en ningún molde|n’entre dans aucune case|non rientra in nessuno schema|não se encaixa em nenhum molde
+aSpare8|con una lógica muy propia|avec une logique bien à soi|con una logica tutta sua|com uma lógica muito própria
+mode|Tipo de juego|Type de jeu|Tipo di gioco|Tipo de jogo
+quiz|Quiz|Quiz|Quiz|Quiz
+party|Fiesta|Soirée|Party|Festa
+quizNote|Preguntas con respuestas fijas.|Des questions avec des réponses fixes.|Domande con risposte fisse.|Perguntas com respostas fixas.
+partyNote|Sin respuestas fijas: te inventas algo y los demás deciden si vale.|Pas de réponses fixes : tu inventes quelque chose et les autres décident si ça compte.|Nessuna risposta fissa: inventi qualcosa e gli altri decidono se vale.|Sem respostas fixas: você inventa algo e os outros decidem se vale.
+limitL|Tiempo límite por respuesta|Temps limite par réponse|Tempo limite per risposta|Tempo limite por resposta
+limOff|no|sans|no|sem
+limNote|Si no respondes a tiempo, has pasado.|Si tu ne réponds pas à temps, tu passes.|Se non rispondi in tempo, hai passato.|Se não responder a tempo, você passa.
+timeUp|Se acabó el tiempo|Temps écoulé|Tempo scaduto|Tempo esgotado
+partyT|Deciden los demás|Les autres décident|Decidono gli altri|Os outros decidem
+topics|Temas|Thèmes|Temi|Temas
+prompts|retos|défis|sfide|desafios
+topicNone|Elige al menos un tema.|Choisis au moins un thème.|Scegli almeno un tema.|Escolha pelo menos um tema.
+said|Esa es mi respuesta|C’est ma réponse|È la mia risposta|Essa é minha resposta
+sayPh|Dilo en voz alta o escríbelo|Dis-le à voix haute ou écris-le|Dillo ad alta voce o scrivilo|Fale em voz alta ou digite
+judgeNet|Someter a votación|Mettre au vote|Metti ai voti|Colocar em votação
+judgeQ|¿Vale?|Ça compte ?|Vale?|Vale?
+judgeNote|Los demás deciden juntos.|Les autres décident ensemble.|Gli altri decidono insieme.|Os outros decidem juntos.
+counts|Vale|Ça compte|Vale|Vale
+countsNot|No vale|Ça ne compte pas|Non vale|Não vale
+judgeTie|Si hay empate, la respuesta vale.|En cas d’égalité, la réponse compte.|In caso di parità la risposta vale.|Em caso de empate, a resposta vale.
+judgeWait|Los demás están votando …|Les autres votent …|Gli altri stanno votando …|Os outros estão votando …
+jRes|{y} a favor, {n} en contra|{y} pour, {n} contre|{y} a favore, {n} contro|{y} a favor, {n} contra
+loud|(dicho en voz alta)|(dit à voix haute)|(detto ad alta voce)|(dito em voz alta)
+hall|Vuestras mejores respuestas|Vos meilleures réponses|Le vostre risposte migliori|As melhores respostas do grupo
+aCrowd|el {n} % de las respuestas gustó|{n} % des réponses acceptées|il {n}% delle risposte è stato accettato|{n}% das respostas foram aceitas
+aBooed|rechazado {n}|recalé {n}|bocciato {n}|reprovado {n}
+aLong|una respuesta de {n} caracteres|une réponse de {n} caractères|una risposta di {n} caratteri|uma resposta de {n} caracteres
+aSleep|sin tiempo {n}|à court de temps {n}|tempo scaduto {n}|ficou sem tempo {n}
+sWrongP|Rechazadas|Refusées|Bocciate|Recusadas
+allMistakesP|Respuestas rechazadas|Réponses refusées|Risposte bocciate|Respostas recusadas
+noMistakesP|¡Ha valido todo!|Tout est passé !|È passato tutto!|Passou tudo!
+aRightP|aceptadas|acceptées|accettate|aceitas
+sAccP|Tasa de éxito|Taux de réussite|Tasso di successo|Taxa de sucesso
+gQuickP|La más rápida que valió|La plus rapide acceptée|La più veloce accettata|A mais rápida que valeu
+gRunP|Aceptadas seguidas|Acceptées d’affilée|Accettate di fila|Aceitas em sequência
+gTopP|Mejor tema|Meilleur thème|Tema migliore|Melhor tema
+gFlopP|Tema de pesadilla|Thème cauchemar|Tema da incubo|Tema pesadelo
+fQuickP|Respuesta aceptada más rápida|Réponse acceptée la plus rapide|Risposta accettata più veloce|Resposta aceita mais rápida
+fDearP|El fiasco más caro|Le bide le plus cher|Il flop più caro|O fiasco mais caro
+fCatP|Vuestro mejor tema|Votre meilleur thème|Il vostro tema migliore|O melhor tema do grupo
+aStreakP|{n} aceptadas seguidas|{n} acceptées d’affilée|{n} accettate di fila|{n} aceitas em sequência
+aCoolP|aceptado {n} cuando casi no quedaba nada|accepté {n} quand il ne restait presque rien|accettato {n} quando non restava quasi nulla|aceito {n} quando quase não restava nada
+aNerdP|aceptado {n} en «{c}»|accepté {n} en « {c} »|accettato {n} in «{c}»|aceito {n} em “{c}”
+aSlipP|fuera con la primera respuesta {n}|éliminé dès la première réponse {n}|fuori alla prima risposta {n}|fora logo na primeira resposta {n}
+gameSum|Resumen de la partida|Résumé de la partie|Riepilogo della partita|Resumo da partida
+roundsPlayed|rondas jugadas|manches jouées|round giocati|rodadas jogadas
+roundPlayed|ronda jugada|manche jouée|round giocato|rodada jogada
+historyGap|Faltan las rondas anteriores a esta actualización.|Les manches d’avant cette mise à jour manquent.|Mancano i round precedenti a questo aggiornamento.|Faltam as rodadas anteriores a esta atualização.
+sEarned|ganados|gagnés|guadagnati|ganhos
+sLost|perdidos|perdus|persi|perdidos
+sEarnedL|Ganados (incl. perdidos)|Gagnés (perdus compris)|Guadagnati (persi inclusi)|Ganhos (incl. perdidos)
+sLostL|Puntos perdidos|Points perdus|Punti persi|Pontos perdidos
+sWrong|Fallos|Erreurs|Errori|Erros
+sPass|Veces que pasó|Passages|Passi|Vezes que passou
+sAcc|Aciertos|Précision|Precisione|Precisão
+sBest|Mejor ronda|Meilleure manche|Round migliore|Melhor rodada
+allMistakes|Todos los fallos|Toutes les erreurs|Tutti gli errori|Todos os erros
+noMistakes|Sin fallos: ¡impresionante!|Aucune erreur : impressionnant !|Nessun errore: complimenti!|Nenhum erro: impressionante!
+recap|Repaso de todas las rondas|Récap de toutes les manches|Tutti i round in breve|Todas as rodadas
+passesAct|pasa|passe|passa|passa
+history|La partida hasta ahora|La partie jusqu’ici|La partita finora|A partida até agora
+dailyTitle|Reto diario|Défi du jour|Sfida del giorno|Desafio diário
+dailyNo|N.º|Nº|N.|Nº
+spin|Empezar el reto diario|Lancer le défi du jour|Inizia la sfida del giorno|Começar o desafio diário
+spinMe|¡Gira!|Tourne !|Gira!|Gire!
+oneTry|Un intento, cinco minutos y medio|Un essai, cinq minutes et demie|Un tentativo, cinque minuti e mezzo|Uma tentativa, cinco minutos e meio
+goOn|Seguir|Continuer|Continua|Continuar
+seeResult|Ver tu resultado|Voir ton résultat|Guarda il risultato|Ver resultado
+done|hecho|fait|fatto|feito
+nextWheel|Próximo reto en|Prochain défi dans|Prossima sfida tra|Próximo desafio em
+onlineSub|Con código o enlace|Avec un code ou un lien|Con codice o link|Com código ou link
+localSub|De 2 a 8 personas, un móvil|2 à 8 personnes, un téléphone|Da 2 a 8 persone, un telefono|De 2 a 8 pessoas, um celular
+backToRoom|Volver a la sala|Retour au salon|Torna alla stanza|Voltar para a sala
+voteNow|¡Votación en curso!|Vote en cours !|Votazione in corso!|Votação em andamento!
+day|día|jour|giorno|dia
+days|días|jours|giorni|dias
+dPick|Toca una casilla. El orden da igual.|Touche une case. L’ordre n’a pas d’importance.|Tocca uno spicchio. L’ordine non conta.|Toque em uma fatia. A ordem não importa.
+dontKnow|No lo sé|Je ne sais pas|Non lo so|Não sei
+noAnswer|sin responder|sans réponse|senza risposta|sem resposta
+praise|¡Perfecto!;¡Muy fuerte!;¡Bien hecho!;¡Nada mal!;Hoy era difícil.|Parfait !;Très fort !;Bien joué !;Pas mal !;C’était dur aujourd’hui.|Perfetto!;Fortissimo!;Ben fatto!;Niente male!;Oggi era dura.|Perfeito!;Muito bom!;Mandou bem!;Nada mal!;Hoje foi difícil.
+dScore|{s} de 11 aciertos en {t}.|{s} bonnes réponses sur 11 en {t}.|{s} risposte giuste su 11 in {t}.|{s} de 11 certas em {t}.
+dStreak|¡Día {n} seguido!|{n}e jour d’affilée !|Giorno {n} di fila!|{n}º dia seguido!
+shareResult|Compartir resultado|Partager le résultat|Condividi il risultato|Enviar resultado
+resultCopied|¡Resultado copiado!|Résultat copié !|Risultato copiato!|Resultado copiado!
+rankSoon|La clasificación contra todos llega con el inicio de sesión.|Le classement contre tout le monde arrive avec la connexion.|La classifica contro tutti arriva con l’accesso.|O ranking contra todo mundo chega com o login.
+dQuestion|La pregunta|La question|La domanda|A pergunta
+yourAnswer|Tu respuesta|Ta réponse|La tua risposta|Sua resposta
+dRunning|Tu tiempo ya corre, también mientras estás aquí.|Ton chrono tourne déjà, même pendant que tu es ici.|Il tuo tempo scorre già, anche mentre sei qui.|Seu tempo já está correndo, mesmo enquanto você está aqui.
+profile|Perfil|Profil|Profilo|Perfil
+namePh|¿Cómo te llamas?|Comment t’appelles-tu ?|Come ti chiami?|Qual é o seu nome?
+dailyStats|Tus estadísticas del reto|Tes stats du défi|Le tue statistiche della sfida|Suas estatísticas do desafio
+sPlayed|Jugados|Joués|Giocate|Jogados
+sAvg|Media|Moyenne|Media|Média
+sTop|Mejor resultado|Meilleur résultat|Miglior risultato|Melhor resultado
+sStreak|Racha|Série|Serie|Sequência
+sLongest|Racha más larga|Plus longue série|Serie più lunga|Maior sequência
+sTime|Tiempo medio|Temps moyen|Tempo medio|Tempo médio
+sDist|Tus resultados|Tes résultats|I tuoi risultati|Seus resultados
+distNote|Izquierda: aciertos. Derecha: en cuántos días.|À gauche : bonnes réponses. À droite : sur combien de jours.|A sinistra: risposte giuste. A destra: in quanti giorni.|Esquerda: acertos. Direita: em quantos dias.
+noDaily|Aún no has jugado ningún reto diario. Después verás aquí tu racha, tu media y tus resultados.|Tu n’as pas encore joué de défi du jour. Ensuite, tu verras ici ta série, ta moyenne et tes résultats.|Non hai ancora giocato nessuna sfida del giorno. Dopo vedrai qui la tua serie, la media e i risultati.|Você ainda não jogou nenhum desafio diário. Depois verá aqui sua sequência, média e resultados.
+toDaily|Al reto de hoy|Au défi du jour|Alla sfida di oggi|Ao desafio de hoje
+onlyHere|Tus estadísticas solo se guardan en este dispositivo.|Tes stats ne sont enregistrées que sur cet appareil.|Le tue statistiche sono salvate solo su questo dispositivo.|Suas estatísticas ficam salvas só neste aparelho.
+oneDevice|En un dispositivo|Sur un seul appareil|Su un dispositivo|Em um aparelho
+online|En línea con amigos|En ligne entre amis|Online con gli amici|Online com amigos
+yourName|Tu nombre|Ton nom|Il tuo nome|Seu nome
+create|Crear sala|Créer un salon|Crea una stanza|Criar sala
+orJoin|o entrar en una sala|ou rejoindre un salon|oppure entra in una stanza|ou entrar em uma sala
+codePh|Código o enlace|Code ou lien|Codice o link|Código ou link
+join|Entrar|Rejoindre|Entra|Entrar
+onlineHint|Cada persona juega en su propio dispositivo. Recibes un código y un enlace para enviar.|Chacun joue sur son propre appareil. Tu reçois un code et un lien à envoyer.|Ognuno gioca sul proprio dispositivo. Ricevi un codice e un link da inviare.|Cada pessoa joga no próprio aparelho. Você recebe um código e um link para enviar.
+needName|Escribe tu nombre, por favor.|Entre ton nom, s’il te plaît.|Inserisci il tuo nome.|Digite seu nome, por favor.
+badCode|Ese código no es válido. Tiene 6 caracteres, p. ej. K7M-2QX.|Ce code n’est pas valide. Il a 6 caractères, par ex. K7M-2QX.|Questo codice non è valido. Ha 6 caratteri, ad es. K7M-2QX.|Esse código não é válido. Ele tem 6 caracteres, p. ex. K7M-2QX.
+room|Sala|Salon|Stanza|Sala
+roomCode|Código de la sala|Code du salon|Codice della stanza|Código da sala
+copyLink|Copiar enlace|Copier le lien|Copia il link|Copiar link
+copied|¡Enlace copiado!|Lien copié !|Link copiato!|Link copiado!
+share|Compartir|Partager|Condividi|Compartilhar
+shareText|¡Juega conmigo a Clever11!|Joue à Clever11 avec moi !|Gioca con me a Clever11!|Jogue Clever11 comigo!
+seats|Número de jugadores|Nombre de joueurs|Numero di giocatori|Número de jogadores
+free|libre|libre|libero|livre
+host|Anfitrión|Hôte|Host|Anfitrião
+you|tú|toi|tu|você
+offline|sin conexión|hors ligne|offline|offline
+allowBack|Dejar entrar de nuevo|Laisser revenir|Fai rientrare|Deixar voltar
+kick|Expulsar|Retirer|Rimuovi|Remover
+kickSure|¿Expulsar de verdad?|Vraiment retirer ?|Rimuovere davvero?|Remover mesmo?
+needTwo|Tiene que haber al menos dos personas en la sala.|Il faut au moins deux personnes dans le salon.|Nella stanza devono esserci almeno due persone.|É preciso ter pelo menos duas pessoas na sala.
+waitHostStart|Esperando a que el anfitrión empiece …|En attente du lancement par l’hôte …|In attesa che l’host inizi …|Esperando o anfitrião começar …
+waitHost|Esperando al anfitrión …|En attente de l’hôte …|In attesa dell’host …|Esperando o anfitrião …
+waitFor|Sigue cuando {n} o el anfitrión toque «Continuar».|La suite dès que {n} ou l’hôte touche « Continuer ».|Si va avanti quando {n} o l’host tocca «Continua».|Continua quando {n} ou o anfitrião tocar em “Continuar”.
+otherTab|Tu sala ya está abierta en otra pestaña.|Ton salon est déjà ouvert dans un autre onglet.|La tua stanza è già aperta in un’altra scheda.|Sua sala já está aberta em outra aba.
+connecting|Conectando …|Connexion …|Connessione …|Conectando …
+noNet|No hay conexión con los servidores del juego. Comprueba tu internet. El juego en línea funciona en clever11-quiz.web.app.|Pas de connexion aux serveurs de jeu. Vérifie ta connexion internet. Le jeu en ligne fonctionne sur clever11-quiz.web.app.|Nessuna connessione ai server di gioco. Controlla internet. Il gioco online funziona su clever11-quiz.web.app.|Sem conexão com os servidores do jogo. Verifique sua internet. O jogo online funciona em clever11-quiz.web.app.
+noCard|El reto de hoy no se puede cargar ahora. Comprueba tu internet e inténtalo de nuevo.|Impossible de charger le défi du jour pour le moment. Vérifie ta connexion et réessaie.|La sfida di oggi non si può caricare in questo momento. Controlla internet e riprova.|O desafio de hoje não pode ser carregado agora. Verifique sua internet e tente de novo.
+noRoom|La sala no responde. ¿Es correcto el código? El anfitrión debe tener la página abierta.|Le salon ne répond pas. Le code est-il correct ? L’hôte doit avoir la page ouverte.|La stanza non risponde. Il codice è giusto? L’host deve avere la pagina aperta.|A sala não responde. O código está certo? O anfitrião precisa estar com a página aberta.
+hostGone|Anfitrión sin conexión: la partida espera a que vuelva.|Hôte injoignable : la partie attend son retour.|Host irraggiungibile: la partita aspetta il suo ritorno.|Anfitrião sem conexão: a partida espera ele voltar.
+lostNet|Conexión perdida, reconectando …|Connexion perdue, reconnexion …|Connessione persa, riconnessione …|Conexão perdida, reconectando …
+full|La sala está llena. El anfitrión puede aumentar el número de jugadores.|Le salon est plein. L’hôte peut augmenter le nombre de joueurs.|La stanza è piena. L’host può aumentare il numero di giocatori.|A sala está cheia. O anfitrião pode aumentar o número de jogadores.
+banned|El anfitrión te ha expulsado de la sala.|L’hôte t’a retiré du salon.|L’host ti ha rimosso dalla stanza.|O anfitrião removeu você da sala.
+version|Tenéis versiones distintas. Recargad los dos la página.|Vous avez des versions différentes. Rechargez tous les deux la page.|Avete versioni diverse. Ricaricate entrambi la pagina.|Vocês têm versões diferentes. Recarreguem a página, os dois.
+closed|El anfitrión ha cerrado la sala.|L’hôte a fermé le salon.|L’host ha chiuso la stanza.|O anfitrião fechou a sala.
+leave|Salir de la sala|Quitter le salon|Esci dalla stanza|Sair da sala
+leaveSure|¿Salir de verdad de la sala?|Vraiment quitter le salon ?|Uscire davvero dalla stanza?|Sair mesmo da sala?
+leaveHost|Si sales, la sala se cierra para todos. ¿Salir de verdad?|Si tu pars, le salon ferme pour tout le monde. Vraiment quitter ?|Se esci, la stanza si chiude per tutti. Uscire davvero?|Se você sair, a sala fecha para todos. Sair mesmo?
+yesLeave|Sí, salir|Oui, quitter|Sì, esci|Sim, sair
+toLobby|Volver a la sala de espera|Retour à la salle d’attente|Torna alla sala d’attesa|Voltar para a sala de espera
+thinking|está pensando …|réfléchit …|sta pensando …|está pensando …
+looksAt|está mirando|regarde|sta guardando|está olhando
+forcePass|Hacer que pase|Faire passer|Fai passare|Fazer passar
+nextIn|desde la próxima ronda|dès la prochaine manche|dal prossimo round|a partir da próxima rodada
+watching|Entras en juego en la próxima ronda.|Tu joues à partir de la prochaine manche.|Giochi dal prossimo round.|Você entra na próxima rodada.
+sending|Enviando …|Envoi …|Invio …|Enviando …
+notSent|No ha llegado. Inténtalo de nuevo.|Ce n’est pas passé. Réessaie.|Non è arrivato. Riprova.|Não chegou. Tente de novo.
+left|ha salido de la sala|a quitté le salon|è uscito dalla stanza|saiu da sala
+byVote|votación|vote|votazione|votação
+vote|Votación|Vote|Votazione|Votação
+vFlipOk|{a} dice: la respuesta de {b} debería valer como correcta.|{a} dit : la réponse de {b} devrait compter comme juste.|{a} dice: la risposta di {b} dovrebbe valere come giusta.|{a} diz: a resposta de {b} deveria contar como certa.
+vFlipBad|{a} dice: la respuesta de {b} debería contar como incorrecta.|{a} dit : la réponse de {b} devrait compter comme fausse.|{a} dice: la risposta di {b} dovrebbe valere come sbagliata.|{a} diz: a resposta de {b} deveria contar como errada.
+vUndo|{a} quiere deshacer la última acción.|{a} veut annuler la dernière action.|{a} vuole annullare l’ultima azione.|{a} quer desfazer a última ação.
+vSkip|{a} quiere saltar esta carta.|{a} veut sauter cette carte.|{a} vuole saltare questa carta.|{a} quer pular esta carta.
+vYes|Sí|Oui|Sì|Sim
+vNo|No|Non|No|Não
+vNeed|Deben aceptar {k} de {n}|{k} sur {n} doivent être d’accord|Devono accettare {k} su {n}|{k} de {n} precisam concordar
+vMine|Tu voto cuenta.|Ton vote est enregistré.|Il tuo voto è registrato.|Seu voto foi registrado.
+vPassed|Aceptado|Accepté|Accettato|Aceito
+vFailed|Rechazado|Refusé|Respinto|Recusado
+lastAct|Última acción|Dernière action|Ultima azione|Última ação
+secs|s|s|s|s
+aLogin|Iniciar sesión|Se connecter|Accedi|Entrar
+aCreate|Crear cuenta|Créer un compte|Crea un account|Criar conta
+aOpen|Iniciar sesión o crear cuenta|Se connecter ou créer un compte|Accedi o crea un account|Entrar ou criar conta
+aWhy|Con una cuenta tienes tu nombre y tus estadísticas en todos tus dispositivos. En la clasificación también estás sin ella.|Avec un compte, tu retrouves ton nom et tes stats sur tous tes appareils. Tu es aussi dans le classement sans compte.|Con un account hai nome e statistiche su tutti i dispositivi. In classifica ci sei anche senza.|Com uma conta, seu nome e suas estatísticas ficam em todos os aparelhos. No ranking você está mesmo sem ela.
+aGoogle|Continuar con Google|Continuer avec Google|Continua con Google|Continuar com o Google
+aOr|o con correo electrónico|ou par e-mail|oppure con l’e-mail|ou com e-mail
+aMail|Correo electrónico|E-mail|E-mail|E-mail
+aPw|Contraseña|Mot de passe|Password|Senha
+aPwNew|Contraseña (mínimo 8 caracteres)|Mot de passe (8 caractères minimum)|Password (almeno 8 caratteri)|Senha (mínimo 8 caracteres)
+aToNew|¿Primera vez aquí? Crear cuenta|Nouveau ici ? Créer un compte|Prima volta qui? Crea un account|Primeira vez aqui? Criar conta
+aToIn|¿Ya tienes cuenta? Iniciar sesión|Déjà un compte ? Se connecter|Hai già un account? Accedi|Já tem conta? Entrar
+aForgot|¿Has olvidado la contraseña?|Mot de passe oublié ?|Password dimenticata?|Esqueceu a senha?
+aResetSent|Si esa cuenta existe, el correo está en camino.|Si ce compte existe, un e-mail est en route.|Se l’account esiste, l’e-mail è in arrivo.|Se a conta existir, um e-mail está a caminho.
+aWait|Un momento …|Un instant …|Un momento …|Um momento …
+aName|Tu nombre en la clasificación|Ton nom dans le classement|Il tuo nome in classifica|Seu nome no ranking
+aNameNote|Todos pueden ver este nombre. No tiene que ser el verdadero.|Tout le monde peut voir ce nom. Ce n’est pas obligé d’être le vrai.|Tutti possono vedere questo nome. Non deve essere quello vero.|Todos podem ver este nome. Não precisa ser o verdadeiro.
+aPrivacy|Privacidad|Confidentialité|Privacy|Privacidade
+aWelcome|¡Ya casi está!|Presque fini !|Quasi fatto!|Quase pronto!
+aGuestQ|En este dispositivo ya se ha jugado sin iniciar sesión ({n}). ¿Son tuyos esos resultados?|On a déjà joué sur cet appareil sans connexion ({n}). Ces résultats sont à toi ?|Su questo dispositivo si è già giocato senza accesso ({n}). Questi risultati sono tuoi?|Já jogaram neste aparelho sem login ({n}). Esses resultados são seus?
+aGuestToday|hoy: {s} de 11|aujourd’hui : {s} sur 11|oggi: {s} su 11|hoje: {s} de 11
+aGuestRun|hoy: en curso|aujourd’hui : en cours|oggi: in corso|hoje: em andamento
+aMine|Sí, conservarlos|Oui, les garder|Sì, tienili|Sim, manter
+aNotMine|No|Non|No|Não
+aDone|Listo|Terminé|Fatto|Pronto
+aHello|¡Hola, {n}!|Salut {n} !|Ciao, {n}!|Olá, {n}!
+aBye|Has cerrado la sesión.|Tu es déconnecté.|Sei uscito dall’account.|Você saiu da conta.
+aOut|Cerrar sesión|Se déconnecter|Esci|Sair
+aAs|Sesión iniciada como {m}|Connecté en tant que {m}|Accesso effettuato come {m}|Conectado como {m}
+aSaved|Nombre guardado.|Nom enregistré.|Nome salvato.|Nome salvo.
+aKept|Tus resultados están guardados en tu cuenta y disponibles en todos tus dispositivos.|Tes résultats sont enregistrés dans ton compte et disponibles sur tous tes appareils.|I tuoi risultati sono salvati nel tuo account e disponibili su ogni dispositivo.|Seus resultados estão salvos na sua conta e disponíveis em todos os aparelhos.
+aDel|Eliminar cuenta|Supprimer le compte|Elimina account|Excluir conta
+aDelSure|¿Eliminar tu cuenta de verdad? Tu nombre, tus estadísticas y tus puestos en todas las clasificaciones se borrarán para siempre.|Vraiment supprimer ton compte ? Ton nom, tes stats et tes places dans tous les classements seront effacés pour toujours.|Eliminare davvero il tuo account? Nome, statistiche e posti in tutte le classifiche saranno cancellati per sempre.|Excluir mesmo sua conta? Seu nome, suas estatísticas e seus lugares em todos os rankings serão apagados para sempre.
+aDelPw|Escribe tu contraseña para confirmar.|Entre ton mot de passe pour confirmer.|Inserisci la password per confermare.|Digite sua senha para confirmar.
+aDelGoogle|Google te preguntará una vez más si eres tú.|Google te demandera encore une fois si c’est bien toi.|Google ti chiederà ancora una volta se sei tu.|O Google vai perguntar mais uma vez se é você.
+aDelGo|Eliminar para siempre|Supprimer définitivement|Elimina per sempre|Excluir para sempre
+aDeleted|Tu cuenta se ha eliminado.|Ton compte est supprimé.|Il tuo account è stato eliminato.|Sua conta foi excluída.
+eLogin|El correo o la contraseña no son correctos.|E-mail ou mot de passe incorrect.|E-mail o password errata.|E-mail ou senha incorretos.
+eUsed|Ya existe una cuenta con este correo. Inicia sesión.|Il existe déjà un compte avec cet e-mail. Connecte-toi.|Esiste già un account con questa e-mail. Accedi.|Já existe uma conta com este e-mail. Entre nela.
+eWeak|La contraseña necesita al menos 8 caracteres.|Le mot de passe doit avoir au moins 8 caractères.|La password deve avere almeno 8 caratteri.|A senha precisa ter pelo menos 8 caracteres.
+eMail|Esta dirección de correo no es válida.|Cette adresse e-mail n’est pas valide.|Questo indirizzo e-mail non è valido.|Este endereço de e-mail não é válido.
+eMany|Demasiados intentos. Espera unos minutos.|Trop d’essais. Attends quelques minutes.|Troppi tentativi. Aspetta qualche minuto.|Tentativas demais. Espere alguns minutos.
+eNet|Sin conexión. Comprueba tu internet e inténtalo de nuevo.|Pas de connexion. Vérifie internet et réessaie.|Nessuna connessione. Controlla internet e riprova.|Sem conexão. Verifique sua internet e tente de novo.
+ePopup|Tu navegador ha bloqueado la ventana de Google. Permite las ventanas emergentes o usa tu correo.|Ton navigateur a bloqué la fenêtre Google. Autorise les pop-ups ou utilise ton e-mail.|Il browser ha bloccato la finestra di Google. Consenti i pop-up o usa l’e-mail.|Seu navegador bloqueou a janela do Google. Permita pop-ups ou use seu e-mail.
+eOther|Entra con correo y contraseña: así creaste la cuenta.|Connecte-toi avec e-mail et mot de passe : c’est ainsi que tu as créé le compte.|Accedi con e-mail e password: hai creato l’account così.|Entre com e-mail e senha: foi assim que você criou a conta.
+eAny|No ha funcionado. Inténtalo de nuevo.|Ça n’a pas marché. Réessaie.|Non ha funzionato. Riprova.|Não funcionou. Tente de novo.
+eName|Escribe un nombre, por favor.|Entre un nom, s’il te plaît.|Inserisci un nome.|Digite um nome, por favor.
+eUser|Esa es otra cuenta de Google.|C’est un autre compte Google.|Questo è un altro account Google.|Essa é outra conta do Google.
+ranking|Clasificación|Classement|Classifica|Ranking
+rkSub|¿Quién fue mejor hoy?|Qui a été le meilleur aujourd’hui ?|Chi è andato meglio oggi?|Quem foi melhor hoje?
+rkToday|Hoy|Aujourd’hui|Oggi|Hoje
+rkYest|Ayer|Hier|Ieri|Ontem
+rkPrev|Día anterior|Jour précédent|Giorno prima|Dia anterior
+rkNext|Día siguiente|Jour suivant|Giorno dopo|Dia seguinte
+rkPlace|Puesto {p} de {n}|{p}e place sur {n}|Posto {p} di {n}|{p}º lugar de {n}
+rkBetter|Mejor que el {x} % de los demás.|Mieux que {x} % des autres.|Meglio del {x}% degli altri.|Melhor que {x}% dos outros.
+rkTop|¡Nadie lo ha hecho mejor!|Personne n’a fait mieux !|Nessuno ha fatto meglio!|Ninguém foi melhor!
+rkOnly|De momento eres la única persona en la clasificación.|Pour l’instant, tu es la seule personne au classement.|Per ora sei l’unica persona in classifica.|Por enquanto, só você está no ranking.
+rkGuest|Sería el puesto {p} de {n}.|Ce serait la {p}e place sur {n}.|Sarebbe il posto {p} di {n}.|Seria o {p}º lugar de {n}.
+rkIn|Añadirme|M’ajouter|Aggiungimi|Me adicionar
+rkAll|Clasificación completa|Classement complet|Classifica completa|Ranking completo
+rkLoad|Cargando la clasificación …|Chargement du classement …|Caricamento della classifica …|Carregando o ranking …
+rkSend|Añadiendo tu resultado …|Ajout de ton résultat …|Aggiunta del tuo risultato …|Adicionando seu resultado …
+rkOff|Sin conexión. Tu resultado se añadirá cuando vuelvas a estar en línea.|Pas de connexion. Ton résultat sera ajouté dès que tu seras de nouveau en ligne.|Nessuna connessione. Il risultato sarà aggiunto quando torni online.|Sem conexão. Seu resultado será adicionado quando você voltar a ficar online.
+rkLate|Este resultado no está en la clasificación porque no llegó el mismo día.|Ce résultat n’est pas au classement, car il n’est pas arrivé le jour même.|Questo risultato non è in classifica perché non è arrivato il giorno stesso.|Este resultado não está no ranking porque não chegou no mesmo dia.
+rkErr|La clasificación no se puede cargar ahora.|Impossible de charger le classement pour le moment.|La classifica non si può caricare in questo momento.|O ranking não pode ser carregado agora.
+rkRetry|Reintentar|Réessayer|Riprova|Tentar de novo
+rkNone|Todavía no hay nadie en la clasificación de este día.|Personne n’est encore au classement pour ce jour.|Per questo giorno non c’è ancora nessuno in classifica.|Ainda não há ninguém no ranking deste dia.
+rkCount1|1 persona en la clasificación|1 personne au classement|1 persona in classifica|1 pessoa no ranking
+rkCount|{n} personas en la clasificación|{n} personnes au classement|{n} persone in classifica|{n} pessoas no ranking
+guest|Invitado|Invité|Ospite|Convidado
+gAs|Apareces allí como {n}.|Tu y apparais sous le nom {n}.|Lì appari come {n}.|Você aparece lá como {n}.
+gPick|Elegir un nombre|Choisir un nom|Scegli un nome|Escolher um nome
+gChange|Cambiar nombre|Changer de nom|Cambia nome|Mudar nome
+gHide|No mostrarme en la clasificación|Ne pas m’afficher au classement|Non mostrarmi in classifica|Não me mostrar no ranking
+gHidden|Tu resultado no está en la clasificación.|Ton résultat n’est pas au classement.|Il tuo risultato non è in classifica.|Seu resultado não está no ranking.
+rkNote|Más aciertos siempre van primero. Con los mismos, gana el tiempo más rápido.|Plus de bonnes réponses passent toujours devant. À égalité, le meilleur temps gagne.|Chi ha più risposte giuste è sempre davanti. A parità vince il tempo migliore.|Mais acertos sempre ficam na frente. Com o mesmo número, vence o tempo mais rápido.
+rkPlay|Jugar hoy|Jouer aujourd’hui|Gioca oggi|Jogar hoje
+allSol|Todas las respuestas válidas|Toutes les réponses acceptées|Tutte le risposte valide|Todas as respostas aceitas
+typosToo|Vale cualquiera de estas formas, y además se perdonan pequeñas erratas.|Chacune de ces formes compte, et les petites fautes de frappe sont pardonnées en plus.|Vale ognuna di queste forme, e in più si perdonano piccoli errori di battitura.|Vale qualquer uma destas formas, e pequenos erros de digitação são perdoados.

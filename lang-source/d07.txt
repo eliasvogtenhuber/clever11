@@ -1,0 +1,791 @@
+#x-rank-heavy
+Ordena por peso.|Classe par poids.|Ordina per peso.|Ordene por peso.
+Clip|Trombone (de bureau)|Graffetta|Clipe de papel
+1 g más o menos|env. 1 g|circa 1 g|cerca de 1 g
+Hoja de papel A4|Feuille de papier A4|Foglio di carta A4|Folha de papel A4
+Pelota de golf|Balle de golf|Pallina da golf|Bola de golfe
+unos 180 g|env. 180 g|circa 180 g|cerca de 180 g
+unos 600 g|env. 600 g|circa 600 g|cerca de 600 g
+Ladrillo|Brique|Mattone|Tijolo
+unos 3 kg|env. 3 kg|circa 3 kg|cerca de 3 kg
+Batería de coche|Batterie de voiture|Batteria d’auto|Bateria de carro
+unos 15 kg|env. 15 kg|circa 15 kg|cerca de 15 kg
+Lavadora|Lave-linge|Lavatrice|Máquina de lavar
+unos 70 kg|env. 70 kg|circa 70 kg|cerca de 70 kg
+Piano de cola de concierto|Piano à queue de concert|Pianoforte a coda da concerto|Piano de cauda de concerto
+unos 500 kg|env. 500 kg|circa 500 kg|cerca de 500 kg
+Coche pequeño|Petite voiture|Auto piccola|Carro pequeno
+unos 1.100 kg|env. 1 100 kg|circa 1.100 kg|cerca de 1.100 kg
+Boeing 747 vacío|Boeing 747 à vide|Boeing 747 vuoto|Boeing 747 vazio
+unas 180 t|env. 180 t|circa 180 t|cerca de 180 t
+#party-titel-1
+Inventa el título de una película de terror sobre …|Invente le titre d’un film d’horreur sur …|Inventa il titolo di un film horror su …|Invente o título de um filme de terror sobre …
+Calcetines|Des chaussettes|Calzini|Meias
+Plantas de interior|Des plantes d’intérieur|Piante da appartamento|Plantas de casa
+una cafetera|une machine à café|una macchina del caffè|uma cafeteira
+un unicornio|une licorne|un unicorno|um unicórnio
+los suegros|les beaux-parents|i suoceri|os sogros
+globos|des ballons|palloncini|balões
+una cobaya|un cochon d’Inde|un porcellino d’India|um porquinho-da-índia
+una aspiradora|un aspirateur|un aspirapolvere|um aspirador de pó
+el wifi|le wifi|il Wi-Fi|o Wi-Fi
+un gnomo de jardín|un nain de jardin|uno gnomo da giardino|um gnomo de jardim
+ensaladilla|la salade de pommes de terre|insalata di patate|salada de batata
+#party-titel-2
+Inventa una peluquería con un juego de palabras con …|Invente un salon de coiffure avec un jeu de mots sur …|Inventa un parrucchiere con un gioco di parole su …|Invente um salão de cabeleireiro com um trocadilho com …
+pelo|cheveu / tif|capello|cabelo
+corte|coupe|taglio|corte
+rizo|boucle|riccio|cacho
+peine|peigne|pettine|pente
+secador|sèche-cheveux|phon|secador
+barba|barbe|barba|barba
+tijeras|ciseaux|forbici|tesoura
+cabeza|tête|testa|cabeça
+calvo|chauve|calvo|careca
+mechón|mèche|ciocca|mecha
+onda|ondulation|onda|onda
+#party-titel-3
+Inventa el nombre de un grupo. Todos sus miembros son …|Invente un nom de groupe. Tous les membres sont …|Inventa il nome di una band. I membri sono tutti …|Invente o nome de uma banda. Todos os membros são …
+dentistas|dentistes|dentisti|dentistas
+abuelas|des mamies|nonne|vovós
+palomas|des pigeons|piccioni|pombos
+contables|comptables|contabili|contadores
+vampiros|des vampires|vampiri|vampiros
+cocineros|cuisiniers|cuochi|cozinheiros
+profesores|professeurs|insegnanti|professores
+pingüinos|des pingouins|pinguini|pinguins
+piratas|des pirates|pirati|piratas
+carteros|facteurs|postini|carteiros
+fantasmas|des fantômes|fantasmi|fantasmas
+#party-titel-4
+Inventa un reality con …|Invente une télé-réalité avec …|Inventa un reality show con …|Invente um reality show com …
+jubilados|des retraités|pensionati|aposentados
+fantasmas|des fantômes|fantasmi|fantasmas
+porteros de finca|des concierges|portinai|zeladores
+gatos|des chats|gatti|gatos
+millonarios|des millionnaires|milionari|milionários
+exparejas|des ex-couples|ex coppie|ex-casais
+reyes|des rois|re|reis
+campistas|des campeurs|campeggiatori|campistas
+vikingos|des Vikings|vichinghi|vikings
+robots|des robots|robot|robôs
+carniceros|des bouchers|macellai|açougueiros
+#party-titel-5
+Inventa el título de una novela negra. El lugar: …|Invente le titre d’un polar. Le lieu : …|Inventa il titolo di un giallo. Il luogo: …|Invente o título de um romance policial. O local: …
+sauna|sauna|sauna|sauna
+tienda de bricolaje|magasin de bricolage|negozio di bricolage|loja de material de construção
+huerto urbano|jardin ouvrier|orto urbano|horta comunitária
+ascensor|ascenseur|ascensore|elevador
+camping|camping|campeggio|camping
+mostrador de quesos|rayon fromage|banco dei formaggi|balcão de queijos
+gimnasio|salle de sport|palestra|academia
+crucero|bateau de croisière|nave da crociera|navio de cruzeiro
+clínica dental|cabinet dentaire|studio dentistico|consultório dentário
+lavandería|laverie automatique|lavanderia a gettoni|lavanderia
+minigolf|minigolf|minigolf|minigolfe
+#party-titel-6
+Inventa el título de una canción de amor sobre …|Invente le titre d’une chanson d’amour sur …|Inventa il titolo di una canzone d’amore su …|Invente o título de uma canção de amor sobre …
+el dolor de espalda|le mal de dos|il mal di schiena|dor nas costas
+buscar aparcamiento|chercher une place de parking|cercare parcheggio|procurar vaga para estacionar
+las cebollas|les oignons|le cipolle|cebolas
+la declaración de la renta|la déclaration d’impôts|la dichiarazione dei redditi|a declaração de imposto de renda
+los atascos|les embouteillages|il traffico|o engarrafamento
+las agujetas|les courbatures|i dolori muscolari|a dor muscular
+la nevera|le frigo|il frigorifero|a geladeira
+los mosquitos|les moustiques|le zanzare|os pernilongos
+una contraseña olvidada|un mot de passe oublié|una password dimenticata|uma senha esquecida
+el papel higiénico|le papier toilette|la carta igienica|o papel higiênico
+los lunes|les lundis|i lunedì|as segundas-feiras
+#party-titel-7
+¿Cómo se llama el barco de …|Comment s’appelle le bateau qui appartient à …|Come si chiama la barca che appartiene a …|Como se chama o barco que pertence a …
+un dentista|un dentiste|un dentista|um dentista
+un panadero|un boulanger|un fornaio|um padeiro
+un tacaño|un radin|un tirchio|um pão-duro
+un vampiro|un vampire|un vampiro|um vampiro
+una bruja|une sorcière|una strega|uma bruxa
+un profesor de mates|un prof de maths|un prof di matematica|um professor de matemática
+alguien recién divorciado|quelqu’un qui vient de divorcer|una persona appena divorziata|alguém recém-divorciado
+un carnicero|un boucher|un macellaio|um açougueiro
+un DJ|un DJ|un DJ|um DJ
+una agente secreta|une agente secrète|un’agente segreta|uma agente secreta
+alguien que se marea en el mar|quelqu’un qui a le mal de mer|uno che soffre il mal di mare|alguém que enjoa no mar
+#party-titel-8
+Inventa el título de un libro de cocina para …|Invente le titre d’un livre de cuisine pour …|Inventa il titolo di un libro di cucina per …|Invente o título de um livro de receitas para …
+vagos|paresseux|pigri|preguiçosos
+estudiantes|étudiants|studenti|estudantes
+zombis|zombies|zombie|zumbis
+astronautas|astronautes|astronauti|astronautas
+perros|chiens|cani|cachorros
+gigantes|géants|giganti|gigantes
+brujas|sorcières|streghe|bruxas
+gente sin cocina|gens sans cuisinière|chi non ha i fornelli|quem não tem fogão
+quien sufre de mal de amores|cœurs brisés|cuori infranti|corações partidos
+#party-titel-9
+Inventa un superhéroe. El poder tiene que ver con …|Invente un super-héros. Son pouvoir a un rapport avec …|Inventa un supereroe. Il potere ha a che fare con …|Invente um super-herói. O poder tem a ver com …
+queso|fromage|formaggio|queijo
+alfombras|tapis|tappeti|tapetes
+ronquidos|ronflement|russare|ronco
+ropa sucia|linge sale|biancheria sporca|roupa suja
+chicle|chewing-gum|gomma da masticare|chiclete
+brócoli|brocoli|broccoli|brócolis
+paraguas|parapluies|ombrelli|guarda-chuvas
+calderilla|petite monnaie|spiccioli|trocado
+pompas de jabón|bulles de savon|bolle di sapone|bolhas de sabão
+cinta adhesiva|ruban adhésif|nastro adesivo|fita adesiva
+colas|files d’attente|code|filas
+#party-ausrede-1
+Llegas tarde. Inventa una excusa para …|Tu es en retard. Invente une excuse pour …|Sei in ritardo. Inventa una scusa per …|Você está atrasado. Invente uma desculpa para …
+tu propia boda|ton propre mariage|il tuo stesso matrimonio|seu próprio casamento
+el dentista|le dentiste|il dentista|o dentista
+una entrevista de trabajo|un entretien d’embauche|un colloquio di lavoro|uma entrevista de emprego
+un entierro|un enterrement|un funerale|um enterro
+una primera cita|un premier rendez-vous|un primo appuntamento|um primeiro encontro
+un examen|un examen|un esame|uma prova
+tu vuelo|ton avion|il tuo volo|seu voo
+la final de la copa|la finale de la coupe|la finale di coppa|a final da copa
+una cena familiar|un dîner de famille|una cena di famiglia|um jantar de família
+un juicio|une audience au tribunal|un’udienza in tribunale|uma audiência no tribunal
+una clase de yoga|un cours de yoga|una lezione di yoga|uma aula de ioga
+#party-ausrede-2
+Explica por qué llevas en el bolso …|Explique pourquoi ton sac contient …|Spiega perché nella borsa hai …|Explique por que na sua bolsa há …
+un pez muerto|un poisson mort|un pesce morto|um peixe morto
+cubiertos para 40|des couverts pour 40|posate per 40|talheres para 40
+el cepillo de dientes de otra persona|la brosse à dents de quelqu’un d’autre|lo spazzolino di uno sconosciuto|a escova de dentes de outra pessoa
+un vestido de novia|une robe de mariée|un abito da sposa|um vestido de noiva
+un ladrillo|une brique|un mattone|um tijolo
+una peluca|une perruque|una parrucca|uma peruca
+un gnomo de jardín|un nain de jardin|uno gnomo da giardino|um gnomo de jardim
+una cuerda larga|une longue corde|una lunga corda|uma corda comprida
+un huevo crudo|un œuf cru|un uovo crudo|um ovo cru
+una bocina|une corne de brume|una sirena da nebbia|uma buzina
+una gallina viva|une poule vivante|una gallina viva|uma galinha viva
+#party-ausrede-3
+No has hecho el trabajo. Explica por qué la culpa es de …|Ton travail n’est pas fait. Explique pourquoi le coupable, c’est …|Non hai fatto il lavoro. Spiega perché è colpa di …|Você não fez o trabalho. Explique por que a culpa é de …
+la abuela|mamie|nonna|vovó
+la luna|la lune|la luna|a lua
+el perro|le chien|il cane|o cachorro
+el vecino|le voisin|il vicino|o vizinho
+una ardilla|un écureuil|uno scoiattolo|um esquilo
+el gobierno|le gouvernement|il governo|o governo
+el tiempo (atmosférico)|la météo|il maltempo|o tempo (clima)
+un extraterrestre|un extraterrestre|un alieno|um extraterrestre
+la impresora|l’imprimante|la stampante|a impressora
+la nevera|le frigo|il frigorifero|a geladeira
+#party-ausrede-4
+No puedes ayudar en la mudanza. Échale la culpa a esta parte del cuerpo: …|Tu ne peux pas aider au déménagement. Accuse cette partie du corps : …|Purtroppo non puoi aiutare nel trasloco. Dai la colpa a questa parte del corpo: …|Você não pode ajudar na mudança. Culpe esta parte do corpo: …
+rodilla|genou|ginocchio|joelho
+dedo pequeño del pie|petit orteil|mignolo del piede|dedinho do pé
+oreja|oreille|orecchio|orelha
+codo|coude|gomito|cotovelo
+ceja|sourcil|sopracciglio|sobrancelha
+ombligo|nombril|ombelico|umbigo
+pulgar|pouce|pollice|polegar
+nariz|nez|naso|nariz
+lengua|langue|lingua|língua
+talón|talon|tallone|calcanhar
+cuello|cou|collo|pescoço
+#party-ausrede-5
+Entra tu jefe. Explica por qué estás …|Ton chef entre. Explique pourquoi tu es en train de …|Entra il tuo capo. Spiega perché stai …|Seu chefe entra. Explique por que você está …
+durmiendo|dormir|dormendo|dormindo
+haciendo malabares|jongler|facendo il giocoliere|fazendo malabarismo
+con los pies en remojo|prendre un bain de pieds|facendo un pediluvio|com os pés de molho
+cantando karaoke|chanter au karaoké|cantando al karaoke|cantando no karaokê
+pintando la pared|peindre le mur|pitturando la parete|pintando a parede
+montando una tienda de campaña|monter une tente|montando una tenda|montando uma barraca
+tejiendo calcetines|tricoter des chaussettes|lavorando a maglia dei calzini|tricotando meias
+haciendo una barbacoa|faire un barbecue|facendo una grigliata|fazendo um churrasco
+haciendo un pastel|faire un gâteau|facendo una torta|fazendo um bolo
+hablando con una planta|parler à une plante|parlando con una pianta|conversando com uma planta
+debajo de la mesa|te cacher sous le bureau|seduto sotto la scrivania|debaixo da mesa
+#party-ausrede-6
+Termina con educación, pero al instante, una conversación con …|Mets fin poliment mais tout de suite à une conversation avec …|Chiudi con gentilezza ma subito una conversazione con …|Encerre com educação, mas na hora, uma conversa com …
+un vendedor|un vendeur|un venditore|um vendedor
+tu ex|ton ex|il tuo ex|seu ex
+un tío borracho|un oncle ivre|uno zio ubriaco|um tio bêbado
+un antiguo profesor|un ancien prof|un vecchio insegnante|um antigo professor
+tu compañero de asiento en el avión|ton voisin dans l’avion|il tuo vicino in aereo|seu vizinho de assento no avião
+tu vecina|ta voisine|la tua vicina di casa|sua vizinha
+una adivina|une voyante|una chiaroveggente|uma vidente
+un taxista|un chauffeur de taxi|un tassista|um taxista
+tu entrenador personal|ton coach sportif|il tuo personal trainer|seu personal trainer
+un loro|un perroquet|un pappagallo|um papagaio
+un mimo|un mime|un mimo|um mímico
+#party-ausrede-7
+La tía Edna pregunta por su regalo. Explica qué ha pasado con …|Tante Edna demande où est son cadeau. Explique ce qui est arrivé à ce cadeau : …|La zia Edna chiede del suo regalo. Spiega che fine ha fatto …|A tia Edna pergunta do presente. Explique o que aconteceu com …
+el jarrón feo|le vase affreux|il vaso brutto|o vaso feio
+el jersey de punto|le pull tricoté|il maglione fatto a mano|o suéter de tricô
+el pez que canta|le poisson qui chante|il pesce canterino|o peixe que canta
+el gato de porcelana|le chat en porcelaine|il gatto di porcellana|o gato de porcelana
+las sales de baño|les sels de bain|i sali da bagno|os sais de banho
+el reloj de cuco|le coucou suisse|l’orologio a cucù|o relógio de cuco
+el cuadro pintado por ella|le tableau peint par elle|il quadro dipinto da lei|o quadro pintado por ela
+la flauta dulce|la flûte à bec|il flauto dolce|a flauta doce
+el juego de fondue|le service à fondue|il set da fonduta|o aparelho de fondue
+la corbata|la cravate|la cravatta|a gravata
+el cactus|le cactus|il cactus|o cacto
+#party-ausrede-8
+Te para la policía. Explica quién va sentado a tu lado: …|La police t’arrête. Explique qui est assis à côté de toi : …|Ti ferma la polizia. Spiega chi è seduto accanto a te: …|A polícia para você. Explique quem está sentado ao seu lado: …
+un esqueleto|un squelette|uno scheletro|um esqueleto
+una cabra|une chèvre|una capra|uma cabra
+un maniquí|un mannequin de vitrine|un manichino|um manequim
+Papá Noel|le père Noël|Babbo Natale|o Papai Noel
+un payaso|un clown|un pagliaccio|um palhaço
+un pingüino|un pingouin|un pinguino|um pinguim
+un oso de peluche gigante|un nounours géant|un orsacchiotto gigante|um urso de pelúcia gigante
+un mago|un magicien|un mago|um mágico
+una momia|une momie|una mummia|uma múmia
+una novia llorando|une mariée en pleurs|una sposa in lacrime|uma noiva chorando
+una calabaza con sombrero|une citrouille avec un chapeau|una zucca col cappello|uma abóbora de chapéu
+#party-meckern-1
+Escribe una reseña de una estrella sobre …|Écris un avis une étoile sur …|Scrivi una recensione da una stella su …|Escreva uma avaliação de uma estrela sobre …
+el Sol|le Soleil|il Sole|o Sol
+la Luna|la Lune|la Luna|a Lua
+la Torre Eiffel|la tour Eiffel|la Torre Eiffel|a Torre Eiffel
+la Navidad|Noël|il Natale|o Natal
+el sueño|le sommeil|il sonno|o sono
+el bosque|la forêt|il bosco|a floresta
+el mar|la mer|il mare|o mar
+el aire fresco|l’air frais|l’aria fresca|o ar puro
+las pirámides|les pyramides|le piramidi|as pirâmides
+la gravedad|la gravité|la gravità|a gravidade
+#party-meckern-2
+En un hotel de lujo, quéjate de …|Dans un hôtel de luxe, plains-toi de ceci : …|In un hotel di lusso, lamentati di questo: …|Em um hotel de luxo, reclame disto: …
+la cama blandita|le lit moelleux|il letto morbido|a cama macia
+el personal amable|le personnel aimable|il personale gentile|a equipe simpática
+el silencio|le silence|il silenzio|o silêncio
+el desayuno|le petit-déjeuner|la colazione|o café da manhã
+las toallas|les serviettes|gli asciugamani|as toalhas
+el ascensor|l’ascenseur|l’ascensore|o elevador
+las palmeras|les palmiers|le palme|as palmeiras
+la almohada|l’oreiller|il cuscino|o travesseiro
+la piscina|la piscine|la piscina|a piscina
+el jabón|le savon|il sapone|o sabonete
+#party-meckern-3
+¿Qué le molesta de su trabajo a …|Qu’est-ce qui énerve ce personnage dans son travail ? …|Che cosa dà fastidio del suo lavoro a …|O que irrita no próprio trabalho …
+un elfo de Navidad|un lutin de Noël|un elfo di Natale|um elfo de Natal
+un vampiro|un vampire|un vampiro|um vampiro
+el Ratoncito Pérez|la petite souris|la fatina dei denti|a fada do dente
+un pirata|un pirate|un pirata|um pirata
+el conejo de Pascua|le lapin de Pâques|il coniglio pasquale|o coelhinho da Páscoa
+un fantasma|un fantôme|un fantasma|um fantasma
+un dragón|un dragon|un drago|um dragão
+una bruja|une sorcière|una strega|uma bruxa
+una sirena|une sirène|una sirena|uma sereia
+un zombi|un zombie|uno zombie|um zumbi
+un gnomo de jardín|un nain de jardin|uno gnomo da giardino|um gnomo de jardim
+#party-meckern-4
+Inventa una función extra totalmente inútil para …|Invente une fonction totalement inutile pour …|Inventa una funzione extra del tutto inutile per …|Invente uma função extra totalmente inútil para …
+un cepillo de dientes|une brosse à dents|uno spazzolino|uma escova de dentes
+una tostadora|un grille-pain|un tostapane|uma torradeira
+zapatos|des chaussures|scarpe|sapatos
+gafas|des lunettes|occhiali|óculos
+un paraguas|un parapluie|un ombrello|um guarda-chuva
+una almohada|un oreiller|un cuscino|um travesseiro
+un tenedor|une fourchette|una forchetta|um garfo
+un váter|des toilettes|un water|um vaso sanitário
+una mochila|un sac à dos|uno zaino|uma mochila
+una nevera|un frigo|un frigorifero|uma geladeira
+una regla|une règle|un righello|uma régua
+#party-meckern-5
+Da una buena razón para prohibir …|Donne une bonne raison d’interdire …|Dai un buon motivo per vietare …|Dê um bom motivo para proibir …
+las corbatas|les cravates|le cravatte|gravatas
+las pasas|les raisins secs|l’uvetta|uvas-passas
+las flautas dulces|les flûtes à bec|i flauti dolci|flautas doces
+los despertadores|les réveils|le sveglie|despertadores
+las charlas de ascensor|les banalités (small talk)|le chiacchiere di circostanza|conversa fiada
+la piña en la pizza|l’ananas sur la pizza|l’ananas sulla pizza|abacaxi na pizza
+la purpurina|les paillettes|i brillantini|glitter
+los calcetines con sandalias|les chaussettes dans les sandales|i calzini con i sandali|meia com sandália
+las fotos de grupo|les photos de groupe|le foto di gruppo|fotos em grupo
+los sopladores de hojas|les souffleurs de feuilles|i soffiatori per foglie|sopradores de folhas
+#party-meckern-6
+Con una sola frase, dimite como …|En une phrase, démissionne de ton poste de …|In una frase, licenziati dal posto di …|Em uma frase, peça demissão do cargo de …
+espantapájaros|épouvantail|spaventapasseri|espantalho
+farero|gardien de phare|guardiano del faro|faroleiro
+maniquí|mannequin de vitrine|manichino|manequim de vitrine
+bufón|bouffon du roi|giullare di corte|bobo da corte
+payaso|clown|pagliaccio|palhaço
+verdugo|bourreau|boia|carrasco
+probador de colchones|testeur de matelas|collaudatore di materassi|testador de colchões
+agente secreto|agent secret|agente segreto|agente secreto
+Papá Noel|père Noël|Babbo Natale|Papai Noel
+socorrista|maître-nageur|bagnino|salva-vidas
+rey|roi|re|rei
+#party-meckern-7
+Cuenta el argumento de la forma más aburrida posible: …|Raconte l’histoire de la façon la plus ennuyeuse possible : …|Racconta la trama nel modo più noioso possibile: …|Conte a história do jeito mais chato possível: …
+El rey león|Le Roi lion|Il re leone|O Rei Leão
+=
+Caperucita Roja|Le Petit Chaperon rouge|Cappuccetto Rosso|Chapeuzinho Vermelho
+#party-spruch-1
+Inventa un eslogan publicitario para …|Invente un slogan publicitaire pour …|Inventa uno slogan pubblicitario per …|Invente um slogan publicitário para …
+palillos|des cure-dents|stuzzicadenti|palitos de dente
+la lluvia|la pluie|la pioggia|a chuva
+agua tibia|de l’eau tiède|acqua tiepida|água morna
+calcetines sueltos|des chaussettes orphelines|calzini spaiati|meias sem par
+piedras|des cailloux|sassi|pedras
+ortigas|des orties|ortiche|urtigas
+bolsas para cacas de perro|des sacs à crottes de chien|sacchetti per la cacca del cane|saquinhos para cocô de cachorro
+queso azul|du fromage bleu|formaggio erborinato|queijo azul
+tiritas para ampollas|des pansements anti-ampoules|cerotti per vesciche|curativos para bolhas
+el aburrimiento|l’ennui|la noia|o tédio
+#party-spruch-2
+Inventa una frase para ligar con …|Invente une phrase de drague pour …|Inventa una frase per rimorchiare …|Invente uma cantada para …
+un panadero|un boulanger|un fornaio|um padeiro
+una astronauta|une astronaute|un’astronauta|uma astronauta
+un jardinero|un jardinier|un giardiniere|um jardineiro
+una electricista|une électricienne|un’elettricista|uma eletricista
+un bibliotecario|un bibliothécaire|un bibliotecario|um bibliotecário
+una dentista|une dentiste|una dentista|uma dentista
+un piloto|un pilote|un pilota|um piloto
+un carnicero|un boucher|un macellaio|um açougueiro
+una matemática|une mathématicienne|una matematica|uma matemática
+un fontanero|un plombier|un idraulico|um encanador
+un pirata|un pirate|un pirata|um pirata
+#party-spruch-3
+¿Qué pone en la lápida? Aquí yace …|Que dit la pierre tombale ? Ci-gît …|Che cosa c’è scritto sulla lapide? Qui giace …|O que diz a lápide? Aqui jaz …
+un electricista|un électricien|un elettricista|um eletricista
+una maga|une magicienne|una maga|uma mágica
+un tacaño|un radin|un tirchio|um pão-duro
+un portero de fútbol|un gardien de but|un portiere|um goleiro
+un pesimista|un pessimiste|un pessimista|um pessimista
+un DJ|un DJ|un DJ|um DJ
+un hipocondríaco|un hypocondriaque|un ipocondriaco|um hipocondríaco
+un buzo|un plongeur|un sub|um mergulhador
+un cocinero|un cuisinier|un cuoco|um cozinheiro
+una programadora|une programmeuse|una programmatrice|uma programadora
+un vampiro|un vampire|un vampiro|um vampiro
+#party-spruch-4
+Inventa un mensaje de galleta de la suerte sobre …|Invente un message de biscuit chinois sur …|Inventa un messaggio da biscotto della fortuna su …|Invente uma mensagem de biscoito da sorte sobre …
+calcetines|les chaussettes|i calzini|meias
+vecinos|les voisins|i vicini|vizinhos
+pan tostado|le pain grillé|il pane tostato|torradas
+dinero|l’argent|i soldi|dinheiro
+café|le café|il caffè|café
+bicicletas|les vélos|le biciclette|bicicletas
+#party-spruch-5
+Inventa un viejo refrán con …|Invente un vieux proverbe avec …|Inventa un antico proverbio con …|Invente um velho provérbio com …
+pepino|concombre|cetriolo|pepino
+carretilla|brouette|carriola|carrinho de mão
+tejón|blaireau|tasso|texugo
+sopa|soupe|minestra|sopa
+gorro de lana|bonnet de laine|berretto di lana|gorro de lã
+escalera|échelle|scala|escada
+erizo|hérisson|riccio|ouriço
+sótano|cave|cantina|porão
+botón|bouton|bottone|botão
+caracol|escargot|lumaca|caracol
+cubo|seau|secchio|balde
+#party-spruch-6
+Haz un brindis corto por …|Porte un toast rapide en l’honneur de cette chose ou de ces gens : …|Fai un breve brindisi per …|Faça um breve brinde para …
+la nevera|le frigo|il frigorifero|a geladeira
+el lunes|le lundi|il lunedì|a segunda-feira
+los vecinos|les voisins|i vicini|os vizinhos
+tu móvil roto|ton téléphone cassé|il tuo cellulare rotto|seu celular quebrado
+tus parientes|ta famille|i tuoi parenti|seus parentes
+la resaca|la gueule de bois|i postumi della sbornia|a ressaca
+la báscula|la balance|la bilancia|a balança
+el sofá|le canapé|il divano|o sofá
+el repartidor de pizza|le livreur de pizza|il fattorino della pizza|o entregador de pizza
+el despertador|le réveil|la sveglia|o despertador
+la planta del salón|la plante verte|la pianta da appartamento|a planta da sala
+#party-spruch-7
+¿Qué es lo primero que dice por la mañana …|Quelle est la première phrase du matin prononcée par …|Qual è la prima cosa che dice al mattino …|Qual é a primeira coisa que diz de manhã …
+un vampiro|un vampire|un vampiro|um vampiro
+un gallo|un coq|un gallo|um galo
+un pirata|un pirate|un pirata|um pirata
+un robot|un robot|un robot|um robô
+un rey|un roi|un re|um rei
+un perezoso|un paresseux (l’animal)|un bradipo|um bicho-preguiça
+una estrella del rock|une rock star|una rockstar|uma estrela do rock
+un cactus|un cactus|un cactus|um cacto
+#party-spruch-8
+Inventa un aviso que nadie quiere oír. Lugar: …|Invente une annonce que personne ne veut entendre. Lieu : …|Inventa un annuncio che nessuno vuole sentire. Luogo: …|Invente um aviso que ninguém quer ouvir. Lugar: …
+avión|avion|aereo|avião
+supermercado|supermarché|supermercato|supermercado
+tren de la bruja|train fantôme|tunnel dell’orrore|trem-fantasma
+metro|métro|metropolitana|metrô
+zoo|zoo|zoo|zoológico
+estación espacial|station spatiale|stazione spaziale|estação espacial
+piscina|piscine|piscina|piscina
+museo|musée|museo|museu
+salón de bodas|salle de mariage|sala per matrimoni|salão de casamento
+puertas del cielo|portes du paradis|porte del paradiso|portões do céu
+#party-idee-1
+¿Qué no hay que decir nunca aquí? …|Que ne faut-il jamais dire ici ? …|Che cosa non si deve mai dire qui? …|O que nunca se deve dizer aqui? …
+boda|mariage|matrimonio|casamento
+entrevista de trabajo|entretien d’embauche|colloquio di lavoro|entrevista de emprego
+control de seguridad del aeropuerto|contrôle de sécurité à l’aéroport|controlli di sicurezza in aeroporto|controle de segurança do aeroporto
+funeral|enterrement|funerale|funeral
+quirófano|bloc opératoire|sala operatoria|sala de cirurgia
+primera cita|premier rendez-vous|primo appuntamento|primeiro encontro
+sala del juicio|salle d’audience|aula di tribunale|tribunal
+sala de partos|salle d’accouchement|sala parto|sala de parto
+examen de conducir|examen du permis de conduire|esame di guida|exame de direção
+ascensor lleno|ascenseur bondé|ascensore affollato|elevador lotado
+en casa de los suegros|chez les beaux-parents|a casa dei suoceri|na casa dos sogros
+#party-idee-2
+¿Qué regalo sería un error para …|Quel cadeau serait une erreur pour …|Quale regalo sarebbe un errore per …|Que presente seria um erro para …
+un vampiro|un vampire|un vampiro|um vampiro
+una vegetariana|une végétarienne|una vegetariana|uma vegetariana
+tu abuela|ta grand-mère|tua nonna|sua avó
+tu jefe|ton chef|il tuo capo|seu chefe
+un policía|un policier|un poliziotto|um policial
+un pingüino|un pingouin|un pinguino|um pinguim
+un dentista|un dentiste|un dentista|um dentista
+un pirata|un pirate|un pirata|um pirata
+un monje|un moine|un monaco|um monge
+un muñeco de nieve|un bonhomme de neige|un pupazzo di neve|um boneco de neve
+#party-idee-3
+¡Improvisa! ¿Qué usas en lugar de …|Improvise ! Qu’utilises-tu pour remplacer …|Improvvisa! Che cosa usi al posto di …|Improvise! O que você usa no lugar de …
+un martillo|un marteau|un martello|um martelo
+un despertador|un réveil|una sveglia|um despertador
+un árbol de Navidad|un sapin de Noël|un albero di Natale|uma árvore de Natal
+una toalla|une serviette de bain|un asciugamano|uma toalha
+una maleta|une valise|una valigia|uma mala
+#party-idee-4
+Busca un nombre que venda este sabor de helado: …|Trouve un nom qui fera vendre ce parfum de glace : …|Trova un nome che faccia vendere questo gusto di gelato: …|Ache um nome que venda este sabor de sorvete: …
+ajo|ail|aglio|alho
+arenque|hareng|aringa|arenque
+embutido de hígado|pâté de foie|salsiccia di fegato|patê de fígado
+jabón|savon|sapone|sabonete
+espinacas|épinards|spinaci|espinafre
+queso azul|fromage bleu|formaggio erborinato|queijo azul
+mostaza|moutarde|senape|mostarda
+cebolla|oignon|cipolla|cebola
+jarabe para la tos|sirop contre la toux|sciroppo per la tosse|xarope para tosse
+chucrut|choucroute|crauti|chucrute
+puré de patatas|purée de pommes de terre|purè di patate|purê de batata
+#party-idee-5
+Inventa una prueba olímpica con …|Invente une épreuve olympique avec …|Inventa una disciplina olimpica con …|Invente uma prova olímpica com …
+silla de oficina|chaise de bureau|sedia da ufficio|cadeira de escritório
+espaguetis|spaghettis|spaghetti|espaguete
+carrito de la compra|chariot de supermarché|carrello della spesa|carrinho de supermercado
+colchón hinchable|matelas gonflable|materassino gonfiabile|colchão inflável
+paraguas|parapluie|ombrello|guarda-chuva
+rollo de papel higiénico|rouleau de papier toilette|rotolo di carta igienica|rolo de papel higiênico
+botas de agua|bottes en caoutchouc|stivali di gomma|galochas
+tabla de planchar|planche à repasser|asse da stiro|tábua de passar roupa
+sandía|pastèque|anguria|melancia
+saco de dormir|sac de couchage|sacco a pelo|saco de dormir
+#party-idee-6
+Inventa una nueva regla para …|Invente une nouvelle règle pour …|Inventa una nuova regola per …|Invente uma nova regra para …
+el fútbol|le foot|il calcio|o futebol
+el ajedrez|les échecs|gli scacchi|o xadrez
+el tráfico|la circulation|il traffico stradale|o trânsito
+la oficina|le bureau|l’ufficio|o escritório
+la sauna|le sauna|la sauna|a sauna
+las fiestas familiares|les fêtes de famille|le feste di famiglia|as festas de família
+la caja del supermercado|la caisse du supermarché|la cassa del supermercato|o caixa do supermercado
+el cine|le cinéma|il cinema|o cinema
+las bodas|les mariages|i matrimoni|os casamentos
+el bufé|le buffet|il buffet|o bufê
+#party-idee-7
+¿Para qué más podría servir esto? …|À quoi d’autre cela pourrait-il servir ? …|Per cos’altro si potrebbe usare? …|Para que mais isto poderia servir? …
+colador|passoire|scolapasta|escorredor de macarrão
+bola de bolos|boule de bowling|palla da bowling|bola de boliche
+violín|violon|violino|violino
+calcetín viejo|vieille chaussette|calzino vecchio|meia velha
+corbata|cravate|cravatta|gravata
+batidor de varillas|fouet de cuisine|frusta da cucina|batedor de claras
+globo|ballon de baudruche|palloncino|balão
+cactus|cactus|cactus|cacto
+bañera|baignoire|vasca da bagno|banheira
+#party-idee-8
+¿Qué hace en vacaciones …|Que fait en vacances …|Che cosa fa in vacanza …|O que faz nas férias …
+Papá Noel|le père Noël|Babbo Natale|o Papai Noel
+la Muerte|la Faucheuse|la Morte|a Morte
+el conde Drácula|le comte Dracula|il conte Dracula|o conde Drácula
+un muñeco de nieve|un bonhomme de neige|un pupazzo di neve|um boneco de neve
+el papa|le pape|il papa|o papa
+una lombriz|un ver de terre|un lombrico|uma minhoca
+el monstruo de Frankenstein|le monstre de Frankenstein|il mostro di Frankenstein|o monstro de Frankenstein
+#party-idee-9
+¿Cuál sería el peor trabajo para alguien con miedo a …|Quel serait le pire métier pour quelqu’un qui a cette peur : …|Quale sarebbe il peggior lavoro per chi ha questa paura: …|Qual seria o pior emprego para quem tem medo de …
+las alturas|le vide|l’altezza|altura
+las arañas|les araignées|i ragni|aranhas
+el agua|l’eau|l’acqua|água
+la sangre|le sang|il sangue|sangue
+la oscuridad|le noir|il buio|escuro
+la gente|les gens|la gente|gente
+los payasos|les clowns|i pagliacci|palhaços
+los perros|les chiens|i cani|cachorros
+los gérmenes|les microbes|i germi|germes
+los espacios cerrados|les espaces clos|gli spazi stretti|lugares apertados
+las tormentas|les orages|i temporali|trovões
+#party-schnell-1
+¿Qué puedes encontrar aquí que empiece por S? …|Que peut-on trouver ici qui commence par S ? …|Che cosa si trova qui che inizia per S? …|O que se encontra aqui que começa com S? …
+playa|plage|spiaggia|praia
+cocina|cuisine|cucina|cozinha
+hospital|hôpital|ospedale|hospital
+colegio|école|scuola|escola
+bosque|forêt|bosco|floresta
+oficina|bureau|ufficio|escritório
+granja|ferme|fattoria|fazenda
+baño|salle de bain|bagno|banheiro
+#party-schnell-2
+Di algo que sea las dos cosas: …|Nomme quelque chose qui est à la fois : …|Di’ qualcosa che è entrambe le cose: …|Diga algo que seja as duas coisas: …
+pequeño y caro|petit et cher|piccolo e costoso|pequeno e caro
+pequeño y ruidoso|petit et bruyant|piccolo e rumoroso|pequeno e barulhento
+rojo y redondo|rouge et rond|rosso e rotondo|vermelho e redondo
+blando y peligroso|mou et dangereux|morbido e pericoloso|macio e perigoso
+frío y rico|froid et délicieux|freddo e buono|frio e gostoso
+viejo y sin valor|vieux et sans valeur|vecchio e senza valore|velho e sem valor
+rápido y silencioso|rapide et silencieux|veloce e silenzioso|rápido e silencioso
+mojado y caliente|mouillé et chaud|bagnato e caldo|molhado e quente
+verde y asqueroso|vert et dégoûtant|verde e disgustoso|verde e nojento
+pesado e inútil|lourd et inutile|pesante e inutile|pesado e inútil
+dulce y venenoso|sucré et toxique|dolce e velenoso|doce e venenoso
+#party-schnell-3
+¿Qué tiene en común un plátano con …|Qu’est-ce qu’une banane a en commun avec …|Che cos’ha in comune una banana con …|O que uma banana tem em comum com …
+un jefe|un chef|un capo|um chefe
+un coche|une voiture|un’auto|um carro
+la Luna|la Lune|la Luna|a Lua
+un teléfono|un téléphone|un telefono|um telefone
+una boda|un mariage|un matrimonio|um casamento
+un barco|un bateau|una barca|um barco
+un gato|un chat|un gatto|um gato
+un lunes|un lundi|un lunedì|uma segunda-feira
+una profesora|une prof|un’insegnante|uma professora
+un jersey|un pull|un maglione|um suéter
+un avión|un avion|un aereo|um avião
+#party-schnell-4
+Da una buena razón para abrazar …|Donne une bonne raison de prendre dans ses bras …|Dai un buon motivo per abbracciare …|Dê um bom motivo para abraçar …
+un cactus|un cactus|un cactus|um cacto
+la nevera|le frigo|il frigorifero|a geladeira
+un árbol|un arbre|un albero|uma árvore
+una farola|un lampadaire|un lampione|um poste de luz
+un erizo|un hérisson|un riccio|um ouriço
+un muñeco de nieve|un bonhomme de neige|un pupazzo di neve|um boneco de neve
+la lavadora|le lave-linge|la lavatrice|a máquina de lavar
+una estatua|une statue|una statua|uma estátua
+un cocodrilo|un crocodile|un coccodrillo|um crocodilo
+el buzón|la boîte aux lettres|la cassetta delle lettere|a caixa de correio
+a alguien desconocido|un inconnu|uno sconosciuto|um desconhecido
+#party-schnell-5
+Sin respirar, di tres …|D’un seul souffle, cite trois exemples : …|Tutto d’un fiato, nominane tre: …|Num fôlego só, diga três …
+peces|poissons|pesci|peixes
+quesos|fromages|formaggi|queijos
+bailes|danses|balli|danças
+herramientas|outils|attrezzi|ferramentas
+razas de perro|races de chien|razze di cani|raças de cachorro
+especias|épices|spezie|temperos
+cosas para la cabeza (sombreros y más)|couvre-chefs|copricapi|coisas para usar na cabeça
+islas|îles|isole|ilhas
+marcas de coches|marques de voiture|marche di auto|marcas de carro
+flores|fleurs|fiori|flores
+instrumentos|instruments|strumenti|instrumentos
+#party-schnell-6
+Inventa una comparación nueva: tan … como …|Invente une nouvelle comparaison : … comme …|Inventa un paragone nuovo: … come …|Invente uma comparação nova: tão … quanto …
+cansado|fatigué|stanco|cansado
+hambriento|affamé|affamato|faminto
+lento|lent|lento|lento
+rico|riche|ricco|rico
+guapo|beau|bello|bonito
+ruidoso|bruyant|rumoroso|barulhento
+mojado|mouillé|bagnato|molhado
+borracho|ivre|ubriaco|bêbado
+viejo|vieux|vecchio|velho
+feliz|heureux|felice|feliz
+inútil|inutile|inutile|inútil
+#party-schnell-7
+¿Qué no hay que meter nunca aquí? …|Que ne faut-il jamais mettre là-dedans ? …|Che cosa non si deve mai mettere qui dentro? …|O que nunca se deve pôr aqui dentro? …
+nevera|frigo|frigorifero|geladeira
+bolso|sac à main|borsetta|bolsa
+fiambrera|boîte à goûter|portamerenda|lancheira
+caja fuerte|coffre-fort|cassaforte|cofre
+piscina|piscine|piscina|piscina
+acuario|aquarium|acquario|aquário
+maleta|valise|valigia|mala
+microondas|micro-ondes|microonde|micro-ondas
+cápsula del tiempo|capsule temporelle|capsula del tempo|cápsula do tempo
+#party-schnell-8
+Di algo bonito sobre …|Dis quelque chose de gentil sur …|Di’ qualcosa di bello su …|Diga algo bonito sobre …
+el dolor de muelas|le mal de dents|il mal di denti|dor de dente
+la llovizna|la bruine|la pioggerella|garoa
+los impuestos|les impôts|le tasse|impostos
+el moho|la moisissure|la muffa|mofo
+los despertadores|les réveils|le sveglie|despertadores
+el ruido de las obras|le bruit des travaux|il rumore dei cantieri|barulho de obra
+el pie de atleta|les mycoses des pieds|il piede d’atleta|frieira
+#party-spiel-1
+Imita el sonido de …|Fais le bruit de cette chose ou de cet animal : …|Imita il suono di …|Imite o som de …
+una lavadora|un lave-linge|una lavatrice|uma máquina de lavar
+un burro|un âne|un asino|um burro
+un fax|un fax|un fax|um fax
+una gaviota|une mouette|un gabbiano|uma gaivota
+un coche de carreras|une voiture de course|un’auto da corsa|um carro de corrida
+una cafetera|une machine à café|una macchina del caffè|uma cafeteira
+un zombi|un zombie|uno zombie|um zumbi
+una gaita|une cornemuse|una cornamusa|uma gaita de foles
+un helicóptero|un hélicoptère|un elicottero|um helicóptero
+una sartén chisporroteando|une poêle qui grésille|una padella che sfrigola|uma frigideira chiando
+una ballena|une baleine|una balena|uma baleia
+#party-spiel-2
+Di «buenos días» como …|Dis « bonjour » comme …|Di’ «buongiorno» come …|Diga “bom dia” como …
+un vampiro|un vampire|un vampiro|um vampiro
+una estrella de la ópera|une star de l’opéra|una star dell’opera|uma estrela da ópera
+el telediario|le journal télévisé|il telegiornale|o telejornal
+un pirata|un pirate|un pirata|um pirata
+un vaquero|un cow-boy|un cowboy|um caubói
+una profesora de yoga|une prof de yoga|un’insegnante di yoga|uma professora de ioga
+un comentarista de fútbol|un commentateur de foot|un telecronista di calcio|um narrador de futebol
+un adolescente harto|un ado agacé|un adolescente scocciato|um adolescente irritado
+un navegador GPS|un GPS|un navigatore satellitare|um GPS
+un rey|un roi|un re|um rei
+#party-spiel-3
+Represéntalo sin palabras: …|Mime sans parler : …|Mimalo senza parole: …|Faça a mímica, sem palavras: …
+picar una cebolla|couper un oignon|tagliare una cipolla|picar uma cebola
+montar muebles|monter un meuble|montare un mobile|montar móveis
+bailar el tango|danser le tango|ballare il tango|dançar tango
+bañar a un perro|laver un chien|fare il bagno a un cane|dar banho em um cachorro
+saltar en paracaídas|sauter en parachute|lanciarsi col paracadute|saltar de paraquedas
+pescar un pez|attraper un poisson|pescare un pesce|pescar um peixe
+ponerse unos vaqueros estrechos|enfiler un jean trop serré|infilarsi dei jeans stretti|vestir uma calça jeans apertada
+caminar sobre hielo|marcher sur la glace|camminare sul ghiaccio|andar no gelo
+descubrir una araña|découvrir une araignée|scoprire un ragno|descobrir uma aranha
+cambiar una rueda|changer une roue|cambiare una gomma|trocar um pneu
+cambiar un pañal|changer une couche|cambiare un pannolino|trocar uma fralda
+#party-spiel-4
+Tararea una melodía que pegue con …|Fredonne un air qui va avec …|Canticchia una melodia adatta a …|Cantarole uma melodia que combine com …
+una boda|un mariage|un matrimonio|um casamento
+una persecución en coche|une course-poursuite en voiture|un inseguimento in auto|uma perseguição de carro
+un entierro|un enterrement|un funerale|um enterro
+un wéstern|un western|un western|um faroeste
+una película de terror|un film d’horreur|un film horror|um filme de terror
+un ascensor|un ascenseur|un ascensore|um elevador
+un circo|un cirque|un circo|um circo
+un partido de fútbol|un match de foot|una partita di calcio|um jogo de futebol
+una escena de amor|une scène d’amour|una scena d’amore|uma cena de amor
+el espacio|l’espace|lo spazio|o espaço sideral
+#party-spiel-5
+En 10 segundos, véndenos …|En 10 secondes, vends-nous …|In 10 secondi, vendici …|Em 10 segundos, venda para nós …
+un paraguas roto|un parapluie cassé|un ombrello rotto|um guarda-chuva quebrado
+un solo guante|un seul gant|un solo guanto|uma luva só
+una lata vacía|une boîte de conserve vide|una lattina vuota|uma lata vazia
+una piedra|un caillou|un sasso|uma pedra
+una bola de nieve|une boule de neige|una palla di neve|uma bola de neve
+el periódico de ayer|le journal d’hier|il giornale di ieri|o jornal de ontem
+una pizza fría|une pizza froide|una pizza fredda|uma pizza fria
+un cuchillo sin filo|un couteau émoussé|un coltello che non taglia|uma faca cega
+aire de París|de l’air de Paris|aria di Parigi|ar de Paris
+una mosca muerta|une mouche morte|una mosca morta|uma mosca morta
+un agujero|un trou|un buco|um buraco
+#party-spiel-6
+Pon esta cara: …|Fais cette tête : …|Fai questa faccia: …|Faça esta cara: …
+acabas de morder un limón|tu viens de croquer un citron|hai appena morso un limone|acabou de morder um limão
+te ha tocado la lotería|tu as gagné au loto|hai vinto alla lotteria|ganhou na loteria
+algo huele fatal|quelque chose pue|qualcosa puzza|alguma coisa está fedendo
+recién enamorado|fraîchement amoureux|appena innamorato|recém-apaixonado
+mala conciencia|mauvaise conscience|coscienza sporca|consciência pesada
+un estornudo que no sale|un éternuement qui ne vient pas|uno starnuto che non arriva|um espirro que não vem
+foto de carné|photo d’identité|fototessera|foto de passaporte
+demasiado picante|beaucoup trop pimenté|troppo peperoncino|pimenta demais
+no has entendido nada|tu n’as rien compris|non hai capito nulla|não entendeu nada
+con resaca|gueule de bois|postumi della sbornia|de ressaca
+has visto un fantasma|tu as vu un fantôme|hai visto un fantasma|viu um fantasma
+#party-spiel-7
+Pide perdón dramáticamente a …|Excuse-toi de façon dramatique. À qui ? …|Chiedi scusa in modo drammatico. A chi? …|Peça desculpas dramaticamente. A quem? …
+la planta del salón|la plante verte|la pianta da appartamento|a planta da sala
+tu móvil|ton téléphone|il tuo cellulare|seu celular
+la báscula|la balance|la bilancia|a balança
+tu coche|ta voiture|la tua auto|seu carro
+una hormiga|une fourmi|una formica|uma formiga
+tu cama|ton lit|il tuo letto|sua cama
+la nevera|le frigo|il frigorifero|a geladeira
+el despertador|le réveil|la sveglia|o despertador
+el espejo|le miroir|lo specchio|o espelho
+tu barriga|ton ventre|la tua pancia|sua barriga
+tus zapatillas de correr|tes baskets de course|le tue scarpe da corsa|seus tênis de corrida
+#party-heiss-1
+Inventa un título porno con …|Invente un titre porno avec …|Inventa un titolo porno con …|Invente um título pornô com …
+manzana|pomme|mela|maçã
+plátano|banane|banana|banana
+cereza|cerise|ciliegia|cereja
+melocotón|pêche|pesca|pêssego
+melón|melon|melone|melão
+higo|figue|fico|figo
+piña|ananas|ananas|abacaxi
+ciruela|prune|prugna|ameixa
+fresa|fraise|fragola|morango
+coco|noix de coco|cocco|coco
+limón|citron|limone|limão
+#party-heiss-2
+Inventa un título porno. Protagonista: …|Invente un titre porno. Dans le rôle principal : …|Inventa un titolo porno. Protagonista: …|Invente um título pornô. No papel principal: …
+un fontanero|un plombier|un idraulico|um encanador
+una panadera|une boulangère|una fornaia|uma padeira
+un piloto|un pilote|un pilota|um piloto
+una cartera|une factrice|una postina|uma carteira (dos Correios)
+un jardinero|un jardinier|un giardiniere|um jardineiro
+una bibliotecaria|une bibliothécaire|una bibliotecaria|uma bibliotecária
+un guardabosques|un garde forestier|un guardaboschi|um guarda-florestal
+una bombera|une pompière|una pompiera|uma bombeira
+un contable|un comptable|un contabile|um contador
+un dentista|un dentiste|un dentista|um dentista
+una conductora de autobús|une conductrice de bus|un’autista di autobus|uma motorista de ônibus
+#party-heiss-3
+¿Cómo se llama la versión porno de …|Comment s’appelle la version porno de …|Come si chiama la versione porno di …|Como se chama a versão pornô de …
+=
+#party-heiss-4
+¿Qué frase mata el ambiente en la cama? Tema: …|Quelle phrase casse l’ambiance au lit ? Thème : …|Quale frase uccide l’atmosfera a letto? Tema: …|Que frase acaba com o clima na cama? Tema: …
+el ex|l’ex|l’ex|o ex
+el trabajo|le travail|il lavoro|o trabalho
+el gato|le chat|il gatto|o gato
+la hora|l’heure|l’ora|a hora
+tu espalda|ton dos|la tua schiena|suas costas
+comida|la nourriture|il cibo|comida
+#party-heiss-5
+Inventa un apodo para «las joyas de la familia». Tema: …|Invente un surnom pour les bijoux de famille. Thème : …|Inventa un soprannome per i gioielli di famiglia. Tema: …|Invente um apelido para as “joias da família”. Tema: …
+herramientas|outils|attrezzi|ferramentas
+verdura|légumes|verdura|legumes
+viajes espaciales|conquête spatiale|viaggi spaziali|viagem espacial
+Edad Media|Moyen Âge|Medioevo|Idade Média
+repostería|pâtisserie|pasticceria|confeitaria
+navegación|marine|navigazione|navegação
+música|musique|musica|música
+animales|animaux|animali|animais
+tiempo (atmosférico)|météo|meteo|tempo (clima)
+deporte|sport|sport|esporte
+muebles|meubles|mobili|móveis
+#party-heiss-6
+Escribe el perfil de citas de …|Écris le profil de rencontre de ce personnage : …|Scrivi il profilo di incontri di questo personaggio: …|Escreva o perfil de namoro de …
+el Yeti|le Yéti|lo Yeti|o Yeti
+la Muerte|la Faucheuse|la Morte|a Morte
+#party-heiss-7
+Te pillan sin ropa. Explica el objeto que tienes en la mano: …|On te surprend tout nu. Explique l’objet dans ta main : …|Ti beccano senza vestiti. Spiega l’oggetto che hai in mano: …|Pegam você sem roupa. Explique o objeto na sua mão: …
+aspiradora|aspirateur|aspirapolvere|aspirador de pó
+bomba de bicicleta|pompe à vélo|pompa per bicicletta|bomba de bicicleta
+trompeta|trompette|tromba|trompete
+tarro de miel|pot de miel|vasetto di miele|pote de mel
+manguera|tuyau d’arrosage|tubo da giardino|mangueira
+cuchara de madera|cuillère en bois|cucchiaio di legno|colher de pau
+gafas de buceo|masque de plongée|maschera da sub|máscara de mergulho
+#party-heiss-8
+Di una frase inocente que suene guarra. Tema: …|Dis une phrase innocente qui sonne cochon. Thème : …|Di’ una frase innocente che suona sporca. Tema: …|Diga uma frase inocente que soe safada. Tema: …
+jardinería|jardinage|giardinaggio|jardinagem
+lavar el coche|laver la voiture|lavare l’auto|lavar o carro
+acampar|camping|campeggio|acampar
+pesca|pêche à la ligne|pesca con la canna|pescaria
+mudanza|déménagement|trasloco|mudança de casa
+montar muebles|monter des meubles|montare mobili|montar móveis
+barbacoa|barbecue|grigliata|churrasco
+equitación|équitation|equitazione|equitação
+piano|piano|pianoforte|piano
+reparar bicis|réparer un vélo|riparare la bici|consertar bicicleta
+#party-heiss-9
+¿Por qué es un mal sitio para el sexo? …|Pourquoi est-ce un mauvais endroit pour le sexe ? …|Perché è un brutto posto per fare sesso? …|Por que é um lugar ruim para sexo? …
+noria|grande roue|ruota panoramica|roda-gigante
+tienda de campaña|tente|tenda|barraca de camping
+tienda de muebles|magasin de meubles|negozio di mobili|loja de móveis
+maizal|champ de maïs|campo di mais|milharal
+canoa|canoë|canoa|canoa
+telesilla|télésiège|seggiovia|teleférico de esqui
+pajar|grenier à foin|fienile|palheiro
+probador|cabine d’essayage|camerino|provador
+#party-heiss-10
+Inventa una palabra de seguridad. Tema: …|Invente un mot de sécurité. Thème : …|Inventa una parola di sicurezza. Tema: …|Invente uma palavra de segurança. Tema: …
+geografía|géographie|geografia|geografia
+dinosaurios|dinosaures|dinosauri|dinossauros
+desayuno|petit-déjeuner|colazione|café da manhã
+burocracia|bureaucratie|burocrazia|burocracia
+trenes|chemins de fer|ferrovie|ferrovias
+mates|maths|matematica|matemática

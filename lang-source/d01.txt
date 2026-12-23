@@ -1,0 +1,342 @@
+#eu-capitals
+¿Es la capital de un país europeo?|Est la capitale d’un pays européen ?|È la capitale di un paese europeo?|É a capital de um país europeu?
+Eslovenia|Slovénie|Slovenia|Eslovênia
+Zúrich|Zurich|Zurigo|Zurique
+Capital: Berna|Capitale : Berne|Capitale: Berna|Capital: Berna
+Capital: Ankara|Capitale : Ankara|Capitale: Ankara|Capital: Ancara
+Amberes|Anvers|Anversa|Antuérpia
+Capital: Bruselas|Capitale : Bruxelles|Capitale: Bruxelles|Capital: Bruxelas
+Ginebra|Genève|Ginevra|Genebra
+Macedonia del Norte|Macédoine du Nord|Macedonia del Nord|Macedônia do Norte
+Capital: Zagreb|Capitale : Zagreb|Capitale: Zagabria|Capital: Zagreb
+Albania|Albanie|Albania|Albânia
+#mammals
+¿Es un mamífero?|Est un mammifère ?|È un mammifero?|É um mamífero?
+Ornitorrinco|Ornithorynque|Ornitorinco|Ornitorrinco
+Pone huevos, pero es un mamífero|Pond des œufs, mais c’est un mammifère|Depone uova, ma è un mammifero|Põe ovos, mas é um mamífero
+Equidna|Échidné|Echidna|Equidna
+Tiburón ballena|Requin-baleine|Squalo balena|Tubarão-baleia
+El pez más grande del mundo|Le plus grand poisson du monde|Il pesce più grande del mondo|O maior peixe do mundo
+Narval|Narval|Narvalo|Narval
+Anfibio|Amphibien|Anfibio|Anfíbio
+Armadillo|Tatou|Armadillo|Tatu
+Caballito de mar|Hippocampe|Cavalluccio marino|Cavalo-marinho
+Pez|Poisson|Pesce|Peixe
+Manatí|Lamantin|Lamantino|Peixe-boi
+Alón volador|Grondin volant|Pesce civetta|Coió
+Zorro volador|Roussette|Volpe volante|Raposa-voadora
+Un tipo de murciélago|Une sorte de chauve-souris|Un tipo di pipistrello|Um tipo de morcego
+Pepino de mar|Concombre de mer|Cetriolo di mare|Pepino-do-mar
+Pariente de las estrellas de mar|Cousin des étoiles de mer|Parente delle stelle marine|Parente das estrelas-do-mar
+#primes
+¿Es un número primo?|Est un nombre premier ?|È un numero primo?|É um número primo?
+El único primo par|Le seul nombre premier pair|L’unico primo pari|O único primo par
+No es primo por definición|Pas premier par définition|Non è primo per definizione|Não é primo por definição
+#mediterranean
+¿Tiene costa en el Mediterráneo?|Est bordé par la Méditerranée ?|Si affaccia sul Mediterraneo?|Tem costa no Mediterrâneo?
+España|Espagne|Spagna|Espanha
+Solo costa atlántica|Côte atlantique seulement|Solo costa atlantica|Só costa atlântica
+Egipto|Égypte|Egitto|Egito
+Croacia|Croatie|Croazia|Croácia
+El Adriático forma parte del Mediterráneo|L’Adriatique fait partie de la Méditerranée|L’Adriatico fa parte del Mediterraneo|O Adriático faz parte do Mediterrâneo
+Suiza|Suisse|Svizzera|Suíça
+Sin salida al mar|Sans accès à la mer|Senza sbocco sul mare|Sem saída para o mar
+Líbano|Liban|Libano|Líbano
+Bulgaria|Bulgarie|Bulgaria|Bulgária
+Costa en el mar Negro|Côte sur la mer Noire|Costa sul Mar Nero|Costa no mar Negro
+Corta costa adriática|Petite côte adriatique|Breve costa adriatica|Pequena costa no Adriático
+Jordania|Jordanie|Giordania|Jordânia
+Solo en el mar Rojo|Seulement sur la mer Rouge|Solo sul Mar Rosso|Só no mar Vermelho
+Marruecos|Maroc|Marocco|Marrocos
+#shakespeare
+¿Es una obra de William Shakespeare?|Est une pièce de William Shakespeare ?|È un’opera di William Shakespeare?|É uma peça de William Shakespeare?
+La tempestad|La Tempête|La tempesta|A Tempestade
+El rey Lear|Le Roi Lear|Re Lear|Rei Lear
+El sueño de una noche de verano|Le Songe d’une nuit d’été|Sogno di una notte di mezza estate|Sonho de uma Noite de Verão
+La trágica historia del doctor Fausto|Docteur Faust|La tragica storia del Dottor Faust|Doutor Fausto
+Los bandidos|Les Brigands|I masnadieri|Os Bandoleiros
+Esperando a Godot|En attendant Godot|Aspettando Godot|Esperando Godot
+Guillermo Tell|Guillaume Tell|Guglielmo Tell|Guilherme Tell
+#eu-members
+¿Es miembro de la Unión Europea?|Est membre de l’Union européenne ?|È membro dell’Unione europea?|É membro da União Europeia?
+Austria|Autriche|Austria|Áustria
+Noruega|Norvège|Norvegia|Noruega
+En el EEE, pero no en la UE|Dans l’EEE, mais pas dans l’UE|Nel SEE, ma non nell’UE|No EEE, mas não na UE
+Polonia|Pologne|Polonia|Polônia
+Irlanda|Irlande|Irlanda|Irlanda
+Reino Unido|Royaume-Uni|Regno Unito|Reino Unido
+Salió en 2020|Sorti en 2020|Uscito nel 2020|Saiu em 2020
+Islandia|Islande|Islanda|Islândia
+Chipre|Chypre|Cipro|Chipre
+Serbia|Serbie|Serbia|Sérvia
+País candidato|Pays candidat|Paese candidato|País candidato
+Estonia|Estonie|Estonia|Estônia
+#flightless
+¿Es un ave que no puede (o no podía) volar?|Est un oiseau qui ne peut (ou ne pouvait) pas voler ?|È un uccello che non può (o non poteva) volare?|É uma ave que não pode (ou não podia) voar?
+Avestruz|Autruche|Struzzo|Avestruz
+Pingüino|Manchot|Pinguino|Pinguim
+Casuario|Casoar|Casuario|Casuar
+Extinto|Éteint|Estinto|Extinto
+Pavo real|Paon|Pavone|Pavão
+Albatros|Albatros|Albatro|Albatroz
+Colibrí|Colibri|Colibrì|Beija-flor
+Búho|Hibou|Gufo|Coruja
+#noble-gases
+¿Es un gas noble?|Est un gaz noble ?|È un gas nobile?|É um gás nobre?
+Hidrógeno|Hydrogène|Idrogeno|Hidrogênio
+Nitrógeno|Azote|Azoto|Nitrogênio
+Oxígeno|Oxygène|Ossigeno|Oxigênio
+Cloro|Chlore|Cloro|Cloro
+Flúor|Fluor|Fluoro|Flúor
+#paris-2024
+¿Fue deporte olímpico en los Juegos de París 2024?|Était un sport olympique aux Jeux de Paris 2024 ?|Era uno sport olimpico ai Giochi di Parigi 2024?|Foi esporte olímpico nos Jogos de Paris 2024?
+Debut olímpico en 2024|Débuts olympiques en 2024|Debutto olimpico nel 2024|Estreia olímpica em 2024
+Vuelve en 2028|De retour en 2028|Torna nel 2028|Volta em 2028
+Debuta en 2028|Débuts en 2028|Debutta nel 2028|Estreia em 2028
+Rugby 7|Rugby à sept|Rugby a 7|Rugby de sete
+Solo en Tokio 2021|Seulement à Tokyo 2021|Solo a Tokyo 2021|Só em Tóquio 2021
+No en 2024, vuelve en 2028|Pas en 2024, de retour en 2028|Non nel 2024, torna nel 2028|Não em 2024, volta em 2028
+Surf
+Celebrado en Tahití|Disputé à Tahiti|Disputato a Tahiti|Disputado no Taiti
+Tenis de mesa|Tennis de table|Tennistavolo|Tênis de mesa
+#germany-neighbours
+¿Limita con Francia (incluidos sus territorios de ultramar)?|Est voisin de la France (outre-mer compris) ?|Confina con la Francia (oltremare incluso)?|Faz fronteira com a França (incluindo o ultramar)?
+Luxemburgo|Luxembourg|Lussemburgo|Luxemburgo
+Brasil|Brésil|Brasile|Brasil
+En la Guayana Francesa|En Guyane française|Nella Guyana francese|Na Guiana Francesa
+No confundir con la Guayana Francesa|À ne pas confondre avec la Guyane française|Da non confondere con la Guyana francese|Não confundir com a Guiana Francesa
+#van-gogh
+¿Es un cuadro de Vincent van Gogh?|Est un tableau de Vincent van Gogh ?|È un quadro di Vincent van Gogh?|É um quadro de Vincent van Gogh?
+La noche estrellada|La Nuit étoilée|Notte stellata|A Noite Estrelada
+Los girasoles|Les Tournesols|I girasoli|Os Girassóis
+Los comedores de patatas|Les Mangeurs de pommes de terre|I mangiatori di patate|Os Comedores de Batata
+Terraza de café por la noche|Terrasse du café le soir|Terrazza del caffè la sera|Terraço do Café à Noite
+Trigal con cuervos|Champ de blé aux corbeaux|Campo di grano con volo di corvi|Campo de Trigo com Corvos
+El dormitorio en Arlés|La Chambre à Arles|La camera di Vincent ad Arles|Quarto em Arles
+La última cena|La Cène|L’Ultima Cena|A Última Ceia
+La Libertad guiando al pueblo|La Liberté guidant le peuple|La Libertà che guida il popolo|A Liberdade Guiando o Povo
+El caminante sobre el mar de nubes|Le Voyageur contemplant une mer de nuages|Viandante sul mare di nebbia|Caminhante sobre o Mar de Névoa
+La gran ola de Kanagawa|La Grande Vague de Kanagawa|La grande onda di Kanagawa|A Grande Onda de Kanagawa
+#elements
+¿Es un elemento químico?|Est un élément chimique ?|È un elemento chimico?|É um elemento químico?
+Aleación de cobre y estaño|Alliage de cuivre et d’étain|Lega di rame e stagno|Liga de cobre e estanho
+Latón|Laiton|Ottone|Latão
+Aleación de cobre y zinc|Alliage de cuivre et de zinc|Lega di rame e zinco|Liga de cobre e zinco
+Titanio|Titane|Titanio|Titânio
+Acero|Acier|Acciaio|Aço
+Aleación de hierro y carbono|Alliage de fer et de carbone|Lega di ferro e carbonio|Liga de ferro e carbono
+Mercurio|Mercure|Mercurio|Mercúrio
+Wolframio|Tungstène|Tungsteno|Tungstênio
+Platino|Platine|Platino|Platina
+Roca|Roche|Roccia|Rocha
+Silicio|Silicium|Silicio|Silício
+Cuarzo|Quartz|Quarzo|Quartzo
+Mineral (dióxido de silicio)|Minéral (dioxyde de silicium)|Minerale (biossido di silicio)|Mineral (dióxido de silício)
+#bigger-than-germany
+¿Es más grande que Alemania (unos 357.600 km²)?|Est plus grand que l’Allemagne (env. 357 600 km²) ?|È più grande della Germania (circa 357.600 km²)?|É maior que a Alemanha (cerca de 357.600 km²)?
+Francia|France|Francia|França
+Italia|Italie|Italia|Itália
+^
+Suecia|Suède|Svezia|Suécia
+Finlandia|Finlande|Finlandia|Finlândia
+Nueva Zelanda|Nouvelle-Zélande|Nuova Zelanda|Nova Zelândia
+Irak|Irak|Iraq|Iraque
+#nobel
+¿Recibió un Premio Nobel?|A reçu un prix Nobel ?|Ha ricevuto un premio Nobel?|Recebeu um Prêmio Nobel?
+Física 1921|Physique 1921|Fisica 1921|Física 1921
+Dos veces: 1903 y 1911|Deux fois : 1903 et 1911|Due volte: 1903 e 1911|Duas vezes: 1903 e 1911
+Paz 2009|Paix 2009|Pace 2009|Paz 2009
+Nominado varias veces, nunca premiado|Nommé plusieurs fois, jamais récompensé|Candidato più volte, mai premiato|Indicado várias vezes, nunca premiado
+Literatura 2016|Littérature 2016|Letteratura 2016|Literatura 2016
+Paz 1993|Paix 1993|Pace 1993|Paz 1993
+Literatura 1929|Littérature 1929|Letteratura 1929|Literatura 1929
+León Tolstói|Léon Tolstoï|Lev Tolstoj|Liev Tolstói
+Paz 2014|Paix 2014|Pace 2014|Paz 2014
+#brass
+¿Es un instrumento de viento metal?|Est un cuivre ?|È un ottone (strumento)?|É um instrumento de metal?
+Trompeta|Trompette|Tromba|Trompete
+Trombón|Trombone|Trombone|Trombone
+Saxofón|Saxophone|Sassofono|Saxofone
+Viento madera (lengüeta)|Bois (à anche)|Legno (ad ancia)|Madeira (palheta)
+Flauta travesera|Flûte traversière|Flauto traverso|Flauta transversal
+Viento madera|Bois|Legno|Madeira
+Trompa|Cor d’harmonie|Corno|Trompa
+Clarinete|Clarinette|Clarinetto|Clarinete
+Fliscorno|Bugle|Flicorno|Flugelhorn
+Fagot|Basson|Fagotto|Fagote
+#southern-hemisphere
+¿Está en el hemisferio sur?|Est dans l’hémisphère sud ?|È nell’emisfero australe?|Fica no Hemisfério Sul?
+Ciudad del Cabo|Le Cap|Città del Capo|Cidade do Cabo
+Singapur|Singapour|Singapore|Singapura
+aprox. 1° norte|env. 1° nord|circa 1° nord|cerca de 1° norte
+aprox. 1° sur|env. 1° sud|circa 1° sud|cerca de 1° sul
+aprox. 6° sur|env. 6° sud|circa 6° sud|cerca de 6° sul
+Ciudad de México|Mexico|Città del Messico|Cidade do México
+aprox. 5° norte|env. 5° nord|circa 5° nord|cerca de 5° norte
+El Cairo|Le Caire|Il Cairo|Cairo
+#dog-breeds
+¿Es una raza de perro?|Est une race de chien ?|È una razza di cane?|É uma raça de cachorro?
+Casi nunca ladra|N’aboie presque jamais|Non abbaia quasi mai|Quase nunca late
+Gato|Chat|Gatto|Gato
+Su pelo parece una fregona|Son pelage ressemble à une serpillière|Il suo pelo sembra un mocio|Seu pelo parece um esfregão
+Caballo|Cheval|Cavallo|Cavalo
+Perro mexicano sin pelo|Chien nu mexicain|Cane nudo messicano|Cão mexicano sem pelo
+Lipizzano|Lipizzan|Lipizzano|Lipizzano
+Gato sin cola|Chat sans queue|Gatto senza coda|Gato sem cauda
+#programming
+¿Es un lenguaje de programación?|Est un langage de programmation ?|È un linguaggio di programmazione?|É uma linguagem de programação?
+Lenguaje de marcado|Langage de balisage|Linguaggio di markup|Linguagem de marcação
+Hoja de cálculo|Tableur|Foglio di calcolo|Planilha
+Sistema operativo|Système d’exploitation|Sistema operativo|Sistema operacional
+Editor de imágenes|Logiciel de retouche|Programma di fotoritocco|Editor de imagens
+=
+#tom-hanks
+¿Es Tom Hanks el protagonista?|Tom Hanks y joue-t-il le rôle principal ?|Tom Hanks è il protagonista?|Tom Hanks é o protagonista?
+Náufrago|Seul au monde|Cast Away|Náufrago
+Salvar al soldado Ryan|Il faut sauver le soldat Ryan|Salvate il soldato Ryan|O Resgate do Soldado Ryan
+La terminal|Le Terminal|The Terminal|O Terminal
+#italian-islands
+¿Pertenece a Italia?|Appartient à l’Italie ?|Appartiene all’Italia?|Pertence à Itália?
+Sicilia|Sicile|Sicilia|Sicília
+Córcega|Corse|Corsica|Córsega
+Cerdeña|Sardaigne|Sardegna|Sardenha
+Creta|Crète|Creta|Creta
+Grecia|Grèce|Grecia|Grécia
+País independiente|Pays indépendant|Paese indipendente|País independente
+#german-companies
+¿Es una empresa alemana?|Est une entreprise allemande ?|È un’azienda tedesca?|É uma empresa alemã?
+Países Bajos|Pays-Bas|Paesi Bassi|Países Baixos
+#marvel
+¿Es un superhéroe de Marvel?|Est un super-héros Marvel ?|È un supereroe Marvel?|É um super-herói da Marvel?
+#africa
+¿Está en África?|Est en Afrique ?|Si trova in Africa?|Fica na África?
+Madagascar
+Yemen|Yémen|Yemen|Iêmen
+Asia;asiático|Asie;asiatique|Asia;asiatico|Ásia;asiático
+Etiopía|Éthiopie|Etiopia|Etiópia
+Sudamérica;América del Sur;Suramérica|Amérique du Sud|Sud America;America del Sud;Sudamerica;America meridionale|América do Sul
+Jordania|Jordanie|Giordania|Jordânia
+Papúa Nueva Guinea|Papouasie-Nouvelle-Guinée|Papua Nuova Guinea|Papua-Nova Guiné
+Oceanía|Océanie|Oceania|Oceania
+#bones
+¿Es un hueso del cuerpo humano?|Est un os du corps humain ?|È un osso del corpo umano?|É um osso do corpo humano?
+Fémur|Fémur|Femore|Fêmur
+Estribo|Étrier|Staffa|Estribo
+El hueso más pequeño|Le plus petit os|L’osso più piccolo|O menor osso
+Bíceps|Biceps|Bicipite|Bíceps
+Músculo|Muscle|Muscolo|Músculo
+Clavícula|Clavicule|Clavicola|Clavícula
+Tendón de Aquiles|Tendon d’Achille|Tendine d’Achille|Tendão de Aquiles
+Tendón|Tendon|Tendine|Tendão
+Cúbito|Ulna (cubitus)|Ulna|Ulna
+Rótula|Rotule|Rotula|Patela
+Arteria principal|Artère principale|Arteria principale|Artéria principal
+Diafragma|Diaphragme|Diaframma|Diafragma
+Tibia|Tibia|Tibia|Tíbia
+Amígdalas|Amygdales|Tonsille|Amígdalas
+Tejido linfático|Tissu lymphatique|Tessuto linfatico|Tecido linfático
+#italian-dishes
+¿Es un plato italiano?|Est un plat italien ?|È un piatto italiano?|É um prato italiano?
+Ternera con salsa de atún|Veau à la sauce au thon|Vitello con salsa di tonno|Vitela com molho de atum
+Sopa de pan de la Toscana|Soupe au pain de Toscane|Zuppa di pane toscana|Sopa de pão da Toscana
+Bolas de arroz rellenas|Boules de riz farcies|Palline di riso ripiene|Bolinhos de arroz recheados
+Balcanes|Balkans|Balcani|Bálcãs
+Ensalada de pan de la Toscana|Salade de pain de Toscane|Insalata di pane toscana|Salada de pão da Toscana
+#constellations
+¿Es una constelación?|Est une constellation ?|È una costellazione?|É uma constelação?
+Osa Mayor|Grande Ourse|Orsa Maggiore|Ursa Maior
+Casiopea|Cassiopée|Cassiopea|Cassiopeia
+Estrella|Étoile|Stella|Estrela
+Constelación (y galaxia)|Constellation (et galaxie)|Costellazione (e galassia)|Constelação (e galáxia)
+Pléyades|Pléiades|Pleiadi|Plêiades
+Cúmulo estelar|Amas d’étoiles|Ammasso stellare|Aglomerado estelar
+Escorpio|Scorpion|Scorpione|Escorpião
+Vía Láctea|Voie lactée|Via Lattea|Via Láctea
+Galaxia|Galaxie|Galassia|Galáxia
+Estrella Polar|Étoile polaire|Stella Polare|Estrela Polar
+Cisne|Cygne|Cigno|Cisne
+Betelgeuse|Bételgeuse|Betelgeuse|Betelgeuse
+#seven-wonders
+¿Es una de las siete maravillas del mundo antiguo?|Est l’une des sept merveilles du monde antique ?|È una delle sette meraviglie del mondo antico?|É uma das sete maravilhas do mundo antigo?
+Pirámides de Guiza|Pyramides de Gizeh|Piramidi di Giza|Pirâmides de Gizé
+Jardines colgantes de Babilonia|Jardins suspendus de Babylone|Giardini pensili di Babilonia|Jardins Suspensos da Babilônia
+Coloso de Rodas|Colosse de Rhodes|Colosso di Rodi|Colosso de Rodes
+Faro de Alejandría|Phare d’Alexandrie|Faro di Alessandria|Farol de Alexandria
+Mausoleo de Halicarnaso|Mausolée d’Halicarnasse|Mausoleo di Alicarnasso|Mausoléu de Halicarnasso
+Templo de Artemisa en Éfeso|Temple d’Artémis à Éphèse|Tempio di Artemide a Efeso|Templo de Ártemis em Éfeso
+Estatua de Zeus en Olimpia|Statue de Zeus à Olympie|Statua di Zeus a Olimpia|Estátua de Zeus em Olímpia
+Coliseo|Colisée|Colosseo|Coliseu
+Acrópolis|Acropole|Acropoli|Acrópole
+Gran Muralla China|Grande Muraille de Chine|Grande Muraglia cinese|Muralha da China
+#oceans
+¿No tiene salida al mar?|N’a aucun accès à la mer ?|È senza sbocco sul mare?|Não tem saída para o mar?
+Bolivia|Bolivie|Bolivia|Bolívia
+Aun así tiene marina|A quand même une marine|Ha comunque una marina|Mesmo assim tem marinha
+Camboya|Cambodge|Cambogia|Camboja
+Bosnia y Herzegovina|Bosnie-Herzégovine|Bosnia ed Erzegovina|Bósnia e Herzegovina
+Unos 20 km de costa|Environ 20 km de côte|Circa 20 km di costa|Cerca de 20 km de costa
+Ruanda|Rwanda|Ruanda|Ruanda
+Moldavia|Moldavie|Moldavia|Moldávia
+Unos cientos de metros de Danubio, pero no mar|Quelques centaines de mètres de Danube, mais pas de mer|Qualche centinaio di metri di Danubio, ma niente mare|Algumas centenas de metros de Danúbio, mas sem mar
+Armenia|Arménie|Armenia|Armênia
+Unos 47 km de costa|Environ 47 km de côte|Circa 47 km di costa|Cerca de 47 km de costa
+#flag-colours
+¿Qué color ocupa la mayor parte de la bandera?|Quelle couleur occupe la plus grande partie du drapeau ?|Quale colore occupa la maggior parte della bandiera?|Que cor ocupa a maior parte da bandeira?
+Rojo;roja;colorado;granate|Rouge;rouge foncé;bordeaux|Rosso;rossa|Vermelho;vermelha;encarnado
+Amarillo;amarilla;dorado|Jaune;doré;or|Giallo;gialla;oro|Amarelo;amarela;dourado
+Verde|Vert;verte|Verde|Verde
+Azul;celeste|Bleu;bleue;bleu clair;bleu ciel|Blu;azzurro;celeste;azzurra|Azul;azul-claro
+Blanco;blanca|Blanc;blanche|Bianco;bianca|Branco;branca
+Negro;negra|Noir;noire|Nero;nera|Preto;preta;negro
+Arabia Saudí|Arabie saoudite|Arabia Saudita|Arábia Saudita
+Turquía|Turquie|Turchia|Turquia
+#cartoon-colours
+¿Cuál es el color principal del personaje?|Quelle est la couleur principale du personnage ?|Qual è il colore principale del personaggio?|Qual é a cor principal do personagem?
+Morado;violeta;púrpura;lila;malva|Violet;mauve;lilas;pourpre;violette|Viola;lilla;porpora;violetto|Roxo;roxa;violeta;lilás;púrpura
+Rosa;rosado;rosada|Rose|Rosa|Rosa;cor-de-rosa;cor de rosa
+Pitufo|Schtroumpf|Puffo|Smurf
+La Pantera Rosa|La Panthère rose|La Pantera Rosa|A Pantera Cor-de-Rosa
+La rana Gustavo|Kermit la grenouille|Kermit la rana|Caco, o Sapo
+Sonic
+Barney (el dinosaurio)|Barney (le dinosaure)|Barney (il dinosauro)|Barney (o dinossauro)
+Monstruo de las galletas|Macaron le glouton|Cookie Monster|Come-Come
+#gem-colours
+¿De qué color es normalmente esta gema?|De quelle couleur est généralement cette pierre ?|Di che colore è di solito questa gemma?|De que cor é normalmente esta gema?
+Rubí|Rubis|Rubino|Rubi
+Zafiro|Saphir|Zaffiro|Safira
+Esmeralda|Émeraude|Smeraldo|Esmeralda
+Citrino|Citrine|Quarzo citrino|Citrino
+Lapislázuli|Lapis-lazuli|Lapislazzuli|Lápis-lazúli
+Ámbar|Ambre|Ambra|Âmbar
+Perla|Perle|Perla|Pérola
+Cuarzo rosa|Quartz rose|Quarzo rosa|Quartzo rosa
+#flower-colours
+¿De qué color es normalmente la flor?|De quelle couleur est généralement la fleur ?|Di che colore è di solito il fiore?|De que cor é normalmente a flor?
+Girasol|Tournesol|Girasole|Girassol
+Lavanda|Lavande|Lavanda|Lavanda
+Amapola|Coquelicot|Papavero|Papoula
+Edelweiss|Edelweiss|Stella alpina|Edelweiss
+Aciano|Bleuet|Fiordaliso|Centáurea-azul
+Diente de león|Pissenlit|Tarassaco|Dente-de-leão
+Nomeolvides|Myosotis|Nontiscordardimé|Miosótis
+Caléndula|Souci|Calendula|Calêndula
+Campanilla de invierno|Perce-neige|Bucaneve|Galanto
+Flor de cerezo|Fleur de cerisier|Fiore di ciliegio|Flor de cerejeira
+Lila (flor)|Lilas|Lillà|Lilás (flor)
+#continent-countries
+¿En qué continente está el país?|Sur quel continent se trouve le pays ?|In quale continente si trova il paese?|Em que continente fica o país?
+Europa|Europe|Europa|Europa
+África|Afrique|Africa|África
+Norteamérica;América del Norte;América Central;Centroamérica|Amérique du Nord;Amérique centrale|Nord America;America del Nord;Nordamerica;America settentrionale;America Centrale|América do Norte;América Central
+Centroamérica forma parte de Norteamérica|L’Amérique centrale fait partie de l’Amérique du Nord|L’America Centrale fa parte del Nord America|A América Central faz parte da América do Norte
+Isla del Caribe|Île des Caraïbes|Isola dei Caraibi|Ilha do Caribe
+Comoras|Comores|Comore|Comores
+#continent-cities
+¿En qué continente está la ciudad?|Sur quel continent se trouve la ville ?|In quale continente si trova la città?|Em que continente fica a cidade?
+^
+Canadá|Canada|Canada|Canadá
+Taskent|Tachkent|Tashkent|Tashkent
+Uzbekistán|Ouzbékistan|Uzbekistan|Uzbequistão
+Fiyi|Fidji|Figi|Fiji
+Karachi|Karachi|Karachi|Karachi
+Nicaragua, Centroamérica forma parte de Norteamérica|Nicaragua, l’Amérique centrale fait partie de l’Amérique du Nord|Nicaragua, l’America Centrale fa parte del Nord America|Nicarágua, a América Central faz parte da América do Norte

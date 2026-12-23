@@ -1,0 +1,627 @@
+#n-sidekicks
+¿Cómo se llama el compañero?|Comment s’appelle le compagnon ?|Come si chiama il compagno?|Como se chama o companheiro?
+Ayudante de Batman|Acolyte de Batman|Spalla di Batman|Ajudante do Batman
+Amigo de Sherlock Holmes|Ami de Sherlock Holmes|Amico di Sherlock Holmes|Amigo de Sherlock Holmes
+Escudero de don Quijote|Écuyer de Don Quichotte|Scudiero di Don Chisciotte|Escudeiro de Dom Quixote
+Mejor amigo de Astérix|Meilleur ami d’Astérix|Migliore amico di Asterix|Melhor amigo do Asterix
+Lechuza de Harry Potter|Chouette de Harry Potter|Civetta di Harry Potter|Coruja de Harry Potter
+Perro de Mickey|Chien de Mickey|Cane di Topolino|Cachorro do Mickey
+Fox terrier blanco de Tintín|Fox-terrier blanc de Tintin|Fox terrier bianco di Tintin|Fox terrier branco de Tintim
+Milú|Milou|Milù|Milu
+Caballo de Pippi Calzaslargas|Cheval de Fifi Brindacier|Cavallo di Pippi Calzelunghe|Cavalo da Píppi Meialonga
+Pequeño Tío|Oncle Alfred;Petit Bonhomme|Zietto|Tio Alfredo;Pequeno Tio
+Amigo parlanchín de Shrek|Ami bavard de Shrek|Amico chiacchierone di Shrek|Amigo tagarela do Shrek
+Asno;burro|L’Âne;âne|Ciuchino;asino|Burro
+Compañero fiel de Frodo|Compagnon fidèle de Frodon|Compagno fedele di Frodo|Companheiro fiel de Frodo
+Sam (Samsagaz Gamyi);Sam;Samsagaz|Sam (Samsagace Gamegie);Sam;Samsagace|Sam (Samvise Gamgee);Sam;Samvise|Sam (Samwise Gamgee);Sam
+Hermano de sangre de Winnetou|Frère de sang de Winnetou|Fratello di sangue di Winnetou|Irmão de sangue de Winnetou
+#n-villains
+¿Quién es el archienemigo?|Qui est l’ennemi juré ?|Chi è l’acerrimo nemico?|Quem é o arqui-inimigo?
+Capitán Garfio;Garfio|Capitaine Crochet;Crochet|Capitan Uncino;Uncino|Capitão Gancho;Gancho
+Simba (El rey león)|Simba (Le Roi lion)|Simba (Il re leone)|Simba (O Rei Leão)
+Tom (el gato)|Tom (le chat)|Tom (il gatto)|Tom (o gato)
+#n-us-state-places
+¿En qué estado de EE. UU. está?|Dans quel État américain est-ce ?|In quale Stato degli USA si trova?|Em que estado dos EUA fica?
+Sobre todo en Wyoming|Surtout dans le Wyoming|Soprattutto in Wyoming|Principalmente em Wyoming
+#n-institution-seats
+¿En qué ciudad tiene su sede?|Dans quelle ville est son siège ?|In quale città ha sede?|Em que cidade fica a sede?
+Sede de las Naciones Unidas|Siège des Nations unies|Sede delle Nazioni Unite|Sede das Nações Unidas
+Corte Penal Internacional|Cour pénale internationale|Corte penale internazionale|Tribunal Penal Internacional
+La Haya|La Haye|L’Aia|Haia
+Tribunal Constitucional alemán|Cour constitutionnelle allemande|Corte costituzionale tedesca|Tribunal Constitucional alemão
+Banco Mundial|Banque mondiale|Banca mondiale|Banco Mundial
+Organización Mundial de la Salud|Organisation mondiale de la santé|Organizzazione mondiale della sanità|Organização Mundial da Saúde
+#n-company-hq
+¿Dónde tiene su sede la empresa?|Où se trouve le siège de l’entreprise ?|Dove ha sede l’azienda?|Onde fica a sede da empresa?
+=
+Registrada en Colonia, base en Fráncfort|Enregistrée à Cologne, base à Francfort|Registrata a Colonia, base a Francoforte|Registrada em Colônia, base em Frankfurt
+=
+#n-footballer-countries
+¿Con qué país jugó esta leyenda del fútbol?|Pour quel pays cette légende du foot a-t-elle joué ?|Per quale paese ha giocato questa leggenda del calcio?|Por que país jogou esta lenda do futebol?
+Zinedine Zidane
+Luego también algunos partidos con España|Plus tard aussi quelques matchs pour l’Espagne|Poi anche qualche partita per la Spagna|Depois também alguns jogos pela Espanha
+#n-trophies
+¿En qué deporte se disputa?|Dans quel sport se dispute-t-il ?|In quale sport si disputa?|Em que esporte é disputado?
+Ciclismo|Cyclisme;vélo|Ciclismo|Ciclismo
+Vela|Voile|Vela|Vela;iatismo
+Torneo de los Cuatro Trampolines|Tournée des quatre tremplins|Torneo dei quattro trampolini|Torneio dos Quatro Trampolins
+24 Horas de Le Mans|24 Heures du Mans|24 Ore di Le Mans|24 Horas de Le Mans
+#n-animal-products
+¿De qué animal procede?|De quel animal cela vient-il ?|Da quale animale proviene?|De que animal vem?
+Caviar auténtico|Vrai caviar|Vero caviale|Caviar verdadeiro
+Esturión|Esturgeon|Storione|Esturjão
+Ámbar gris (para perfumes)|Ambre gris (pour parfums)|Ambra grigia (per profumi)|Âmbar cinza (para perfumes)
+Cachalote;ballena|Cachalot;baleine|Capodoglio;balena|Cachalote;baleia
+Miel|Miel|Miele|Mel
+Abeja|Abeille|Ape|Abelha
+Cachemira|Cachemire|Cashmere|Caxemira
+Cabra|Chèvre|Capra|Cabra;bode
+Seda|Soie|Seta|Seda
+Gusano de seda|Ver à soie|Baco da seta|Bicho-da-seda
+Lana de angora|Laine angora|Lana d’angora|Lã angorá
+Conejo|Lapin|Coniglio|Coelho
+Oca;ganso|Oie|Oca|Ganso
+Jamón de Parma|Jambon de Parme|Prosciutto di Parma|Presunto de Parma
+Perla natural|Perle naturelle|Perla naturale|Pérola natural
+Molusco;ostra;almeja;mejillón|Mollusque;huître;coquillage;moule|Mollusco;ostrica;conchiglia;vongola;cozza|Molusco;ostra;concha;mexilhão
+Lanolina (grasa de la lana)|Lanoline (graisse de laine)|Lanolina (grasso della lana)|Lanolina (gordura da lã)
+Oveja|Mouton;brebis|Pecora|Ovelha;carneiro
+#n-desserts
+¿De qué país es este postre?|De quel pays vient ce dessert ?|Da quale paese viene questo dolce?|De que país é esta sobremesa?
+Strudel de manzana|Strudel aux pommes|Strudel di mele|Strudel de maçã
+Tarta Selva Negra|Forêt-noire|Torta Foresta Nera|Bolo Floresta Negra
+#n-founders
+¿Quién fundó la empresa (basta una persona)?|Qui a fondé cette entreprise (une personne suffit) ?|Chi ha fondato l’azienda (basta una persona)?|Quem fundou a empresa (basta uma pessoa)?
+=
+=
+#n-vehicles
+¿Cómo se llama el vehículo o la nave?|Comment s’appelle le véhicule ou le vaisseau ?|Come si chiama il veicolo o la nave?|Como se chama o veículo ou a nave?
+Nave de Han Solo|Vaisseau de Han Solo|Astronave di Han Solo|Nave de Han Solo
+Halcón Milenario|Faucon Millenium|Millennium Falcon|Millennium Falcon;Falcão Milenar
+Nave del capitán Kirk|Vaisseau du capitaine Kirk|Astronave del capitano Kirk|Nave do capitão Kirk
+Coche de Batman|Voiture de Batman|Auto di Batman|Carro do Batman
+Batmóvil|Batmobile|Batmobile|Batmóvel
+Máquina del tiempo de «Regreso al futuro»|Machine à voyager de « Retour vers le futur »|Macchina del tempo di «Ritorno al futuro»|Máquina do tempo de “De Volta para o Futuro”
+Submarino del capitán Nemo|Sous-marin du capitaine Nemo|Sottomarino del capitano Nemo|Submarino do capitão Nemo
+Barco de Jack Sparrow|Navire de Jack Sparrow|Nave di Jack Sparrow|Navio de Jack Sparrow
+Nave insignia de Colón|Navire amiral de Christophe Colomb|Nave ammiraglia di Colombo|Nau capitânia de Colombo
+Barco de investigación de Darwin|Navire de recherche de Darwin|Nave di ricerca di Darwin|Navio de pesquisa de Darwin
+Módulo lunar del Apolo 11|Module lunaire d’Apollo 11|Modulo lunare dell’Apollo 11|Módulo lunar da Apollo 11
+Barco de los peregrinos (1620)|Navire des pères pèlerins (1620)|Nave dei Padri Pellegrini (1620)|Navio dos peregrinos (1620)
+Máquina del tiempo de Doctor Who|Machine à voyager de Doctor Who|Macchina del tempo di Doctor Who|Máquina do tempo de Doctor Who
+#n-island-owners
+¿A qué país pertenece la isla o el archipiélago?|À quel pays appartient l’île ou l’archipel ?|A quale paese appartiene l’isola o l’arcipelago?|A que país pertence a ilha ou o arquipélago?
+=
+Zanzíbar|Zanzibar|Zanzibar|Zanzibar
+Tasmania|Tasmanie|Tasmania|Tasmânia
+Islas Malvinas|Îles Malouines|Isole Falkland|Ilhas Malvinas
+^
+Reclamadas por Argentina|Revendiquées par l’Argentine|Rivendicate dall’Argentina|Reivindicadas pela Argentina
+Sajalín|Sakhaline|Sachalin|Sacalina
+#n-builders
+¿Qué pueblo o civilización lo construyó?|Quel peuple ou quelle civilisation l’a construit ?|Quale popolo o civiltà lo ha costruito?|Que povo ou civilização construiu isto?
+Incas;inca|Incas;inca|Inca|Incas;inca
+Romanos;romano;Roma|Romains;romain|Romani;romano|Romanos;romano
+Griegos;griego|Grecs;grec|Greci;greco|Gregos;grego
+Egipcios;egipcio|Égyptiens;égyptien|Egizi;egizio;egiziani|Egípcios;egípcio
+Aztecas;azteca;mexicas|Aztèques;aztèque|Aztechi;azteco|Astecas;asteca
+Moros;árabes;musulmanes;nazaríes|Maures;Arabes;musulmans;Nasrides|Mori;arabi;musulmani;nasridi|Mouros;árabes;muçulmanos;nacéridas
+Nabateos|Nabatéens|Nabatei|Nabateus
+Persas;persa|Perses;perse|Persiani;persiano|Persas;persa
+Bizantinos;bizantino|Byzantins;byzantin|Bizantini;bizantino|Bizantinos;bizantino
+#n-old-currencies
+¿Cuál era la moneda antes del euro?|Quelle était la monnaie avant l’euro ?|Qual era la moneta prima dell’euro?|Qual era a moeda antes do euro?
+Marco alemán;marco|Deutsche Mark;mark;mark allemand|Marco tedesco;marco|Marco alemão;marco
+Franco francés;franco|Franc français;franc|Franco francese;franco|Franco francês;franco
+Dracma|Drachme|Dracma|Dracma
+Florín;florín neerlandés|Florin;florin néerlandais|Fiorino;fiorino olandese|Florim;florim holandês
+Libra irlandesa;libra|Livre irlandaise;livre|Sterlina irlandese;sterlina|Libra irlandesa;libra
+#n-parliaments
+¿Cómo se llama el parlamento (o su cámara principal)?|Comment s’appelle le parlement (ou sa chambre principale) ?|Come si chiama il parlamento (o la sua camera principale)?|Como se chama o parlamento (ou sua câmara principal)?
+Congreso|Congrès|Congresso|Congresso
+^
+Cámara de los Comunes;Comunes|Chambre des communes;Communes|Camera dei Comuni;Comuni|Câmara dos Comuns;Comuns
+Estados Generales|États généraux|Stati Generali|Estados Gerais
+#n-star-wars-terms
+¿Cómo se llama en «Star Wars»?|Comment cela s’appelle-t-il dans « Star Wars » ?|Come si chiama in «Star Wars»?|Como se chama em “Star Wars”?
+Pequeño maestro Jedi verde|Petit maître Jedi vert|Piccolo maestro Jedi verde|Pequeno mestre Jedi verde
+Padre de Luke (antes de caer)|Père de Luke (avant sa chute)|Padre di Luke (prima della caduta)|Pai de Luke (antes da queda)
+Hermana gemela de Luke|Sœur jumelle de Luke|Sorella gemella di Luke|Irmã gêmea de Luke
+Princesa Leia;Leia|Princesse Leia;Leia|Principessa Leila;Leila;Leia|Princesa Leia;Leia
+Wookiee peludo|Wookiee poilu|Wookiee peloso|Wookiee peludo
+Planeta desértico de Luke|Planète désertique de Luke|Pianeta desertico di Luke|Planeta desértico de Luke
+Droide de protocolo dorado|Droïde de protocole doré|Droide protocollare dorato|Droide de protocolo dourado
+Arma de los Jedi|Arme des Jedi|Arma dei Jedi|Arma dos Jedi
+Espada láser;sable de luz|Sabre laser|Spada laser|Sabre de luz
+Cazarrecompensas con armadura mandaloriana|Chasseur de primes en armure mandalorienne|Cacciatore di taglie in armatura mandaloriana|Caçador de recompensas com armadura mandaloriana
+El Emperador|L’Empereur|L’Imperatore|O Imperador
+Luna boscosa de los ewoks|Lune forestière des Ewoks|Luna boscosa degli Ewok|Lua florestal dos Ewoks
+Primer maestro Jedi de Luke, llamado «Ben»|Premier maître Jedi de Luke, dit « Ben »|Primo maestro Jedi di Luke, detto «Ben»|Primeiro mestre Jedi de Luke, o “Ben”
+#n-comics
+¿Cómo se llama el personaje o lugar de cómic?|Comment s’appelle le personnage ou le lieu de BD ?|Come si chiama il personaggio o luogo dei fumetti?|Como se chama o personagem ou lugar dos quadrinhos?
+Druida de Astérix|Druide d’Astérix|Druido di Asterix|Druida de Asterix
+Panorámix|Panoramix|Panoramix|Panoramix
+Perrito de Obélix|Petit chien d’Obélix|Cagnolino di Obelix|Cãozinho de Obelix
+Ideafix|Idéfix|Idefix|Ideiafix;Ideafix
+Jefe de la aldea gala|Chef du village gaulois|Capo del villaggio gallico|Chefe da aldeia gaulesa
+Abraracúrcix|Abraracourcix|Abraracourcix|Abracurcix;Abraracourcix
+Bardo desafinado de Astérix|Barde qui chante faux d’Astérix|Bardo stonato di Asterix|Bardo desafinado de Asterix
+Asurancetúrix|Assurancetourix|Assurancetourix|Chatotorix;Assurancetourix
+Planeta natal de Superman|Planète natale de Superman|Pianeta natale di Superman|Planeta natal do Superman
+Identidad civil de Superman|Identité civile de Superman|Identità civile di Superman|Identidade civil do Superman
+Identidad civil de Spider-Man|Identité civile de Spider-Man|Identità civile di Spider-Man|Identidade civil do Homem-Aranha
+Identidad civil de Batman|Identité civile de Batman|Identità civile di Batman|Identidade civil do Batman
+El pato más rico del mundo|Le canard le plus riche du monde|Il papero più ricco del mondo|O pato mais rico do mundo
+Tío Gilito;Tío Rico;Gilito;Rico McPato|Balthazar Picsou;Picsou;Oncle Picsou|Paperon de’ Paperoni;Zio Paperone;Paperone|Tio Patinhas;Patinhas
+Novia del pato Donald|Fiancée de Donald Duck|Fidanzata di Paperino|Namorada do Pato Donald
+Perro de Garfield|Chien de Garfield|Cane di Garfield|Cachorro do Garfield
+#n-instruments-clues
+¿Qué instrumento es?|De quel instrument s’agit-il ?|Di quale strumento si tratta?|Que instrumento é?
+El mayor instrumento de arco de la orquesta|Le plus grand instrument à archet de l’orchestre|Il più grande strumento ad arco dell’orchestra|O maior instrumento de arco da orquestra
+Instrumento escocés con bolsa de aire|Instrument écossais avec une poche d’air|Strumento scozzese con sacca d’aria|Instrumento escocês com bolsa de ar
+Gaita|Cornemuse|Cornamusa;zampogna|Gaita de foles;gaita
+Largo instrumento de viento de los aborígenes|Long instrument à vent des Aborigènes|Lungo strumento a fiato degli aborigeni|Longo instrumento de sopro dos aborígenes
+Instrumento indio de cuerda (Ravi Shankar)|Instrument indien à cordes (Ravi Shankar)|Strumento indiano a corde (Ravi Shankar)|Instrumento indiano de cordas (Ravi Shankar)
+Instrumento de teclas y tubos en iglesias|Instrument à claviers et tuyaux des églises|Strumento a tastiera e canne nelle chiese|Instrumento de teclas e tubos em igrejas
+Órgano|Orgue|Organo|Órgão
+Instrumento caribeño hecho con un bidón|Instrument des Caraïbes fait d’un bidon|Strumento caraibico fatto con un bidone|Instrumento caribenho feito de um tambor de óleo
+Pequeña guitarra hawaiana de cuatro cuerdas|Petite guitare hawaïenne à quatre cordes|Piccola chitarra hawaiana a quattro corde|Pequeno violão havaiano de quatro cordas
+Instrumento con fuelle y teclas|Instrument à soufflet et touches|Strumento a mantice e tasti|Instrumento com fole e teclas
+Láminas de madera golpeadas con baquetas|Lames de bois frappées avec des mailloches|Barre di legno suonate con bacchette|Lâminas de madeira tocadas com baquetas
+Instrumento de metal con vara|Cuivre à coulisse|Ottone con la coulisse|Instrumento de metal com vara
+Gran instrumento de cuerda con pedales y 47 cuerdas|Grand instrument à pédales et 47 cordes|Grande strumento con pedali e 47 corde|Grande instrumento com pedais e 47 cordas
+#n-dance-origins
+¿De qué país es el baile?|De quel pays vient la danse ?|Da quale paese viene il ballo?|De que país é a dança?
+Alemania / Austria;Alemania;Austria|Allemagne / Autriche;Allemagne;Autriche|Germania / Austria;Germania;Austria|Alemanha / Áustria;Alemanha;Áustria
+Riverdance (baile de zapateado)|Riverdance (danse à claquettes)|Riverdance (danza a passi battuti)|Riverdance (dança de sapateado)
+Kazachok|Kazatchok|Kazačok|Kazachok
+Rusia / Ucrania;Rusia;Ucrania|Russie / Ukraine;Russie;Ukraine|Russia / Ucraina;Russia;Ucraina|Rússia / Ucrânia;Rússia;Ucrânia
+#n-religions
+¿A qué religión pertenece?|À quelle religion cela appartient-il ?|A quale religione appartiene?|A que religião pertence?
+Janucá|Hanoucca|Hanukkah|Chanucá
+Judaísmo;judía;judío|Judaïsme;juive;juif|Ebraismo;giudaismo;ebraica|Judaísmo;judaica
+Hinduismo;hindú|Hindouisme;hindoue|Induismo;indù;induista|Hinduísmo;hindu
+Vesak
+Budismo;budista|Bouddhisme;bouddhiste|Buddismo;buddista|Budismo;budista
+Pascua (de Resurrección)|Pâques|Pasqua|Páscoa
+Cristianismo;cristiana;católica;catolicismo|Christianisme;chrétienne;catholicisme|Cristianesimo;cristiana;cattolicesimo|Cristianismo;cristã;catolicismo
+Templo Dorado de Amritsar|Temple d’or d’Amritsar|Tempio d’oro di Amritsar|Templo Dourado de Amritsar
+Sijismo;sij;sikhismo|Sikhisme;sikh|Sikhismo;sikh|Siquismo;sikhismo;sikh;sique
+Torii (puerta de santuario)|Torii (portail de sanctuaire)|Torii (portale del santuario)|Torii (portal de santuário)
+Sintoísmo;sintoísta;shinto|Shintoïsme;shinto|Shintoismo;scintoismo;shinto|Xintoísmo;xinto;shinto
+Tao Te Ching (Lao-Tse)|Tao Te King (Lao-Tseu)|Tao Te Ching (Laozi)|Tao Te Ching (Lao-Tsé)
+Taoísmo;taoísta;daoísmo|Taoïsme;taoïste|Taoismo;daoismo|Taoismo;daoismo
+Zoroastro y el Avesta|Zoroastre et l’Avesta|Zoroastro e l’Avesta|Zoroastro e o Avesta
+Zoroastrismo;mazdeísmo|Zoroastrisme;mazdéisme|Zoroastrismo;mazdeismo|Zoroastrismo;masdeísmo
+Haile Selassie como mesías|Hailé Sélassié comme messie|Hailé Selassié come messia|Haile Selassie como messias
+Libro de Mormón|Livre de Mormon|Libro di Mormon|Livro de Mórmon
+Mormones;mormonismo;mormón|Mormons;mormonisme;mormon|Mormoni;mormonismo|Mórmons;mormonismo;mórmon
+#n-straits
+¿Qué estrecho o canal es?|De quel détroit ou canal s’agit-il ?|Di quale stretto o canale si tratta?|Que estreito ou canal é?
+Entre España y Marruecos|Entre l’Espagne et le Maroc|Tra Spagna e Marocco|Entre Espanha e Marrocos
+Estrecho de Gibraltar;Gibraltar|Détroit de Gibraltar;Gibraltar|Stretto di Gibilterra;Gibilterra|Estreito de Gibraltar;Gibraltar
+Entre Inglaterra y Francia|Entre l’Angleterre et la France|Tra Inghilterra e Francia|Entre Inglaterra e França
+Entre Asia y Norteamérica|Entre l’Asie et l’Amérique du Nord|Tra Asia e Nord America|Entre a Ásia e a América do Norte
+Estrecho de Bering;Bering|Détroit de Béring;Béring|Stretto di Bering;Bering|Estreito de Bering;Bering
+Divide Estambul entre Europa y Asia|Sépare Istanbul entre Europe et Asie|Divide Istanbul tra Europa e Asia|Divide Istambul entre Europa e Ásia
+Bósforo;estrecho del Bósforo|Bosphore;détroit du Bosphore|Bosforo;stretto del Bosforo|Bósforo;estreito de Bósforo
+Entre Sudamérica y la Antártida|Entre l’Amérique du Sud et l’Antarctique|Tra Sud America e Antartide|Entre a América do Sul e a Antártida
+Pasaje de Drake;paso de Drake;mar de Hoces;Drake|Passage de Drake;détroit de Drake;Drake|Canale di Drake;passaggio di Drake;stretto di Drake;Drake|Passagem de Drake;estreito de Drake;Drake
+Cuello de botella del golfo Pérsico (petroleros)|Goulet du golfe Persique (pétroliers)|Strettoia del Golfo Persico (petroliere)|Gargalo do Golfo Pérsico (petroleiros)
+Estrecho de Ormuz;Ormuz|Détroit d’Ormuz;Ormuz|Stretto di Hormuz;Hormuz|Estreito de Ormuz;Ormuz
+Entre Malasia y Sumatra|Entre la Malaisie et Sumatra|Tra Malesia e Sumatra|Entre a Malásia e Sumatra
+Estrecho de Malaca;Malaca|Détroit de Malacca;Malacca|Stretto di Malacca;Malacca|Estreito de Malaca;Malaca
+Entre Dinamarca y Suecia|Entre le Danemark et la Suède|Tra Danimarca e Svezia|Entre Dinamarca e Suécia
+Øresund;estrecho de Øresund;el Sund|Øresund;détroit de l’Øresund;le Sund|Øresund;stretto di Øresund|Øresund;estreito de Øresund;estreito de Oresund
+Une el Atlántico y el Pacífico en Centroamérica|Relie l’Atlantique et le Pacifique en Amérique centrale|Unisce Atlantico e Pacifico in America Centrale|Liga o Atlântico e o Pacífico na América Central
+Canal de Panamá;Panamá|Canal de Panama;Panama|Canale di Panama;Panama|Canal do Panamá;Panamá
+Une el Mediterráneo y el mar Rojo|Relie la Méditerranée et la mer Rouge|Unisce Mediterraneo e Mar Rosso|Liga o Mediterrâneo e o mar Vermelho
+Canal de Suez;Suez|Canal de Suez;Suez|Canale di Suez;Suez|Canal de Suez;Suez
+Une el mar del Norte y el Báltico por Schleswig-Holstein|Relie la mer du Nord et la Baltique par le Schleswig-Holstein|Unisce Mare del Nord e Baltico nello Schleswig-Holstein|Liga o mar do Norte e o Báltico por Schleswig-Holstein
+Canal de Kiel|Canal de Kiel|Canale di Kiel|Canal de Kiel
+#n-natural-wonders
+¿Qué maravilla natural es?|De quelle merveille naturelle s’agit-il ?|Di quale meraviglia naturale si tratta?|Que maravilha natural é?
+La cascada más alta del mundo (Venezuela)|La plus haute chute d’eau du monde (Venezuela)|La cascata più alta del mondo (Venezuela)|A cachoeira mais alta do mundo (Venezuela)
+Salto Ángel;Kerepakupai Merú|Salto Ángel;chutes de l’Ange;saut de l’Ange;Salto Angel|Salto Angel;cascata dell’Angelo;Salto Ángel|Salto Ángel;Salto Angel;cachoeira Ángel
+Cataratas en la frontera entre EE. UU. y Canadá|Chutes à la frontière États-Unis–Canada|Cascate al confine tra USA e Canada|Cataratas na fronteira EUA–Canadá
+Cataratas del Niágara;Niágara|Chutes du Niagara;Niagara|Cascate del Niagara;Niagara|Cataratas do Niágara;Niágara
+Cataratas entre Zambia y Zimbabue|Chutes entre la Zambie et le Zimbabwe|Cascate tra Zambia e Zimbabwe|Cataratas entre Zâmbia e Zimbábue
+Cataratas Victoria;Victoria|Chutes Victoria;Victoria|Cascate Vittoria;Vittoria|Cataratas Vitória;Vitória;cataratas de Vitória
+El mayor arrecife de coral del mundo|Le plus grand récif corallien du monde|La barriera corallina più grande del mondo|O maior recife de coral do mundo
+El lago más profundo del mundo|Le lac le plus profond du monde|Il lago più profondo del mondo|O lago mais profundo do mundo
+El punto más profundo de los océanos|Le point le plus profond des océans|Il punto più profondo degli oceani|O ponto mais profundo dos oceanos
+Fosa de las Marianas;las Marianas;abismo Challenger|Fosse des Mariannes;Mariannes|Fossa delle Marianne;Marianne|Fossa das Marianas;Marianas
+El mayor desierto cálido del mundo|Le plus grand désert chaud du monde|Il deserto caldo più grande del mondo|O maior deserto quente do mundo
+El punto más bajo en tierra (lago salado)|Le point le plus bas sur terre (lac salé)|Il punto più basso sulla terraferma (lago salato)|O ponto mais baixo em terra (lago salgado)
+Mar Muerto|Mer Morte|Mar Morto|Mar Morto
+Famoso cañón del río Colorado|Célèbre gorge du Colorado|Famosa gola del fiume Colorado|Famoso cânion do rio Colorado
+La mayor selva tropical de la Tierra|La plus grande forêt tropicale de la Terre|La foresta pluviale più grande della Terra|A maior floresta tropical da Terra
+Selva amazónica;Amazonia;Amazonía;Amazonas|Forêt amazonienne;Amazonie|Foresta amazzonica;Amazzonia|Floresta amazônica;Amazônia
+El parque nacional más antiguo, lleno de géiseres|Le plus ancien parc national, plein de geysers|Il parco nazionale più antico, pieno di geyser|O parque nacional mais antigo, cheio de gêiseres
+#n-former-capitals
+¿Qué ciudad era antes la capital?|Quelle ville était autrefois la capitale ?|Quale città era un tempo la capitale?|Que cidade já foi a capital?
+Alemania Occidental (hasta 1990)|Allemagne de l’Ouest (jusqu’en 1990)|Germania Ovest (fino al 1990)|Alemanha Ocidental (até 1990)
+Brasil (hasta 1960)|Brésil (jusqu’en 1960)|Brasile (fino al 1960)|Brasil (até 1960)
+Japón (hasta 1869)|Japon (jusqu’en 1869)|Giappone (fino al 1869)|Japão (até 1869)
+Rusia (hasta 1918)|Russie (jusqu’en 1918)|Russia (fino al 1918)|Rússia (até 1918)
+Imperio otomano|Empire ottoman|Impero ottomano|Império Otomano
+EE. UU. (antes de Washington)|États-Unis (avant Washington)|USA (prima di Washington)|EUA (antes de Washington)
+Pakistán (hasta 1959)|Pakistan (jusqu’en 1959)|Pakistan (fino al 1959)|Paquistão (até 1959)
+Nigeria (hasta 1991)|Nigeria (jusqu’en 1991)|Nigeria (fino al 1991)|Nigéria (até 1991)
+Kazajistán (hasta 1997)|Kazakhstan (jusqu’en 1997)|Kazakistan (fino al 1997)|Cazaquistão (até 1997)
+Australia (1901–1927)|Australie (1901–1927)|Australia (1901–1927)|Austrália (1901–1927)
+India británica (hasta 1911)|Inde britannique (jusqu’en 1911)|India britannica (fino al 1911)|Índia britânica (até 1911)
+Calcuta|Calcutta|Calcutta|Calcutá
+#n-longest-rivers
+¿Cuál es el río más largo?|Quel est le plus long fleuve ?|Qual è il fiume più lungo?|Qual é o rio mais longo?
+En Alemania (tramo dentro de Alemania)|En Allemagne (partie allemande)|In Germania (tratto tedesco)|Na Alemanha (trecho alemão)
+De Europa|D’Europe|D’Europa|Da Europa
+De África|D’Afrique|Dell’Africa|Da África
+De Sudamérica|D’Amérique du Sud|Del Sud America|Da América do Sul
+Amazonas|Amazone|Rio delle Amazzoni;Amazzoni|Amazonas
+De Norteamérica|D’Amérique du Nord|Del Nord America|Da América do Norte
+El Misuri supera por poco al Misisipi|Le Missouri devance de peu le Mississippi|Il Missouri supera di poco il Mississippi|O Missouri supera por pouco o Mississippi
+De Asia|D’Asie|Dell’Asia|Da Ásia
+De Australia|D’Australie|Dell’Australia|Da Austrália
+De Francia|De France|Della Francia|Da França
+De Italia|D’Italie|D’Italia|Da Itália
+De Gran Bretaña|De Grande-Bretagne|Della Gran Bretagna|Da Grã-Bretanha
+¡El Támesis no!|Pas la Tamise !|Non il Tamigi!|Não é o Tâmisa!
+De la península ibérica|De la péninsule Ibérique|Della penisola iberica|Da Península Ibérica
+Tajo|Tage|Tago|Tejo
+#n-measuring-devices
+¿Qué mide?|Que mesure-t-il ?|Che cosa misura?|O que mede?
+Temperatura|Température|Temperatura|Temperatura
+Presión atmosférica;presión del aire;presión|Pression atmosphérique;pression de l’air;pression|Pressione atmosferica;pressione dell’aria;pressione|Pressão atmosférica;pressão do ar;pressão
+Terremotos;terremoto;sismos;seísmos;temblores|Séismes;tremblements de terre;séisme|Terremoti;terremoto;sismi;scosse|Terremotos;terremoto;sismos;abalos sísmicos
+Humedad;humedad del aire|Humidité;humidité de l’air|Umidità;umidità dell’aria|Umidade;umidade do ar
+Velocidad del viento;viento;fuerza del viento|Vitesse du vent;vent;force du vent|Velocità del vento;vento;forza del vento|Velocidade do vento;vento;força do vento
+Báscula|Balance|Bilancia|Balança
+Tensión eléctrica;tensión;voltaje;voltios|Tension électrique;tension;voltage;volts|Tensione elettrica;tensione;voltaggio;volt|Tensão elétrica;tensão;voltagem;volts
+Contador Geiger|Compteur Geiger|Contatore Geiger|Contador Geiger
+Radiactividad;radiación|Radioactivité;radiation;rayonnement|Radioattività;radiazioni;radiazione|Radioatividade;radiação
+Ángulos (a las estrellas);ángulos;ángulo;altura de las estrellas|Angles (vers les astres);angles;angle;hauteur des astres|Angoli (delle stelle);angoli;angolo;altezza delle stelle|Ângulos (das estrelas);ângulos;ângulo;altura das estrelas
+Brújula|Boussole|Bussola|Bússola
+Dirección;punto cardinal;norte;rumbo|Direction;point cardinal;nord;points cardinaux|Direzione;punti cardinali;nord;punto cardinale|Direção;ponto cardeal;norte;rumo
+#n-sciences
+¿Cómo se llama la ciencia de esto?|Comment s’appelle la science qui l’étudie ?|Come si chiama la scienza che lo studia?|Como se chama a ciência disso?
+Estrellas y planetas|Étoiles et planètes|Stelle e pianeti|Estrelas e planetas
+Astronomía|Astronomie|Astronomia|Astronomia
+Plantas|Plantes|Piante|Plantas
+Botánica|Botanique|Botanica|Botânica
+Aves|Oiseaux|Uccelli|Aves
+Ornitología|Ornithologie|Ornitologia|Ornitologia
+Insectos|Insectes|Insetti|Insetos
+Entomología|Entomologie|Entomologia|Entomologia
+Tiempo atmosférico|Météo|Tempo atmosferico|Tempo (clima)
+Meteorología;climatología|Météorologie;climatologie|Meteorologia;climatologia|Meteorologia;climatologia
+Hongos y setas|Champignons|Funghi|Fungos
+Micología|Mycologie|Micologia|Micologia
+Cardiología|Cardiologie|Cardiologia|Cardiologia
+Dermatología|Dermatologie|Dermatologia|Dermatologia
+Fósiles y vida prehistórica|Fossiles et vie préhistorique|Fossili e vita preistorica|Fósseis e vida pré-histórica
+Paleontología|Paléontologie|Paleontologia|Paleontologia
+Sismología|Sismologie;séismologie|Sismologia|Sismologia
+Árboles genealógicos|Arbres généalogiques|Alberi genealogici|Árvores genealógicas
+Genealogía|Généalogie|Genealogia|Genealogia
+#n-phobias
+¿Cómo se llama la fobia?|Comment s’appelle cette phobie ?|Come si chiama la fobia?|Como se chama a fobia?
+Miedo a las arañas|Peur des araignées|Paura dei ragni|Medo de aranhas
+Aracnofobia|Arachnophobie|Aracnofobia|Aracnofobia
+Miedo a las alturas|Peur du vide|Paura dell’altezza|Medo de altura
+Acrofobia;vértigo|Acrophobie;vertige|Acrofobia;vertigini|Acrofobia;vertigem
+Miedo a los espacios cerrados|Peur des espaces clos|Paura degli spazi chiusi|Medo de lugares fechados
+Claustrofobia|Claustrophobie|Claustrofobia|Claustrofobia
+Miedo a los extranjeros o extraños|Peur des étrangers|Paura degli stranieri|Medo de estrangeiros ou estranhos
+Xenofobia|Xénophobie|Xenofobia|Xenofobia
+Miedo al agua|Peur de l’eau|Paura dell’acqua|Medo de água
+Hidrofobia;acuafobia|Hydrophobie;aquaphobie|Idrofobia;acquafobia|Hidrofobia;aquafobia
+Miedo a las serpientes|Peur des serpents|Paura dei serpenti|Medo de cobras
+Ofidiofobia;herpetofobia|Ophidiophobie;ophiophobie;herpétophobie|Ofidiofobia;erpetofobia|Ofidiofobia;herpetofobia
+Miedo a los espacios abiertos y las multitudes|Peur des grands espaces et de la foule|Paura degli spazi aperti e della folla|Medo de espaços abertos e multidões
+Agorafobia|Agoraphobie|Agorafobia|Agorafobia
+Miedo al número 13|Peur du nombre 13|Paura del numero 13|Medo do número 13
+Triscaidecafobia|Triskaïdékaphobie|Triscaidecafobia|Triscaidecafobia
+Miedo a los perros|Peur des chiens|Paura dei cani|Medo de cachorros
+Cinofobia|Cynophobie|Cinofobia|Cinofobia
+Miedo al fuego|Peur du feu|Paura del fuoco|Medo de fogo
+Pirofobia|Pyrophobie|Pirofobia|Pirofobia
+Miedo a la oscuridad|Peur du noir|Paura del buio|Medo do escuro
+Nictofobia;escotofobia;acluofobia|Nyctophobie;achluophobie;scotophobie|Nictofobia;acluofobia;scotofobia|Nictofobia;escotofobia;aclufobia
+#n-animal-behaviour
+Come casi solo bambú|Mange presque uniquement du bambou|Mangia quasi solo bambù|Come quase só bambu
+Come hormigas con una lengua larguísima|Mange des fourmis avec une très longue langue|Mangia formiche con una lingua lunghissima|Come formigas com uma língua muito longa
+Carroñero calvo|Charognard à la tête chauve|Spazzino dalla testa calva|Carniceiro de cabeça careca
+Buitre|Vautour|Avvoltoio|Urubu;abutre
+Tiene escamas, se hace una bola, come termitas|Écailleux, se roule en boule, mange des termites|Ha le squame, si appallottola, mangia termiti|Tem escamas, vira uma bola, come cupins
+Pangolín|Pangolin|Pangolino|Pangolim
+Teje redes para cazar|Tisse des toiles pour chasser|Tesse ragnatele per cacciare|Tece teias para caçar
+Hace rodar bolas de estiércol|Roule des boules de bouse|Fa rotolare palle di sterco|Rola bolas de esterco
+Escarabajo pelotero;escarabajo|Bousier;scarabée|Scarabeo stercorario;scarabeo;stercorario|Besouro-rola-bosta;rola-bosta;escaravelho;besouro
+Entierra nueces para el invierno|Enterre des noix pour l’hiver|Sotterra noci per l’inverno|Enterra nozes para o inverno
+Ardilla|Écureuil|Scoiattolo|Esquilo
+Caza en manada y aúlla|Chasse en meute et hurle|Caccia in branco e ulula|Caça em bando e uiva
+Se zambulle a pescar, brilla en azul|Plonge pour pêcher, brille en bleu|Si tuffa a pescare, brilla di blu|Mergulha para pescar, brilha em azul
+Martín pescador|Martin-pêcheur|Martin pescatore|Martim-pescador
+Escupe cuando se enfada|Crache quand il est fâché|Sputa quando si arrabbia|Cospe quando se irrita
+Hace agujeros en los troncos|Perce des trous dans les troncs|Fa buchi nei tronchi|Faz buracos nos troncos
+Pájaro carpintero;pico;pito|Pic;pivert;pic-vert|Picchio|Pica-pau
+#n-weather
+¿Cómo se llama este fenómeno?|Comment s’appelle ce phénomène ?|Come si chiama questo fenomeno?|Como se chama este fenômeno?
+Viento frío del sur de Francia|Vent froid du sud de la France|Vento freddo del sud della Francia|Vento frio do sul da França
+Viento cálido y seco que baja de los Alpes|Vent chaud et sec qui descend des Alpes|Vento caldo e secco che scende dalle Alpi|Vento quente e seco que desce dos Alpes
+Foehn;föhn|Foehn;föhn|Föhn;favonio|Foehn;föhn
+Ciclón tropical en el Atlántico|Cyclone tropical dans l’Atlantique|Ciclone tropicale nell’Atlantico|Ciclone tropical no Atlântico
+Huracán|Ouragan|Uragano|Furacão
+Ciclón tropical en el Pacífico noroeste|Cyclone tropical dans le Pacifique nord-ouest|Ciclone tropicale nel Pacifico nord-occidentale|Ciclone tropical no noroeste do Pacífico
+Tifón|Typhon|Tifone|Tufão
+Tormenta en forma de embudo sobre tierra|Tempête en entonnoir sur la terre ferme|Tempesta a imbuto sulla terraferma|Tempestade em forma de funil sobre a terra
+Viento de la época de lluvias en el sur de Asia|Vent de la saison des pluies en Asie du Sud|Vento della stagione delle piogge in Asia meridionale|Vento da estação das chuvas no sul da Ásia
+Monzón|Mousson|Monsone|Monção
+Viento cálido del desierto del Sahara|Vent chaud du désert du Sahara|Vento caldo dal deserto del Sahara|Vento quente do deserto do Saara
+Siroco|Sirocco|Scirocco|Siroco
+Fenómeno del Pacífico que altera el clima|Phénomène du Pacifique, « l’Enfant Jésus »|Fenomeno del Pacifico, «il Bambino Gesù»|Fenômeno do Pacífico que altera o clima
+Luces en el cielo polar|Lumières dans le ciel polaire|Luci nel cielo polare|Luzes no céu polar
+Aurora;aurora boreal;aurora polar;aurora austral|Aurore;aurore boréale;aurore polaire|Aurora;aurora boreale;aurora polare|Aurora;aurora boreal;aurora polar
+Bolas de hielo de nubes de tormenta|Boules de glace des nuages d’orage|Palline di ghiaccio dalle nuvole temporalesche|Bolas de gelo de nuvens de tempestade
+Granizo|Grêle|Grandine|Granizo
+Falso lago que brilla en el desierto|Faux lac scintillant dans le désert|Falso lago scintillante nel deserto|Falso lago que brilha no deserto
+#n-mythical-creatures
+¿Qué criatura mítica es?|De quelle créature mythique s’agit-il ?|Di quale creatura mitica si tratta?|Que criatura mítica é?
+Mitad humano, mitad caballo|Mi-homme, mi-cheval|Metà uomo, metà cavallo|Metade humano, metade cavalo
+Centauro|Centaure|Centauro|Centauro
+Mitad mujer, mitad pez|Mi-femme, mi-poisson|Metà donna, metà pesce|Metade mulher, metade peixe
+Sirena|Sirène|Sirena|Sereia
+Caballo con un solo cuerno|Cheval à une seule corne|Cavallo con un solo corno|Cavalo com um só chifre
+Ave que renace de sus cenizas|Oiseau qui renaît de ses cendres|Uccello che rinasce dalle sue ceneri|Ave que renasce das cinzas
+Fénix;ave fénix|Phénix;phœnix|Fenice;araba fenice|Fênix
+Serpiente a la que le crecen las cabezas|Serpent dont les têtes repoussent|Serpente a cui ricrescono le teste|Serpente cujas cabeças crescem de novo
+Mujer con serpientes por pelo|Femme aux cheveux de serpents|Donna con serpenti per capelli|Mulher com cobras no lugar do cabelo
+Gigante de un solo ojo|Géant à un seul œil|Gigante con un occhio solo|Gigante de um olho só
+Cíclope|Cyclope|Ciclope|Ciclope
+León con cabeza y alas de águila|Lion à tête et ailes d’aigle|Leone con testa e ali d’aquila|Leão com cabeça e asas de águia
+Grifo|Griffon|Grifone|Grifo
+Mitad hombre, mitad toro|Mi-homme, mi-taureau|Metà uomo, metà toro|Metade homem, metade touro
+Minotauro|Minotaure|Minotauro|Minotauro
+Chupasangre que evita el ajo|Buveur de sang qui évite l’ail|Succhiasangue che evita l’aglio|Sugador de sangue que evita alho
+Vampiro;Drácula|Vampire;Dracula|Vampiro;Dracula|Vampiro;Drácula
+Humano que se transforma con la luna llena|Humain qui se transforme à la pleine lune|Umano che si trasforma con la luna piena|Humano que se transforma na lua cheia
+Hombre lobo;licántropo|Loup-garou;lycanthrope|Lupo mannaro;licantropo|Lobisomem
+#n-superhero-identities
+¿Qué superhéroe es?|De quel super-héros s’agit-il ?|Di quale supereroe si tratta?|Que super-herói é?
+#n-famous-animals
+¿Qué animal es?|De quel animal s’agit-il ?|Che animale è?|Que tipo de animal é?
+Perro (collie);perro;collie|Chien (colley);chien;colley|Cane (collie);cane;collie|Cachorro (collie);cachorro;cão;collie
+Ciervo;venado;corzo;cervatillo|Cerf;faon;chevreuil;biche|Cervo;cerbiatto;capriolo;daino|Cervo;veado;corça
+Babe (película)|Babe (film)|Babe (film)|Babe (filme)
+Reno|Renne|Renna|Rena
+Knut (zoo de Berlín)|Knut (zoo de Berlin)|Knut (zoo di Berlino)|Knut (zoológico de Berlim)
+Paul, el oráculo del Mundial 2010|Paul, l’oracle du Mondial 2010|Paul, l’oracolo dei Mondiali 2010|Paul, o oráculo da Copa de 2010
+Pulpo|Pieuvre;poulpe|Polpo;polipo;piovra|Polvo
+#n-muppets
+¿Cómo se llama (Los Teleñecos / Barrio Sésamo)?|Comment s’appelle-t-il (Muppets / Sesame Street) ?|Come si chiama (Muppet / Sesame Street)?|Como se chama (Muppets / Vila Sésamo)?
+Rana verde que presenta el show|Grenouille verte qui présente le show|Rana verde che presenta lo show|Sapo verde que apresenta o show
+Cerda diva con golpe de kárate|Cochonne diva au coup de karaté|Maialina diva con colpo di karate|Porquinha diva com golpe de caratê
+Gran pájaro amarillo|Grand oiseau jaune|Grande uccello giallo|Grande pássaro amarelo
+Big Bird;Gallina Caponata;Caponata;Paco Pico;Abelardo;Montoya|Big Bird;Toccata;Gros Oiseau|Big Bird|Garibaldo;Big Bird;Poupas
+Vive con Blas, adora su patito de goma|Vit avec Bert, adore son canard en caoutchouc|Vive con Berto, adora la paperella di gomma|Mora com Beto, adora seu patinho de borracha
+Amigo de Epi que colecciona clips|Ami d’Ernest qui collectionne les trombones|Amico di Ernesto che colleziona graffette|Amigo de Ênio que coleciona clipes
+Gruñón que vive en un cubo de basura|Grincheux qui vit dans une poubelle|Brontolone che vive in un bidone|Rabugento que mora na lata de lixo
+Oscar el Gruñón;Oscar;Óscar;Óscar el Gruñón|Oscar le Grincheux;Oscar;Oscar le Grouch|Oscar il Brontolone;Oscar|Oscar;Oscar, o Rabugento;Oscar o Rabugento;Gugu
+Vampiro obsesionado con los números|Vampire obsédé par les nombres|Vampiro ossessionato dai numeri|Vampiro obcecado por números
+Conde Draco;Conde;Conde Contar|Comte von Count;le Comte;Comte|Conte von Conte;il Conte;Conte|Conde von Kont;Conde;Conde Contar;Conde de Contar
+Oso que cuenta chistes malos|Ours qui raconte des blagues nulles|Orso che racconta barzellette pessime|Urso que conta piadas ruins
+Oso Fozzie;Fozzie;Figaredo|Fozzie l’ours;Fozzie|Orso Fozzie;Fozzie|Urso Fozzie;Fozzie
+Criatura azul de nariz ganchuda que ama las gallinas|Créature bleue au nez crochu qui aime les poules|Creatura blu dal naso adunco che ama le galline|Criatura azul de nariz curvo que ama galinhas
+Batería salvaje|Batteur déchaîné|Batterista scatenato|Baterista selvagem
+Animal
+Dos viejos que critican desde el palco|Deux vieux qui râlent depuis le balcon|Due vecchi che criticano dal palco|Dois velhos que criticam do camarote
+#n-dish-origin-2
+Pato laqueado a la pekinesa|Canard laqué de Pékin|Anatra alla pechinese|Pato de Pequim
+Mejillones con patatas fritas|Moules-frites|Cozze e patatine|Mexilhões com batata frita
+#n-us-state-capitals
+¿Cuál es la capital de este estado de EE. UU.?|Quelle est la capitale de cet État américain ?|Qual è la capitale di questo Stato USA?|Qual é a capital deste estado dos EUA?
+California|Californie|California|Califórnia
+Georgia|Géorgie|Georgia|Geórgia
+#n-band-countries
+¿De qué país es el grupo?|De quel pays vient le groupe ?|Da quale paese viene la band?|De que país é a banda?
+^
+#n-singer-countries
+¿De qué país es el cantante o la cantante?|De quel pays vient ce chanteur ou cette chanteuse ?|Da quale paese viene il cantante o la cantante?|De que país é o cantor ou a cantora?
+#n-fruit-riddles
+¿Qué fruta es?|De quel fruit s’agit-il ?|Di quale frutto si tratta?|Que fruta é?
+«Fruta apestosa» con pinchos del sudeste asiático|« Fruit puant » épineux d’Asie du Sud-Est|«Frutto puzzolente» spinoso del Sud-est asiatico|“Fruta fedorenta” com espinhos do Sudeste Asiático
+Fruta con una corona de hojas|Fruit avec une couronne de feuilles|Frutto con una corona di foglie|Fruta com uma coroa de folhas
+Marrón y peluda, verde por dentro|Brun et poilu, vert à l’intérieur|Marrone e peloso, verde dentro|Marrom e peluda, verde por dentro
+Roja, con las semillas por fuera|Rouge, avec les graines à l’extérieur|Rossa, con i semi all’esterno|Vermelha, com as sementes por fora
+Fresa;frutilla|Fraise|Fragola|Morango
+Llena de granos rojos por dentro|Plein de grains rouges à l’intérieur|Pieno di chicchi rossi dentro|Cheia de grãos vermelhos por dentro
+Dicen que cayó en la cabeza de Newton|Serait tombée sur la tête de Newton|Si dice sia caduta in testa a Newton|Dizem que caiu na cabeça de Newton
+Manzana|Pomme|Mela|Maçã
+En rodajas parece una estrella|En tranches, il forme une étoile|A fette sembra una stella|Em fatias parece uma estrela
+Carambola|Carambole|Carambola|Carambola
+Piel rosa, carne blanca con pepitas negras|Peau rose, chair blanche à graines noires|Buccia rosa, polpa bianca con semi neri|Casca rosa, polpa branca com sementes pretas
+Pitahaya;fruta del dragón;pitaya|Fruit du dragon;pitaya;pitahaya|Frutto del drago;pitaya;pitahaya;dragon fruit|Pitaia;fruta-do-dragão;pitaya
+Cítrico amargo de pulpa rosa|Agrume amer à la chair rose|Agrume amaro dalla polpa rosa|Cítrico amargo de polpa rosa
+Se talla en Halloween|On la sculpte à Halloween|Si intaglia ad Halloween|Esculpida no Halloween
+Calabaza|Citrouille;potiron;courge|Zucca|Abóbora
+Pequeña baya con envoltura de papel|Petite baie dans une enveloppe de papier|Piccola bacca in un involucro di carta|Pequena fruta em invólucro de papel
+#n-spices
+¿Qué especia o hierba es?|De quelle épice ou herbe s’agit-il ?|Di quale spezia o erba si tratta?|Que tempero ou erva é?
+Da al curry su color amarillo|Donne au curry sa couleur jaune|Dà al curry il colore giallo|Dá ao curry a cor amarela
+Cúrcuma|Curcuma|Curcuma|Cúrcuma;açafrão-da-terra
+Corteza seca para strudel y arroz con leche|Écorce séchée pour strudel et riz au lait|Corteccia secca per strudel e budino di riso|Casca seca para strudel e arroz-doce
+Canela|Cannelle|Cannella|Canela
+Vaina picante|Gousse piquante|Baccello piccante|Vagem picante
+Fruto con forma de estrella y sabor a regaliz|Fruit en étoile au goût de réglisse|Frutto a stella dal sapore di liquirizia|Fruto em forma de estrela com sabor de alcaçuz
+Anís estrellado;anís|Anis étoilé;badiane;anis|Anice stellato;anice|Anis-estrelado;anis;anis estrelado
+Bulbo contra los vampiros|Bulbe contre les vampires|Bulbo contro i vampiri|Bulbo contra vampiros
+Ajo|Ail|Aglio|Alho
+Hierba clásica de la pizza|Herbe classique de la pizza|Erba classica della pizza|Erva clássica da pizza
+Hierba para ensalada de pepino y salmón marinado|Herbe pour salade de concombre et gravlax|Erba per insalata di cetrioli e gravlax|Erva para salada de pepino e gravlax
+Granos negros del molinillo|Grains noirs du moulin|Grani neri dal macinino|Grãos pretos do moedor
+Pimienta|Poivre|Pepe|Pimenta-do-reino;pimenta
+Vainas verdes del té chai|Gousses vertes du thé chaï|Baccelli verdi del tè chai|Vagens verdes do chá chai
+Cardamomo|Cardamome|Cardamomo|Cardamomo
+Raíz picante, en rosa con el sushi|Racine piquante, rose avec les sushis|Radice piccante, rosa con il sushi|Raiz picante, rosa com o sushi
+Pasta verde picante con el sushi|Pâte verte piquante avec les sushis|Pasta verde piccante con il sushi|Pasta verde picante com o sushi
+#n-film-settings
+¿En qué ciudad transcurre?|Dans quelle ville se passe-t-il ?|In quale città è ambientato?|Em que cidade se passa?
+El tercer hombre|Le Troisième Homme|Il terzo uomo|O Terceiro Homem
+Slumdog Millionaire|Slumdog Millionaire|The Millionaire|Quem Quer Ser um Milionário?
+#n-airport-codes
+¿Qué ciudad tiene este código de aeropuerto?|Quelle ville a ce code d’aéroport ?|Quale città ha questo codice aeroportuale?|Que cidade tem este código de aeroporto?
+#n-creators
+¿Quién creó este personaje (basta una persona)?|Qui a créé ce personnage (une personne suffit) ?|Chi ha creato questo personaggio (basta una persona)?|Quem criou este personagem (basta uma pessoa)?
+Mickey Mouse|Mickey Mouse|Topolino|Mickey Mouse
+Tintín|Tintin|Tintin|Tintim
+Snoopy (Peanuts)
+#n-animal-names
+¿Cómo se llama el animal?|Comment s’appelle l’animal ?|Come si chiama l’animale?|Como se chama o animal?
+Perro de Carlitos (Charlie Brown)|Chien de Charlie Brown|Cane di Charlie Brown|Cachorro do Charlie Brown
+Gato de Gargamel (Los Pitufos)|Chat de Gargamel (Schtroumpfs)|Gatto di Gargamella (Puffi)|Gato do Gargamel (Smurfs)
+Perro de los Simpson|Chien des Simpson|Cane dei Simpson|Cachorro dos Simpsons
+Pequeño Ayudante de Santa Claus;Ayudante de Santa;Pequeño Ayudante de Santa;Huesos|Petit Papa Noël;Le P’tit Renne au nez rouge|Piccolo Aiutante di Babbo Natale;Aiutante di Babbo Natale|Ajudante de Papai Noel;Ajudante do Papai Noel;Pequeno Ajudante do Papai Noel
+Gato que persigue a Jerry|Chat qui poursuit Jerry|Gatto che insegue Jerry|Gato que persegue Jerry
+Gato sonriente de «Alicia en el país de las maravillas»|Chat souriant d’« Alice au pays des merveilles »|Gatto sorridente di «Alice nel paese delle meraviglie»|Gato sorridente de “Alice no País das Maravilhas”
+Gato de Cheshire;Cheshire|Chat du Cheshire;Cheshire;chat de Chester|Stregatto;gatto del Cheshire;Cheshire|Gato de Cheshire;Cheshire;gato risonho
+Perro listo de Wallace|Chien futé de Wallace|Cane furbo di Wallace|Cachorro esperto de Wallace
+Perro de tres cabezas en Harry Potter|Chien à trois têtes dans Harry Potter|Cane a tre teste in Harry Potter|Cachorro de três cabeças em Harry Potter
+Gato de Hermione|Chat d’Hermione|Gatto di Hermione|Gato de Hermione
+Crookshanks|Pattenrond|Grattastinchi|Bichento
+San Bernardo de la película homónima de 1992|Saint-bernard du film du même nom (1992)|San Bernardo dell’omonimo film del 1992|São-bernardo do filme de 1992 de mesmo nome
+Gato de Pettson|Chat de Pettson|Gatto di Pettson|Gato de Pettson
+Perro fiel que esperaba en una estación de Tokio|Chien fidèle qui attendait à une gare de Tokyo|Cane fedele che aspettava in una stazione di Tokyo|Cão fiel que esperava numa estação de Tóquio
+#n-bridges
+¿En qué ciudad está el puente?|Dans quelle ville se trouve le pont ?|In quale città si trova il ponte?|Em que cidade fica a ponte?
+Puente de las Cadenas|Pont à chaînes|Ponte delle Catene|Ponte das Correntes
+Puente de Gálata|Pont de Galata|Ponte di Galata|Ponte de Gálata
+Puente de Piedra (Baviera)|Pont de pierre (Bavière)|Ponte di Pietra (Baviera)|Ponte de Pedra (Baviera)
+Puente Köhlbrand|Pont de Köhlbrand|Ponte Köhlbrand|Ponte Köhlbrand
+Puente Hohenzollern|Pont Hohenzollern|Ponte Hohenzollern|Ponte Hohenzollern
+#n-churches
+¿En qué ciudad está esta iglesia?|Dans quelle ville se trouve cette église ?|In quale città si trova questa chiesa?|Em que cidade fica esta igreja?
+Iglesia con la torre gótica más alta del mundo|Église à la plus haute flèche gothique du monde|Chiesa con la guglia gotica più alta del mondo|Igreja com a torre gótica mais alta do mundo
+Iglesia de San Miguel, «el Michel»|Église Saint-Michel, « le Michel »|Chiesa di San Michele, «il Michel»|Igreja de São Miguel, “o Michel”
+Iglesia de Santo Tomás, donde Bach fue cantor|Église Saint-Thomas, où Bach fut cantor|Chiesa di San Tommaso, dove Bach fu Kantor|Igreja de São Tomás, onde Bach foi cantor
+Mezquita-catedral|Mosquée-cathédrale (Mezquita)|Mezquita, la moschea-cattedrale|Mesquita-catedral
+Grossmünster, iglesia de Zuinglio|Grossmünster, l’église de Zwingli|Grossmünster, la chiesa di Zwingli|Grossmünster, igreja de Zuínglio
+Catedral con la cúpula de Brunelleschi|Cathédrale à la coupole de Brunelleschi|Duomo con la cupola di Brunelleschi|Catedral com a cúpula de Brunelleschi
+Catedral de San Esteban («Steffl»)|Cathédrale Saint-Étienne (« Steffl »)|Duomo di Santo Stefano («Steffl»)|Catedral de Santo Estêvão (“Steffl”)
+Basílica de San Marcos con mosaicos dorados|Basilique Saint-Marc aux mosaïques dorées|Basilica di San Marco con mosaici dorati|Basílica de São Marcos com mosaicos dourados
+Catedral de San Basilio con cúpulas de colores|Cathédrale Saint-Basile aux bulbes colorés|Cattedrale di San Basilio con cupole colorate|Catedral de São Basílio com cúpulas coloridas
+Frauenkirche, reconsagrada en 2005|Frauenkirche, reconsacrée en 2005|Frauenkirche, riconsacrata nel 2005|Frauenkirche, reconsagrada em 2005
+Catedral con el trono de Carlomagno|Cathédrale au trône de Charlemagne|Cattedrale con il trono di Carlo Magno|Catedral com o trono de Carlos Magno
+#n-au-ca-capitals
+¿Cuál es la capital del estado o provincia?|Quelle est la capitale de l’État ou de la province ?|Qual è la capitale dello Stato o della provincia?|Qual é a capital do estado ou província?
+Nueva Gales del Sur (Australia)|Nouvelle-Galles du Sud (Australie)|Nuovo Galles del Sud (Australia)|Nova Gales do Sul (Austrália)
+Victoria (Australia)|Victoria (Australie)|Victoria (Australia)|Vitória (Austrália)
+Queensland (Australia)|Queensland (Australie)|Queensland (Australia)|Queensland (Austrália)
+Ontario (Canadá)|Ontario (Canada)|Ontario (Canada)|Ontário (Canadá)
+Manitoba (Canadá)|Manitoba (Canada)|Manitoba (Canada)|Manitoba (Canadá)
+Columbia Británica (Canadá)|Colombie-Britannique (Canada)|Columbia Britannica (Canada)|Colúmbia Britânica (Canadá)
+¡Vancouver no!|Pas Vancouver !|Non Vancouver!|Não é Vancouver!
+Alberta (Canadá)|Alberta (Canada)|Alberta (Canada)|Alberta (Canadá)
+¡Calgary no!|Pas Calgary !|Non Calgary!|Não é Calgary!
+Nueva Escocia (Canadá)|Nouvelle-Écosse (Canada)|Nuova Scozia (Canada)|Nova Escócia (Canadá)
+#n-border-rivers
+¿Qué río forma (en parte) la frontera?|Quel fleuve forme (en partie) la frontière ?|Quale fiume forma (in parte) il confine?|Que rio forma (em parte) a fronteira?
+Alemania – Polonia|Allemagne – Pologne|Germania – Polonia|Alemanha – Polônia
+EE. UU. – México|États-Unis – Mexique|USA – Messico|EUA – México
+Alemania – Francia|Allemagne – France|Germania – Francia|Alemanha – França
+Rumanía – Bulgaria|Roumanie – Bulgarie|Romania – Bulgaria|Romênia – Bulgária
+Brasil – Paraguay|Brésil – Paraguay|Brasile – Paraguay|Brasil – Paraguai
+China – Rusia|Chine – Russie|Cina – Russia|China – Rússia
+Zambia – Zimbabue|Zambie – Zimbabwe|Zambia – Zimbabwe|Zâmbia – Zimbábue
+Zambeze|Zambèze|Zambesi|Zambeze
+Portugal – España (en el norte)|Portugal – Espagne (au nord)|Portogallo – Spagna (a nord)|Portugal – Espanha (no norte)
+Canadá – EE. UU. (entre Ontario y Nueva York)|Canada – États-Unis (entre Ontario et New York)|Canada – USA (tra Ontario e New York)|Canadá – EUA (entre Ontário e Nova York)
+Río San Lorenzo;San Lorenzo|Saint-Laurent;fleuve Saint-Laurent|San Lorenzo;fiume San Lorenzo|Rio São Lourenço;São Lourenço
+Irak – Irán (en el sur)|Irak – Iran (au sud)|Iraq – Iran (a sud)|Iraque – Irã (no sul)
+#n-trains
+¿Cómo se llama este medio de transporte?|Comment s’appelle ce moyen de transport ?|Come si chiama questo mezzo di trasporto?|Como se chama este meio de transporte?
+Tren de alta velocidad japonés|Train à grande vitesse japonais|Treno ad alta velocità giapponese|Trem de alta velocidade japonês
+Tren de alta velocidad alemán|Train à grande vitesse allemand|Treno ad alta velocità tedesco|Trem de alta velocidade alemão
+Tren de alta velocidad francés|Train à grande vitesse français|Treno ad alta velocità francese|Trem de alta velocidade francês
+El ferrocarril más largo del mundo (Moscú–Vladivostok)|La plus longue ligne de train du monde (Moscou–Vladivostok)|La ferrovia più lunga del mondo (Mosca–Vladivostok)|A ferrovia mais longa do mundo (Moscou–Vladivostok)
+Transiberiano|Transsibérien|Transiberiana|Transiberiana
+Legendario tren de lujo París–Estambul|Train de luxe légendaire Paris–Istanbul|Leggendario treno di lusso Parigi–Istanbul|Lendário trem de luxo Paris–Istambul
+En Wuppertal, pasa sobre el río desde 1901|À Wuppertal, passe au-dessus de la rivière depuis 1901|A Wuppertal, passa sopra il fiume dal 1901|Em Wuppertal, passa sobre o rio desde 1901
+Apodo del metro de Londres|Surnom du métro de Londres|Soprannome della metro di Londra|Apelido do metrô de Londres
+Tranvía de San Francisco tirado por cable|Tram de San Francisco tiré par câble|Tram di San Francisco trainato da un cavo|Bonde de São Francisco puxado por cabo
+Clásico autobús rojo de dos pisos de Londres|Bus rouge classique à étage de Londres|Classico autobus rosso a due piani di Londra|Clássico ônibus vermelho de dois andares de Londres
+Taxi amarillo de Nueva York|Taxi jaune de New York|Taxi giallo di New York|Táxi amarelo de Nova York
+Taxi motorizado de tres ruedas en Tailandia|Taxi motorisé à trois roues en Thaïlande|Taxi a motore a tre ruote in Thailandia|Táxi motorizado de três rodas na Tailândia
+#n-country-clues
+Microestado de los Pirineos entre España y Francia|Micro-État des Pyrénées entre l’Espagne et la France|Microstato dei Pirenei tra Spagna e Francia|Microestado nos Pireneus entre Espanha e França
+Rodeado por completo por Sudáfrica|Entièrement entouré par l’Afrique du Sud|Completamente circondato dal Sudafrica|Totalmente cercado pela África do Sul
+Rodeado por completo por Italia (no el Vaticano)|Entièrement entouré par l’Italie (pas le Vatican)|Completamente circondato dall’Italia (non il Vaticano)|Totalmente cercado pela Itália (não o Vaticano)
+Único país sudamericano con el inglés como oficial|Seul pays sud-américain où l’anglais est officiel|Unico paese sudamericano con l’inglese ufficiale|Único país sul-americano com inglês oficial
+Isla al sur de la India, antes Ceilán|Île au sud de l’Inde, autrefois Ceylan|Isola a sud dell’India, un tempo Ceylon|Ilha ao sul da Índia, antigo Ceilão
+Entre Austria y Suiza|Entre l’Autriche et la Suisse|Tra Austria e Svizzera|Entre Áustria e Suíça
+El mayor país sin salida al mar|Le plus grand pays sans accès à la mer|Il più grande paese senza sbocco sul mare|O maior país sem saída para o mar
+En dos continentes, ciudad más grande Estambul|Sur deux continents, plus grande ville Istanbul|Su due continenti, città più grande Istanbul|Em dois continentes, maior cidade Istambul
+Groenlandia le pertenece|Le Groenland lui appartient|Gli appartiene la Groenlandia|A Groenlândia pertence a ele
+Las islas Galápagos le pertenecen|Les îles Galápagos lui appartiennent|Gli appartengono le isole Galápagos|As ilhas Galápagos pertencem a ele
+La Isla de Pascua le pertenece|L’île de Pâques lui appartient|Gli appartiene l’Isola di Pasqua|A Ilha de Páscoa pertence a ele
+#n-bible
+¿Quién o qué es en la Biblia?|Qui ou quoi dans la Bible ?|Chi o che cosa è nella Bibbia?|Quem ou o que é na Bíblia?
+El primer hombre|Le premier homme|Il primo uomo|O primeiro homem
+La primera mujer|La première femme|La prima donna|A primeira mulher
+Eva|Ève|Eva|Eva
+Construyó el arca|A construit l’arche|Costruì l’arca|Construiu a arca
+Venció a Goliat con una honda|A vaincu Goliath avec une fronde|Sconfisse Golia con una fionda|Venceu Golias com uma funda
+Sacó a los israelitas de Egipto|A fait sortir les Israélites d’Égypte|Guidò gli Israeliti fuori dall’Egitto|Tirou os israelitas do Egito
+Moisés|Moïse|Mosè|Moisés
+Traicionó a Jesús por 30 monedas de plata|A trahi Jésus pour 30 pièces d’argent|Tradì Gesù per 30 denari|Traiu Jesus por 30 moedas de prata
+Madre de Jesús|Mère de Jésus|Madre di Gesù|Mãe de Jesus
+María;la Virgen María;virgen María|Marie;la Vierge Marie;vierge Marie|Maria;Madonna;Vergine Maria|Maria;Virgem Maria;Nossa Senhora
+Mató a su hermano Abel|A tué son frère Abel|Uccise il fratello Abele|Matou o irmão Abel
+Caín|Caïn|Caino|Caim
+Lo tragó un gran pez|Avalé par un grand poisson|Fu inghiottito da un grande pesce|Foi engolido por um grande peixe
+Jonás|Jonas|Giona|Jonas
+Fuerte gracias a su pelo largo|Fort grâce à ses longs cheveux|Forte grazie ai capelli lunghi|Forte graças ao cabelo comprido
+Sansón|Samson|Sansone|Sansão
+Jardín del que fueron expulsados Adán y Eva|Jardin dont Adam et Ève furent chassés|Giardino da cui furono cacciati Adamo ed Eva|Jardim de onde Adão e Eva foram expulsos
+Jardín del Edén;Edén;paraíso|Jardin d’Éden;Éden;paradis|Giardino dell’Eden;Eden;paradiso|Jardim do Éden;Éden;paraíso
+#n-biology-terms
+¿Cuál es el término (biología)?|Quel est le terme (biologie) ?|Qual è il termine (biologia)?|Qual é o termo (biologia)?
+Las plantas hacen azúcar con luz, agua y CO₂|Les plantes font du sucre avec lumière, eau et CO₂|Le piante fanno zucchero con luce, acqua e CO₂|Plantas fazem açúcar com luz, água e CO₂
+División celular normal|Division cellulaire ordinaire|Normale divisione cellulare|Divisão celular comum
+Portador de la información genética (sigla)|Support de l’information génétique (sigle)|Portatore dell’informazione genetica (sigla)|Portador da informação genética (sigla)
+«Central energética de la célula»|« Centrale énergétique de la cellule »|«Centrale energetica della cellula»|“Usina de energia da célula”
+Mitocondria|Mitochondrie|Mitocondrio;mitocondri|Mitocôndria
+Ciencia de la herencia|Science de l’hérédité|Scienza dell’ereditarietà|Ciência da hereditariedade
+Genética|Génétique|Genetica|Genética
+La oruga se convierte en mariposa|La chenille devient papillon|Il bruco diventa farfalla|A lagarta vira borboleta
+Metamorfosis|Métamorphose|Metamorfosi|Metamorfose
+Dos especies conviven con beneficio mutuo|Deux espèces vivent ensemble pour leur bien commun|Due specie convivono con vantaggio reciproco|Duas espécies convivem com benefício mútuo
+Simbiosis;mutualismo|Symbiose;mutualisme|Simbiosi;mutualismo|Simbiose;mutualismo
+Células que ayudan a coagular la sangre|Cellules qui aident le sang à coaguler|Cellule che aiutano la coagulazione|Células que ajudam na coagulação
+Plaquetas;trombocitos|Plaquettes;thrombocytes|Piastrine;trombociti|Plaquetas;trombócitos
+Pigmento verde de las hojas|Pigment vert des feuilles|Pigmento verde delle foglie|Pigmento verde das folhas
+Animal que solo come plantas|Animal qui ne mange que des plantes|Animale che mangia solo piante|Animal que só come plantas
+Herbívoro|Herbivore|Erbivoro|Herbívoro
+Componentes de las proteínas|Composants des protéines|Mattoni delle proteine|Componentes das proteínas
+Aminoácidos;aminoácido|Acides aminés;acide aminé|Amminoacidi;aminoacidi;amminoacido|Aminoácidos;aminoácido
+#n-bird-riddles
+¿Qué ave es?|De quel oiseau s’agit-il ?|Di quale uccello si tratta?|Que ave é?
+Dicen que trae a los bebés|On dit qu’elle apporte les bébés|Si dice che porti i bambini|Dizem que traz os bebês
+Cigüeña|Cigogne|Cicogna|Cegonha
+Se considera sabia, caza de noche|Passe pour sage, chasse la nuit|È considerato saggio, caccia di notte|É tida como sábia, caça à noite
+Canta su nombre, pone huevos en nidos ajenos|Chante son nom, pond dans le nid des autres|Canta il suo nome, depone uova nei nidi altrui|Canta o próprio nome, põe ovos em ninhos alheios
+Rosa, suele estar a la pata coja|Rose, se tient souvent sur une patte|Rosa, sta spesso su una zampa|Rosa, costuma ficar em uma perna só
+Ave de colores que aprende a hablar|Oiseau coloré qui apprend à parler|Uccello colorato che impara a parlare|Ave colorida que aprende a falar
+Loro;papagayo;cotorra;guacamayo|Perroquet;ara;perruche|Pappagallo;ara|Papagaio;arara
+Blanca y negra, dicen que roba cosas brillantes|Noire et blanche, volerait ce qui brille|Bianca e nera, si dice rubi cose luccicanti|Preta e branca, dizem que rouba coisas brilhantes
+Símbolo de la paz|Symbole de la paix|Simbolo della pace|Símbolo da paz
+Paloma|Colombe;pigeon|Colomba;piccione|Pomba;pombo
+Ave australiana que parece reírse|Oiseau australien au cri qui ressemble à un rire|Uccello australiano che sembra ridere|Ave australiana que parece rir
+Según la leyenda, protege la Torre de Londres|Selon la légende, protège la Tour de Londres|Secondo la leggenda protegge la Torre di Londra|Segundo a lenda, protege a Torre de Londres
+Cuervo|Corbeau;grand corbeau|Corvo;corvo imperiale|Corvo
+Ave blanca del ballet de Chaikovski|Oiseau blanc du ballet de Tchaïkovski|Uccello bianco del balletto di Čajkovskij|Ave branca do balé de Tchaikovsky
+Cisne|Cygne|Cigno|Cisne
+Canta «quiquiriquí» por la mañana|Chante « cocorico » le matin|Canta «chicchirichì» al mattino|Canta “cocoricó” de manhã
+Gallo|Coq|Gallo|Galo
+#n-music-genres
+¿De qué país es este estilo musical?|De quel pays vient ce style de musique ?|Da quale paese viene questo stile musicale?|De que país é este estilo musical?

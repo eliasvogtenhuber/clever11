@@ -1,0 +1,952 @@
+#n-rank-lakes
+Ordena los lagos por superficie.|Classe les lacs par superficie.|Ordina i laghi per superficie.|Ordene os lagos por área.
+1 = el más grande|1 = le plus grand|1 = il più grande|1 = o maior
+Mar Caspio|Mer Caspienne|Mar Caspio|Mar Cáspio
+Lago Superior|Lac Supérieur|Lago Superiore|Lago Superior
+Lago Victoria|Lac Victoria|Lago Vittoria|Lago Vitória
+Lago Baikal|Lac Baïkal|Lago Bajkal|Lago Baikal
+Lago Ládoga|Lac Ladoga|Lago Ladoga|Lago Ladoga
+Lago Titicaca|Lac Titicaca|Lago Titicaca|Lago Titicaca
+Lago Lemán|Lac Léman|Lago di Ginevra|Lago de Genebra
+Lago de Garda|Lac de Garde|Lago di Garda|Lago de Garda
+#n-rank-islands
+Ordena las islas por superficie.|Classe les îles par superficie.|Ordina le isole per superficie.|Ordene as ilhas por área.
+1 = la más grande|1 = la plus grande|1 = la più grande|1 = a maior
+Groenlandia|Groenland|Groenlandia|Groenlândia
+Nueva Guinea|Nouvelle-Guinée|Nuova Guinea|Nova Guiné
+Madagascar
+Gran Bretaña|Grande-Bretagne|Gran Bretagna|Grã-Bretanha
+#n-rank-europe-area
+1 = el más grande|1 = le plus grand|1 = il più grande|1 = o maior
+552.000 km² (parte europea)|552 000 km² (partie européenne)|552.000 km² (parte europea)|552.000 km² (parte europeia)
+#n-rank-wc-hosts
+Ordena cronológicamente las sedes del Mundial masculino.|Classe les pays hôtes de la Coupe du monde masculine par ordre chronologique.|Metti in ordine cronologico i paesi ospitanti dei Mondiali maschili.|Coloque as sedes da Copa do Mundo masculina em ordem cronológica.
+Japón y Corea del Sur|Japon et Corée du Sud|Giappone e Corea del Sud|Japão e Coreia do Sul
+#n-rank-buildings
+Ordena los edificios por fecha de finalización.|Classe les bâtiments par date d’achèvement.|Ordina gli edifici per data di completamento.|Ordene os edifícios pela data de conclusão.
+Pirámide de Keops|Pyramide de Khéops|Piramide di Cheope|Pirâmide de Quéops
+#n-rank-rulers
+Ordena a los gobernantes por el inicio de su reinado.|Classe les souverains par début de règne.|Ordina i sovrani per inizio del regno.|Ordene os governantes pelo início do reinado.
+Alejandro Magno|Alexandre le Grand|Alessandro Magno|Alexandre, o Grande
+Carlomagno|Charlemagne|Carlo Magno|Carlos Magno
+Gengis Kan|Gengis Khan|Gengis Khan|Gengis Khan
+Napoleón (emperador)|Napoléon (empereur)|Napoleone (imperatore)|Napoleão (imperador)
+Guillermo II|Guillaume II|Guglielmo II|Guilherme II
+Isabel II|Élisabeth II|Elisabetta II|Elizabeth II
+#n-rank-composers
+Ordena a los compositores por año de nacimiento.|Classe les compositeurs par année de naissance.|Ordina i compositori per anno di nascita.|Ordene os compositores pelo ano de nascimento.
+Piotr Chaikovski|Piotr Tchaïkovski|Pëtr Čajkovskij|Piotr Tchaikovsky
+Ígor Stravinski|Igor Stravinsky|Igor Stravinskij|Igor Stravinsky
+#n-rank-painters
+Ordena a los pintores por año de nacimiento.|Classe les peintres par année de naissance.|Ordina i pittori per anno di nascita.|Ordene os pintores pelo ano de nascimento.
+=
+#n-rank-temperatures
+Ordena por temperatura.|Classe par température.|Ordina per temperatura.|Ordene por temperatura.
+1 = lo más caliente|1 = le plus chaud|1 = il più caldo|1 = o mais quente
+Núcleo del Sol|Cœur du Soleil|Nucleo del Sole|Núcleo do Sol
+unos 15 millones de °C|env. 15 millions de °C|circa 15 milioni di °C|cerca de 15 milhões de °C
+Superficie del Sol|Surface du Soleil|Superficie del Sole|Superfície do Sol
+Agua hirviendo (a nivel del mar)|Eau bouillante (au niveau de la mer)|Acqua bollente (livello del mare)|Água fervendo (ao nível do mar)
+Temperatura corporal normal|Température normale du corps|Temperatura corporea normale|Temperatura normal do corpo
+Temperatura ambiente|Température ambiante|Temperatura ambiente|Temperatura ambiente
+Punto de congelación del agua|Point de congélation de l’eau|Punto di congelamento dell’acqua|Ponto de congelamento da água
+Congelador|Congélateur|Congelatore|Congelador
+Hielo seco|Neige carbonique|Ghiaccio secco|Gelo seco
+Nitrógeno líquido|Azote liquide|Azoto liquido|Nitrogênio líquido
+Cero absoluto|Zéro absolu|Zero assoluto|Zero absoluto
+#n-rank-data-units
+Ordena las unidades de datos por tamaño.|Classe les unités de données par taille.|Ordina le unità di dati per grandezza.|Ordene as unidades de dados por tamanho.
+1 = la más pequeña|1 = la plus petite|1 = la più piccola|1 = a menor
+#n-rank-length-units
+Ordena las longitudes.|Classe les longueurs.|Ordina le lunghezze.|Ordene os comprimentos.
+1 = la más corta|1 = la plus courte|1 = la più corta|1 = a mais curta
+Micrómetro|Micromètre|Micrometro|Micrômetro
+Milímetro|Millimètre|Millimetro|Milímetro
+Centímetro|Centimètre|Centimetro|Centímetro
+Metro|Mètre|Metro|Metro
+Kilómetro|Kilomètre|Chilometro|Quilômetro
+Unidad astronómica|Unité astronomique|Unità astronomica|Unidade astronômica
+unos 150 millones de km|env. 150 millions de km|circa 150 milioni di km|cerca de 150 milhões de km
+unos 9,46 billones de km|env. 9 460 milliards de km|circa 9.460 miliardi di km|cerca de 9,46 trilhões de km
+#n-rank-star-wars
+Ordena las películas de Star Wars por estreno.|Classe les films Star Wars par date de sortie.|Ordina i film di Star Wars per uscita.|Ordene os filmes de Star Wars pelo lançamento.
+Una nueva esperanza|Un nouvel espoir|Una nuova speranza|Uma Nova Esperança
+El Imperio contraataca|L’Empire contre-attaque|L’Impero colpisce ancora|O Império Contra-Ataca
+El retorno del Jedi|Le Retour du Jedi|Il ritorno dello Jedi|O Retorno de Jedi
+La amenaza fantasma|La Menace fantôme|La minaccia fantasma|A Ameaça Fantasma
+El ataque de los clones|L’Attaque des clones|L’attacco dei cloni|Ataque dos Clones
+La venganza de los Sith|La Revanche des Sith|La vendetta dei Sith|A Vingança dos Sith
+El despertar de la Fuerza|Le Réveil de la Force|Il risveglio della Forza|O Despertar da Força
+Los últimos Jedi|Les Derniers Jedi|Gli ultimi Jedi|Os Últimos Jedi
+El ascenso de Skywalker|L’Ascension de Skywalker|L’ascesa di Skywalker|A Ascensão Skywalker
+#n-rank-apple
+Ordena los productos de Apple por lanzamiento.|Classe les produits Apple par lancement.|Ordina i prodotti Apple per lancio.|Ordene os produtos da Apple pelo lançamento.
+#n-rank-apps
+Ordena las plataformas por lanzamiento.|Classe les plateformes par lancement.|Ordina le piattaforme per lancio.|Ordene as plataformas pelo lançamento.
+#n-rank-distances
+Ordena por distancia a la Tierra.|Classe par distance de la Terre.|Ordina per distanza dalla Terra.|Ordene pela distância da Terra.
+La Luna|La Lune|La Luna|A Lua
+unos 1,3 segundos luz|env. 1,3 seconde-lumière|circa 1,3 secondi luce|cerca de 1,3 segundo-luz
+El Sol|Le Soleil|Il Sole|O Sol
+unos 8 minutos luz|env. 8 minutes-lumière|circa 8 minuti luce|cerca de 8 minutos-luz
+unos 35–50 minutos luz|env. 35–50 minutes-lumière|circa 35–50 minuti luce|cerca de 35–50 minutos-luz
+unas 4 horas luz|env. 4 heures-lumière|circa 4 ore luce|cerca de 4 horas-luz
+4,2 años luz|4,2 années-lumière|4,2 anni luce|4,2 anos-luz
+8,6 años luz|8,6 années-lumière|8,6 anni luce|8,6 anos-luz
+Vega|Véga|Vega|Vega
+25 años luz|25 années-lumière|25 anni luce|25 anos-luz
+65 años luz|65 années-lumière|65 anni luce|65 anos-luz
+unos 430 años luz|env. 430 années-lumière|circa 430 anni luce|cerca de 430 anos-luz
+unos 550 años luz|env. 550 années-lumière|circa 550 anni luce|cerca de 550 anos-luz
+Galaxia de Andrómeda|Galaxie d’Andromède|Galassia di Andromeda|Galáxia de Andrômeda
+2,5 millones de años luz|2,5 millions d’années-lumière|2,5 milioni di anni luce|2,5 milhões de anos-luz
+#n-rank-f1-champions
+Ordena a los campeones de Fórmula 1 por su primer título.|Classe les champions de Formule 1 par leur premier titre.|Ordina i campioni di Formula 1 per primo titolo.|Ordene os campeões de Fórmula 1 pelo primeiro título.
+#n-rank-video-games
+Ordena los videojuegos por lanzamiento.|Classe les jeux vidéo par date de sortie.|Ordina i videogiochi per uscita.|Ordene os videogames pelo lançamento.
+Pokémon Rojo y Verde|Pokémon Rouge et Vert|Pokémon Rosso e Verde|Pokémon Red e Green
+Los Sims|Les Sims|The Sims|The Sims
+#n-rank-world-cities-lat
+Ordena las ciudades de norte a sur.|Classe les villes du nord au sud.|Ordina le città da nord a sud.|Ordene as cidades de norte a sul.
+1 = la más al norte|1 = la plus au nord|1 = la più a nord|1 = a mais ao norte
+#n-rank-west-east
+Ordena las ciudades de oeste a este.|Classe les villes d’ouest en est.|Ordina le città da ovest a est.|Ordene as cidades de oeste a leste.
+1 = la más al oeste|1 = la plus à l’ouest|1 = la più a ovest|1 = a mais a oeste
+Nueva Delhi|New Delhi|Nuova Delhi|Nova Délhi
+#n-rank-capitals-lat
+Ordena las capitales de norte a sur.|Classe les capitales du nord au sud.|Ordina le capitali da nord a sud.|Ordene as capitais de norte a sul.
+Copenhague|Copenhague|Copenaghen|Copenhague
+#n-rank-capital-altitude
+Ordena las capitales por altitud.|Classe les capitales par altitude.|Ordina le capitali per altitudine.|Ordene as capitais por altitude.
+1 = la más alta|1 = la plus haute|1 = la più alta|1 = a mais alta
+La Paz (sede del gobierno de Bolivia)|La Paz (siège du gouvernement bolivien)|La Paz (sede del governo della Bolivia)|La Paz (sede do governo da Bolívia)
+#n-rank-music-media
+Ordena los soportes y aparatos musicales por invención o lanzamiento.|Classe les supports et appareils musicaux par invention ou lancement.|Ordina supporti e apparecchi musicali per invenzione o lancio.|Ordene as mídias e aparelhos de música pela invenção ou lançamento.
+Gramófono|Gramophone|Grammofono|Gramofone
+Magnetófono|Magnétophone|Magnetofono|Magnetofone
+Disco de larga duración (LP)|Disque 33 tours (LP)|Disco a 33 giri (LP)|Disco de longa duração (LP)
+Primer reproductor MP3|Premier lecteur MP3|Primo lettore MP3|Primeiro MP3 player
+Lanzamiento de Spotify|Lancement de Spotify|Lancio di Spotify|Lançamento do Spotify
+#n-rank-space
+Ordena los hitos de la exploración espacial.|Classe les grandes étapes de la conquête spatiale.|Metti in ordine le tappe dell’esplorazione spaziale.|Coloque os marcos da exploração espacial em ordem.
+Yuri Gagarin en el espacio|Youri Gagarine dans l’espace|Jurij Gagarin nello spazio|Yuri Gagarin no espaço
+El Apolo 11 aterriza en la Luna|Apollo 11 se pose sur la Lune|L’Apollo 11 atterra sulla Luna|A Apollo 11 pousa na Lua
+Estación espacial Skylab|Station spatiale Skylab|Stazione spaziale Skylab|Estação espacial Skylab
+Primer vuelo del transbordador espacial|Premier vol de la navette spatiale|Primo volo dello Space Shuttle|Primeiro voo do ônibus espacial
+Lanzamiento del telescopio Hubble|Lancement du télescope Hubble|Lancio del telescopio Hubble|Lançamento do telescópio Hubble
+Comienza la construcción de la ISS|Début de la construction de l’ISS|Inizia la costruzione della ISS|Começa a construção da ISS
+El róver Curiosity aterriza en Marte|Le rover Curiosity se pose sur Mars|Il rover Curiosity atterra su Marte|O jipe Curiosity pousa em Marte
+Philae aterriza en un cometa|Philae se pose sur une comète|Philae atterra su una cometa|Philae pousa em um cometa
+Lanzamiento del telescopio James Webb|Lancement du télescope James Webb|Lancio del telescopio James Webb|Lançamento do telescópio James Webb
+Artemis I orbita la Luna|Artemis I en orbite autour de la Lune|Artemis I orbita intorno alla Luna|Artemis I orbita a Lua
+#n-rank-transport
+Ordena los hitos del transporte.|Classe les grandes étapes des transports.|Metti in ordine le tappe dei trasporti.|Coloque os marcos do transporte em ordem.
+Primer globo aerostático tripulado|Premier vol habité en montgolfière|Prima mongolfiera con equipaggio|Primeiro balão de ar quente tripulado
+La draisiana de Karl Drais|La draisienne de Karl Drais|La draisina di Karl Drais|A draisiana de Karl Drais
+Primer tren alemán (Núremberg–Fürth)|Premier train allemand (Nuremberg–Fürth)|Prima ferrovia tedesca (Norimberga–Fürth)|Primeira ferrovia alemã (Nuremberg–Fürth)
+Primer zepelín|Premier zeppelin|Primo zeppelin|Primeiro zepelim
+Primer vuelo a motor de los hermanos Wright|Premier vol motorisé des frères Wright|Primo volo a motore dei fratelli Wright|Primeiro voo motorizado dos irmãos Wright
+Ford T|Ford T|Ford T|Ford T
+Primer helicóptero práctico (Fw 61)|Premier hélicoptère utilisable (Fw 61)|Primo elicottero pratico (Fw 61)|Primeiro helicóptero prático (Fw 61)
+Primer avión a reacción (He 178)|Premier avion à réaction (He 178)|Primo aereo a reazione (He 178)|Primeiro avião a jato (He 178)
+Primer vuelo del Concorde|Premier vol du Concorde|Primo volo del Concorde|Primeiro voo do Concorde
+El tren ICE entra en servicio|Mise en service du train ICE|Il treno ICE entra in servizio|O trem ICE entra em serviço
+#n-rank-bond-films
+Ordena las películas de James Bond por estreno.|Classe les films de James Bond par date de sortie.|Ordina i film di James Bond per uscita.|Ordene os filmes de James Bond pelo lançamento.
+Agente 007 contra el Dr. No|James Bond contre Dr No|Agente 007 - Licenza di uccidere|007 Contra o Satânico Dr. No
+Vive y deja morir|Vivre et laisser mourir|Vivi e lascia morire|Viva e Deixe Morrer
+El mañana nunca muere|Demain ne meurt jamais|Il domani non muore mai|O Amanhã Nunca Morre
+=
+Sin tiempo para morir|Mourir peut attendre|No Time to Die|Sem Tempo para Morrer
+#n-rank-pixar
+Ordena las películas de Pixar por estreno.|Classe les films Pixar par date de sortie.|Ordina i film Pixar per uscita.|Ordene os filmes da Pixar pelo lançamento.
+Bichos|1001 pattes|A Bug’s Life - Megaminimondo|Vida de Inseto
+Monstruos, S.A.|Monstres & Cie|Monsters & Co.|Monstros S.A.
+Cars|Cars|Cars|Carros
+Del revés|Vice-versa|Inside Out|Divertida Mente
+#n-rank-disney
+Ordena las películas animadas de Disney por estreno.|Classe les films d’animation Disney par date de sortie.|Ordina i film d’animazione Disney per uscita.|Ordene os filmes de animação da Disney pelo lançamento.
+Blancanieves y los siete enanitos|Blanche-Neige et les Sept Nains|Biancaneve e i sette nani|Branca de Neve e os Sete Anões
+La bella durmiente|La Belle au bois dormant|La bella addormentata nel bosco|A Bela Adormecida
+El libro de la selva|Le Livre de la jungle|Il libro della giungla|Mogli, o Menino Lobo
+La sirenita|La Petite Sirène|La sirenetta|A Pequena Sereia
+El rey león|Le Roi lion|Il re leone|O Rei Leão
+#n-rank-durations
+Ordena por duración.|Classe par durée.|Ordina per durata.|Ordene por duração.
+1 = lo más largo|1 = le plus long|1 = il più lungo|1 = o mais longo
+Edad de la Tierra|Âge de la Terre|Età della Terra|Idade da Terra
+unos 4.500 millones de años|env. 4,5 milliards d’années|circa 4,5 miliardi di anni|cerca de 4,5 bilhões de anos
+Viaje de la luz desde la galaxia de Andrómeda|Trajet de la lumière depuis la galaxie d’Andromède|Viaggio della luce dalla galassia di Andromeda|Viagem da luz desde a galáxia de Andrômeda
+unos 2,5 millones de años|env. 2,5 millions d’années|circa 2,5 milioni di anni|cerca de 2,5 milhões de anos
+Semivida del carbono-14|Demi-vie du carbone 14|Emivita del carbonio-14|Meia-vida do carbono-14
+Órbita del cometa Halley|Orbite de la comète de Halley|Orbita della cometa di Halley|Órbita do cometa Halley
+Legislatura del Bundestag|Législature du Bundestag|Legislatura del Bundestag|Legislatura do Bundestag
+Vuelta de la Tierra al Sol|Tour de la Terre autour du Soleil|Giro della Terra intorno al Sole|Volta da Terra em torno do Sol
+365 días|365 jours|365 giorni|365 dias
+Vuelta de la Luna a la Tierra|Tour de la Lune autour de la Terre|Giro della Luna intorno alla Terra|Volta da Lua em torno da Terra
+unos 27 días|env. 27 jours|circa 27 giorni|cerca de 27 dias
+Una rotación de la Tierra|Une rotation de la Terre|Una rotazione della Terra|Uma rotação da Terra
+unas 24 horas|env. 24 heures|circa 24 ore|cerca de 24 horas
+Partido de fútbol (tiempo reglamentario)|Match de foot (temps réglementaire)|Partita di calcio (tempi regolamentari)|Jogo de futebol (tempo normal)
+90 minutos|90 minutes|90 minuti|90 minutos
+La luz del Sol a la Tierra|Lumière du Soleil à la Terre|Luce dal Sole alla Terra|Luz do Sol à Terra
+unos 8 minutos|env. 8 minutes|circa 8 minuti|cerca de 8 minutos
+Un parpadeo|Un clin d’œil|Un battito di ciglia|Uma piscada
+unos 0,1–0,4 segundos|env. 0,1–0,4 seconde|circa 0,1–0,4 secondi|cerca de 0,1–0,4 segundo
+#n-rank-alcohol
+Ordena las bebidas por graduación alcohólica.|Classe les boissons par degré d’alcool.|Ordina le bevande per gradazione alcolica.|Ordene as bebidas pelo teor alcoólico.
+1 = la más fuerte|1 = la plus forte|1 = la più forte|1 = a mais forte
+Ron Stroh|Rhum Stroh|Rum Stroh|Rum Stroh
+Absenta|Absinthe|Assenzio|Absinto
+Vino de Oporto|Porto|Porto|Vinho do Porto
+Vino|Vin|Vino|Vinho
+Cerveza|Bière|Birra|Cerveja
+Clara (cerveza con limón)|Panaché|Panaché (birra e limonata)|Cerveja com limonada (Radler)
+Cerveza sin alcohol|Bière sans alcool|Birra analcolica|Cerveja sem álcool
+menos del 0,5 %|moins de 0,5 %|meno dello 0,5%|menos de 0,5%
+#n-rank-sizes
+Ordena por tamaño.|Classe par taille.|Ordina per grandezza.|Ordene por tamanho.
+1 = lo más pequeño|1 = le plus petit|1 = il più piccolo|1 = o menor
+unos 0,1 nanómetros|env. 0,1 nanomètre|circa 0,1 nanometri|cerca de 0,1 nanômetro
+unos 100 nanómetros|env. 100 nanomètres|circa 100 nanometri|cerca de 100 nanômetros
+Bacteria|Bactérie|Batterio|Bactéria
+unos 1–2 micrómetros|env. 1–2 micromètres|circa 1–2 micrometri|cerca de 1–2 micrômetros
+Glóbulo rojo|Globule rouge|Globulo rosso|Glóbulo vermelho
+unos 7 micrómetros|env. 7 micromètres|circa 7 micrometri|cerca de 7 micrômetros
+Grosor de un cabello|Épaisseur d’un cheveu|Spessore di un capello|Espessura de um fio de cabelo
+Ratón|Souris|Topo|Camundongo
+#n-rank-planet-mass
+Ordena los cuerpos por masa.|Classe les astres par masse.|Ordina i corpi per massa.|Ordene os corpos por massa.
+1 = el más masivo|1 = le plus massif|1 = il più massiccio|1 = o de maior massa
+318 masas terrestres|318 masses terrestres|318 masse terrestri|318 massas terrestres
+95 masas terrestres|95 masses terrestres|95 masse terrestri|95 massas terrestres
+17 masas terrestres|17 masses terrestres|17 masse terrestri|17 massas terrestres
+14,5 masas terrestres|14,5 masses terrestres|14,5 masse terrestri|14,5 massas terrestres
+1 masa terrestre|1 masse terrestre|1 massa terrestre|1 massa terrestre
+0,82 masas terrestres|0,82 masse terrestre|0,82 masse terrestri|0,82 massa terrestre
+0,11 masas terrestres|0,11 masse terrestre|0,11 masse terrestri|0,11 massa terrestre
+Mercurio|Mercure|Mercurio|Mercúrio
+0,055 masas terrestres|0,055 masse terrestre|0,055 masse terrestri|0,055 massa terrestre
+0,025 masas terrestres|0,025 masse terrestre|0,025 masse terrestri|0,025 massa terrestre
+La Luna|La Lune|La Luna|A Lua
+0,012 masas terrestres|0,012 masse terrestre|0,012 masse terrestri|0,012 massa terrestre
+0,002 masas terrestres|0,002 masse terrestre|0,002 masse terrestri|0,002 massa terrestre
+#n-rank-winter-games
+Ordena los Juegos Olímpicos de invierno.|Classe les Jeux olympiques d’hiver.|Metti in ordine le Olimpiadi invernali.|Coloque as Olimpíadas de Inverno em ordem.
+Milán/Cortina|Milan/Cortina|Milano/Cortina|Milão/Cortina
+#n-num-vertices
+¿Cuántos vértices tiene el cuerpo?|Combien de sommets a le solide ?|Quanti vertici ha il solido?|Quantos vértices tem o sólido?
+Prisma pentagonal|Prisme pentagonal|Prisma pentagonale|Prisma pentagonal
+Balón de fútbol clásico (icosaedro truncado)|Ballon de foot classique (icosaèdre tronqué)|Pallone classico (icosaedro troncato)|Bola de futebol clássica (icosaedro truncado)
+#n-num-calendar
+¿Cuántos son? (calendario y tiempo)|Combien ? (calendrier et temps)|Quanti sono? (calendario e tempo)|Quantos são? (calendário e tempo)
+Días de febrero en año bisiesto|Jours de février en année bissextile|Giorni di febbraio in un anno bisestile|Dias de fevereiro em ano bissexto
+Semanas del calendario en un año (máximo)|Semaines dans une année civile (maximum)|Settimane di calendario in un anno (massimo)|Semanas do calendário em um ano (máximo)
+Días de octubre|Jours en octobre|Giorni di ottobre|Dias de outubro
+Días de septiembre|Jours en septembre|Giorni di settembre|Dias de setembro
+Domingos de Adviento|Dimanches de l’Avent|Domeniche d’Avvento|Domingos do Advento
+Meses con 31 días|Mois de 31 jours|Mesi con 31 giorni|Meses com 31 dias
+Horas de una semana|Heures dans une semaine|Ore in una settimana|Horas em uma semana
+Minutos de un día|Minutes dans une journée|Minuti in un giorno|Minutos em um dia
+Segundos de una hora|Secondes dans une heure|Secondi in un’ora|Segundos em uma hora
+Días de un año normal|Jours d’une année normale|Giorni di un anno normale|Dias de um ano comum
+Años entre bisiestos (normalmente)|Années entre deux bissextiles (en général)|Anni tra due bisestili (di solito)|Anos entre bissextos (normalmente)
+#n-num-political
+¿Cuántos hay?|Combien y en a-t-il ?|Quanti ce ne sono?|Quantos existem?
+Estados federados de Austria|Länder autrichiens|Stati federati dell’Austria|Estados da Áustria
+Cantones suizos|Cantons suisses|Cantoni svizzeri|Cantões suíços
+Estados de EE. UU.|États américains|Stati degli USA|Estados dos EUA
+Provincias de Canadá|Provinces du Canada|Province del Canada|Províncias do Canadá
+Estados de Australia|États d’Australie|Stati dell’Australia|Estados da Austrália
+Países del Reino Unido|Nations du Royaume-Uni|Nazioni del Regno Unito|Países do Reino Unido
+Países miembros de la ONU|Pays membres de l’ONU|Stati membri dell’ONU|Países-membros da ONU
+Países de la eurozona (desde 2026)|Pays de la zone euro (depuis 2026)|Paesi dell’eurozona (dal 2026)|Países da zona do euro (desde 2026)
+Lenguas oficiales de la UE|Langues officielles de l’UE|Lingue ufficiali dell’UE|Línguas oficiais da UE
+Miembros permanentes del Consejo de Seguridad|Membres permanents du Conseil de sécurité|Membri permanenti del Consiglio di sicurezza|Membros permanentes do Conselho de Segurança
+Estados de la India|États de l’Inde|Stati dell’India|Estados da Índia
+#n-num-points
+¿Cuántos puntos?|Combien de points ?|Quanti punti?|Quantos pontos?
+Touchdown (fútbol americano)|Touchdown (football américain)|Touchdown (football americano)|Touchdown (futebol americano)
+Gol de campo (fútbol americano)|Field goal (football américain)|Field goal (football americano)|Field goal (futebol americano)
+Ensayo en rugby union|Essai au rugby à XV|Meta nel rugby a 15|Try no rugby union
+Tiro libre en baloncesto|Lancer franc au basket|Tiro libero nel basket|Lance livre no basquete
+Bola negra en snooker|Bille noire au snooker|Palla nera nello snooker|Bola preta no snooker
+Tacada máxima en snooker|Break maximal au snooker|Serie massima nello snooker|Tacada máxima no snooker
+Bullseye en dardos|Bullseye aux fléchettes|Bullseye nelle freccette|Bullseye nos dardos
+Máximo con tres dardos|Score maximal avec trois fléchettes|Massimo con tre freccette|Máximo com três dardos
+Partida perfecta de bolos|Partie parfaite au bowling|Partita perfetta di bowling|Partida perfeita de boliche
+Puntos mínimos para ganar un tie-break de tenis|Points minimum pour gagner un tie-break au tennis|Punti minimi per vincere un tie-break|Pontos mínimos para vencer um tie-break no tênis
+Tiro desde fuera del arco (baloncesto)|Tir derrière l’arc (basket)|Tiro da oltre l’arco (basket)|Arremesso de fora do arco (basquete)
+#n-num-body
+¿Cuántos tiene un ser humano?|Combien en a un être humain ?|Quanti ne ha un essere umano?|Quantos tem um ser humano?
+Dientes de leche|Dents de lait|Denti da latte|Dentes de leite
+Vértebras cervicales|Vertèbres cervicales|Vertebre cervicali|Vértebras cervicais
+Pares de costillas|Paires de côtes|Paia di costole|Pares de costelas
+Cromosomas|Chromosomes|Cromosomi|Cromossomos
+Válvulas cardíacas|Valves cardiaques|Valvole cardiache|Válvulas cardíacas
+Huesos de los dedos de una mano|Os des doigts d’une main|Ossa delle dita di una mano|Ossos dos dedos de uma mão
+Huesecillos por oído|Osselets par oreille|Ossicini per orecchio|Ossículos por ouvido
+Incisivos (adultos)|Incisives (adultes)|Incisivi (adulti)|Incisivos (adultos)
+Sentidos clásicos|Sens classiques|Sensi classici|Sentidos clássicos
+Ventrículos del corazón|Ventricules du cœur|Ventricoli del cuore|Ventrículos do coração
+Vértebras lumbares|Vertèbres lombaires|Vertebre lombari|Vértebras lombares
+#n-num-strings
+¿Cuántas cuerdas tiene el instrumento (normalmente)?|Combien de cordes a l’instrument (standard) ?|Quante corde ha lo strumento (standard)?|Quantas cordas tem o instrumento (padrão)?
+Violín|Violon|Violino|Violino
+Arpa de concierto|Harpe de concert|Arpa da concerto|Harpa de concerto
+Contrabajo|Contrebasse|Contrabbasso|Contrabaixo
+Viola|Alto|Viola|Viola
+#n-num-logos
+¿Cuántos son? (logos y banderas)|Combien ? (logos et drapeaux)|Quanti sono? (loghi e bandiere)|Quantos são? (logos e bandeiras)
+Anillos olímpicos|Anneaux olympiques|Anelli olimpici|Anéis olímpicos
+Estrellas de la bandera de la UE|Étoiles du drapeau européen|Stelle della bandiera UE|Estrelas da bandeira da UE
+Aros del logo de Audi|Anneaux du logo Audi|Anelli del logo Audi|Argolas do logo da Audi
+Estrellas de la bandera china|Étoiles du drapeau chinois|Stelle della bandiera cinese|Estrelas da bandeira da China
+Franjas de la bandera de EE. UU.|Bandes du drapeau américain|Strisce della bandiera USA|Listras da bandeira dos EUA
+Puntas de la estrella de Mercedes|Branches de l’étoile Mercedes|Punte della stella Mercedes|Pontas da estrela da Mercedes
+Estrellas de la bandera de Brasil|Étoiles du drapeau brésilien|Stelle della bandiera del Brasile|Estrelas da bandeira do Brasil
+Estrellas de la bandera de Australia|Étoiles du drapeau australien|Stelle della bandiera dell’Australia|Estrelas da bandeira da Austrália
+Estrellas de la bandera de Nueva Zelanda|Étoiles du drapeau néo-zélandais|Stelle della bandiera della Nuova Zelanda|Estrelas da bandeira da Nova Zelândia
+Franjas de la bandera griega|Bandes du drapeau grec|Strisce della bandiera greca|Listras da bandeira da Grécia
+Estrellas en el escudo de Alemania (fútbol masculino)|Étoiles sur l’écusson de l’Allemagne (foot masculin)|Stelle sullo stemma della Germania (calcio maschile)|Estrelas no escudo da Alemanha (futebol masculino)
+#n-num-years-2
+Batalla de Hastings|Bataille d’Hastings|Battaglia di Hastings|Batalha de Hastings
+Comienzo de la Guerra de los Treinta Años|Début de la guerre de Trente Ans|Inizio della Guerra dei Trent’anni|Início da Guerra dos Trinta Anos
+Declaración de Independencia de EE. UU.|Déclaration d’indépendance des États-Unis|Dichiarazione d’indipendenza degli USA|Declaração de Independência dos EUA
+Fundación del Imperio alemán|Fondation de l’Empire allemand|Fondazione dell’Impero tedesco|Fundação do Império Alemão
+Inauguración de la Torre Eiffel|Inauguration de la tour Eiffel|Inaugurazione della Torre Eiffel|Inauguração da Torre Eiffel
+Primer Mundial de fútbol|Première Coupe du monde de football|Primi Mondiali di calcio|Primeira Copa do Mundo de futebol
+Tratados de Roma (fundación de la CEE)|Traités de Rome (création de la CEE)|Trattati di Roma (nascita della CEE)|Tratados de Roma (criação da CEE)
+Primeras elecciones libres en Sudáfrica|Premières élections libres en Afrique du Sud|Prime elezioni libere in Sudafrica|Primeiras eleições livres na África do Sul
+Quiebra de Lehman Brothers|Faillite de Lehman Brothers|Fallimento di Lehman Brothers|Falência do Lehman Brothers
+Referéndum del Brexit|Référendum sur le Brexit|Referendum sulla Brexit|Referendo do Brexit
+La OMS declara pandemia la COVID-19|L’OMS déclare la pandémie de Covid-19|L’OMS dichiara pandemia il COVID-19|OMS declara a covid-19 uma pandemia
+#n-num-years-culture
+¿En qué año fue? (cultura pop)|En quelle année ? (culture pop)|In che anno? (cultura pop)|Em que ano foi? (cultura pop)
+Primer Festival de Eurovisión|Premier Eurovision|Primo Eurovision|Primeiro Eurovision
+Primera película de Bond «Agente 007 contra el Dr. No»|Premier James Bond « Dr No »|Primo film di Bond «Licenza di uccidere»|Primeiro filme de Bond “Dr. No”
+Primer álbum de los Beatles «Please Please Me»|Premier album des Beatles « Please Please Me »|Primo album dei Beatles «Please Please Me»|Primeiro álbum dos Beatles “Please Please Me”
+Festival de Woodstock|Festival de Woodstock|Festival di Woodstock|Festival de Woodstock
+Primer episodio de «Tatort»|Premier épisode de « Tatort »|Prima puntata di «Tatort»|Primeiro episódio de “Tatort”
+Nicole gana Eurovisión con «Ein bisschen Frieden»|Nicole gagne l’Eurovision avec « Ein bisschen Frieden »|Nicole vince l’Eurovision con «Ein bisschen Frieden»|Nicole vence o Eurovision com “Ein bisschen Frieden”
+Primer episodio de Los Simpson|Premier épisode des Simpson|Prima puntata dei Simpson|Primeiro episódio dos Simpsons
+Primer episodio de «Friends»|Premier épisode de « Friends »|Prima puntata di «Friends»|Primeiro episódio de “Friends”
+Muerte de Michael Jackson|Mort de Michael Jackson|Morte di Michael Jackson|Morte de Michael Jackson
+Lena gana Eurovisión con «Satellite»|Lena gagne l’Eurovision avec « Satellite »|Lena vince l’Eurovision con «Satellite»|Lena vence o Eurovision com “Satellite”
+#n-num-story-groups
+¿Cuántos son?|Combien sont-ils ?|Quanti sono?|Quantos são?
+Enanitos de Blancanieves|Nains de Blanche-Neige|Nani di Biancaneve|Anões da Branca de Neve
+Mosqueteros (en el título)|Mousquetaires (dans le titre)|Moschettieri (nel titolo)|Mosqueteiros (no título)
+Miembros de la Comunidad del Anillo|Membres de la Communauté de l’anneau|Membri della Compagnia dell’Anello|Membros da Sociedade do Anel
+Enanos en «El hobbit»|Nains dans « Le Hobbit »|Nani in «Lo Hobbit»|Anões em “O Hobbit”
+Apóstoles|Apôtres|Apostoli|Apóstolos
+Casas de Hogwarts|Maisons à Poudlard|Case di Hogwarts|Casas de Hogwarts
+Libros de Harry Potter|Livres Harry Potter|Libri di Harry Potter|Livros de Harry Potter
+Gemas del Infinito (Marvel)|Pierres de l’Infini (Marvel)|Gemme dell’Infinito (Marvel)|Joias do Infinito (Marvel)
+Músicos de Bremen|Musiciens de Brême|Musicanti di Brema|Músicos de Bremen
+Hijos de los Simpson|Enfants Simpson|Figli dei Simpson|Filhos dos Simpsons
+Cabritillas en «El lobo y las cabritillas»|Chevreaux dans « Le Loup et les Chevreaux »|Capretti in «Il lupo e i capretti»|Cabritinhos em “O lobo e os cabritinhos”
+#n-num-geography
+¿Cuántos son? (geografía)|Combien ? (géographie)|Quanti sono? (geografia)|Quantos são? (geografia)
+Países por los que pasa el Danubio|Pays traversés par le Danube|Paesi attraversati dal Danubio|Países por onde passa o Danúbio
+Océanos|Océans|Oceani|Oceanos
+Países de África|Pays d’Afrique|Paesi dell’Africa|Países da África
+Husos horarios de Rusia|Fuseaux horaires de Russie|Fusi orari della Russia|Fusos horários da Rússia
+Países de Sudamérica|Pays d’Amérique du Sud|Paesi del Sud America|Países da América do Sul
+Países vecinos de Alemania|Pays voisins de l’Allemagne|Paesi confinanti con la Germania|Países vizinhos da Alemanha
+Países vecinos de Austria|Pays voisins de l’Autriche|Paesi confinanti con l’Austria|Países vizinhos da Áustria
+Países de América Central|Pays d’Amérique centrale|Paesi dell’America Centrale|Países da América Central
+Grandes Lagos de Norteamérica|Grands Lacs d’Amérique du Nord|Grandi Laghi del Nord America|Grandes Lagos da América do Norte
+Islas principales de Hawái|Îles principales d’Hawaï|Isole principali delle Hawaii|Ilhas principais do Havaí
+Países vecinos de Suiza|Pays voisins de la Suisse|Paesi confinanti con la Svizzera|Países vizinhos da Suíça
+#n-num-games
+¿Cuántos son? (juegos)|Combien ? (jeux)|Quanti sono? (giochi)|Quantos são? (jogos)
+Piezas de ajedrez por jugador|Pièces d’échecs par joueur|Pezzi degli scacchi per giocatore|Peças de xadrez por jogador
+Peones de ajedrez por jugador|Pions par joueur aux échecs|Pedoni per giocatore negli scacchi|Peões por jogador no xadrez
+Fichas por jugador en las damas (8×8)|Pions par joueur aux dames (8×8)|Pedine per giocatore nella dama|Peças por jogador nas damas
+Dados en el Yahtzee|Dés au Yams|Dadi nello Yahtzee|Dados no Yahtzee
+Suma de los puntos de un dado|Somme des points d’un dé|Somma dei punti di un dado|Soma dos pontos de um dado
+Fichas de un dominó (doble seis)|Dominos d’un jeu (double six)|Tessere del domino (doppio sei)|Peças de um dominó (duplo seis)
+Casillas del tablero de Monopoly|Cases du plateau de Monopoly|Caselle del Monopoly|Casas do tabuleiro de Monopoly
+Cartas de una baraja de Skat|Cartes d’un jeu de skat|Carte di un mazzo da Skat|Cartas de um baralho de Skat
+Intersecciones de un tablero de go (19×19)|Intersections d’un goban (19×19)|Incroci di una tavola da go (19×19)|Interseções de um tabuleiro de go (19×19)
+Pegatinas de un cubo de Rubik|Autocollants d’un Rubik’s Cube|Adesivi di un cubo di Rubik|Adesivos de um cubo mágico
+Casillas del tres en raya|Cases du morpion (3×3)|Caselle del tris|Casas do jogo da velha
+#n-num-animals
+¿Cuántos son? (animales)|Combien ? (animaux)|Quanti sono? (animali)|Quantos são? (animais)
+Brazos de un pulpo|Bras d’une pieuvre|Braccia di un polpo|Braços de um polvo
+Brazos y tentáculos de un calamar|Bras et tentacules d’un calmar|Braccia e tentacoli di un calamaro|Braços e tentáculos de uma lula
+Brazos de una estrella de mar (normalmente)|Bras d’une étoile de mer (en général)|Braccia di una stella marina (di solito)|Braços de uma estrela-do-mar (normalmente)
+Dedos por pata de un avestruz|Doigts par patte d’une autruche|Dita per zampa di uno struzzo|Dedos por pé de um avestruz
+Jorobas de un dromedario|Bosses d’un dromadaire|Gobbe di un dromedario|Corcovas de um dromedário
+Jorobas de un camello bactriano|Bosses d’un chameau de Bactriane|Gobbe di un cammello|Corcovas de um camelo-bactriano
+Estómagos (cavidades) de una vaca|Estomacs (poches) d’une vache|Stomaci (cavità) di una mucca|Estômagos (cavidades) de uma vaca
+Dedos por pata de un caballo|Doigts par patte d’un cheval|Dita per zampa di un cavallo|Dedos por pata de um cavalo
+Alas de una libélula|Ailes d’une libellule|Ali di una libellula|Asas de uma libélula
+Alas de una mosca|Ailes d’une mouche|Ali di una mosca|Asas de uma mosca
+Ojos de una abeja|Yeux d’une abeille|Occhi di un’ape|Olhos de uma abelha
+#n-num-music
+¿Cuántos son? (música)|Combien ? (musique)|Quanti sono? (musica)|Quantos são? (música)
+Sinfonías de Beethoven|Symphonies de Beethoven|Sinfonie di Beethoven|Sinfonias de Beethoven
+Sinfonías numeradas de Mozart|Symphonies numérotées de Mozart|Sinfonie numerate di Mozart|Sinfonias numeradas de Mozart
+Conciertos para piano de Beethoven|Concertos pour piano de Beethoven|Concerti per pianoforte di Beethoven|Concertos para piano de Beethoven
+Semitonos de una octava|Demi-tons dans une octave|Semitoni di un’ottava|Semitons de uma oitava
+Líneas de un pentagrama|Lignes d’une portée|Linee di un pentagramma|Linhas de uma pauta musical
+Músicos de un cuarteto de cuerda|Musiciens d’un quatuor à cordes|Musicisti di un quartetto d’archi|Músicos de um quarteto de cordas
+Óperas de «El anillo del nibelungo»|Opéras de « L’Anneau du Nibelung »|Opere de «L’anello del Nibelungo»|Óperas de “O Anel do Nibelungo”
+Tiempos por compás de un vals|Temps par mesure d’une valse|Tempi per battuta di un valzer|Tempos por compasso de uma valsa
+Negras en una redonda|Noires dans une ronde|Semiminime in una semibreve|Semínimas em uma semibreve
+Notas naturales (de do a si)|Notes naturelles (de do à si)|Note naturali (da do a si)|Notas naturais (de dó a si)
+Cuerdas de una guitarra|Cordes d’une guitare|Corde di una chitarra|Cordas de um violão
+#n-num-sport
+¿Cuántos son? (deporte)|Combien ? (sport)|Quanti sono? (sport)|Quantos são? (esporte)
+Clubes de la Bundesliga|Clubs en Bundesliga|Squadre della Bundesliga|Clubes da Bundesliga
+Clubes de la Premier League|Clubs en Premier League|Squadre della Premier League|Clubes da Premier League
+Selecciones del Mundial 2026|Équipes à la Coupe du monde 2026|Squadre ai Mondiali 2026|Seleções da Copa de 2026
+Selecciones de la Eurocopa 2024|Équipes à l’Euro 2024|Squadre a Euro 2024|Seleções da Eurocopa 2024
+Hoyos de una vuelta de golf|Trous d’un parcours de golf|Buche di un giro di golf|Buracos de uma volta de golfe
+Asaltos de un combate profesional por el título (máx.)|Rounds d’un combat pro pour le titre (max.)|Riprese di un incontro pro per il titolo (max)|Rounds de uma luta profissional pelo título (máx.)
+Torneos de Grand Slam de tenis|Tournois du Grand Chelem de tennis|Tornei del Grande Slam di tennis|Torneios de Grand Slam do tênis
+Minutos de descanso en el fútbol|Minutes de mi-temps au foot|Minuti di intervallo nel calcio|Minutos de intervalo no futebol
+Minutos de prórroga en el fútbol|Minutes de prolongation au foot|Minuti dei supplementari nel calcio|Minutos de prorrogação no futebol
+Sets para ganar en voleibol|Sets pour gagner au volley|Set per vincere nella pallavolo|Sets para vencer no vôlei
+Cambios por equipo en el fútbol|Remplacements par équipe au foot|Sostituzioni per squadra nel calcio|Substituições por time no futebol
+#n-num-space
+¿Cuántos son? (espacio)|Combien ? (espace)|Quanti sono? (spazio)|Quantos são? (espaço)
+Planetas del sistema solar|Planètes du système solaire|Pianeti del sistema solare|Planetas do Sistema Solar
+Planetas enanos reconocidos|Planètes naines reconnues|Pianeti nani riconosciuti|Planetas anões reconhecidos
+Lunas de Marte|Lunes de Mars|Lune di Marte|Luas de Marte
+Alunizajes tripulados|Alunissages habités|Allunaggi con equipaggio|Pousos tripulados na Lua
+Personas que han pisado la Luna|Personnes ayant marché sur la Lune|Persone che hanno camminato sulla Luna|Pessoas que pisaram na Lua
+Número de la primera misión Apolo que alunizó|Numéro de la première mission Apollo à se poser|Numero della prima missione Apollo che allunò|Número da primeira missão Apollo a pousar
+Minutos luz del Sol a la Tierra (redondeado)|Minutes-lumière du Soleil à la Terre (arrondi)|Minuti luce dal Sole alla Terra (arrotondato)|Minutos-luz do Sol à Terra (arredondado)
+Días de un año marciano (redondeado)|Jours d’une année martienne (arrondi)|Giorni di un anno marziano (arrotondato)|Dias de um ano marciano (arredondado)
+Constelaciones oficiales (UAI)|Constellations officielles (UAI)|Costellazioni ufficiali (UAI)|Constelações oficiais (IAU)
+Signos del zodiaco|Signes du zodiaque|Segni zodiacali|Signos do zodíaco
+Estrellas del Carro (Osa Mayor)|Étoiles de la Grande Casserole|Stelle del Grande Carro|Estrelas do Grande Carro
+#n-num-chemistry
+¿Cuántos son? (química)|Combien ? (chimie)|Quanti sono? (chimica)|Quantos são? (química)
+Protones de un núcleo de helio|Protons d’un noyau d’hélium|Protoni di un nucleo di elio|Prótons de um núcleo de hélio
+Elementos conocidos de la tabla periódica|Éléments connus du tableau périodique|Elementi noti della tavola periodica|Elementos conhecidos da tabela periódica
+Átomos de una molécula de agua|Atomes d’une molécule d’eau|Atomi di una molecola d’acqua|Átomos de uma molécula de água
+pH de una solución neutra|pH d’une solution neutre|pH di una soluzione neutra|pH de uma solução neutra
+Punto de ebullición del agua en °C|Point d’ébullition de l’eau en °C|Punto di ebollizione dell’acqua in °C|Ponto de ebulição da água em °C
+Número atómico del hidrógeno|Numéro atomique de l’hydrogène|Numero atomico dell’idrogeno|Número atômico do hidrogênio
+Grupos principales de la tabla periódica|Groupes principaux du tableau périodique|Gruppi principali della tavola periodica|Grupos principais da tabela periódica
+Períodos de la tabla periódica|Périodes du tableau périodique|Periodi della tavola periodica|Períodos da tabela periódica
+Electrones de valencia del carbono|Électrons de valence du carbone|Elettroni di valenza del carbonio|Elétrons de valência do carbono
+Número atómico del oxígeno|Numéro atomique de l’oxygène|Numero atomico dell’ossigeno|Número atômico do oxigênio
+Átomos de una molécula de CO₂|Atomes d’une molécule de CO₂|Atomi di una molecola di CO₂|Átomos de uma molécula de CO₂
+#n-num-measures
+¿Cuántos son? (medidas)|Combien ? (mesures)|Quanti sono? (misure)|Quantos são? (medidas)
+Gramos de una libra (alemana)|Grammes dans une livre (allemande)|Grammi in una libbra (tedesca)|Gramas em uma libra (alemã)
+Centímetros de un metro|Centimètres dans un mètre|Centimetri in un metro|Centímetros em um metro
+Metros de una milla (redondeado)|Mètres dans un mile (arrondi)|Metri in un miglio (arrotondato)|Metros em uma milha (arredondado)
+Metros cuadrados de una hectárea|Mètres carrés dans un hectare|Metri quadrati in un ettaro|Metros quadrados em um hectare
+Kilogramos de una tonelada|Kilogrammes dans une tonne|Chilogrammi in una tonnellata|Quilogramas em uma tonelada
+Litros de un hectolitro|Litres dans un hectolitre|Litri in un ettolitro|Litros em um hectolitro
+Unidades de una docena|Unités dans une douzaine|Pezzi in una dozzina|Unidades em uma dúzia
+Unidades de una gruesa|Unités dans une grosse|Pezzi in una grossa|Unidades em uma grosa
+Grados de un círculo completo|Degrés dans un cercle complet|Gradi di un giro completo|Graus de um círculo completo
+Grados de un ángulo recto|Degrés d’un angle droit|Gradi di un angolo retto|Graus de um ângulo reto
+Segundos de un minuto|Secondes dans une minute|Secondi in un minuto|Segundos em um minuto
+#n-num-polygons
+¿Cuántas esquinas o puntas?|Combien de coins ou de pointes ?|Quanti angoli o punte?|Quantos cantos ou pontas?
+Octógono|Octogone|Ottagono|Octógono
+Decágono|Décagone|Decagono|Decágono
+Dodecágono|Dodécagone|Dodecagono|Dodecágono
+Señal de stop|Panneau stop|Segnale di stop|Placa de pare
+Celda de un panal|Alvéole d’abeille|Cella di un alveare|Alvéolo de favo de mel
+Brazos de un copo de nieve|Branches d’un flocon de neige|Bracci di un fiocco di neve|Braços de um floco de neve
+Puntas de un pentagrama (estrella)|Pointes d’un pentagramme|Punte di un pentagramma (stella)|Pontas de um pentagrama
+#n-num-roman
+¿Qué número es?|Quel est ce nombre ?|Che numero è?|Que número é?
+#n-num-century
+¿En qué siglo (d. C.) ocurrió?|En quel siècle (apr. J.-C.) ?|In quale secolo (d.C.) è successo?|Em que século (d.C.) aconteceu?
+Caída del Imperio romano de Occidente|Chute de l’Empire romain d’Occident|Caduta dell’Impero romano d’Occidente|Queda do Império Romano do Ocidente
+Construcción de Santa Sofía|Construction de Sainte-Sophie|Costruzione di Santa Sofia|Construção da Santa Sofia
+Hégira de Mahoma|Hégire de Mahomet|Egira di Maometto|Hégira de Maomé
+Conquista normanda de Inglaterra|Conquête normande de l’Angleterre|Conquista normanna dell’Inghilterra|Conquista normanda da Inglaterra
+Peste negra en Europa|Peste noire en Europe|Peste nera in Europa|Peste Negra na Europa
+Paz de Westfalia|Paix de Westphalie|Pace di Vestfalia|Paz de Vestfália
+Fundación del Imperio alemán|Fondation de l’Empire allemand|Fondazione dell’Impero tedesco|Fundação do Império Alemão
+#n-num-distances
+¿Cuántos son? (deporte y distancias)|Combien ? (sport et distances)|Quanti sono? (sport e distanze)|Quantos são? (esporte e distâncias)
+Kilómetros de un maratón (sin decimales)|Kilomètres d’un marathon (arrondi en bas)|Chilometri di una maratona (per difetto)|Quilômetros de uma maratona (sem decimais)
+Kilómetros de un medio maratón (sin decimales)|Kilomètres d’un semi-marathon (arrondi en bas)|Chilometri di una mezza maratona (per difetto)|Quilômetros de uma meia maratona (sem decimais)
+Metros de una vuelta a la pista|Mètres d’un tour de piste|Metri di un giro di pista|Metros de uma volta na pista
+Metros de una piscina olímpica|Mètres d’un bassin olympique|Metri di una piscina olimpionica|Metros de uma piscina olímpica
+Kilómetros en bici del Ironman|Kilomètres à vélo de l’Ironman|Chilometri in bici dell’Ironman|Quilômetros de bicicleta do Ironman
+Metros del punto de penalti a la portería|Mètres du point de penalty au but|Metri dal dischetto alla porta|Metros da marca do pênalti ao gol
+Altura de la canasta en cm|Hauteur du panier de basket en cm|Altezza del canestro in cm|Altura da cesta de basquete em cm
+Etapas del Tour de Francia|Étapes du Tour de France|Tappe del Tour de France|Etapas do Tour de France
+Sets para ganar un partido masculino de Grand Slam|Sets pour gagner un match messieurs en Grand Chelem|Set per vincere una partita maschile del Grande Slam|Sets para vencer um jogo masculino de Grand Slam
+Bolos en una pista|Quilles au bowling|Birilli nel bowling|Pinos no boliche
+Metros de las vallas cortas masculinas|Mètres du sprint haies hommes|Metri degli ostacoli brevi maschili|Metros dos 110 com barreiras masculinos (prova curta)
+#n-flags-3
+^
+#n-capitals-europe
+Sede del gobierno: La Haya|Siège du gouvernement : La Haye|Sede del governo: L’Aia|Sede do governo: Haia
+Nicosia|Nicosie|Nicosia|Nicósia
+#n-capitals-asia
+Riad|Riyad|Riyad;Riad|Riade
+Emiratos Árabes Unidos|Émirats arabes unis|Emirati Arabi Uniti|Emirados Árabes Unidos
+¡Dubái no!|Pas Dubaï !|Non Dubai!|Não é Dubai!
+Kazajistán|Kazakhstan|Kazakistan|Cazaquistão
+Siria|Syrie|Siria|Síria
+Damasco|Damas|Damasco|Damasco
+^
+#n-capitals-world
+¡Lagos no!|Pas Lagos !|Non Lagos!|Não é Lagos!
+Tres capitales: Pretoria, Ciudad del Cabo, Bloemfontein|Trois capitales : Pretoria, Le Cap, Bloemfontein|Tre capitali: Pretoria, Città del Capo, Bloemfontein|Três capitais: Pretória, Cidade do Cabo, Bloemfontein
+¡Dar es-Salam no!|Pas Dar es Salaam !|Non Dar es Salaam!|Não é Dar es Salaam!
+Argelia|Algérie|Algeria|Argélia
+Argel|Alger|Algeri|Argel
+Túnez|Tunisie|Tunisia|Tunísia
+Capital constitucional Sucre, sede del gobierno La Paz|Capitale constitutionnelle Sucre, siège du gouvernement La Paz|Capitale costituzionale Sucre, sede del governo La Paz|Capital constitucional Sucre, sede do governo La Paz
+#n-capitals-small
+Madagascar
+#n-city-rivers-2
+Ródano y Saona|Rhône et Saône|Rodano e Saona|Ródano e Saona
+Vístula|Vistule|Vistola|Vístula
+San Petersburgo|Saint-Pétersbourg|San Pietroburgo|São Petersburgo
+Nevá|Neva|Neva|Neva
+#n-highest-mountains
+¿Cuál es la montaña más alta?|Quelle est la plus haute montagne ?|Qual è la montagna più alta?|Qual é a montanha mais alta?
+de Alemania|d’Allemagne|della Germania|da Alemanha
+de Austria|d’Autriche|dell’Austria|da Áustria
+de Suiza|de Suisse|della Svizzera|da Suíça
+de los Alpes|des Alpes|delle Alpi|dos Alpes
+de África|d’Afrique|dell’Africa|da África
+de Sudamérica|d’Amérique du Sud|del Sud America|da América do Sul
+de Norteamérica|d’Amérique du Nord|del Nord America|da América do Norte
+del mundo|du monde|del mondo|do mundo
+de Japón|du Japon|del Giappone|do Japão
+de España|d’Espagne|della Spagna|da Espanha
+En Tenerife|À Tenerife|A Tenerife|Em Tenerife
+de Grecia|de Grèce|della Grecia|da Grécia
+#n-country-superlatives
+¿Qué país es?|De quel pays s’agit-il ?|Di quale paese si tratta?|Que país é?
+País más grande de África|Plus grand pays d’Afrique|Paese più grande dell’Africa|Maior país da África
+País más grande de Sudamérica|Plus grand pays d’Amérique du Sud|Paese più grande del Sud America|Maior país da América do Sul
+País más pequeño del mundo|Plus petit pays du monde|Paese più piccolo del mondo|Menor país do mundo
+País más poblado de África|Pays le plus peuplé d’Afrique|Paese più popoloso dell’Africa|País mais populoso da África
+País más grande de la UE|Plus grand pays de l’UE|Paese più grande dell’UE|Maior país da UE
+País más poblado de la UE|Pays le plus peuplé de l’UE|Paese più popoloso dell’UE|País mais populoso da UE
+País escandinavo más grande|Plus grand pays scandinave|Paese scandinavo più grande|Maior país escandinavo
+País que es también todo un continente|Pays qui est aussi un continent entier|Paese che è anche un intero continente|País que também é um continente inteiro
+País con la costa más larga|Pays au plus long littoral|Paese con la costa più lunga|País com o litoral mais longo
+País con la sede de gobierno más alta|Pays au siège de gouvernement le plus élevé|Paese con la sede di governo più alta|País com a sede de governo mais alta
+País con la capital más septentrional|Pays à la capitale la plus septentrionale|Paese con la capitale più a nord|País com a capital mais ao norte
+#n-city-nicknames
+¿Qué ciudad tiene este sobrenombre?|Quelle ville porte ce surnom ?|Quale città ha questo soprannome?|Que cidade tem este apelido?
+La Ciudad Eterna|La Ville éternelle|La Città Eterna|A Cidade Eterna
+Ciudad del amor|Ville de l’amour|Città dell’amore|Cidade do amor
+Ciudad de los canales (en la laguna)|Ville des canaux (dans la lagune)|Città dei canali (nella laguna)|Cidade dos canais (na lagoa)
+La Ciudad Dorada|La Ville dorée|La Città d’oro|A Cidade Dourada
+La meca del cine|Cité des anges|Città degli angeli|Cidade dos anjos
+«Metrópoli con corazón» (Baviera)|« Métropole qui a du cœur » (Bavière)|«Metropoli con il cuore» (Baviera)|“Metrópole com coração” (Baviera)
+#n-baby-animals
+¿De qué animal es la cría?|De quel animal est-ce le petit ?|Di quale animale è il cucciolo?|De que animal é o filhote?
+Cachorro|Chiot|Cucciolo che abbaia|Filhote que late
+Perro|Chien|Cane|Cachorro;cão
+Lechón|Porcelet|Porcellino|Leitão
+Cerdo;cochino;puerco|Cochon;porc|Maiale;porco|Porco
+Cordero|Agneau|Agnello|Cordeiro
+Oveja|Mouton;brebis|Pecora|Ovelha;carneiro
+Potro|Poulain|Puledro|Potro
+Pollito|Poussin|Pulcino|Pintinho
+Gallina;pollo|Poule;poulet|Gallina;pollo|Galinha;frango
+Renacuajo|Têtard|Girino|Girino
+Oruga|Chenille|Bruco|Lagarta
+Gatito|Chaton|Gattino|Gatinho
+Larva blanca en la carne|Asticot|Larva della carne (bigattino)|Larva na carne
+Mosca|Mouche|Mosca|Mosca
+Gusano blanco (Engerling)|Ver blanc|Larva bianca (Engerling)|Larva branca (Engerling)
+Escarabajo sanjuanero;escarabajo;melolonta;escarabajo de mayo;abejorro sanjuanero;abejorro de mayo;sanjuanero|Hanneton;coléoptère;scarabée|Maggiolino;scarabeo;coleottero|Besouro-de-maio;besouro;escaravelho
+#n-national-symbols
+¿Qué país tiene este símbolo nacional?|Quel pays a ce symbole national ?|Quale paese ha questo simbolo nazionale?|Que país tem este símbolo nacional?
+Hoja de arce|Feuille d’érable|Foglia d’acero|Folha de bordo
+Kiwi (ave)|Kiwi (oiseau)|Kiwi (uccello)|Quiuí (ave)
+Trébol|Trèfle|Trifoglio|Trevo
+Tulipán|Tulipe|Tulipano|Tulipa
+Gallo galo|Coq gaulois|Gallo|Galo
+Tres leones (escudo de fútbol)|Trois lions (écusson de foot)|Tre leoni (stemma calcistico)|Três leões (escudo de futebol)
+Cardo|Chardon|Cardo|Cardo
+Flor de loto|Fleur de lotus|Fiore di loto|Flor de lótus
+#n-authors-world
+¿Quién escribió este libro?|Qui a écrit ce livre ?|Chi ha scritto questo libro?|Quem escreveu este livro?
+El nombre de la rosa|Le Nom de la rose|Il nome della rosa|O Nome da Rosa
+Cien años de soledad|Cent ans de solitude|Cent’anni di solitudine|Cem Anos de Solidão
+El viejo y el mar|Le Vieil Homme et la Mer|Il vecchio e il mare|O Velho e o Mar
+El gran Gatsby|Gatsby le Magnifique|Il grande Gatsby|O Grande Gatsby
+Alicia en el país de las maravillas|Alice au pays des merveilles|Alice nel paese delle meraviglie|Alice no País das Maravilhas
+La isla del tesoro|L’Île au trésor|L’isola del tesoro|A Ilha do Tesouro
+Los tres mosqueteros|Les Trois Mousquetaires|I tre moschettieri|Os Três Mosqueteiros
+Crimen y castigo|Crime et Châtiment|Delitto e castigo|Crime e Castigo
+Fiódor Dostoievski;Dostoievski;Dostoyevski|Fiodor Dostoïevski;Dostoïevski|Fëdor Dostoevskij;Dostoevskij|Fiódor Dostoiévski;Dostoiévski
+#n-authors-children
+¿Quién escribió este libro infantil?|Qui a écrit ce livre pour enfants ?|Chi ha scritto questo libro per bambini?|Quem escreveu este livro infantil?
+Pippi Calzaslargas|Fifi Brindacier|Pippi Calzelunghe|Píppi Meialonga
+La pequeña oruga glotona|La Chenille qui fait des trous|Il piccolo Bruco Maisazio|Uma Lagarta Muito Comilona
+El grúfalo|Le Gruffalo|Il Gruffalò|O Grúfalo
+Charlie y la fábrica de chocolate|Charlie et la Chocolaterie|La fabbrica di cioccolato|A Fantástica Fábrica de Chocolate
+Max y Moritz|Max et Moritz|Max e Moritz|Juca e Chico (Max und Moritz)
+Pedro Melenas|Crasse-Tignasse (Struwwelpeter)|Pierino Porcospino|João Felpudo
+Winnie the Pooh|Winnie l’ourson|Winnie the Pooh|Ursinho Pooh
+La abeja Maya|Maya l’abeille|L’ape Maia|A Abelha Maia
+#n-painters-2
+¿Quién lo pintó?|Qui l’a peint ?|Chi l’ha dipinto?|Quem pintou?
+El jardín de las delicias|Le Jardin des délices|Il giardino delle delizie|O Jardim das Delícias Terrenas
+La torre de Babel|La Tour de Babel|La torre di Babele|A Torre de Babel
+El almuerzo sobre la hierba|Le Déjeuner sur l’herbe|Colazione sull’erba|O Almoço na Relva
+Autorretrato con collar de espinas y colibrí|Autoportrait au collier d’épines et colibri|Autoritratto con collana di spine e colibrì|Autorretrato com Colar de Espinhos e Beija-flor
+El poeta pobre|Le Pauvre Poète|Il poeta povero|O Pobre Poeta
+#n-composers
+¿Quién lo compuso?|Qui l’a composé ?|Chi l’ha composto?|Quem compôs?
+Piotr Chaikovski;Chaikovski;Tchaikovsky|Piotr Tchaïkovski;Tchaïkovski|Pëtr Čajkovskij;Čajkovskij;Ciaikovski|Piotr Tchaikovsky;Tchaikovsky
+Georg Friedrich Händel;Händel|Georg Friedrich Haendel;Haendel|Georg Friedrich Händel;Händel|Georg Friedrich Händel;Händel
+Conciertos de Brandeburgo|Concertos brandebourgeois|Concerti brandeburghesi|Concertos de Brandemburgo
+El Danubio azul|Le Beau Danube bleu|Sul bel Danubio blu|O Danúbio Azul
+#n-songs-intl
+¿Quién canta o toca la canción (original)?|Qui chante ou joue cette chanson (original) ?|Chi canta o suona questa canzone (originale)?|Quem canta ou toca esta música (original)?
+=
+#n-directors
+¿Quién dirigió la película?|Qui a réalisé ce film ?|Chi ha diretto questo film?|Quem dirigiu este filme?
+El Señor de los Anillos (trilogía)|Le Seigneur des anneaux (trilogie)|Il Signore degli Anelli (trilogia)|O Senhor dos Anéis (trilogia)
+Corre, Lola, corre|Cours, Lola, cours|Lola corre|Corra, Lola, Corra
+#n-actors
+¿Quién hizo este papel (en la película más conocida)?|Qui a joué ce rôle (dans le film le plus connu) ?|Chi ha interpretato questo ruolo (nel film più noto)?|Quem fez este papel (no filme mais conhecido)?
+Hermione Granger
+Terminator|Terminator|Terminator|O Exterminador do Futuro
+El Joker en «El caballero oscuro»|Le Joker dans « The Dark Knight »|Joker ne «Il cavaliere oscuro»|O Coringa em “Batman: O Cavaleiro das Trevas”
+Neo en «Matrix»|Neo dans « Matrix »|Neo in «Matrix»|Neo em “Matrix”
+Holly Golightly («Desayuno con diamantes»)|Holly Golightly (« Diamants sur canapé »)|Holly Golightly («Colazione da Tiffany»)|Holly Golightly (“Bonequinha de Luxo”)
+#n-tv-characters
+¿De qué serie es el personaje?|De quelle série vient le personnage ?|Da quale serie viene il personaggio?|De que série é o personagem?
+Los Soprano|Les Soprano|I Soprano|Família Soprano;Os Sopranos
+#n-game-characters
+¿De qué saga de videojuegos es el personaje?|De quelle série de jeux vidéo vient le personnage ?|Da quale serie di videogiochi viene il personaggio?|De que série de videogames é o personagem?
+Geralt de Rivia|Geralt de Riv|Geralt di Rivia|Geralt de Rívia
+#n-greek-gods-text
+¿Qué divinidad griega es?|De quelle divinité grecque s’agit-il ?|Di quale divinità greca si tratta?|Que divindade grega é?
+Rey de los dioses en el Olimpo|Roi des dieux sur l’Olympe|Re degli dèi sull’Olimpo|Rei dos deuses no Olimpo
+Dios del mar|Dieu de la mer|Dio del mare|Deus do mar
+Señor del inframundo|Maître des Enfers|Signore degli inferi|Senhor do submundo
+Atenea|Athéna|Atena|Atena
+Dios de la guerra|Dieu de la guerre|Dio della guerra|Deus da guerra
+Mensajero con sandalias aladas|Messager aux sandales ailées|Messaggero dai sandali alati|Mensageiro de sandálias aladas
+Dios del vino|Dieu du vin|Dio del vino|Deus do vinho
+Diosa de la caza|Déesse de la chasse|Dea della caccia|Deusa da caça
+Diosa del matrimonio, esposa de Zeus|Déesse du mariage, épouse de Zeus|Dea del matrimonio, moglie di Zeus|Deusa do casamento, esposa de Zeus
+#n-roman-gods
+¿Cómo llaman los romanos a esta divinidad?|Comment les Romains appellent-ils cette divinité ?|Come chiamano i Romani questa divinità?|Como os romanos chamam esta divindade?
+Mercurio|Mercure|Mercurio|Mercúrio
+#n-other-gods
+¿Qué divinidad es?|De quelle divinité s’agit-il ?|Di quale divinità si tratta?|Que divindade é?
+Dios nórdico del trueno|Dieu nordique du tonnerre|Dio norreno del tuono|Deus nórdico do trovão
+Padre de los dioses nórdicos, con un solo ojo|Père des dieux nordiques, borgne|Padre degli dèi norreni, con un occhio solo|Pai dos deuses nórdicos, de um olho só
+Astuto dios nórdico que cambia de forma|Dieu nordique rusé et métamorphe|Astuto dio norreno mutaforma|Astuto deus nórdico que muda de forma
+Diosa nórdica del amor|Déesse nordique de l’amour|Dea norrena dell’amore|Deusa nórdica do amor
+Guardián del puente arcoíris Bifröst|Gardien du pont arc-en-ciel Bifröst|Guardiano del ponte arcobaleno Bifröst|Guardião da ponte arco-íris Bifrost
+Dios egipcio del sol|Dieu égyptien du soleil|Dio egizio del sole|Deus egípcio do sol
+Dios egipcio de los muertos con cabeza de chacal|Dieu égyptien des morts à tête de chacal|Dio egizio dei morti con testa di sciacallo|Deus egípcio dos mortos com cabeça de chacal
+Dios egipcio con cabeza de halcón|Dieu égyptien à tête de faucon|Dio egizio con testa di falco|Deus egípcio com cabeça de falcão
+Diosa egipcia con cabeza de gato|Déesse égyptienne à tête de chat|Dea egizia con testa di gatto|Deusa egípcia com cabeça de gato
+Señor egipcio del inframundo, esposo de Isis|Maître égyptien des Enfers, époux d’Isis|Signore egizio dell’oltretomba, marito di Iside|Senhor egípcio do submundo, marido de Ísis
+«Serpiente emplumada» azteca|« Serpent à plumes » aztèque|«Serpente piumato» azteco|“Serpente emplumada” asteca
+#n-inventors-2
+¿Quién lo inventó o descubrió?|Qui l’a inventé ou découvert ?|Chi l’ha inventato o scoperto?|Quem inventou ou descobriu?
+Pararrayos|Paratonnerre|Parafulmine|Para-raios
+Motor de encendido por compresión (1893)|Moteur à allumage par compression (1893)|Motore ad accensione per compressione (1893)|Motor de ignição por compressão (1893)
+Vacuna contra la viruela|Vaccin contre la variole|Vaccino contro il vaiolo|Vacina contra a varíola
+Primer ordenador funcional (Z3)|Premier ordinateur fonctionnel (Z3)|Primo computer funzionante (Z3)|Primeiro computador funcional (Z3)
+Vaqueros con remaches|Jean à rivets|Jeans con rivetti|Jeans com rebites
+Código telegráfico de puntos y rayas|Code télégraphique de points et de traits|Codice telegrafico di punti e linee|Código telegráfico de pontos e traços
+Bolígrafo|Stylo à bille|Penna a sfera|Caneta esferográfica
+Draisiana (precursora de la bicicleta)|Draisienne (ancêtre du vélo)|Draisina (antenata della bicicletta)|Draisiana (precursora da bicicleta)
+Primera vacuna contra la rabia (1885)|Premier vaccin contre la rage (1885)|Primo vaccino contro la rabbia (1885)|Primeira vacina contra a raiva (1885)
+Máquina de vapor mejorada (1769)|Machine à vapeur améliorée (1769)|Macchina a vapore migliorata (1769)|Máquina a vapor aperfeiçoada (1769)
+#n-scientists
+¿De qué científico se trata?|De quel scientifique s’agit-il ?|Di quale scienziato si tratta?|De que cientista se trata?
+Fundó el psicoanálisis|A fondé la psychanalyse|Fondò la psicoanalisi|Fundou a psicanálise
+Gritó «¡Eureka!»|A crié « Eurêka ! »|Gridò «Eureka!»|Gritou “Eureka!”
+Puso el Sol en el centro del universo|A mis le Soleil au centre de l’univers|Mise il Sole al centro dell’universo|Colocou o Sol no centro do universo
+Nicolás Copérnico;Copérnico|Nicolas Copernic;Copernic|Niccolò Copernico;Copernico|Nicolau Copérnico;Copérnico
+Descubrió las cuatro lunas grandes de Júpiter|A découvert les quatre grandes lunes de Jupiter|Scoprì le quattro lune maggiori di Giove|Descobriu as quatro grandes luas de Júpiter
+Escribió «Breve historia del tiempo»|A écrit « Une brève histoire du temps »|Scrisse «Dal big bang ai buchi neri»|Escreveu “Uma Breve História do Tempo”
+Halló las leyes de la herencia con guisantes|A trouvé les lois de l’hérédité avec des pois|Scoprì le leggi dell’ereditarietà con i piselli|Achou as leis da hereditariedade com ervilhas
+Descubrió la bacteria de la tuberculosis|A découvert la bactérie de la tuberculose|Scoprì il batterio della tubercolosi|Descobriu a bactéria da tuberculose
+Dio a los seres vivos nombres latinos dobles|A donné aux êtres vivants des noms latins doubles|Diede ai viventi nomi latini doppi|Deu aos seres vivos nomes latinos duplos
+Carlos Linneo;Linneo|Carl von Linné;Linné|Carlo Linneo;Linneo|Carlos Lineu;Lineu
+Fundó la teoría cuántica (1900)|A fondé la théorie quantique (1900)|Fondò la teoria dei quanti (1900)|Fundou a teoria quântica (1900)
+Describió la doble hélice del ADN en 1953 (uno de los dos)|A décrit la double hélice de l’ADN en 1953 (l’un des deux)|Descrisse la doppia elica del DNA nel 1953 (uno dei due)|Descreveu a dupla hélice do DNA em 1953 (um dos dois)
+Dicen que le cayó una manzana en la cabeza|Aurait reçu une pomme sur la tête|Si dice che gli cadde una mela in testa|Dizem que uma maçã caiu em sua cabeça
+#n-quotes
+¿Quién lo dijo o escribió?|Qui l’a dit ou écrit ?|Chi l’ha detto o scritto?|Quem disse ou escreveu isso?
+«Pienso, luego existo.»|« Je pense, donc je suis. »|«Penso, dunque sono.»|“Penso, logo existo.”
+«Solo sé que no sé nada.»|« Je sais que je ne sais rien. »|«So di non sapere.»|“Só sei que nada sei.”
+Sócrates|Socrate|Socrate|Sócrates
+«Dios ha muerto.»|« Dieu est mort. »|«Dio è morto.»|“Deus está morto.”
+«¡Ten el valor de servirte de tu propio entendimiento!»|« Aie le courage de te servir de ton propre entendement ! »|«Abbi il coraggio di servirti della tua intelligenza!»|“Tem coragem de usar teu próprio entendimento!”
+«¡Proletarios de todos los países, uníos!»|« Prolétaires de tous les pays, unissez-vous ! »|«Proletari di tutti i paesi, unitevi!»|“Proletários de todos os países, uni-vos!”
+«Veni, vidi, vici.»|« Veni, vidi, vici. »|«Veni, vidi, vici.»|“Veni, vidi, vici.”
+«I have a dream.»|« I have a dream. »|«I have a dream.»|“I have a dream.”
+«Ich bin ein Berliner.»|« Ich bin ein Berliner. »|«Ich bin ein Berliner.»|“Ich bin ein Berliner.”
+«Wir schaffen das.» («Lo lograremos»)|« Wir schaffen das. » (« Nous y arriverons »)|«Wir schaffen das.» («Ce la faremo»)|“Wir schaffen das.” (“Nós vamos conseguir”)
+«Ser o no ser, esa es la cuestión.»|« Être ou ne pas être, telle est la question. »|«Essere o non essere, questo è il problema.»|“Ser ou não ser, eis a questão.”
+«Todo fluye.» (Panta rhei)|« Tout coule. » (Panta rhei)|«Tutto scorre.» (Panta rhei)|“Tudo flui.” (Panta rhei)
+Heráclito|Héraclite|Eraclito|Heráclito
+#n-historical-figures
+¿De quién se trata?|De qui s’agit-il ?|Di chi si tratta?|De quem se trata?
+Esclavo y gladiador que se rebeló contra Roma|Esclave et gladiateur révolté contre Rome|Schiavo e gladiatore che si ribellò a Roma|Escravo e gladiador que se rebelou contra Roma
+Cruzó los Alpes con elefantes|A franchi les Alpes avec des éléphants|Attraversò le Alpi con gli elefanti|Cruzou os Alpes com elefantes
+La «Doncella de Orleans»|La « Pucelle d’Orléans »|La «Pulzella d’Orléans»|A “Donzela de Orléans”
+Juana de Arco|Jeanne d’Arc|Giovanna d’Arco|Joana d’Arc
+Fundador del Imperio mongol|Fondateur de l’Empire mongol|Fondatore dell’Impero mongolo|Fundador do Império Mongol
+Publicó las 95 tesis en 1517|A publié les 95 thèses en 1517|Pubblicò le 95 tesi nel 1517|Publicou as 95 teses em 1517
+«La dama de la lámpara», enfermera en la guerra de Crimea|« La dame à la lampe », infirmière en Crimée|«La signora con la lampada», infermiera in Crimea|“A dama da lâmpada”, enfermeira na Guerra da Crimeia
+Heredero al trono asesinado en Sarajevo en 1914|Héritier du trône, assassiné à Sarajevo en 1914|Erede al trono, ucciso a Sarajevo nel 1914|Herdeiro do trono, morto em Sarajevo em 1914
+Llevó a la India a la independencia sin violencia|A mené l’Inde à l’indépendance sans violence|Portò l’India all’indipendenza senza violenza|Levou a Índia à independência sem violência
+Emperatriz de Austria, esposa de Francisco José I|Impératrice d’Autriche, épouse de François-Joseph Ier|Imperatrice d’Austria, moglie di Francesco Giuseppe I|Imperatriz da Áustria, esposa de Francisco José I
+Último zar de Rusia|Dernier tsar de Russie|Ultimo zar di Russia|Último czar da Rússia
+Nicolás II|Nicolas II|Nicola II|Nicolau II
+Primero en llegar por mar a la India, en 1498|Premier à atteindre l’Inde par la mer, en 1498|Primo a raggiungere l’India via mare, nel 1498|Primeiro a chegar à Índia por mar, em 1498
+#n-sports-equipment
+¿A qué deporte pertenece?|À quel sport cela appartient-il ?|A quale sport appartiene?|A que esporte pertence?
+Volante|Volant|Volano|Peteca
+Florete|Fleuret|Fioretto|Florete
+Esgrima|Escrime|Scherma|Esgrima
+Vara larga y flexible|Long bâton souple|Asta lunga e flessibile|Vara longa e flexível
+Salto con pértiga;pértiga|Saut à la perche;perche|Salto con l’asta|Salto com vara
+Billar|Billard|Biliardo|Bilhar;sinuca
+Piedra y escoba|Pierre et balai|Pietra e scopa|Pedra e vassoura
+Barra de equilibrio|Poutre|Trave|Trave de equilíbrio
+Gimnasia;gimnasia artística|Gymnastique;gymnastique artistique;gym|Ginnastica;ginnastica artistica|Ginástica;ginástica artística
+Pala de una sola hoja|Pagaie simple|Pagaia a una pala|Remo de uma só pá
+Piragüismo;canoa;canotaje|Canoë;canoë-kayak|Canoa;canottaggio;canoismo|Canoagem;canoa
+Arco y flecha|Arc et flèches|Arco e frecce|Flechas e aljava
+Tiro con arco|Tir à l’arc|Tiro con l’arco|Tiro com arco;arco e flecha
+Disco|Disque|Disco|Disco
+Lanzamiento de disco;disco|Lancer du disque;disque|Lancio del disco;disco|Lançamento de disco;disco;arremesso de disco
+Bola pesada con tres agujeros|Dix quilles|Dieci birilli|Dez pinos
+#n-stadiums
+¿Qué club de fútbol juega aquí?|Quel club de foot joue ici ?|Quale squadra di calcio gioca qui?|Que clube de futebol joga aqui?
+Bayern de Múnich;Bayern Múnich;Bayern|Bayern Munich;Bayern|Bayern Monaco;Bayern|Bayern de Munique;Bayern Munique;Bayern
+=
+Milan / Inter;AC Milan;Milan;Inter;Inter de Milán|AC Milan / Inter Milan;Milan;Inter|Milan / Inter;Milan;Inter|Milan / Inter de Milão;Milan;Inter;Inter de Milão
+=
+#n-olympic-cities
+¿Dónde fueron estos Juegos Olímpicos?|Où ont eu lieu ces Jeux olympiques ?|Dove si sono tenute queste Olimpiadi?|Onde foram estas Olimpíadas?
+Verano 1956|Été 1956|Estate 1956|Verão 1956
+Verano 1960|Été 1960|Estate 1960|Verão 1960
+Verano 1964|Été 1964|Estate 1964|Verão 1964
+Verano 1984|Été 1984|Estate 1984|Verão 1984
+Verano 2004|Été 2004|Estate 2004|Verão 2004
+Verano 2012|Été 2012|Estate 2012|Verão 2012
+Verano 2024|Été 2024|Estate 2024|Verão 2024
+Invierno 1994|Hiver 1994|Inverno 1994|Inverno 1994
+Invierno 2006|Hiver 2006|Inverno 2006|Inverno 2006
+Invierno 2010|Hiver 2010|Inverno 2010|Inverno 2010
+Invierno 2014|Hiver 2014|Inverno 2014|Inverno 2014
+Sochi|Sotchi|Soči;Sochi|Sóchi
+#n-car-countries
+¿De qué país es la marca de coches?|De quel pays vient la marque de voitures ?|Da quale paese viene la marca di auto?|De que país é a marca de carros?
+^
+#n-brand-countries
+¿De qué país es la marca?|De quel pays vient la marque ?|Da quale paese viene la marca?|De que país é a marca?
+#n-element-symbols-2
+Calcio|Calcium|Calcio|Cálcio
+#n-animal-logos
+¿Qué animal aparece en el logo o escudo?|Quel animal figure sur le logo ou le blason ?|Quale animale c’è nel logo o nello stemma?|Que animal está no logo ou brasão?
+Escudo de Berlín|Blason de Berlin|Stemma di Berlino|Brasão de Berlim
+Oso|Ours|Orso|Urso
+Bandera de Gales|Drapeau du pays de Galles|Bandiera del Galles|Bandeira do País de Gales
+Animal nacional de Escocia|Animal national de l’Écosse|Animale nazionale della Scozia|Animal nacional da Escócia
+Unicornio|Licorne|Unicorno|Unicórnio
+Mascota de Linux «Tux»|Mascotte de Linux « Tux »|Mascotte di Linux «Tux»|Mascote do Linux “Tux”
+Twitter (hasta 2023)|Twitter (jusqu’en 2023)|Twitter (fino al 2023)|Twitter (até 2023)
+Toro|Taureau|Toro|Touro
+#n-animal-riddles
+El lagarto más grande del mundo|Le plus grand lézard du monde|La lucertola più grande del mondo|O maior lagarto do mundo
+La única ave que vuela hacia atrás|Le seul oiseau qui vole en arrière|L’unico uccello che vola all’indietro|A única ave que voa para trás
+Anfibio mexicano que siempre sigue siendo larva|Amphibien mexicain qui reste larve toute sa vie|Anfibio messicano che resta larva per tutta la vita|Anfíbio mexicano que permanece larva a vida toda
+El animal más rápido en picado|L’animal le plus rapide en piqué|L’animale più veloce in picchiata|O animal mais rápido em mergulho
+Halcón peregrino;halcón|Faucon pèlerin;faucon|Falco pellegrino;falco|Falcão-peregrino;falcão;falcão peregrino
+Vive en anémonas («Nemo»)|Vit dans les anémones (« Nemo »)|Vive negli anemoni («Nemo»)|Vive em anêmonas (“Nemo”)
+Pez payaso|Poisson-clown|Pesce pagliaccio|Peixe-palhaço
+Ave con la migración más larga (Ártico–Antártida)|Oiseau à la plus longue migration (Arctique–Antarctique)|Uccello con la migrazione più lunga (Artico–Antartide)|Ave com a migração mais longa (Ártico–Antártida)
+Charrán ártico;charrán|Sterne arctique;sterne|Sterna artica;sterna codalunga;sterna|Trinta-réis-ártico;andorinha-do-mar-ártica;gaivina-do-ártico;andorinha-do-mar
+Barco del desierto con una joroba|Vaisseau du désert à une bosse|Nave del deserto con una gobba|Navio do deserto com uma corcova
+Dromedario|Dromadaire|Dromedario|Dromedário
+Bajo su pelo blanco tiene la piel negra|A la peau noire sous son pelage blanc|Sotto il pelo bianco ha la pelle nera|Tem pele preta sob o pelo branco
+Gira la cabeza unos 270°|Tourne la tête d’environ 270°|Gira la testa di circa 270°|Gira a cabeça cerca de 270°
+Tan lento que le crecen algas en el pelo|Si lent que des algues poussent dans son pelage|Così lento che gli crescono alghe nel pelo|Tão lento que crescem algas em seu pelo
+Aquí se quedan embarazados los machos|Ici, ce sont les mâles qui portent les petits|Qui restano incinti i maschi|Aqui são os machos que engravidam
+#n-plants
+¿Qué planta es?|De quelle plante s’agit-il ?|Di quale pianta si tratta?|Que planta é?
+De sus semillas se hace chocolate|Ses graines donnent le chocolat|Dai suoi semi si fa il cioccolato|De suas sementes se faz chocolate
+Cacao;árbol del cacao;cacaotero|Cacaoyer;cacaotier;cacao|Cacao;albero del cacao|Cacaueiro;cacau
+Con sus fibras se hacen vaqueros|Ses fibres donnent les jeans|Con le sue fibre si fanno i jeans|Com suas fibras se fazem jeans
+Algodón|Coton;cotonnier|Cotone|Algodão
+De ella saca Europa el azúcar|L’Europe en tire son sucre|L’Europa ne ricava lo zucchero|A Europa tira dela o açúcar
+Remolacha azucarera;remolacha|Betterave sucrière;betterave|Barbabietola da zucchero;barbabietola|Beterraba-sacarina;beterraba
+De su fruto se hace vino|Son fruit devient du vin|Dal suo frutto si fa il vino|De seu fruto se faz vinho
+Vid;parra;viña;uva|Vigne;raisin|Vite;uva|Videira;uva;parreira
+De su savia sale el caucho natural|Sa sève donne le caoutchouc naturel|Dalla sua linfa viene la gomma naturale|De sua seiva vem a borracha natural
+Árbol del caucho;caucho;hevea|Hévéa;caoutchouc;arbre à caoutchouc|Albero della gomma;hevea;caucciù|Seringueira;hévea
+De ella se destila el tequila|On en distille la tequila|Se ne distilla la tequila|Dela se destila a tequila
+Sus estigmas dan la especia más cara del mundo|Ses stigmates donnent l’épice la plus chère du monde|I suoi stimmi danno la spezia più cara del mondo|Seus estigmas dão a especiaria mais cara do mundo
+Azafrán;croco;crocus|Crocus à safran;crocus;safran|Croco;zafferano;crocus|Açafrão;croco;crocus
+El árbol más grande del mundo (en volumen)|Le plus grand arbre du monde (en volume)|L’albero più grande del mondo (per volume)|A maior árvore do mundo (em volume)
+Secuoya gigante;secuoya|Séquoia géant;séquoia|Sequoia gigante;sequoia|Sequoia-gigante;sequoia
+De su corteza se hacen los corchos|Son écorce donne les bouchons|Dalla sua corteccia si fanno i tappi|De sua casca se fazem rolhas
+Alcornoque|Chêne-liège|Quercia da sughero;sughera|Sobreiro
+Da sabor a la cerveza|Donne son goût à la bière|Dà sapore alla birra|Dá sabor à cerveja
+Lúpulo|Houblon|Luppolo|Lúpulo
+De esta familia viene la vainilla|La vanille vient de cette famille|Da questa famiglia viene la vaniglia|Desta família vem a baunilha
+Orquídea|Orchidée|Orchidea|Orquídea
+#n-main-ingredients
+¿Cuál es el ingrediente principal?|Quel est l’ingrédient principal ?|Qual è l’ingrediente principale?|Qual é o ingrediente principal?
+Garbanzos;garbanzo|Pois chiches;pois chiche|Ceci;cece|Grão-de-bico;grão de bico
+Soja|Soja;graines de soja|Soia|Soja
+Col blanca;col;repollo;berza|Chou blanc;chou|Cavolo bianco;cavolo;cavolo cappuccio;verza|Repolho branco;repolho;couve
+Harina de maíz;maíz;sémola de maíz|Semoule de maïs;maïs;farine de maïs|Farina di mais;mais;granoturco|Farinha de milho;milho;fubá
+Almendras;almendra|Amandes;amande|Mandorle;mandorla|Amêndoas;amêndoa
+Sésamo;ajonjolí|Sésame|Sesamo|Gergelim;sésamo
+Patatas;patata;papas;papa|Pommes de terre;pomme de terre;patates|Patate;patata|Batatas;batata
+Tomates;tomate|Tomates;tomate|Pomodori;pomodoro|Tomates;tomate
+Sémola de trigo duro;trigo;sémola;trigo duro|Semoule de blé dur;blé;semoule;blé dur|Semola di grano duro;grano;semola;grano duro|Sêmola de trigo duro;trigo;sêmola;trigo duro
+#n-drinks-origin
+¿De qué país es la bebida?|De quel pays vient la boisson ?|Da quale paese viene la bevanda?|De que país é a bebida?
+Champán|Champagne|Champagne|Champanhe
+#n-island-cities
+¿En qué isla está la ciudad?|Sur quelle île se trouve la ville ?|Su quale isola si trova la città?|Em que ilha fica a cidade?
+=
+Selandia|Seeland|Selandia|Zelândia
+#n-sights-countries
+¿En qué país está?|Dans quel pays est-ce ?|In quale paese si trova?|Em que país fica?
+Montaña de la Mesa|Montagne de la Table|Table Mountain|Montanha da Mesa
+Cataratas del Iguazú|Chutes d’Iguazú|Cascate dell’Iguazú|Cataratas do Iguaçu
+Argentina / Brasil;Argentina;Brasil|Argentine / Brésil;Argentine;Brésil|Argentina / Brasile;Argentina;Brasile|Argentina / Brasil;Argentina;Brasil
+Bahía de Ha Long|Baie d’Along|Baia di Ha Long|Baía de Ha Long
+Mezquita Azul|Mosquée bleue|Moschea Blu|Mesquita Azul
+Castillo de Praga|Château de Prague|Castello di Praga|Castelo de Praga
+#n-seas
+¿A orillas de qué mar está?|Au bord de quelle mer est-ce ?|Su quale mare si trova?|À beira de que mar fica?
+Mar Báltico;Báltico|Mer Baltique;Baltique|Mar Baltico;Baltico|Mar Báltico;Báltico
+Mar del Norte|Mer du Nord|Mare del Nord|Mar do Norte
+Mar Negro|Mer Noire|Mar Nero|Mar Negro
+Mar Rojo|Mer Rouge|Mar Rosso|Mar Vermelho
+Mar Adriático;Adriático;Mediterráneo|Mer Adriatique;Adriatique;Méditerranée|Mare Adriatico;Adriatico;Mediterraneo|Mar Adriático;Adriático;Mediterrâneo
+Mar Mediterráneo;Mediterráneo|Mer Méditerranée;Méditerranée|Mar Mediterraneo;Mediterraneo|Mar Mediterrâneo;Mediterrâneo
+Mar Caribe;Caribe|Mer des Caraïbes;Caraïbes|Mar dei Caraibi;Caraibi|Mar do Caribe;Caribe
+Mar Arábigo|Mer d’Arabie;mer d’Oman|Mar Arabico|Mar Arábico;mar da Arábia
+Canal de la Mancha;la Mancha|Manche;la Manche|La Manica;canale della Manica;Manica|Canal da Mancha;Mancha
+Mar de Barents|Mer de Barents|Mare di Barents|Mar de Barents
+#n-astronomy
+¿Qué astro es?|De quel astre s’agit-il ?|Di quale corpo celeste si tratta?|Que corpo celeste é?
+La estrella más brillante de la noche|L’étoile la plus brillante de la nuit|La stella più luminosa della notte|A estrela mais brilhante da noite
+Señala el norte casi con exactitud|Indique presque exactement le nord|Indica quasi esattamente il nord|Aponta quase exatamente para o norte
+Dejó de ser planeta en 2006|N’est plus une planète depuis 2006|Dal 2006 non è più un pianeta|Deixou de ser planeta em 2006
+La luna más grande del sistema solar|La plus grande lune du système solaire|La luna più grande del sistema solare|A maior lua do Sistema Solar
+Luna de Saturno con atmósfera densa|Lune de Saturne à l’atmosphère dense|Luna di Saturno con atmosfera densa|Lua de Saturno com atmosfera densa
+La estrella más cercana después del Sol|L’étoile la plus proche après le Soleil|La stella più vicina dopo il Sole|A estrela mais próxima depois do Sol
+Nuestra gran galaxia vecina|Notre grande galaxie voisine|La nostra grande galassia vicina|Nossa grande galáxia vizinha
+Cometa que vuelve cada 76 años más o menos|Comète qui revient tous les 76 ans environ|Cometa che torna circa ogni 76 anni|Cometa que volta a cada 76 anos mais ou menos
+Cometa Halley;Halley|Comète de Halley;Halley|Cometa di Halley;Halley|Cometa Halley;Halley
+El mayor objeto del cinturón de asteroides|Le plus gros objet de la ceinture d’astéroïdes|L’oggetto più grande della fascia degli asteroidi|O maior objeto do cinturão de asteroides
+Luna de Saturno con géiseres en el polo sur|Lune de Saturne avec des geysers au pôle Sud|Luna di Saturno con geyser al polo sud|Lua de Saturno com gêiseres no polo sul
+Nuestra galaxia|Notre galaxie|La nostra galassia|Nossa galáxia
+#n-math-terms
+¿Cuál es el término?|Quel est le terme ?|Qual è il termine?|Qual é o termo?
+Resultado de una adición|Résultat d’une addition|Risultato di un’addizione|Resultado de uma adição
+Suma;total|Somme;total|Somma;totale|Soma;total
+Resultado de una sustracción|Résultat d’une soustraction|Risultato di una sottrazione|Resultado de uma subtração
+Diferencia;resta|Différence|Differenza|Diferença;resto
+Resultado de una multiplicación|Résultat d’une multiplication|Risultato di una moltiplicazione|Resultado de uma multiplicação
+Producto|Produit|Prodotto|Produto
+Resultado de una división|Résultat d’une division|Risultato di una divisione|Resultado de uma divisão
+El lado más largo de un triángulo rectángulo|Le plus grand côté d’un triangle rectangle|Il lato più lungo di un triangolo rettangolo|O maior lado de um triângulo retângulo
+Ángulo de exactamente 90°|Angle de 90° exactement|Angolo di esattamente 90°|Ângulo de exatamente 90°
+Ángulo recto;recto|Angle droit;droit|Angolo retto;retto|Ângulo reto;reto
+Número divisible solo entre 1 y sí mismo|Nombre divisible seulement par 1 et lui-même|Numero divisibile solo per 1 e per sé stesso|Número divisível só por 1 e por si mesmo
+Número primo;primo|Nombre premier;premier|Numero primo;primo|Número primo;primo
+Número del círculo, aprox. 3,14|Nombre du cercle, env. 3,14|Numero del cerchio, circa 3,14|Número do círculo, cerca de 3,14
+Cuerpo de seis cuadrados iguales|Solide fait de six carrés égaux|Solido fatto di sei quadrati uguali|Sólido feito de seis quadrados iguais
+Recta que corta un círculo en dos puntos|Droite qui coupe un cercle en deux points|Retta che taglia un cerchio in due punti|Reta que corta um círculo em dois pontos
+Secante|Sécante|Secante|Secante
+Cuatro lados iguales y ángulos rectos|Quatre côtés égaux et des angles droits|Quattro lati uguali e angoli retti|Quatro lados iguais e ângulos retos
+Cuadrado|Carré|Quadrato|Quadrado
+#n-color-mixing
+¿Qué color resulta?|Quelle couleur obtient-on ?|Quale colore si ottiene?|Que cor resulta?
+Azul + amarillo (pintura)|Bleu + jaune (peinture)|Blu + giallo (pittura)|Azul + amarelo (tinta)
+Rojo + amarillo (pintura)|Rouge + jaune (peinture)|Rosso + giallo (pittura)|Vermelho + amarelo (tinta)
+Rojo + azul (pintura)|Rouge + bleu (peinture)|Rosso + blu (pittura)|Vermelho + azul (tinta)
+Rojo + blanco (pintura)|Rouge + blanc (peinture)|Rosso + bianco (pittura)|Vermelho + branco (tinta)
+Negro + blanco (pintura)|Noir + blanc (peinture)|Nero + bianco (pittura)|Preto + branco (tinta)
+Gris|Gris|Grigio|Cinza;cinzento
+Azul + blanco (pintura)|Bleu + blanc (peinture)|Blu + bianco (pittura)|Azul + branco (tinta)
+Azul claro;celeste;azul celeste|Bleu clair;bleu ciel|Azzurro;celeste;blu chiaro|Azul-claro;azul claro;azul-celeste
+Luz roja + verde|Lumière rouge + verte|Luce rossa + verde|Luz vermelha + verde
+Luz roja + verde + azul|Lumière rouge + verte + bleue|Luce rossa + verde + blu|Luz vermelha + verde + azul
+Luz azul + verde|Lumière bleue + verte|Luce blu + verde|Luz azul + verde
+Luz roja + azul|Lumière rouge + bleue|Luce rossa + blu|Luz vermelha + azul
+Cian + magenta + amarillo (imprenta)|Cyan + magenta + jaune (imprimerie)|Ciano + magenta + giallo (stampa)|Ciano + magenta + amarelo (impressão)
+#n-element-clues
+¿Qué elemento químico es?|De quel élément chimique s’agit-il ?|Di quale elemento chimico si tratta?|Que elemento químico é?
+Filamentos de las bombillas antiguas|Filaments des vieilles ampoules|Filamenti delle vecchie lampadine|Filamentos das lâmpadas antigas
+Da el rojo a la sangre (hemoglobina)|Rend le sang rouge (hémoglobine)|Rende rosso il sangue (emoglobina)|Deixa o sangue vermelho (hemoglobina)
+Está como grafito en los lápices|Dans les crayons sous forme de graphite|Nelle matite sotto forma di grafite|Está nos lápis como grafite
+Los lápices no llevan plomo|Les crayons ne contiennent pas de plomb|Le matite non contengono piombo|Lápis não contém chumbo
+El elemento más ligero|L’élément le plus léger|L’elemento più leggero|O elemento mais leve
+Importante para huesos y dientes|Important pour les os et les dents|Importante per ossa e denti|Importante para ossos e dentes
+Calcio|Calcium|Calcio|Cálcio
+Con el sodio forma la sal de mesa|Forme le sel de table avec le sodium|Con il sodio forma il sale da cucina|Forma o sal de cozinha com o sódio
+Metal líquido de los termómetros antiguos|Métal liquide des vieux thermomètres|Metallo liquido dei vecchi termometri|Metal líquido dos termômetros antigos
+Mercurio|Mercure|Mercurio|Mercúrio
+Brilla rojo en los tubos publicitarios|Brille rouge dans les tubes publicitaires|Brilla rosso nei tubi pubblicitari|Brilha vermelho em tubos de propaganda
+El más abundante de la corteza terrestre|Le plus abondant de la croûte terrestre|Il più abbondante nella crosta terrestre|O mais abundante da crosta terrestre
+Combustible de las centrales nucleares|Combustible des centrales nucléaires|Combustibile delle centrali nucleari|Combustível das usinas nucleares
+Hace volar los globos de fiesta|Fait voler les ballons de fête|Fa volare i palloncini|Faz balões de festa voarem
+#n-tlds
+¿De qué país es este dominio de internet?|À quel pays appartient ce domaine internet ?|A quale paese appartiene questo dominio internet?|A que país pertence este domínio de internet?
+#n-hello
+¿En qué idioma es un saludo?|Dans quelle langue est-ce une salutation ?|In quale lingua è un saluto?|Em que língua isso é uma saudação?
+Japonés|Japonais|Giapponese|Japonês
+Chino;mandarín|Chinois;mandarin|Cinese;mandarino|Chinês;mandarim
+Turco|Turc|Turco|Turco
+Suajili;swahili;suahili|Swahili|Swahili|Suaíli;swahili
+Hawaiano|Hawaïen|Hawaiano|Havaiano
+#n-holidays
+¿Qué se celebra ese día?|Que fête-t-on ce jour-là ?|Che cosa si festeggia in questo giorno?|O que se comemora nesse dia?
+San Valentín;día de los enamorados;día de San Valentín|Saint-Valentin;fête des amoureux;la Saint-Valentin|San Valentino;festa degli innamorati|Dia de São Valentim;Valentine’s Day;dia dos namorados;São Valentim
+Día del Trabajo;día del trabajador;día de los trabajadores|Fête du Travail;fête des travailleurs|Festa dei lavoratori;festa del lavoro;primo maggio|Dia do Trabalho;dia do trabalhador
+Día de la Independencia de EE. UU.;día de la Independencia;Independencia de EE. UU.|Fête de l’Indépendance américaine;Independence Day;jour de l’Indépendance;fête nationale américaine|Festa dell’Indipendenza USA;Independence Day;giorno dell’Indipendenza|Independência dos EUA;dia da Independência;dia da Independência dos EUA
+Fiesta nacional francesa;toma de la Bastilla;día de la Bastilla|Fête nationale française;prise de la Bastille;fête nationale;le 14 Juillet|Festa nazionale francese;presa della Bastiglia|Festa nacional francesa;Queda da Bastilha;Tomada da Bastilha
+Día de la Unidad Alemana;unidad alemana;reunificación alemana|Fête de l’Unité allemande;unité allemande;réunification allemande;fête nationale allemande|Giorno dell’unità tedesca;unità tedesca;riunificazione tedesca|Dia da Unidade Alemã;unidade alemã;reunificação alemã
+San Martín / inicio del carnaval alemán;San Martín;día de San Martín;inicio del carnaval;carnaval;armisticio;día del armisticio|Saint-Martin / début du carnaval allemand;Saint-Martin;début du carnaval;carnaval;armistice;jour de l’Armistice|San Martino / inizio del carnevale tedesco;San Martino;inizio del carnevale;carnevale;armistizio|São Martinho / início do carnaval alemão;São Martinho;dia de São Martinho;início do carnaval;carnaval;armistício
+San Nicolás;día de San Nicolás|Saint-Nicolas;la Saint-Nicolas|San Nicola;San Nicolò|São Nicolau;dia de São Nicolau
+Nochebuena|Réveillon de Noël;veille de Noël|Vigilia di Natale;la Vigilia|Véspera de Natal;noite de Natal
+Nochevieja;fin de año;San Silvestre|Saint-Sylvestre;réveillon du Nouvel An;Nouvel An;réveillon|San Silvestro;ultimo dell’anno;Capodanno;notte di San Silvestro|Véspera de Ano-Novo;réveillon;Ano-Novo;São Silvestre
+#n-months
+¿Qué mes es?|De quel mois s’agit-il ?|Di quale mese si tratta?|Que mês é?
+Empieza el Oktoberfest de Múnich|Début de l’Oktoberfest à Munich|Inizia l’Oktoberfest di Monaco|Começa a Oktoberfest de Munique
+Mes del Día Internacional de la Mujer|Mois de la journée des femmes|Mese della festa della donna|Mês do Dia Internacional da Mulher
+Marzo|Mars|Marzo|Março
+Solsticio de verano (hemisferio norte)|Solstice d’été (hémisphère nord)|Solstizio d’estate (emisfero nord)|Solstício de verão (Hemisfério Norte)
+Junio|Juin|Giugno|Junho
+Acción de Gracias en EE. UU.|Thanksgiving aux États-Unis|Ringraziamento negli USA|Ação de Graças nos EUA
+Día de la Madre (Alemania, EE. UU.)|Fête des mères (Allemagne, États-Unis)|Festa della mamma (Germania, USA)|Dia das Mães (Alemanha, EUA)
+Mayo|Mai|Maggio|Maio
+Lleva el nombre de Julio César|Porte le nom de Jules César|Prende il nome da Giulio Cesare|Leva o nome de Júlio César
+Julio|Juillet|Luglio|Julho
+Lleva el nombre del emperador Augusto|Porte le nom de l’empereur Auguste|Prende il nome dall’imperatore Augusto|Leva o nome do imperador Augusto
+Lleva el nombre del dios Jano|Porte le nom du dieu Janus|Prende il nome dal dio Giano|Leva o nome do deus Jano
+Enero|Janvier|Gennaio|Janeiro
+Tiene 29 días en año bisiesto|A 29 jours les années bissextiles|Ha 29 giorni negli anni bisestili|Tem 29 dias em ano bissexto
+Febrero|Février|Febbraio|Fevereiro
+Se atrasa el reloj (fin del horario de verano)|On recule les horloges (fin de l’heure d’été)|Si riportano indietro gli orologi (fine ora legale)|O relógio atrasa (fim do horário de verão)
+Octubre|Octobre|Ottobre|Outubro
+Empieza el invierno meteorológico|Début de l’hiver météorologique|Inizia l’inverno meteorologico|Começa o inverno meteorológico
+Diciembre|Décembre|Dicembre|Dezembro
