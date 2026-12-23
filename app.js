@@ -214,7 +214,7 @@
   const browserLang = (navigator.languages || [navigator.language || 'de']).map(x => x.slice(0, 2).toLowerCase()).find(x => LANGS[x]) || 'en';
   const navLang = PAGE !== 'de' || /bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent) ? PAGE : browserLang;
   let S = store.get(KEY);
-  if (!S || !S.setup) S = { lang: navLang, setup: { n: 2, names: ['', ''], target: 30 }, game: null };
+  S = { lang: navLang, game: null, ...S, setup: { n: 2, names: ['', ''], target: 30, ...(S && S.setup) } }; // missing settings get their usual value
   if (S.game && S.game.round && !BY[S.game.round.cardId]) S.game = null; // card removed in an update
   if (!LANGS[S.lang]) S.lang = navLang;
   if (PAGE !== 'de') try { if (sessionStorage.getItem('clever11.page') !== PAGE) S.lang = PAGE; sessionStorage.setItem('clever11.page', PAGE); } catch (e) { S.lang = PAGE; }
