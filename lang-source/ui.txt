@@ -129,7 +129,26 @@ quizNote|Preguntas con respuestas fijas.|Des questions avec des réponses fixes.
 partyNote|Sin respuestas fijas: te inventas algo y los demás deciden si vale.|Pas de réponses fixes : tu inventes quelque chose et les autres décident si ça compte.|Nessuna risposta fissa: inventi qualcosa e gli altri decidono se vale.|Sem respostas fixas: você inventa algo e os outros decidem se vale.
 limitL|Tiempo límite por respuesta|Temps limite par réponse|Tempo limite per risposta|Tempo limite por resposta
 limOff|no|sans|no|sem
-limNote|Si no respondes a tiempo, has pasado.|Si tu ne réponds pas à temps, tu passes.|Se non rispondi in tempo, hai passato.|Se não responder a tempo, você passa.
+chSet|Cambiar ajustes|Changer les réglages|Cambia impostazioni|Mudar configurações
+setNext|Vale desde la siguiente ronda. Los puntos se mantienen.|Valable dès la manche suivante. Les points restent.|Vale dal prossimo round. I punti restano.|Vale a partir da próxima rodada. Os pontos ficam.
+setDone|Los nuevos ajustes valen desde la siguiente ronda.|Les nouveaux réglages s’appliquent dès la manche suivante.|Le nuove impostazioni valgono dal prossimo round.|As novas configurações valem a partir da próxima rodada.
+apply|Aplicar|Appliquer|Applica|Aplicar
+endRound|Terminar la ronda|Terminer la manche|Termina il round|Encerrar a rodada
+endRoundQ|¿Terminar la ronda ahora? Quien siga en juego conserva sus puntos de esta ronda.|Terminer la manche maintenant ? Ceux qui sont encore en jeu gardent leurs points de cette manche.|Terminare il round adesso? Chi è ancora in gioco tiene i punti di questo round.|Encerrar a rodada agora? Quem ainda está no jogo mantém os pontos desta rodada.
+endGame|Terminar la partida|Terminer la partie|Termina la partita|Encerrar a partida
+endGameQ|¿Terminar la partida ahora? Cuentan todos los puntos hasta aquí.|Terminer la partie maintenant ? Tous les points marqués jusqu’ici comptent.|Terminare la partita adesso? Contano tutti i punti fatti finora.|Encerrar a partida agora? Todos os pontos até aqui contam.
+tie|¡Empate!|Égalité !|Pareggio!|Empate!
+toMenu|Al menú de inicio|Au menu d’accueil|Al menu iniziale|Ao menu inicial
+liveL|Ver en directo lo que se escribe|Voir la saisie en direct|Vedere in diretta chi scrive|Ver ao vivo o que se digita
+liveOn|sí|oui|sì|sim
+liveOff|no|non|no|não
+liveNote|Todos ven al momento, letra a letra, lo que escribe quien tiene el turno.|Tout le monde voit, lettre par lettre, ce que tape la personne dont c’est le tour.|Tutti vedono subito, lettera per lettera, quello che scrive chi è di turno.|Todos veem na hora, letra por letra, o que a pessoa da vez digita.
+liveYou|Los demás ven en directo lo que escribes.|Les autres voient en direct ce que tu tapes.|Gli altri vedono in diretta quello che scrivi.|Os outros veem ao vivo o que você digita.
+moreAns|Respuestas que vienen después: {n}|Réponses suivantes : {n}|Altre risposte dopo questa: {n}|Outras respostas depois desta: {n}
+toWheel|Directo a la rueda|Directement à la roue|Subito alla ruota|Direto para a roda
+limNote|Si se acaba el tiempo, se pasa automáticamente. Los puntos de la ronda se mantienen.|Quand le temps est écoulé, on passe automatiquement. Les points de la manche restent.|Se il tempo scade, si passa automaticamente. I punti del round restano.|Se o tempo acabar, a pessoa passa automaticamente. Os pontos da rodada ficam.
+passes|pasa|passe|passa|passa
+autoPass|Pasa automáticamente|Passe automatiquement|Passa automaticamente|Passa automaticamente
 timeUp|Se acabó el tiempo|Temps écoulé|Tempo scaduto|Tempo esgotado
 partyT|Deciden los demás|Les autres décident|Decidono gli altri|Os outros decidem
 topics|Temas|Thèmes|Temi|Temas

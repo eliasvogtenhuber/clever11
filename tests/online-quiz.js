@@ -1,5 +1,5 @@
 /* Test helper for an online quiz game, run in each page: answers in the language of this page when it is this player's turn.
- * o: {p: chance of a right answer, pass: chance to pass after the first answer, idle: chance to let the time run out, ms} → {right given, refused, …} */
+ * o: {p: chance of a right answer, pass: chance to pass after the first answer, idle: chance to let the time run out, look: ms to look at each result, ms} → {right given, refused, …} */
 window.quizBot = async o => {
   const w = ms => new Promise(r => setTimeout(r, ms)), S = () => __c11.S(), end = Date.now() + (o.ms || 50000), res = { given: 0, refused: [], timeouts: 0, rounds: 0, lang: S().lang };
   const n = ['de', 'en', 'es', 'fr', 'it', 'pt'].indexOf(S().lang), first = a => (Array.isArray(a) ? a[n] || a[1] || a[0] : a);
@@ -8,7 +8,8 @@ window.quizBot = async o => {
     const g = S().game; if (!g) { await w(100); continue; } if (g.over) break;
     const r = g.round, c = __c11.BY[r.cardId], next = document.getElementById('vNext'), hub = document.getElementById('hubNext');
     const vote = document.querySelector('.sheet [data-y]'); if (vote) { tap(vote); await w(200); continue; }
-    if (r.pending != null) { if (next) tap(next); await w(150); continue; }
+    if (next) { if (o.look) await w(o.look); tap(document.getElementById('vNext') || next); await w(150); continue; }
+    if (r.pending != null) { await w(100); continue; }
     if (r.done) { if (hub) { res.rounds++; tap(hub); } await w(250); continue; }
     if (r.turn !== me() || !document.getElementById('hubPass')) { await w(80); continue; }
     if (o.idle && Math.random() < o.idle) { const k = r.log.length; while (S().game.round === r && r.log.length === k && Date.now() < end) await w(200); res.timeouts++; continue; }

@@ -44,7 +44,7 @@
       typoNote: 'Groß-/Kleinschreibung egal, kleine Tippfehler werden verziehen.', photo: 'Foto', flagsSrc: 'Flaggen: flagcdn.com (gemeinfrei)',
       photosSrc: 'Fotos: Wikimedia Commons. Lizenzen siehe Links.', leader: 'Spitze', cardsLeft: 'neu', resetDeck: 'Alle Fragen neu mischen',
       deckReset: 'Alle Fragen sind wieder dabei.', tapHint: 'Antippen, um zu antworten',
-      questions: 'Fragen', qN: 'Fragen', point1: 'Punkt', mixAll: 'Normal', mixPick: 'Kategorien wählen', mixNote: 'Bunt gemischt aus allen {n} Kategorien', cat1: 'Kategorie', catN: 'Kategorien', catNone: 'Wähle mindestens eine Kategorie.', gAvg: 'Ø Antwortzeit', gQuick: 'Schnellste richtige', gRun: 'Richtige in Folge', gTop: 'Beste Kategorie', gFlop: 'Angstkategorie', facts: 'Zahlen und Kurioses', fAll: 'Antworten insgesamt', fAvg: 'Durchschnittliche Antwortzeit', fSum: 'zusammen', fOf: 'davon', fQuick: 'Schnellste richtige Antwort', fSlow: 'Längste Denkpause', fDear: 'Teuerster Fehler', fHard: 'Schwerste Frage', fEasy: 'Leichteste Frage', fCat: 'Eure beste Kategorie', once: 'einmal', nTimes: '-mal', perAnswer: 'pro Antwort', aRight: 'richtig', aLost: '{n} Punkte verzockt', aPassed: '{n} gepasst', aWrong: '{n} danebengelegt', aFlipped: '{n} doch noch recht bekommen', aTypo: '{n} trotz Tippfehler richtig', aStreak: '{n} richtige Antworten in Folge', aBest: '{n} Punkte in einer einzigen Runde', aHasty: 'falsch nach nur {n}', aCool: '{n} richtig, als fast nichts mehr frei war', aLate: '{n} % der Punkte erst in der zweiten Hälfte', aEarly: '{n} % der Punkte schon in der ersten Hälfte', aNerd: '{n} richtig bei „{c}“', aSafe: 'keinen einzigen Punkt verloren', aSlip: '{n} gleich mit der ersten Antwort raus', aTf: '{n} richtig bei Wahr oder Falsch', aSpare1: 'was drin steckt, weiß niemand', aSpare2: 'hat sich nichts anmerken lassen', aSpare3: 'angenehm unauffällig', aSpare4: 'das Glück kommt nächstes Mal', aSpare5: 'ganz ohne Stress', aSpare6: 'einfach einzigartig', aSpare7: 'passt in keine Schublade', aSpare8: 'mit eigener Logik', mode: 'Spielart', quiz: 'Quiz', party: 'Party', quizNote: 'Fragen mit festen Antworten.', partyNote: 'Keine festen Antworten: Lass dir etwas einfallen, die anderen entscheiden, ob es zählt.', limitL: 'Zeitlimit pro Antwort', limOff: 'aus', limNote: 'Wer nicht rechtzeitig antwortet, hat gepasst.', timeUp: 'Zeit abgelaufen', partyT: 'Die anderen entscheiden', topics: 'Themen', prompts: 'Aufgaben', topicNone: 'Wähle mindestens ein Thema.', said: 'Antwort steht', sayPh: 'Laut sagen oder eintippen', judgeNet: 'Abstimmen lassen', judgeQ: 'Zählt das?', judgeNote: 'Die anderen entscheiden gemeinsam.', counts: 'Zählt', countsNot: 'Zählt nicht', judgeTie: 'Bei Gleichstand zählt die Antwort.', judgeWait: 'Die anderen stimmen ab …', jRes: '{y} dafür, {n} dagegen', loud: '(laut gesagt)', hall: 'Eure besten Antworten', aCrowd: '{n} % der Antworten kamen durch', aBooed: '{n} abgelehnt', aLong: 'eine Antwort mit {n} Zeichen', aSleep: '{n} die Zeit verschlafen', sWrongP: 'Abgelehnt', allMistakesP: 'Abgelehnte Antworten', noMistakesP: 'Alles kam durch!', aRightP: 'angenommen', sAccP: 'Erfolgsquote', gQuickP: 'Schnellste, die zählte', gRunP: 'Angenommen in Folge', gTopP: 'Bestes Thema', gFlopP: 'Angstthema', fQuickP: 'Schnellste angenommene Antwort', fDearP: 'Teuerster Reinfall', fCatP: 'Euer bestes Thema', aStreakP: '{n} angenommen in Folge', aCoolP: '{n} angenommen, als fast nichts mehr frei war', aNerdP: '{n} angenommen bei „{c}“', aSlipP: '{n} gleich mit der ersten Antwort raus', gameSum: 'Spielzusammenfassung', roundsPlayed: 'Runden gespielt', roundPlayed: 'Runde gespielt', historyGap: 'Runden aus der Zeit vor diesem Update fehlen.',
+      questions: 'Fragen', qN: 'Fragen', point1: 'Punkt', mixAll: 'Normal', mixPick: 'Kategorien wählen', mixNote: 'Bunt gemischt aus allen {n} Kategorien', cat1: 'Kategorie', catN: 'Kategorien', catNone: 'Wähle mindestens eine Kategorie.', gAvg: 'Ø Antwortzeit', gQuick: 'Schnellste richtige', gRun: 'Richtige in Folge', gTop: 'Beste Kategorie', gFlop: 'Angstkategorie', facts: 'Zahlen und Kurioses', fAll: 'Antworten insgesamt', fAvg: 'Durchschnittliche Antwortzeit', fSum: 'zusammen', fOf: 'davon', fQuick: 'Schnellste richtige Antwort', fSlow: 'Längste Denkpause', fDear: 'Teuerster Fehler', fHard: 'Schwerste Frage', fEasy: 'Leichteste Frage', fCat: 'Eure beste Kategorie', once: 'einmal', nTimes: '-mal', perAnswer: 'pro Antwort', aRight: 'richtig', aLost: '{n} Punkte verzockt', aPassed: '{n} gepasst', aWrong: '{n} danebengelegt', aFlipped: '{n} doch noch recht bekommen', aTypo: '{n} trotz Tippfehler richtig', aStreak: '{n} richtige Antworten in Folge', aBest: '{n} Punkte in einer einzigen Runde', aHasty: 'falsch nach nur {n}', aCool: '{n} richtig, als fast nichts mehr frei war', aLate: '{n} % der Punkte erst in der zweiten Hälfte', aEarly: '{n} % der Punkte schon in der ersten Hälfte', aNerd: '{n} richtig bei „{c}“', aSafe: 'keinen einzigen Punkt verloren', aSlip: '{n} gleich mit der ersten Antwort raus', aTf: '{n} richtig bei Wahr oder Falsch', aSpare1: 'was drin steckt, weiß niemand', aSpare2: 'hat sich nichts anmerken lassen', aSpare3: 'angenehm unauffällig', aSpare4: 'das Glück kommt nächstes Mal', aSpare5: 'ganz ohne Stress', aSpare6: 'einfach einzigartig', aSpare7: 'passt in keine Schublade', aSpare8: 'mit eigener Logik', mode: 'Spielart', quiz: 'Quiz', party: 'Party', quizNote: 'Fragen mit festen Antworten.', partyNote: 'Keine festen Antworten: Lass dir etwas einfallen, die anderen entscheiden, ob es zählt.', limitL: 'Zeitlimit pro Antwort', limOff: 'aus', chSet: 'Einstellungen ändern', setNext: 'Gilt ab der nächsten Runde. Die Punkte bleiben.', setDone: 'Die neuen Einstellungen gelten ab der nächsten Runde.', apply: 'Übernehmen', endRound: 'Runde beenden', endRoundQ: 'Die Runde jetzt beenden? Wer noch im Spiel ist, behält die Punkte dieser Runde.', endGame: 'Spiel beenden', endGameQ: 'Das Spiel jetzt beenden? Alle Punkte bis hierhin zählen.', tie: 'Unentschieden!', toMenu: 'Zum Startmenü', liveL: 'Live mitlesen', liveOn: 'an', liveOff: 'aus', liveNote: 'Alle sehen sofort, was die Person am Zug eintippt.', liveYou: 'Die anderen sehen live, was du tippst.', moreAns: 'Weitere Antworten danach: {n}', toWheel: 'Direkt zum Rad', limNote: 'Läuft die Zeit ab, wird automatisch gepasst. Die Punkte der Runde bleiben.', passes: 'passt', autoPass: 'Automatisch gepasst', timeUp: 'Zeit abgelaufen', partyT: 'Die anderen entscheiden', topics: 'Themen', prompts: 'Aufgaben', topicNone: 'Wähle mindestens ein Thema.', said: 'Antwort steht', sayPh: 'Laut sagen oder eintippen', judgeNet: 'Abstimmen lassen', judgeQ: 'Zählt das?', judgeNote: 'Die anderen entscheiden gemeinsam.', counts: 'Zählt', countsNot: 'Zählt nicht', judgeTie: 'Bei Gleichstand zählt die Antwort.', judgeWait: 'Die anderen stimmen ab …', jRes: '{y} dafür, {n} dagegen', loud: '(laut gesagt)', hall: 'Eure besten Antworten', aCrowd: '{n} % der Antworten kamen durch', aBooed: '{n} abgelehnt', aLong: 'eine Antwort mit {n} Zeichen', aSleep: '{n} die Zeit verschlafen', sWrongP: 'Abgelehnt', allMistakesP: 'Abgelehnte Antworten', noMistakesP: 'Alles kam durch!', aRightP: 'angenommen', sAccP: 'Erfolgsquote', gQuickP: 'Schnellste, die zählte', gRunP: 'Angenommen in Folge', gTopP: 'Bestes Thema', gFlopP: 'Angstthema', fQuickP: 'Schnellste angenommene Antwort', fDearP: 'Teuerster Reinfall', fCatP: 'Euer bestes Thema', aStreakP: '{n} angenommen in Folge', aCoolP: '{n} angenommen, als fast nichts mehr frei war', aNerdP: '{n} angenommen bei „{c}“', aSlipP: '{n} gleich mit der ersten Antwort raus', gameSum: 'Spielzusammenfassung', roundsPlayed: 'Runden gespielt', roundPlayed: 'Runde gespielt', historyGap: 'Runden aus der Zeit vor diesem Update fehlen.',
       sEarned: 'erspielt', sLost: 'verloren', sEarnedL: 'Erspielt (inkl. verlorener)', sLostL: 'Verlorene Punkte', sWrong: 'Fehler',
       sPass: 'Gepasst', sAcc: 'Trefferquote', sBest: 'Beste Runde', allMistakes: 'Alle Fehler', noMistakes: 'Keine Fehler – stark!',
       recap: 'Rückblick: alle Runden', passesAct: 'passt', history: 'Spielverlauf',
@@ -88,7 +88,7 @@
       typoNote: 'Case doesn’t matter, small typos are forgiven.', photo: 'Photo', flagsSrc: 'Flags: flagcdn.com (public domain)',
       photosSrc: 'Photos: Wikimedia Commons. See links for licences.', leader: 'Leader', cardsLeft: 'new', resetDeck: 'Reshuffle all questions',
       deckReset: 'All questions are back in.', tapHint: 'Tap to answer',
-      questions: 'Questions', qN: 'questions', point1: 'point', mixAll: 'Normal', mixPick: 'Pick categories', mixNote: 'A mix of all {n} categories', cat1: 'category', catN: 'categories', catNone: 'Pick at least one category.', gAvg: 'Avg. answer time', gQuick: 'Fastest correct', gRun: 'Best streak', gTop: 'Best category', gFlop: 'Dreaded category', facts: 'Fun facts', fAll: 'Answers in total', fAvg: 'Average answer time', fSum: 'together', fOf: 'of which', fQuick: 'Fastest correct answer', fSlow: 'Longest think', fDear: 'Most expensive mistake', fHard: 'Hardest question', fEasy: 'Easiest question', fCat: 'Your best category as a group', once: 'once', nTimes: ' times', perAnswer: 'per answer', aRight: 'correct', aLost: 'gambled away {n} points', aPassed: 'passed {n}', aWrong: 'wrong {n}', aFlipped: 'talked a wrong answer right {n}', aTypo: 'right {n} despite a typo', aStreak: '{n} correct answers in a row', aBest: '{n} points in a single round', aHasty: 'wrong after just {n}', aCool: 'right {n} with almost nothing left', aLate: '{n}% of the points came in the second half', aEarly: '{n}% of the points came in the first half', aNerd: 'right {n} in “{c}”', aSafe: 'didn’t lose a single point', aSlip: 'out on the very first answer {n}', aTf: 'right {n} at true or false', aSpare1: 'nobody knows what’s inside', aSpare2: 'gave nothing away', aSpare3: 'pleasantly low-key', aSpare4: 'luck comes next time', aSpare5: 'no stress at all', aSpare6: 'simply one of a kind', aSpare7: 'doesn’t fit any drawer', aSpare8: 'with a logic of their own', mode: 'Game type', quiz: 'Quiz', party: 'Party', quizNote: 'Questions with fixed answers.', partyNote: 'No fixed answers: come up with something and the others decide whether it counts.', limitL: 'Time limit per answer', limOff: 'off', limNote: 'If you don’t answer in time, you have passed.', timeUp: 'Time’s up', partyT: 'The others decide', topics: 'Topics', prompts: 'prompts', topicNone: 'Pick at least one topic.', said: 'That’s my answer', sayPh: 'Say it out loud or type it', judgeNet: 'Put it to the vote', judgeQ: 'Does it count?', judgeNote: 'The others decide together.', counts: 'Counts', countsNot: 'Doesn’t count', judgeTie: 'If the vote is tied, the answer counts.', judgeWait: 'The others are voting …', jRes: '{y} for, {n} against', loud: '(said out loud)', hall: 'Your best answers', aCrowd: '{n}% of the answers were accepted', aBooed: 'turned down {n}', aLong: 'an answer with {n} characters', aSleep: 'ran out of time {n}', sWrongP: 'Turned down', allMistakesP: 'Answers turned down', noMistakesP: 'Everything got through!', aRightP: 'accepted', sAccP: 'Success rate', gQuickP: 'Fastest that counted', gRunP: 'Accepted in a row', gTopP: 'Best topic', gFlopP: 'Nightmare topic', fQuickP: 'Fastest accepted answer', fDearP: 'Most expensive flop', fCatP: 'Your best topic', aStreakP: '{n} accepted in a row', aCoolP: 'accepted {n} when hardly anything was left', aNerdP: 'accepted {n} in “{c}”', aSlipP: 'out with the very first answer {n}', gameSum: 'Game summary', roundsPlayed: 'rounds played', roundPlayed: 'round played', historyGap: 'Rounds from before this update are missing.',
+      questions: 'Questions', qN: 'questions', point1: 'point', mixAll: 'Normal', mixPick: 'Pick categories', mixNote: 'A mix of all {n} categories', cat1: 'category', catN: 'categories', catNone: 'Pick at least one category.', gAvg: 'Avg. answer time', gQuick: 'Fastest correct', gRun: 'Best streak', gTop: 'Best category', gFlop: 'Dreaded category', facts: 'Fun facts', fAll: 'Answers in total', fAvg: 'Average answer time', fSum: 'together', fOf: 'of which', fQuick: 'Fastest correct answer', fSlow: 'Longest think', fDear: 'Most expensive mistake', fHard: 'Hardest question', fEasy: 'Easiest question', fCat: 'Your best category as a group', once: 'once', nTimes: ' times', perAnswer: 'per answer', aRight: 'correct', aLost: 'gambled away {n} points', aPassed: 'passed {n}', aWrong: 'wrong {n}', aFlipped: 'talked a wrong answer right {n}', aTypo: 'right {n} despite a typo', aStreak: '{n} correct answers in a row', aBest: '{n} points in a single round', aHasty: 'wrong after just {n}', aCool: 'right {n} with almost nothing left', aLate: '{n}% of the points came in the second half', aEarly: '{n}% of the points came in the first half', aNerd: 'right {n} in “{c}”', aSafe: 'didn’t lose a single point', aSlip: 'out on the very first answer {n}', aTf: 'right {n} at true or false', aSpare1: 'nobody knows what’s inside', aSpare2: 'gave nothing away', aSpare3: 'pleasantly low-key', aSpare4: 'luck comes next time', aSpare5: 'no stress at all', aSpare6: 'simply one of a kind', aSpare7: 'doesn’t fit any drawer', aSpare8: 'with a logic of their own', mode: 'Game type', quiz: 'Quiz', party: 'Party', quizNote: 'Questions with fixed answers.', partyNote: 'No fixed answers: come up with something and the others decide whether it counts.', limitL: 'Time limit per answer', limOff: 'off', chSet: 'Change settings', setNext: 'Applies from the next round. Points stay.', setDone: 'The new settings apply from the next round.', apply: 'Apply', endRound: 'End round', endRoundQ: 'End the round now? Everyone still in keeps their points of this round.', endGame: 'End game', endGameQ: 'End the game now? All points so far count.', tie: 'It’s a tie!', toMenu: 'To the start menu', liveL: 'Live typing', liveOn: 'on', liveOff: 'off', liveNote: 'Everyone sees what the person whose turn it is types, letter by letter.', liveYou: 'The others can see what you type.', moreAns: 'More answers after this one: {n}', toWheel: 'Straight to the wheel', limNote: 'When the time runs out, you pass automatically. You keep the points of the round.', passes: 'passes', autoPass: 'Passed automatically', timeUp: 'Time’s up', partyT: 'The others decide', topics: 'Topics', prompts: 'prompts', topicNone: 'Pick at least one topic.', said: 'That’s my answer', sayPh: 'Say it out loud or type it', judgeNet: 'Put it to the vote', judgeQ: 'Does it count?', judgeNote: 'The others decide together.', counts: 'Counts', countsNot: 'Doesn’t count', judgeTie: 'If the vote is tied, the answer counts.', judgeWait: 'The others are voting …', jRes: '{y} for, {n} against', loud: '(said out loud)', hall: 'Your best answers', aCrowd: '{n}% of the answers were accepted', aBooed: 'turned down {n}', aLong: 'an answer with {n} characters', aSleep: 'ran out of time {n}', sWrongP: 'Turned down', allMistakesP: 'Answers turned down', noMistakesP: 'Everything got through!', aRightP: 'accepted', sAccP: 'Success rate', gQuickP: 'Fastest that counted', gRunP: 'Accepted in a row', gTopP: 'Best topic', gFlopP: 'Nightmare topic', fQuickP: 'Fastest accepted answer', fDearP: 'Most expensive flop', fCatP: 'Your best topic', aStreakP: '{n} accepted in a row', aCoolP: 'accepted {n} when hardly anything was left', aNerdP: 'accepted {n} in “{c}”', aSlipP: 'out with the very first answer {n}', gameSum: 'Game summary', roundsPlayed: 'rounds played', roundPlayed: 'round played', historyGap: 'Rounds from before this update are missing.',
       sEarned: 'earned', sLost: 'lost', sEarnedL: 'Earned (incl. lost)', sLostL: 'Points lost', sWrong: 'Mistakes',
       sPass: 'Passes', sAcc: 'Accuracy', sBest: 'Best round', allMistakes: 'All mistakes', noMistakes: 'No mistakes – impressive!',
       recap: 'Recap: every round', passesAct: 'passes', history: 'Game so far',
@@ -132,11 +132,12 @@
       </ol>
       <p><b>Partymodus:</b> Hier gibt es keine festen Antworten. Du wählst ein Feld und lässt dir etwas dazu einfallen, die anderen entscheiden, ob es zählt. An einem Gerät tippt ihr das Ergebnis gemeinsam ein, online stimmt jeder für sich ab. Bei Gleichstand zählt die Antwort.</p>
       <p><b>Zeitlimit:</b> Vor dem Spiel lässt sich eine Zeit pro Antwort einstellen. Ist sie abgelaufen, gilt das als Passen: Die Punkte der Runde bleiben.</p>
+      <p><b>Zwischendurch ändern:</b> Nach jeder Runde könnt ihr die Einstellungen ändern oder das Spiel beenden, die Punkte bleiben. Eine laufende Runde lässt sich über das Menü beenden. Online macht das der Host.</p>
       <p><b>Kartentypen:</b> Wahr/Falsch und Reihenfolge (Platz 1 bis 11) per Knopf; alles andere – Farben, Länder, Namen, Zahlen – wird frei eingetippt.</p>
       <p><b>Freie Antworten</b>: Groß-/Kleinschreibung egal, Umlaute dürfen als ae/oe/ue geschrieben werden, Tippfehler werden verziehen (ab 6 Buchstaben bis zu 2, bei 4–5 Buchstaben einer, kürzere Antworten müssen stimmen). Deutsche und englische Namen sowie gängige Synonyme zählen.</p>
       <p><b>Entscheidung ändern</b>: Seid ihr euch einig, dass die Wertung unfair ist, dreht „Doch richtig/falsch werten“ sie um – direkt nach der Antwort oder am Rundenende in der Übersicht. <b>Rückgängig</b> nimmt die letzte Aktion zurück.</p>
       <p><b>Karte überspringen</b> geht, solange in der Runde noch niemand geantwortet hat.</p>
-      <p><b>Online mit Freunden</b>: Der Host erstellt einen Raum und verschickt Code oder Link. Er legt die Spielerzahl fest (2 bis 8), kann sie auch während des Spiels ändern und Personen entfernen. Wer später dazukommt, spielt ab der nächsten Runde mit. „Doch richtig/falsch werten“, „Rückgängig“ und „Karte überspringen“ starten online eine <b>Abstimmung</b>: Mehr als die Hälfte aller Mitspielenden muss zustimmen, zu zweit also beide. Nach 30 Sekunden zählen fehlende Stimmen als Nein. Überspringen könnt ihr bis zur ersten Antwort: Wer in den ersten 5 Sekunden einer Karte antwortet, dessen Antwort wird erst nach Ablauf dieser Zeit gezeigt. Stimmt die Mehrheit fürs Überspringen, verfällt sie.</p>`,
+      <p><b>Online mit Freunden</b>: Der Host erstellt einen Raum und verschickt Code oder Link. Er legt die Spielerzahl fest (2 bis 8), kann sie auch während des Spiels ändern und Personen entfernen. Wer später dazukommt, spielt ab der nächsten Runde mit. „Doch richtig/falsch werten“, „Rückgängig“ und „Karte überspringen“ starten online eine <b>Abstimmung</b>: Mehr als die Hälfte aller Mitspielenden muss zustimmen, zu zweit also beide. Nach 30 Sekunden zählen fehlende Stimmen als Nein. Überspringen könnt ihr bis zur ersten Antwort: Wer in den ersten 5 Sekunden einer Karte antwortet, dessen Antwort wird erst nach Ablauf dieser Zeit gezeigt. Stimmt die Mehrheit fürs Überspringen, verfällt sie. Das Ergebnis einer Antwort schließt jede Person selbst, wann sie möchte. Mit Zeitlimit beginnt die Zeit der nächsten Person 3 Sekunden, nachdem das Ergebnis erscheint. Schaltet der Host „Live mitlesen“ ein, sehen alle sofort, was gerade eingetippt wird.</p>`,
     en: `<h2>Rules</h2>
       <p><b>Daily Challenge</b>: a new card every day at midnight (German time), the same for everyone. You answer all 11 slices on your own; each correct answer is one point and mistakes cost nothing. You get one try and 5:30 minutes in total, and the clock keeps running if you close the page. Then you see your place in the ranking: more correct answers always come first, and with the same number the faster time wins. You don’t need an account for this.</p>
       <h3>Playing together</h3>
@@ -151,11 +152,12 @@
       </ol>
       <p><b>Party mode:</b> there are no fixed answers. You pick a slice and come up with something, and the others decide whether it counts. On one device you tap in the result together; online everyone votes for themselves. If the vote is tied, the answer counts.</p>
       <p><b>Time limit:</b> before the game you can set a time per answer. When it runs out, that counts as passing: you keep your points of the round.</p>
+      <p><b>Changes along the way:</b> after every round you can change the settings or end the game; points stay. A running round can be ended from the menu. Online, the host does this.</p>
       <p><b>Card types:</b> true/false and ranking (place 1 to 11) use buttons; everything else – colours, countries, names, numbers – is typed freely.</p>
       <p><b>Free answers</b>: case doesn’t matter, accents are optional, typos are forgiven (up to 2 for 6+ letters, 1 for 4–5 letters, shorter answers must be exact). German and English names and common synonyms count.</p>
       <p><b>Override</b>: if you agree a call was unfair, “Count as correct/wrong” flips it – right after the answer or in the summary at the end of the round. <b>Undo</b> takes back the last action.</p>
       <p><b>Skip card</b> works as long as nobody has answered yet this round.</p>
-      <p><b>Online with friends</b>: the host creates a room and shares the code or link. They set the number of players (2 to 8), can change it during the game and can remove people. Latecomers join in from the next round. Online, “Count as correct/wrong”, “Undo” and “Skip card” start a <b>vote</b>: more than half of all players must agree, so with two players both. After 30 seconds, missing votes count as no. You can skip until the first answer: if someone answers within the first 5 seconds of a card, the answer is only shown once that time is up. If the majority votes to skip, it is dropped.</p>`
+      <p><b>Online with friends</b>: the host creates a room and shares the code or link. They set the number of players (2 to 8), can change it during the game and can remove people. Latecomers join in from the next round. Online, “Count as correct/wrong”, “Undo” and “Skip card” start a <b>vote</b>: more than half of all players must agree, so with two players both. After 30 seconds, missing votes count as no. You can skip until the first answer: if someone answers within the first 5 seconds of a card, the answer is only shown once that time is up. If the majority votes to skip, it is dropped. Everyone closes the result of an answer themselves, whenever they like. With a time limit, the next person’s time starts 3 seconds after the result appears. If the host turns on “Live typing”, everyone sees what is being typed right away.</p>`
   };
 
   /* ================================================================ state */
@@ -176,7 +178,7 @@
    *   C11Lang('es', { ui: {…}, rules: '…', w: { 'English text': 'texto' | ['texto', 'other accepted name', '~accepted but not listed'] } })
    * A key "card-id|English text" is for that card only. */
   const LANGS = { de: ['Deutsch', 'de-DE'], en: ['English', 'en-GB'], es: ['Español', 'es-ES'], fr: ['Français', 'fr-FR'], it: ['Italiano', 'it-IT'], pt: ['Português', 'pt-BR'] };
-  const CODES = Object.keys(LANGS), LANGV = 2;
+  const CODES = Object.keys(LANGS), LANGV = 3;
   function localize(card, code) {
     const { w } = PACK[code], own = (card.l || {})[code] || {}, n = CODES.indexOf(code), get = v => { const e = Array.isArray(v) ? v[1] ?? v[0] : v, k = card.id + '|' + e, x = own[k] ?? own[e] ?? w[k] ?? w[e]; return x == null ? null : [].concat(x); };
     const put = v => { const x = v == null ? null : get(v); if (!x) return v; const a = Array.isArray(v) ? v : [v, v]; a[n] = x[0]; return a; };
@@ -310,7 +312,7 @@
   const packKeys = online => PKEYS.filter(k => !(online && CATS[k][5])); // acting things out needs everybody in one room
   const myPacks = online => cleanCats(S.setup.packs || PKEYS.filter(k => !CATS[k][4])).filter(k => packKeys(online).includes(k)); // adult topics only when chosen
   const chosen = (online = !!net) => (cleanMode(S.setup.mode) === 'party' ? myPacks(online) : S.setup.pick ? cleanCats(S.setup.cats).filter(k => liveCats().includes(k)) : []);
-  const opts = online => ({ mode: cleanMode(S.setup.mode), cats: chosen(online), limit: cleanLimit(S.setup.limit) });
+  const opts = (online = !!net) => ({ mode: cleanMode(S.setup.mode), cats: chosen(online), limit: cleanLimit(S.setup.limit), ...(online ? { live: !!S.setup.live } : {}) });
   function drawCard(avoid) {
     let seen = seenList().filter(id => BY[id]);
     const fits = deckFor(S.game && S.game.cats, S.game && S.game.mode).filter(c => c.id !== avoid);
@@ -367,8 +369,8 @@
     const g = S.game, ms = timeLeft();
     document.querySelectorAll('[data-tl]').forEach(el => {
       el.hidden = ms == null; if (ms == null) return;
-      const n = Math.max(0, Math.ceil(ms / 1000));
-      el.firstChild.style.width = Math.max(0, Math.min(100, ms / g.limit / 10)) + '%'; el.lastChild.textContent = `${n} s`; el.classList.toggle('hurry', n <= 5);
+      const n = Math.max(0, Math.min(g.limit, Math.ceil(ms / 1000)));
+      el.firstChild.style.width = Math.max(0, Math.min(100, ms / g.limit / 10)) + '%'; el.lastChild.textContent = n > 99 ? mmss(n * 1000) : `${n} s`; el.classList.toggle('hurry', n <= 5);
     });
     if (ms == null || ms > 0 || (!net && away)) return;
     const mine = net && g.round.turn === myP();
@@ -381,11 +383,32 @@
     if (r.done) setTimeout(() => document.getElementById('summary')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
   }
   setInterval(limitTick, 200);
-  let outSeen = '';
-  function outToast() {
-    const g = S.game, r = g && g.round, e = r && r.log[r.log.length - 1], key = e && e.out ? [g.gid || '', g.roundNo, r.log.length].join() : '';
-    if (key && key !== outSeen) toast(`⌛ ${pname(e.p)}: ${t('timeUp')}`);
-    outSeen = key;
+  /* news everybody should notice: somebody passed, somebody's time ran out, it is your turn */
+  function flash(icon, big, small, color) {
+    let box = document.getElementById('news');
+    if (!box) { box = document.createElement('div'); box.id = 'news'; box.setAttribute('role', 'status'); document.body.appendChild(box); }
+    const el = document.createElement('div'); el.className = 'flash'; el.style.setProperty('--pc', color);
+    el.innerHTML = `<span aria-hidden="true">${icon}</span><div><b>${esc(big)}</b>${small ? `<small>${esc(small)}</small>` : ''}</div>`;
+    box.appendChild(el); while (box.children.length > 3) box.firstChild.remove();
+    setTimeout(() => el.remove(), 3600);
+  }
+  let newsAt = null; // how far this device has told the news
+  function news() {
+    const g = S.game, r = g && g.round, was = newsAt;
+    if (!r || g.over) { newsAt = null; return; }
+    const id = [g.gid || '', g.roundNo, r.cardId].join(), n = r.log.length, turn = r.done || r.pending != null || r.held ? -1 : r.turn, d = derive(r);
+    newsAt = { id, n, turn };
+    if (view !== 'play') return; // told when it happens, not later
+    for (let i = !was ? n : was.id === id ? was.n : 0; i < n; i++) {
+      const e = r.log[i]; if (e.t !== 'p' || e.gone) continue;
+      const kept = d.banked[e.p] ? `+${d.banked[e.p]} ${t(d.banked[e.p] === 1 ? 'point1' : 'points')}` : '';
+      if (e.out) flash('⌛', `${pname(e.p)}: ${t('timeUp')}`, [t('autoPass'), kept].filter(Boolean).join(' · '), col(e.p));
+      else flash('✋', `${pname(e.p)} ${t('passes')}`, kept, col(e.p));
+    }
+    if (net && turn >= 0 && turn === myP() && !(was && was.id === id && was.turn === turn)) {
+      if (!shown) flash('👉', t('yours'), '', col(turn));
+      try { if (navigator.vibrate && navigator.userActivation && navigator.userActivation.hasBeenActive) navigator.vibrate(180); } catch (e) { /* not allowed here */ }
+    }
   }
   function judged(a) { // party mode on one device: the group has decided, no extra dialog
     const p = S.game.round.turn; doAnswer(a.i, a.g, a.ok, a.ms); closeVerdict();
@@ -394,8 +417,10 @@
   function doAnswer(i, g, ok, ms) {
     const r = S.game.round, card = BY[r.cardId];
     r.log.push({ t: 'a', p: r.turn, i, g, auto: judge(card, i, g) || ok === true, ov: false, turn: r.turn, ms: ms === undefined ? thought(r) : ms });
-    r.pending = r.log.length - 1;
-    modal = { type: 'verdict' };
+    if (net) { // the answer that ends the round waits for its author: the solutions show after that, and it can still be overruled
+      modal = null;
+      if (derive(r).over) r.pending = r.log.length - 1; else { advance(r.turn); r.since += VIEW_MS; }
+    } else { r.pending = r.log.length - 1; modal = { type: 'verdict' }; }
     save(); render();
   }
   function closeVerdict() {
@@ -417,7 +442,7 @@
     const r = S.game && S.game.round;
     if (!r || !r.log.length) return;
     const e = r.log.pop();
-    r.turn = e.turn; r.done = false; r.pending = null; r.since = Date.now(); modal = null;
+    r.turn = e.turn; r.done = false; r.pending = null; r.look = null; r.since = Date.now(); modal = null;
     derive(r);
     save(); render();
   }
@@ -428,15 +453,26 @@
     r.cardId = c.id; r.pos = shuffle([...Array(N).keys()]); r.since = Date.now();
     save(); render();
   }
-  function finishRound() {
+  function stopRound() { // whoever is still in keeps the points of the round
+    delete S.game.vote; modal = null;
+    Object.assign(S.game.round, { held: null, pending: null, look: null, done: true, turn: -1 });
+    save(); render();
+    setTimeout(() => document.getElementById('summary')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
+  }
+  function finishRound(stop) { // stop = the game ends here, whoever is in the lead wins
     const g = S.game, r = g.round, d = derive(r);
+    const neu = g.next; delete g.next; // settings changed in between: the goal counts now, the rest from the next card on
+    if (neu && !stop) g.target = neu.target;
+    if (stop) { delete g.vote; modal = null; Object.assign(r, { held: null, pending: null, look: null, done: true, turn: -1 }); }
     g.players.forEach((p, i) => { p.score = r.base[i] + d.banked[i]; });
-    (g.history = g.history || []).push({ no: g.roundNo, cardId: r.cardId, log: JSON.parse(JSON.stringify(r.log)), n: g.players.length, absent: r.absent || [] });
+    if (r.log.length || !stop) (g.history = g.history || []).push({ no: g.roundNo, cardId: r.cardId, log: JSON.parse(JSON.stringify(r.log)), n: g.players.length, absent: r.absent || [] });
     const here = g.players.map((p, i) => i).filter(i => isMember(i));
     const top = Math.max(...here.map(i => g.players[i].score));
     const leaders = here.filter(i => g.players[i].score === top);
-    if (top >= g.target && leaders.length === 1) { g.over = true; g.winner = leaders[0]; save(); render(); return; }
+    if (stop && !(g.history || []).length) { S.game = null; save(); render(); return; } // nothing was played yet
+    if (stop || (top >= g.target && leaders.length === 1)) { g.over = true; g.winner = leaders[0]; g.tie = leaders.length > 1; save(); render(); window.scrollTo({ top: 0 }); return; }
     g.tieNote = top >= g.target && leaders.length > 1;
+    if (neu) Object.assign(g, neu);
     newRound(); save(); render();
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
@@ -448,6 +484,8 @@
 
   function render() {
     clock();
+    if (net) newViews();
+    document.body.classList.remove('myturn');
     document.documentElement.lang = S.lang;
     document.getElementById('bLang').textContent = S.lang.toUpperCase();
     document.getElementById('bLang').setAttribute('aria-label', `${t('lang')}: ${LANGS[S.lang][0]}`);
@@ -477,11 +515,12 @@
     else if (g.over) { meta.textContent = ''; renderWinner(); }
     else renderGame();
     if (net && net.fast) setTimeout(() => net && fastTick());
-    if (view === 'play' && g) { limitTick(); outToast(); }
+    if (view === 'play' && g) { limitTick(); }
     if (net) { app.querySelectorAll('.recap details').forEach((d, i) => { d.open = !!openRecap[i]; }); netRendered(); }
     dSeen = dKey();
     document.title = net && g && !g.over && canPlay() ? '▶ ' + t('yours') + ' – Clever11' : TITLE;
     renderModal();
+    news();
   }
 
   function renderSetup(online) {
@@ -526,15 +565,17 @@
   }
 
   /* game type, questions, time limit; edit = false: just say what the host picked */
-  const LIMITS = [0, 10, 15, 20, 30, 45, 60];
+  const LIMITS = [0, 10, 15, 20, 30, 45, 60, 90, 120, 180, 300];
   function optsHtml(edit, R) {
-    const mode = cleanMode(R.mode), lim = cleanLimit(R.limit), name = v => (v ? `${v} s` : t('limOff'));
-    if (!edit) return `<div class="row"><span class="lbl">${t('mode')}</span><b>${t(mode)}</b></div>${catsHtml(false, cleanCats(R.cats), mode)}<div class="row"><span class="lbl">${t('limitL')}</span><b>${name(lim)}</b></div>`;
+    const mode = cleanMode(R.mode), lim = cleanLimit(R.limit), name = v => (!v ? t('limOff') : v < 120 || v % 60 ? `${v} s` : `${v / 60} min`);
+    if (!edit) return `<div class="row"><span class="lbl">${t('mode')}</span><b>${t(mode)}</b></div>${catsHtml(false, cleanCats(R.cats), mode)}<div class="row"><span class="lbl">${t('limitL')}</span><b>${name(lim)}</b></div>${net ? `<div class="row"><span class="lbl">${t('liveL')}</span><b>${t(R.live ? 'liveOn' : 'liveOff')}</b></div>` : ''}`;
     return `${PKEYS.length ? `<div class="row"><span class="lbl">${t('mode')}</span><div class="seg mix" role="group" aria-label="${t('mode')}">${['quiz', 'party'].map(m => `<button type="button" data-mode="${m}" aria-pressed="${m === mode}">${t(m)}</button>`).join('')}</div></div>
       <p class="note catsum">${t(mode + 'Note')}</p>` : ''}
       ${catsHtml(true, null, mode)}
       <div class="row"><span class="lbl">${t('limitL')}</span><div class="chips">${LIMITS.map(v => `<button type="button" class="chip" data-lim="${v}" aria-pressed="${v === lim}">${name(v)}</button>`).join('')}</div></div>
-      ${lim ? `<p class="note catsum">${t('limNote')}</p>` : ''}`;
+      ${lim ? `<p class="note catsum">${t('limNote')}</p>` : ''}
+      ${net ? `<div class="row"><span class="lbl">${t('liveL')}</span><div class="seg mix" role="group" aria-label="${t('liveL')}">${[0, 1].map(v => `<button type="button" data-live="${v || ''}" aria-pressed="${!!v === !!R.live}">${t(v ? 'liveOn' : 'liveOff')}</button>`).join('')}</div></div>
+      <p class="note catsum">${t('liveNote')}</p>` : ''}`;
   }
   function catsHtml(edit, now, mode) {
     const chips = (keys, mine) => `<div class="cats">${keys.map(k => `<button type="button" class="cat" data-cat="${k}" aria-pressed="${mine.includes(k)}"><span aria-hidden="true">${CATS[k][2]}</span><b>${esc(catName(k))}</b><small>${deckFor([k], mode).length}</small></button>`).join('')}</div>`;
@@ -551,12 +592,13 @@
       ${pick ? chips(liveCats(), mine) : ''}
       <p class="note catsum" role="status">${pick ? (mine.length ? `${mine.length} ${t(mine.length === 1 ? 'cat1' : 'catN')} · ${q(mine)}` : t('catNone')) : `${t('mixNote').replace('{n}', liveCats().length)} · ${q()}`}</p>`;
   }
-  function wireCats(done) {
-    const set = (sel, change) => { change(); if (done) done(); save(); render(); app.querySelector(sel)?.focus({ preventScroll: true }); };
-    app.querySelectorAll('[data-mix]').forEach(b => b.onclick = () => set(`[data-mix="${b.dataset.mix}"]`, () => { S.setup.pick = !!b.dataset.mix; }));
-    app.querySelectorAll('[data-cat]').forEach(b => b.onclick = () => set(`[data-cat="${b.dataset.cat}"]`, () => { const k = b.dataset.cat, party = PKEYS.includes(k), l = party ? myPacks() : cleanCats(S.setup.cats); S.setup[party ? 'packs' : 'cats'] = l.includes(k) ? l.filter(x => x !== k) : [...l, k]; }));
-    app.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => set(`[data-mode="${b.dataset.mode}"]`, () => { S.setup.mode = b.dataset.mode; }));
-    app.querySelectorAll('[data-lim]').forEach(b => b.onclick = () => set(`[data-lim="${b.dataset.lim}"]`, () => { S.setup.limit = +b.dataset.lim; }));
+  function wireCats(done, root = app) {
+    const set = (sel, change) => { change(); if (done) done(); save(); render(); root.querySelector(sel)?.focus({ preventScroll: true }); };
+    root.querySelectorAll('[data-mix]').forEach(b => b.onclick = () => set(`[data-mix="${b.dataset.mix}"]`, () => { S.setup.pick = !!b.dataset.mix; }));
+    root.querySelectorAll('[data-cat]').forEach(b => b.onclick = () => set(`[data-cat="${b.dataset.cat}"]`, () => { const k = b.dataset.cat, party = PKEYS.includes(k), l = party ? myPacks() : cleanCats(S.setup.cats); S.setup[party ? 'packs' : 'cats'] = l.includes(k) ? l.filter(x => x !== k) : [...l, k]; }));
+    root.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => set(`[data-mode="${b.dataset.mode}"]`, () => { S.setup.mode = b.dataset.mode; }));
+    root.querySelectorAll('[data-lim]').forEach(b => b.onclick = () => set(`[data-lim="${b.dataset.lim}"]`, () => { S.setup.limit = +b.dataset.lim; }));
+    root.querySelectorAll('[data-live]').forEach(b => b.onclick = () => set(`[data-live="${b.dataset.live}"]`, () => { S.setup.live = !!b.dataset.live; }));
   }
   const noneChosen = () => (cleanMode(S.setup.mode) === 'party' || !!S.setup.pick) && !chosen().length;
 
@@ -571,6 +613,7 @@
     return `M${p(r, a0)} L${p(R, a0)} A${R} ${R} 0 0 1 ${p(R, a1)} L${p(r, a1)} A${r} ${r} 0 0 0 ${p(r, a0)} Z`;
   }
 
+  let turnKey = '';
   function renderGame() {
     const g = S.game, r = g.round, card = BY[r.cardId], d = derive(r);
     meta.innerHTML = `${t('round')} ${g.roundNo} · ${t('goal')} ${g.target}`;
@@ -584,8 +627,8 @@
       if (d.st[i] === 'absent') return waitChip(p);
       const shown = r.base[i] + (r.done || d.st[i] === 'passed' ? d.banked[i] : 0);
       const st = d.st[i];
-      const cls = [r.turn === i && !r.done ? 'now' : '', st].join(' ');
-      const badge = r.done ? '' : st === 'passed' ? t('passed') : st === 'out' ? t('out') : (r.turn === i ? t('turn') : '');
+      const cls = [r.turn === i && !r.done ? 'now' : '', r.done && st === 'passed' ? '' : st].join(' ');
+      const badge = r.done ? '' : st === 'passed' ? (r.log.some(e => e.out && e.p === i) ? '⌛ ' : '✋ ') + t('passed') : st === 'out' ? '✗ ' + t('out') : (r.turn === i && r.pending == null ? '▶ ' + t('turn') : '');
       const note = [badge, off(i) ? t('offline') : ''].filter(Boolean).join(' · ');
       const pct = Math.min(100, Math.round(shown / g.target * 100));
       return `<li class="pl ${cls}" style="--pc:${col(i)}">
@@ -603,15 +646,20 @@
 
     let hub;
     if (r.done) hub = `<div class="hub"><strong>${t('roundOver')}</strong>${isHost() ? `<button class="hubbtn" id="hubNext">${t('nextRound')}</button>` : `<span class="hw">${t('waitHost')}</span>`}</div>`;
+    else if (net && r.pending != null) hub = `<div class="hub"><strong>${t('roundOver')}</strong>${isHost() || r.log[r.pending].p === myP() ? `<button class="hubbtn" id="hubEnd">${t('next')}</button>` : ''}</div>`;
     else hub = `<div class="hub" style="--pc:${col(r.turn)}"><span class="hn">${esc(pname(r.turn))}</span>
         <span class="hp">+${d.pts[r.turn]}</span>${play ? `<button class="hubbtn" id="hubPass">${t('pass')}</button>`
           : net && isHost() && r.pending == null && off(r.turn) ? `<button class="hubbtn" id="hubForce">${t('forcePass')}</button>` : `<span class="hw">${off(r.turn) ? t('offline') : r.held ? t('answered') : t('thinking')}</span>`}</div>`;
 
     let status = '';
-    if (!r.done) status = alone ? `<b>${esc(pname(r.turn))}</b> ${esc(t('alone'))}` : `<b>${esc(pname(r.turn))}</b> ${esc(t('turn'))}. ${play ? esc(t('pick')) : ''}`;
+    const going = !r.done && r.pending == null, me = net && r.turn === myP(), tkey = [g.gid || '', g.roundNo, r.turn].join(), pop = going && tkey !== turnKey;
+    turnKey = going ? tkey : '';
+    document.body.classList.toggle('myturn', !!(going && me)); if (going) document.body.style.setProperty('--turn', col(r.turn));
+    if (!r.done) status = alone ? `<b>${esc(pname(r.turn))}</b> ${esc(t('alone'))}` : play ? esc(t('pick')) : '';
     if (net && !r.done) {
       const lk = !play && r.look != null && card.o[r.look] ? labelText(card.o[r.look]) || t('option') + ' ' + (r.pos.indexOf(r.look) + 1) : '';
       if (lk) status = `<b>${esc(pname(r.turn))}</b> ${esc(t('looksAt'))}: <b>${esc(lk)}</b>`;
+      if (r.pending != null) status = esc(t('waitFor').replace('{n}', pname(r.log[r.pending].p)));
       if (r.held) status = `<b>${esc(pname(r.held.p))}</b> ${esc(t('heldBy'))}`;
       if (net.out) status = esc(t('sending'));
     }
@@ -622,13 +670,15 @@
       <section class="game">
         <ul class="players">${chips}</ul>
         <div class="qcard">
+          ${going ? `<p class="turnbar${me ? ' me' : ''}${pop ? ' pop' : ''}" style="--pc:${col(r.turn)}"><span aria-hidden="true">${me ? '👉' : '▶'}</span> ${me ? esc(t('yours')) : `<b>${esc(pname(r.turn))}</b> ${esc(r.held ? t('answered') : t('turn'))}`}</p>` : ''}
           <p class="qtype">${CAT[card.id] ? `<span class="qcat">${esc(catTag(card.id))}</span>` : ''}${esc(typeLabel)}</p>
           <h2 class="q">${esc(tx(card.q))}</h2>
           ${card.hint ? `<p class="hint">${esc(tx(card.hint))}</p>` : ''}
           ${r.done ? '' : tlHtml()}
+          ${net && g.live && !r.done && r.pending == null && r.turn !== myP() ? liveHtml(card, r) : ''}
           ${(net ? mayPropose('skip') : !r.log.length && !r.done) ? `<button class="skip" id="bSkip" title="${esc(t('skipHint'))}">${t('skip')}${net ? ` (${t('byVote')})<span id="skLeft"></span>` : ''}</button>` : ''}
         </div>
-        <div class="wheelwrap"><div class="wheel" id="wheel">
+        <div class="wheelwrap"><div class="wheel${going ? ' turn' : ''}" style="--pc:${going ? col(r.turn) : 'var(--line)'}" id="wheel">
           ${wheel}${hub}
         </div></div>
         <p class="status" aria-live="polite">${status}</p>
@@ -637,9 +687,11 @@
     sizeWheel();
     wireSlices(i => { modal = { type: 'answer', i, card: card.id }; sendLook(i); renderModal(); });
     app.querySelector('#hubPass')?.addEventListener('click', () => act({ k: 'pass' }));
+    app.querySelector('#hubEnd')?.addEventListener('click', () => act({ k: 'next' }));
     app.querySelector('#hubForce')?.addEventListener('click', () => act({ k: 'force' }));
     app.querySelector('#hubNext')?.addEventListener('click', () => act({ k: 'round' }));
     app.querySelector('#sumNext')?.addEventListener('click', () => act({ k: 'round' }));
+    app.querySelectorAll('[data-dlg]').forEach(b => b.onclick = () => openDlg(b.dataset.dlg));
     app.querySelector('#bSkip')?.addEventListener('click', () => act({ k: 'propose', v: 'skip' }));
     app.querySelectorAll('[data-flip]').forEach(b => b.onclick = () => act({ k: 'propose', v: 'flip', x: +b.dataset.flip }));
   }
@@ -720,7 +772,7 @@
       ${party ? '' : `<h4>${t('allSol')}</h4>
       ${card.type === 'text' || card.type === 'choice' ? `<p class="note">${t('typosToo')}</p>` : ''}
       <ul class="sollist">${card.o.map((o, i) => solRow(card, i)).join('')}</ul>`}
-      ${isHost() ? `<button class="go" id="sumNext">${t('nextRound')}</button>` : `<p class="big center">${t('waitHost')}</p>`}
+      ${isHost() ? `<button class="go" id="sumNext">${t('nextRound')}</button><div class="btns sumb"><button class="ghost" data-dlg="settings">${t('chSet')}</button><button class="ghost" data-dlg="endGame">${t('endGame')}</button></div>` : `<p class="big center">${t('waitHost')}</p>`}
     </section>`;
   }
 
@@ -754,14 +806,15 @@
     const ranked = g.players.map((p, i) => ({ ...p, i })).sort((a, b) => b.score - a.score);
     app.innerHTML = `<section class="winner">
       ${heroWheel()}
-      <h2><span style="color:${col(g.winner)}">${esc(g.players[g.winner].name)}</span> ${t('wins')}</h2>
+      <h2>${g.tie ? t('tie') : `<span style="color:${col(g.winner)}">${esc(g.players[g.winner].name)}</span> ${t('wins')}`}</h2>
       <ol class="final ${pop ? 'pop' : ''}">${ranked.map((p, k) => `<li style="--pc:${col(p.i)};--d:${(.5 + k * .45).toFixed(2)}s"><span class="aemo" aria-hidden="true">${aw[p.i].e}</span><span class="awho"><b>${esc(p.name)}</b><em>${esc(aw[p.i].title)}</em><small>${esc(aw[p.i].why)}</small></span><span class="apts">${p.score} ${t(p.score === 1 ? 'point1' : 'points')}</span></li>`).join('')}</ol>
-      ${isHost() ? `<div class="btns"><button class="go" id="bRematch">${t('rematch')}</button><button class="ghost" id="bNew">${net ? t('toLobby') : t('newGame')}</button></div>` : `<p class="big">${t('waitHost')}</p>`}
+      ${isHost() ? `<div class="btns"><button class="go" id="bRematch">${t('rematch')}</button><button class="ghost" id="bNew">${t('chSet')}</button><button class="ghost" id="bQuit">${t(net ? 'leave' : 'toMenu')}</button></div>` : `<p class="big">${t('waitHost')}</p>`}
       <section class="summary gsum">${gameSummaryHtml(g, stats)}</section>
     </section>`;
     if (!isHost()) return;
     app.querySelector('#bRematch').onclick = () => (net ? startOnline() : startGame(g.players.map(p => p.name)));
-    app.querySelector('#bNew').onclick = () => { S.game = null; save(); render(); };
+    app.querySelector('#bNew').onclick = () => { S.game = null; save(); render(); window.scrollTo({ top: 0 }); }; // back to the form or the lobby, everything still filled in
+    app.querySelector('#bQuit').onclick = () => { if (net) { modal = { type: 'confirmLeave' }; renderModal(); } else { S.game = null; save(); goHome(); } };
   }
 
   /* ================================================================ game summary */
@@ -880,12 +933,12 @@
   }
 
   function hallHtml({ every }) { // party mode: what the group liked, clearest votes first
-    const l = every.filter(x => x.good && x.e.g).sort((a, b) => (b.e.y ? b.e.y[0] - b.e.y[1] : 0) - (a.e.y ? a.e.y[0] - a.e.y[1] : 0)).slice(0, 12);
+    const l = every.filter(x => x.good && x.e.g && x.card.type === 'party').sort((a, b) => (b.e.y ? b.e.y[0] - b.e.y[1] : 0) - (a.e.y ? a.e.y[0] - a.e.y[1] : 0)).slice(0, 12);
     return l.length ? `<h4>${t('hall')}</h4><ul class="facts">${l.map(x => `<li><span aria-hidden="true">👍</span><span><small>${esc(tx(x.card.q))} · ${optLabelHtml(x.card, x.e.i)}</small><br><b>${esc(x.e.g)}</b> (${esc(pname(x.p))})</span></li>`).join('')}</ul>` : '';
   }
   function gameSummaryHtml(g, stats = gameStats(g)) {
     const { tot, rounds, mistakes, H } = stats;
-    const finished = g.over ? g.roundNo : g.roundNo - 1;
+    const finished = g.over && (g.history || []).some(h => h.no === g.roundNo) ? g.roundNo : g.roundNo - 1; // a game may be ended before the first answer of a round
     const order = g.players.map((p, i) => i).sort((a, b) => g.players[b].score - g.players[a].score);
 
     const cards = order.map(p => {
@@ -936,7 +989,7 @@
     return `<h3>${t('gameSum')}</h3>
       <p class="note">${finished} ${finished === 1 ? t('roundPlayed') : t('roundsPlayed')}${H.length < finished ? ` · ${t('historyGap')}` : ''}</p>
       <div class="pstats">${cards}</div>
-      ${g.mode === 'party' ? hallHtml(stats) : ''}
+      ${(g.history || []).some(h => BY[h.cardId] && BY[h.cardId].type === 'party') ? hallHtml(stats) : ''}
       ${factsHtml(stats)}
       <h4>${t('allMistakes')} (${mistakes.length})</h4>
       ${mist ? `<ul class="mist">${mist}</ul>` : `<p>${t('noMistakes')}</p>`}
@@ -949,18 +1002,22 @@
     const g = S.game;
     const here = view === 'play', voting = !!(here && net && g && g.vote && !g.over);
     if (here && !voting) {
-      if (g && g.round && g.round.pending != null && !g.over) modal = { type: 'verdict' };
-      else if (net && modal && (modal.type === 'verdict' || (modal.type === 'answer' && (!g || g.over || !canPlay() || g.round.cardId !== modal.card)))) modal = null;
+      if (net) {
+        if (modal && (modal.type === 'verdict' || (modal.type === 'answer' && (!g || g.over || !canPlay() || g.round.cardId !== modal.card)))) modal = null;
+        if (!modal && g && net.views.length) modal = { type: 'verdict', ...net.views[0] };
+      } else if (g && g.round && g.round.pending != null && !g.over) modal = { type: 'verdict' };
     }
+    if (modal && ['settings', 'endRound', 'endGame'].includes(modal.type) && !(here && g && g.round && !g.over && isHost())) modal = null;
+    if (setKeep && !(modal && modal.type === 'settings')) { S.setup = setKeep; setKeep = null; save(); }
     shown = voting ? 'vote' : modal ? modal.type : '';
     if (!shown) { ov.hidden = true; ov.dataset.key = ''; ov.querySelector('.sheet').innerHTML = ''; document.body.classList.remove('locked'); return; }
     const sheet = ov.querySelector('.sheet');
     ov.hidden = false; document.body.classList.add('locked');
     // news from other players must not rebuild the answer box somebody is typing in
-    const r = g && g.round, key = shown === 'answer' ? ['a', r.cardId, modal.i, r.log.length, modal.said ? 's' : '', S.lang].join('|') : shown === 'verdict' ? ['v', g.roundNo, r.pending].join('|') : shown === 'dAnswer' ? ['d', modal.day, modal.i, S.lang].join('|') : ACCM[shown] ? [shown, modal.mode, modal.err, modal.busy, S.lang].join('|') : shown;
+    const r = g && g.round, key = shown === 'answer' ? ['a', r.cardId, modal.i, r.log.length, modal.said ? 's' : '', S.lang].join('|') : shown === 'verdict' ? ['v', modal.no ?? g.roundNo, modal.i ?? r.pending].join('|') : shown === 'dAnswer' ? ['d', modal.day, modal.i, S.lang].join('|') : ACCM[shown] ? [shown, modal.mode, modal.err, modal.busy, S.lang].join('|') : shown === 'settings' ? ['s', JSON.stringify(S.setup), S.lang].join('|') : shown;
     const fresh = ov.dataset.key !== key;
     ov.dataset.key = key;
-    if ((shown === 'answer' || shown === 'dAnswer' || ACCM[shown]) && !fresh) return;
+    if ((shown === 'answer' || shown === 'dAnswer' || shown === 'settings' || ACCM[shown]) && !fresh) return;
     if (voting) voteModal(sheet);
     else if (modal.type === 'answer') answerModal(sheet);
     else if (modal.type === 'verdict') verdictModal(sheet, fresh);
@@ -972,6 +1029,8 @@
       sheet.innerHTML = `<p class="big">${net && net.role === 'host' ? t('leaveHost') : t('leaveSure')}</p><div class="btns"><button class="go" id="yesLeave">${t('yesLeave')}</button><button class="ghost" data-close>${t('no')}</button></div>`;
       sheet.querySelector('#yesLeave').onclick = () => leaveRoom();
     }
+    else if (modal.type === 'settings') settingsModal(sheet);
+    else if (modal.type === 'endRound' || modal.type === 'endGame') endModal(sheet, modal.type === 'endGame');
     else if (modal.type === 'lang') langModal(sheet);
     else if (modal.type === 'rules') { sheet.innerHTML = `<div class="rules">${RULES[S.lang] || (PACK[S.lang] || {}).rules || RULES.en}</div><button class="go" data-close>${t('close')}</button>`; }
     else if (modal.type === 'credits') creditsModal(sheet);
@@ -983,6 +1042,7 @@
     }
     sheet.querySelectorAll('[data-close]').forEach(b => b.onclick = closeModal);
     sheet.querySelectorAll('[data-open]').forEach(b => b.onclick = () => { modal = { type: b.dataset.open }; renderModal(); });
+    sheet.querySelectorAll('[data-dlg]').forEach(b => b.onclick = () => openDlg(b.dataset.dlg));
   }
 
   let shown = '';             // which dialog is on screen
@@ -1000,12 +1060,13 @@
     return h;
   }
 
+  const liveYou = () => (net && S.game && S.game.live ? `<p class="note">👀 ${t('liveYou')}</p>` : '');
   function answerInput(card, taken) {
     if (card.type === 'tf') return `<div class="tfb"><button class="tt" data-g="1">${t('tTrue')}</button><button class="tff" data-g="0">${t('tFalse')}</button></div>`;
     if (card.type === 'rank') return `<div class="rkb">${Array.from({ length: N }, (_, k) => k + 1).map(n => `<button data-g="${n}" ${taken.has(n) ? 'disabled' : ''}>${n}</button>`).join('')}</div>`;
     const num = card.type === 'num';
     return `<form class="tin" id="tin"><input id="ansIn" ${num ? 'inputmode="numeric" pattern="-?[0-9]*"' : ''} autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" placeholder="${num ? t('numPh') : t('placeholder')}">
-        <button class="go" type="submit">${t('submit')}</button></form>${num ? '' : `<p class="note">${t('typoNote')}</p>`}`;
+        <button class="go" type="submit">${t('submit')}</button></form>${liveYou()}${num ? '' : `<p class="note">${t('typoNote')}</p>`}`;
   }
   function wireAnswer(sheet, card, submit) {
     sheet.querySelectorAll('[data-g]').forEach(b => b.onclick = () => submit(card.type === 'tf' ? b.dataset.g === '1' : +b.dataset.g));
@@ -1014,19 +1075,19 @@
     const inp = sheet.querySelector('#ansIn');
     setTimeout(() => inp.focus(), 30);
     f.onsubmit = e => { e.preventDefault(); const v = inp.value.trim(); if (!v) { inp.focus(); return; } submit(v); };
-    inp.value = modal.draft || '';
-    inp.oninput = () => { if (modal) modal.draft = inp.value; };
+    inp.value = modal.draft || ''; typed(inp.value);
+    inp.oninput = () => { if (modal) modal.draft = inp.value; typed(inp.value); };
   }
   /* party mode: online you type and the others vote; on one device you say it and the group taps the result.
    * With a time limit "said" stops the clock before the discussion starts. */
   function partyModal(sheet) {
     const g = S.game, r = g.round, card = BY[r.cardId], i = modal.i, said = modal.said, talk = !net && (said || !g.limit);
     sheet.innerHTML = `<p class="who2" style="--pc:${col(r.turn)}">${esc(pname(r.turn))} · ${t('yours')}</p>${said ? '' : tlHtml()}${optionHead(card, i)}
-      ${said ? (said.g ? `<p class="say">${esc(said.g)}</p>` : '') : `<form class="tin" id="tin"><input id="ansIn" maxlength="80" autocomplete="off" enterkeyhint="done" placeholder="${t(net ? 'placeholder' : 'sayPh')}">${talk ? '' : `<button class="go" type="submit">${t(net ? 'judgeNet' : 'said')}</button>`}</form>`}
+      ${said ? (said.g ? `<p class="say">${esc(said.g)}</p>` : '') : `<form class="tin" id="tin"><input id="ansIn" maxlength="80" autocomplete="off" enterkeyhint="done" placeholder="${t(net ? 'placeholder' : 'sayPh')}">${talk ? '' : `<button class="go" type="submit">${t(net ? 'judgeNet' : 'said')}</button>`}</form>${liveYou()}`}
       ${talk ? `<p class="big center">${t('judgeQ')}</p><div class="tfb"><button class="tt" data-j="1">👍 ${t('counts')}</button><button class="tff" data-j="0">👎 ${t('countsNot')}</button></div><p class="note">${t('judgeNote')}</p>` : ''}
       <button class="ghost" data-close>${t('cancel')}</button>`;
     const f = sheet.querySelector('#tin'), inp = sheet.querySelector('#ansIn');
-    if (inp) { inp.value = modal.draft || ''; inp.oninput = () => { if (modal) modal.draft = inp.value; }; if (net) setTimeout(() => inp.focus(), 30); }
+    if (inp) { inp.value = modal.draft || ''; typed(inp.value); inp.oninput = () => { if (modal) modal.draft = inp.value; typed(inp.value); }; if (net) setTimeout(() => inp.focus(), 30); }
     if (f) f.onsubmit = e => {
       e.preventDefault(); const v = inp.value.trim();
       if (net) { if (!v) { inp.focus(); return; } if (net.role === 'client') modal = null; act({ k: 'answer', i, g: v }); } else if (!talk) { modal.said = { g: v, ms: thought(r) }; renderModal(); limitTick(); }
@@ -1051,9 +1112,9 @@
   }
 
   function verdictModal(sheet, fresh) {
-    const r = S.game.round, card = BY[r.cardId], e = r.log[r.pending];
-    const ok = okOf(e), party = card.type === 'party', inf = party ? '' : info(card, e.i);
-    const mayNext = !net || isHost() || e.p === myP(), mayFlip = !net || mayPropose('flip', r.pending);
+    const now = S.game.round, r = net ? logOf(modal.no) : now, x = net ? modal.i : r.pending, card = BY[r.cardId], e = r.log[x], live = net && !now.done && now.pending == null && !S.game.over;
+    const ok = okOf(e), party = card.type === 'party', inf = party ? '' : info(card, e.i), more = net ? net.views.length - 1 : 0;
+    const mayFlip = !net || (r === now && mayPropose('flip', x));
     sheet.innerHTML = `<div class="verdict ${ok ? 'ok' : 'bad'}">
         <p class="vbig">${party ? (ok ? '👍 ' + t('counts') : '👎 ' + t('countsNot')) : ok ? '✓ ' + t('correct') : '✗ ' + t('wrong')}</p>
         <p class="who2" style="--pc:${col(e.p)}">${esc(pname(e.p))}</p>
@@ -1062,10 +1123,13 @@
       <dl class="vd"><dt>${t('given')}</dt><dd>${esc(givenText(card, e.g))}</dd>
         ${party ? (e.y ? `<dt>${t('vote')}</dt><dd>${esc(votesText(e).slice(3))}</dd>` : '') : `<dt>${t('solution')}</dt><dd><b>${esc(solution(card, e.i))}</b>${inf ? `<br><small>${esc(inf)}</small>` : ''}</dd>`}</dl>
       ${e.ov ? `<p class="note">${t('overridden')}</p>` : ''}
-      ${mayNext ? '' : `<p class="note">${esc(t('waitFor').replace('{n}', pname(e.p)))}</p>`}
-      <div class="btns">${mayNext ? `<button class="go" id="vNext">${t('next')}</button>` : ''}${mayFlip ? `<button class="ghost" id="vFlip">${ok ? t('flipToBad') : t('flipToOk')}${net ? ` (${t('byVote')})` : ''}</button>` : ''}</div>`;
-    if (mayNext) sheet.querySelector('#vNext').onclick = () => act({ k: 'next' });
-    if (mayFlip) sheet.querySelector('#vFlip').onclick = () => act({ k: 'propose', v: 'flip', x: r.pending });
+      ${live ? `<div class="vturn${now.turn === myP() ? ' me' : ''}" style="--pc:${col(now.turn)}"><p class="who2">${now.turn === myP() ? '👉 ' + t('yours') : '▶ ' + esc(pname(now.turn)) + ' ' + t('turn')}</p>${now.turn === myP() ? tlHtml() : ''}</div>` : ''}
+      ${more ? `<p class="note">${t('moreAns').replace('{n}', more)}</p>` : ''}
+      <div class="btns"><button class="go" id="vNext">${t('next')}</button>${more ? `<button class="ghost" id="vAll">${t('toWheel')}</button>` : ''}${mayFlip ? `<button class="ghost" id="vFlip">${ok ? t('flipToBad') : t('flipToOk')}${net ? ` (${t('byVote')})` : ''}</button>` : ''}</div>`;
+    sheet.querySelector('#vNext').onclick = () => (net ? closeView() : act({ k: 'next' }));
+    if (more) sheet.querySelector('#vAll').onclick = () => closeView(true);
+    if (mayFlip) sheet.querySelector('#vFlip').onclick = () => act({ k: 'propose', v: 'flip', x });
+    if (live) limitTick();
     if (fresh) setTimeout(() => sheet.querySelector('#vNext')?.focus(), 30);
   }
 
@@ -1074,13 +1138,45 @@
     sheet.innerHTML = `<h2>${t('lang')}</h2><div class="langs">${CODES.map(c => `<button class="${c === S.lang ? 'go' : 'ghost'}" data-lang="${c}" lang="${c}">${LANGS[c][0]}</button>`).join('')}</div><button class="ghost" data-close>${t('close')}</button>`;
     sheet.querySelectorAll('[data-lang]').forEach(b => b.onclick = async () => { modal = null; renderModal(); await setLang(b.dataset.lang); });
   }
-  function menuModal(sheet) {
+  /* host or the one device: settings for the rest of the game, end the round, end the game */
+  let setKeep = null; // the settings from before the dialog, back in place unless "apply" is tapped
+  function openDlg(type) {
     const g = S.game;
+    if (type === 'settings') {
+      const x = g.next || g, s = S.setup = { ...(setKeep = S.setup) }, party = cleanMode(x.mode) === 'party';
+      Object.assign(s, { mode: cleanMode(x.mode), limit: x.limit || 0, target: x.target }, net ? { live: !!x.live } : {}, party ? { packs: x.cats } : { pick: !!(x.cats || []).length, ...((x.cats || []).length ? { cats: x.cats } : {}) });
+    }
+    modal = { type }; renderModal();
+  }
+  function settingsModal(sheet) {
+    const s = S.setup;
+    sheet.innerHTML = `<h2>${t('chSet')}</h2><p class="note">${t('setNext')}</p><div class="setdlg">
+      <div class="row"><span class="lbl">${t('target')}</span><div class="chips">${[10, 15, 20, 30, 50].map(v => `<button type="button" class="chip" data-target="${v}" aria-pressed="${s.target === v}">${v}</button>`).join('')}
+        <input type="number" id="sTarget" min="3" max="500" value="${s.target}" aria-label="${t('target')}"> <span>${t('points')}</span></div></div>
+      ${optsHtml(true, opts())}</div>
+      <div class="btns"><button class="go" id="sOk" ${noneChosen() ? 'disabled' : ''}>${t('apply')}</button><button class="ghost" data-close>${t('cancel')}</button></div>`;
+    wireCats(null, sheet);
+    sheet.querySelectorAll('[data-target]').forEach(b => b.onclick = () => { s.target = +b.dataset.target; renderModal(); });
+    const tf = sheet.querySelector('#sTarget'); tf.onchange = () => { s.target = clampTarget(tf.value); };
+    sheet.querySelector('#sOk').onclick = () => {
+      s.target = clampTarget(tf.value); setKeep = null;
+      S.game.next = { target: s.target, ...opts() };
+      if (net) Object.assign(net.room, S.game.next);
+      modal = null; save(); render(); toast(t('setDone'));
+    };
+  }
+  function endModal(sheet, game) {
+    sheet.innerHTML = `<p class="big">${t(game ? 'endGameQ' : 'endRoundQ')}</p><div class="btns"><button class="go" id="yesEnd">${t(game ? 'endGame' : 'endRound')}</button><button class="ghost" data-close>${t('cancel')}</button></div>`;
+    sheet.querySelector('#yesEnd').onclick = () => (game ? finishRound(true) : S.game.round.done ? closeModal() : stopRound());
+  }
+  function menuModal(sheet) {
+    const g = S.game, run = view === 'play' && g && g.round && !g.over && isHost();
     const wire = () => sheet.querySelector('#mRank')?.addEventListener('click', () => { modal = null; rkDay = ''; go('rank'); });
     setTimeout(wire);
     sheet.innerHTML = `<h2>${t('menu')}</h2><div class="menu">
       ${langPick()}
       ${view === 'play' && g && g.history && g.history.length ? `<button class="ghost" data-open="history">${t('history')}</button>` : ''}
+      ${run ? `<button class="ghost" data-dlg="settings">${t('chSet')}</button>${g.round.done ? '' : `<button class="ghost" data-dlg="endRound">${t('endRound')}</button>`}<button class="ghost" data-dlg="endGame">${t('endGame')}</button>` : ''}
       <button class="ghost" data-open="rules">${t('rules')}</button>
       ${CLOUD ? `<button class="ghost" id="mRank">${t('ranking')}</button>` : ''}
       <button class="ghost" data-open="credits">${t('credits')}</button>
@@ -1112,7 +1208,8 @@
   /* ================================================================ online rooms
    * The host's browser runs the game: the others send wishes ("act"), the host checks them, applies
    * them and sends the whole state back. net.js carries the encrypted messages. */
-  const NKEY = 'clever11.online.v1', NETV = 2, VOTE_SECS = 30, SKIP_MS = 5000, MAXP = 8;
+  const NKEY = 'clever11.online.v1', NETV = 3, VOTE_SECS = 30, SKIP_MS = 5000, MAXP = 8,
+    VIEW_MS = 3000; // the next person's time starts this long after an answer is shown
   const rid = () => [...crypto.getRandomValues(new Uint8Array(9))].map(b => b.toString(36).padStart(2, '0')).join('');
   const isHost = () => !net || net.role === 'host';
   const member = id => net.room.members.find(m => m.id === id);
@@ -1131,13 +1228,14 @@
   function mayPropose(v, x) {
     const g = S.game, r = g && g.round;
     if (!r || g.over || g.vote || net.out || myP() < 0) return false;
-    if (v === 'flip') { const e = r.log[x]; return BY[r.cardId].type !== 'party' && !!e && e.t === 'a' && !e.void && !e.locked && (r.done || r.pending === x); }
+    if (v === 'flip') { const e = r.log[x]; return BY[r.cardId].type !== 'party' && !!e && e.t === 'a' && !e.void && !e.locked; }
     if (v === 'skip') return unanswered(r) && !r.done && !r.noSkip;
     const last = r.log[r.log.length - 1];
     return !!last && r.pending == null && !last.gone && isMember(last.p) && r.noUndo !== r.log.length;
   }
 
   /* ---------------- actions: one device, host or guest */
+  const onCard = () => { const g = S.game; return [g.gid, g.roundNo, g.round.cardId, ''].join(':'); };
   const stamp = () => { const g = S.game, r = g && g.round; return r ? [g.gid, g.roundNo, r.cardId, r.log.length, r.pending ?? '-'].join(':') : ''; };
   function act(a) {
     if (!net) {
@@ -1168,12 +1266,44 @@
     else if (net.link) net.link.send('u', { m: 'look', id: net.id, n: Date.now(), a });
   }
 
+  /* live typing (the host may switch it on): the text goes to the host and from there to everybody, at most six times a second */
+  const tick1 = () => { net.typN = Math.max((net.typN || 0) + 1, Date.now()); return net.typN; };
+  function typed(v) {
+    if (!net || !S.game.live) return;
+    net.typ = String(v).slice(0, 80);
+    if (!net.typT) net.typT = setTimeout(() => {
+      if (!net) return;
+      net.typT = 0;
+      if (!modal || modal.type !== 'answer' || shown !== 'answer') return;
+      const a = { i: modal.i, g: net.typ, at: stamp() };
+      if (net.role === 'host') hostTyp(net.id, a); else if (net.link) net.link.send('u', { m: 'typ', id: net.id, n: tick1(), a });
+    }, 160);
+  }
+  function hostTyp(id, a) {
+    const g = S.game, r = g && g.round;
+    if (!r || !g.live || !a || g.over || g.vote || r.done || r.held || r.pending != null || a.at !== stamp() || !g.players[r.turn] || g.players[r.turn].id !== id) return;
+    const card = BY[r.cardId];
+    if (!Number.isInteger(a.i) || !card.o[a.i] || card.type === 'tf' || card.type === 'rank') return;
+    const x = { n: tick1(), at: stamp(), i: a.i, g: String(a.g ?? '').slice(0, 80) };
+    showTyp(x); if (net.link) net.link.send('h', { typ: x });
+  }
+  function showTyp(x) {
+    if (!x || !(x.n > (net.typing ? net.typing.n : 0))) return;
+    net.typing = { n: x.n, at: String(x.at), i: x.i, g: String(x.g ?? '').slice(0, 80) };
+    const el = document.getElementById('liveTx'); if (el) el.textContent = liveText();
+  }
+  const liveText = () => { const x = net.typing, r = S.game && S.game.round; return x && r && x.i === r.look && x.at === stamp() ? x.g : ''; };
+  function liveHtml(card, r) {
+    const o = r.look != null && card.o[r.look], name = o ? labelText(o) || t('option') + ' ' + (r.pos.indexOf(r.look) + 1) : '';
+    return `<div class="live" style="--pc:${col(r.turn)}" aria-hidden="true"><p class="who2">${esc(pname(r.turn))}${name ? ` · ${esc(name)}` : ''}</p><p class="ltx" data-ph="${esc(r.held ? t('answered') : t('thinking'))}" id="liveTx">${esc(liveText())}</p></div>`;
+  }
+
   /* ---------------- host: rules */
   function hostAct(id, a) {
     const g = S.game, r = g && g.round, p = g && member(id) ? g.players.findIndex(x => x.id === id) : -1;
     if (!r || g.over || p < 0 || !a) return;
     if (a.k === 'vote') { castVote(p, a); return; }
-    if (g.vote || a.at !== stamp()) return;
+    if (g.vote || (a.at !== stamp() && !(a.v === 'flip' && String(a.at).startsWith(onCard())))) return; // overruling also works when the next answer is already in
     const mine = !r.done && r.pending == null && !r.held && r.turn === p, boss = id === net.id, card = BY[r.cardId];
     if (a.k === 'look') { const i = Number.isInteger(a.i) && card.o[a.i] ? a.i : null; if (mine && r.look !== i) { r.look = i; save(); if (!boss) render(); } }
     else if (a.k === 'answer') {
@@ -1197,11 +1327,10 @@
   const needYes = n => Math.floor(n / 2) + 1;
   function openVote(p, a) {
     const g = S.game, r = g.round, last = r.log[r.log.length - 1];
-    if (a.v === 'flip') { const e = Number.isInteger(a.x) && r.log[a.x]; if (!e || e.t !== 'a' || e.void || e.locked || !(r.done || r.pending === a.x)) return; }
+    if (a.v === 'flip') { const e = Number.isInteger(a.x) && r.log[a.x]; if (!e || e.t !== 'a' || e.void || e.locked) return; }
     else if (a.v === 'skip') { if (!unanswered(r) || r.done || r.noSkip) return; }
     else if (a.v === 'undo') { if (!last || r.pending != null || last.gone || !isMember(last.p) || r.noUndo === r.log.length) return; }
     else return;
-    r.look = null;
     g.vote = { id: rid(), v: a.v, x: a.v === 'flip' ? a.x : null, by: p, yes: [p], no: [], at: Date.now() };
     tally();
   }
@@ -1225,7 +1354,7 @@
       if (!timeUp && y * 2 < n && x * 2 <= n) { save(); render(); return; }
       const ok = timeUp ? y >= x : y * 2 >= n;
       delete g.vote; doAnswer(v.i, v.g, ok, v.ms);
-      const r = g.round; r.log[r.pending].y = [y, x]; save(); render();
+      const l = g.round.log; l[l.length - 1].y = [y, x]; save(); render();
       return;
     }
     const g = S.game, r = g.round, v = g.vote, all = voters(), n = all.length, need = needYes(n);
@@ -1235,13 +1364,21 @@
     delete g.vote;
     if (r.since && v.at) r.since += Date.now() - v.at; // voting is not thinking time
     g.lastVote = { id: v.id, ok: pass, yes: v.yes.length, n };
-    if (pass && v.v === 'flip') { const e = r.log[v.x]; e.ov = !e.ov; }
+    if (pass && v.v === 'flip') { const e = r.log[v.x]; e.ov = !e.ov; settle(); }
     else if (pass && v.v === 'undo') { undo(); return; }
     else if (pass && v.v === 'skip') { skipOnline(); return; }
     else if (v.v === 'flip') r.log[v.x].locked = true; // turned down: this call stands
     else if (v.v === 'undo') r.noUndo = r.log.length;
     else r.noSkip = true;
     save(); render();
+  }
+  function settle() { // an answer was overruled while the round goes on: who is still in, and whose turn is it now?
+    const r = S.game.round;
+    if (r.done) return; // only the points change
+    const d = derive(r), e = r.pending != null ? r.log[r.pending] : null;
+    if (e ? d.over : !d.over && d.st[r.turn] === 'in') return;
+    r.pending = null; r.look = null;
+    advance(e ? e.p : r.turn); r.since += VIEW_MS;
   }
   function skipOnline() { // fresh card, fresh start: whoever had passed is back in
     const g = S.game, r = g.round, gone = r.log.filter(e => e.gone).map(e => e.p), c = drawCard(r.cardId);
@@ -1270,7 +1407,7 @@
   function startOnline() {
     const ms = net.room.members;
     if (ms.length < 2) return;
-    S.game = { gid: rid(), players: ms.map(m => ({ id: m.id, name: m.name, score: 0 })), target: net.room.target, mode: cleanMode(net.room.mode), cats: cleanCats(net.room.cats), limit: cleanLimit(net.room.limit), roundNo: 0, starter: Math.floor(Math.random() * ms.length), round: null, over: false };
+    S.game = { gid: rid(), players: ms.map(m => ({ id: m.id, name: m.name, score: 0 })), target: net.room.target, mode: cleanMode(net.room.mode), cats: cleanCats(net.room.cats), limit: cleanLimit(net.room.limit), live: !!net.room.live, roundNo: 0, starter: Math.floor(Math.random() * ms.length), round: null, over: false };
     modal = null; newRound(); save(); render();
     window.scrollTo({ top: 0 });
   }
@@ -1317,6 +1454,7 @@
       } else broadcast();
     } else if (!m) return;
     else if (o.m === 'leave') removeMember(id);
+    else if (o.m === 'typ') { if (o.n > (net.typs[id] || 0)) { net.typs[id] = o.n; hostTyp(id, o.a); } }
     else if (o.m === 'look') { if (o.n > (net.looks[id] || 0)) { net.looks[id] = o.n; hostAct(id, o.a); } }
     else if (o.m === 'act') {
       if (!(o.n > (net.ack[id] || 0))) return broadcast(); // came in twice, or the reply got lost
@@ -1350,6 +1488,7 @@
     if (!o) return;
     if (kind === 'h') {
       if (o.to) { if (o.to === net.id && !net.in && ['full', 'banned', 'version'].includes(o.err)) { S.setup.join = net.code; leaveRoom(t(o.err), true); } return; }
+      if (o.typ && net.in) showTyp(o.typ);
       if (o.seq > net.seq && net.in) hello();
       sawHost(); return;
     }
@@ -1384,7 +1523,7 @@
       const s = (v, n) => String(v ?? '').slice(0, n), arr = (v, n) => { if (!Array.isArray(v)) throw 0; return v.slice(0, n); };
       const ints = (v, n) => arr(v || [], n).map(int), opt = v => (v == null ? null : int(v));
       const members = arr(o.room.members, MAXP).map(m => ({ id: s(m.id, 40), name: s(m.name, 24), on: !!m.on }));
-      const room = { max: int(o.room.max), target: int(o.room.target), mode: cleanMode(o.room.mode), cats: cleanCats(o.room.cats), limit: cleanLimit(o.room.limit), members };
+      const room = { max: int(o.room.max), target: int(o.room.target), mode: cleanMode(o.room.mode), cats: cleanCats(o.room.cats), limit: cleanLimit(o.room.limit), live: !!o.room.live, members };
       if (!o.game) return { room, game: null };
       const G = o.game, players = arr(G.players, 60).map(p => ({ id: s(p.id, 40), name: s(p.name, 24), score: int(p.score) })), n = players.length;
       const who = v => { v = int(v); if (v < 0 || v >= n) throw 0; return v; };
@@ -1399,7 +1538,7 @@
       if (pos.length !== N || new Set(pos).size !== N || pos.some(i => !card.o[i])) throw 0;
       const round = { cardId: card.id, pos, log: rlog, done: !!R.done, turn: R.done ? -1 : who(R.turn), base: ints(R.base, 60), absent: ints(R.absent, 60), pending: opt(R.pending), look: opt(R.look), held: R.held ? { p: who(R.held.p) } : null, noSkip: !!R.noSkip, noUndo: opt(R.noUndo) };
       if (round.pending != null && rlog[round.pending]?.t !== 'a') throw 0;
-      const game = { gid: s(G.gid, 40), players, target: int(G.target), mode: cleanMode(G.mode), cats: cleanCats(G.cats), limit: cleanLimit(G.limit), roundNo: int(G.roundNo), over: !!G.over, winner: G.over ? who(G.winner) : null, tieNote: !!G.tieNote, round,
+      const game = { gid: s(G.gid, 40), players, target: int(G.target), mode: cleanMode(G.mode), cats: cleanCats(G.cats), limit: cleanLimit(G.limit), live: !!G.live, tie: !!G.tie, roundNo: int(G.roundNo), over: !!G.over, winner: G.over ? who(G.winner) : null, tieNote: !!G.tieNote, round,
         history: arr(G.history || [], 500).filter(h => BY[h.cardId]).map(h => ({ no: int(h.no), cardId: s(h.cardId, 60), log: log(h.log, BY[h.cardId]), n: int(h.n), absent: ints(h.absent, 60) })) };
       if (G.vote) {
         const v = G.vote, x = opt(v.x); if (v.v === 'flip' && rlog[x]?.t !== 'a') throw 0;
@@ -1425,7 +1564,7 @@
     if (net) return;
     const h = o.role === 'host', me = { id: o.id || (S.device = S.device || rid()), name: o.name };
     stash = S.game;
-    net = { role: o.role, code: o.code, ...me, seq: 0, out: null, up: false, in: h, born: Date.now(), hostSeen: 0, looks: {}, seen: {}, banned: o.banned || [], ack: o.ack || {},
+    net = { role: o.role, code: o.code, ...me, seq: 0, out: null, up: false, in: h, born: Date.now(), hostSeen: 0, looks: {}, seen: {}, typs: {}, views: [], banned: o.banned || [], ack: o.ack || {},
       room: o.room || { max: Math.max(2, Math.min(MAXP, S.setup.seats || 4)), target: S.setup.target, ...opts(true), members: h ? [{ ...me, on: true }] : [] } };
     if (h) for (const m of net.room.members) { net.seen[m.id] = Date.now(); if (m.lang) loadLang(m.lang); }
     S.game = h ? o.game || null : null;
@@ -1487,6 +1626,27 @@
     const el = document.getElementById('netbar');
     const msg = !net || !S.game ? '' : net.ever && !net.up ? t('lostNet') : net.quiet ? t('hostGone') : '';
     el.textContent = msg; el.hidden = !msg;
+  }
+  /* online everybody closes the result screens on their own: net.views = answers this device still has to show, as {no, i} (round, place in its log) */
+  const logOf = no => (no === S.game.roundNo ? S.game.round : (S.game.history || []).find(h => h.no === no));
+  function newViews() {
+    const g = S.game, r = g && g.round, at = net.at;
+    if (!r) { net.views = []; net.at = null; return; }
+    if (!at || at.gid !== g.gid) net.views = []; // just arrived: start with what comes next
+    else for (let no = at.no; no <= g.roundNo; no++) {
+      const l = (logOf(no) || { log: [] }).log;
+      if (no === at.no) net.views = net.views.filter(v => v.no !== no || v.i < l.length); // taken back
+      for (let i = no === at.no ? at.len : 0; i < l.length; i++) if (l[i].t === 'a') net.views.push({ no, i });
+    }
+    net.views = net.views.filter(v => v.no >= g.roundNo - 1);
+    net.at = { gid: g.gid, no: g.roundNo, len: r.log.length };
+  }
+  function closeView(all) {
+    const r = S.game.round, gone = net.views.splice(0, all ? net.views.length : 1);
+    modal = null;
+    if (r.pending != null && r.log[r.pending].p === myP() && gone.some(v => v.no === S.game.roundNo && v.i === r.pending)) act({ k: 'next' });
+    else render();
+    if (r.done && !net.views.length) setTimeout(() => document.getElementById('summary')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
   }
   function netRendered() { // after every render while online
     netbar();
