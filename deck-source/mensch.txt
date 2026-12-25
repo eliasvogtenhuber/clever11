@@ -1,0 +1,276 @@
+T doctors | Was behandelt diese Fachärztin bzw. dieser Facharzt vor allem?|What does this medical specialist mainly treat?|¿Qué trata sobre todo este especialista médico?|Que soigne surtout ce médecin spécialiste ?|Che cosa cura soprattutto questo specialista?|O que este médico especialista trata principalmente?
+Dermatologe|Dermatologist|Dermatólogo|Dermatologue|Dermatologo|Dermatologista == Haut|Skin|Piel|Peau|Pelle|Pele ; Hautkrankheiten ~ Skin diseases
+Kardiologe|Cardiologist|Cardiólogo|Cardiologue|Cardiologo|Cardiologista == Herz|Heart|Corazón|Cœur|Cuore|Coração
+Ophthalmologe|Ophthalmologist|Oftalmólogo|Ophtalmologue|Oftalmologo|Oftalmologista == Augen|Eyes|Ojos|Yeux|Occhi|Olhos ; Auge ~ Eye ; es:Ojo ; es:Vista ; fr:Œil ; it:Occhio ; pt:Olho
+Onkologe|Oncologist|Oncólogo|Oncologue|Oncologo|Oncologista == Krebs|Cancer|Cáncer|Cancer|Cancro|Câncer ; Tumore ~ Tumours ; ~ Tumors ; es:Tumores ; fr:Tumeurs ; it:Tumori ; pt:Tumores
+Nephrologe|Nephrologist|Nefrólogo|Néphrologue|Nefrologo|Nefrologista == Nieren|Kidneys|Riñones|Reins|Reni|Rins ; Niere ~ Kidney ; es:Riñón ; fr:Rein ; it:Rene ; pt:Rim
+Hepatologe|Hepatologist|Hepatólogo|Hépatologue|Epatologo|Hepatologista == Leber|Liver|Hígado|Foie|Fegato|Fígado
+Pädiater|Paediatrician|Pediatra|Pédiatre|Pediatra|Pediatra == Kinder|Children|Niños|Enfants|Bambini|Crianças ; Kinderkrankheiten ~ Kids ; Babys ~ Babies ; es:Niños y niñas ; es:Bebés
+Neurologe|Neurologist|Neurólogo|Neurologue|Neurologo|Neurologista == Nerven|Nerves|Nervios|Nerfs|Nervi|Nervos ; Nervensystem ~ Nervous system ; Gehirn ~ Brain ; es:Sistema nervioso ; es:Cerebro ; fr:Système nerveux ; fr:Cerveau ; it:Sistema nervoso ; it:Cervello ; pt:Sistema nervoso ; pt:Cérebro
+Geriater|Geriatrician|Geriatra|Gériatre|Geriatra|Geriatra == Alte Menschen|Elderly people|Personas mayores|Personnes âgées|Anziani|Idosos ; Senioren ~ Old people ; Alte ~ Seniors ; es:Ancianos ; es:Mayores ; fr:Seniors ; it:Vecchi ; pt:Velhos
+Pneumologe|Pulmonologist|Neumólogo|Pneumologue|Pneumologo|Pneumologista == Lunge|Lungs|Pulmones|Poumons|Polmoni|Pulmões ; ~ Lung ; es:Pulmón ; fr:Poumon ; it:Polmone ; pt:Pulmão ; Atemwege ~ Airways
+Veterinär|Veterinarian|Veterinario|Vétérinaire|Veterinario|Veterinário == Tiere|Animals|Animales|Animaux|Animali|Animais
+
+T body-clue | Welcher Körperteil ist gemeint?|Which part of the body is it?|¿Qué parte del cuerpo es?|De quelle partie du corps s’agit-il ?|Di quale parte del corpo si tratta?|Que parte do corpo é?
+Nach einem griechischen Helden benannt, über der Ferse|Named after a Greek hero, above the heel|Lleva el nombre de un héroe griego, sobre el talón|Porte le nom d’un héros grec, au-dessus du talon|Porta il nome di un eroe greco, sopra il tallone|Leva o nome de um herói grego, acima do calcanhar == Achillessehne|Achilles tendon|Tendón de Aquiles|Tendon d’Achille|Tendine d’Achille|Tendão de Aquiles ; Achillesferse ~ Achilles
+Hebt und senkt sich beim Atmen, zuckt bei Schluckauf|Muscle that moves with breathing and hiccups|Músculo que se mueve al respirar y con el hipo|Muscle qui bouge avec la respiration et le hoquet|Muscolo che si muove col respiro e col singhiozzo|Músculo que se move com a respiração e o soluço == Zwerchfell|Diaphragm|Diafragma|Diaphragme|Diaframma|Diafragma
+Vibriert, wenn Schall ins Ohr dringt|Vibrates when sound enters the ear|Vibra cuando entra el sonido|Vibre quand le son entre|Vibra quando entra il suono|Vibra quando o som entra == Trommelfell|Eardrum|Tímpano|Tympan|Timpano|Tímpano
+Knubbel vorn am Hals, bei Männern gut zu sehen|Lump at the front of the neck, visible in men|Bulto delante del cuello, visible en los hombres|Bosse à l’avant du cou, visible chez les hommes|Protuberanza davanti al collo, visibile negli uomini|Saliência na frente do pescoço, visível nos homens == Adamsapfel|Adam’s apple|Nuez|Pomme d’Adam|Pomo d’Adamo|Pomo de adão ; Kehlkopf ~ Larynx ; es:Nuez de Adán ; es:Manzana de Adán ; pt:Gogó ; it:Pomo di Adamo
+Andenken an die Zeit im Mutterleib|Reminder of the umbilical cord|Recuerdo del cordón|Souvenir du cordon|Ricordo del cordone|Lembrança do cordão == Bauchnabel|Navel|Ombligo|Nombril|Ombelico|Umbigo ; Nabel ~ Belly button
+Kommen als letzte und müssen oft raus|Come in last and often have to come out|Salen las últimas y a menudo hay que sacarlas|Poussent en dernier et sont souvent retirées|Spuntano per ultimi e spesso si tolgono|Nascem por último e muitas vezes são extraídos == Weisheitszähne|Wisdom teeth|Muelas del juicio|Dents de sagesse|Denti del giudizio|Dentes do siso ; Weisheitszahn ~ Wisdom tooth ; es:Muela del juicio ; fr:Dent de sagesse ; it:Dente del giudizio ; pt:Siso ; pt:Dente do siso
+Rest eines Schwanzes am Ende der Wirbelsäule|Very end of the spine, hurts if you fall on it|Resto de una cola al final de la columna|Reste d’une queue au bout de la colonne|Resto di una coda in fondo alla colonna|Resto de uma cauda no fim da coluna == Steißbein|Tailbone|Cóccix|Coccyx|Coccige|Cóccix ; ~ Coccyx
+Scheibe im Knie, die beim Sport oft reißt|Cartilage in the knee, often torn in sport|Cartílago de la rodilla que se rompe haciendo deporte|Cartilage du genou, souvent déchiré au sport|Cartilagine del ginocchio che si rompe nello sport|Cartilagem do joelho que se rompe no esporte == Meniskus|Meniscus|Menisco|Ménisque|Menisco|Menisco
+Farbiger Ring um die Pupille|Coloured ring around the pupil|Anillo de color alrededor de la pupila|Anneau coloré autour de la pupille|Anello colorato intorno alla pupilla|Anel colorido em volta da pupila == Iris|Iris|Iris|Iris|Iride|Íris ; Regenbogenhaut
+Muskel, auf dem man sitzt|The muscle you sit on|Músculo sobre el que te sientas|Muscle sur lequel on s’assoit|Il muscolo su cui ci si siede|Músculo sobre o qual você se senta == Gesäß|Buttocks|Glúteos|Fessiers|Glutei|Glúteos ; Po ~ Bottom ; Hintern ~ Glutes ; Gesäßmuskel ~ Gluteus maximus ; Gluteus maximus ; Popo ~ Bum ; es:Culo ; es:Trasero ; es:Nalgas ; es:Glúteo ; fr:Fesses ; fr:Fessier ; it:Sedere ; it:Gluteo ; it:Natiche ; pt:Bumbum ; pt:Nádegas ; pt:Glúteo ; Arsch ~ Butt
+Verbindet Mund und Magen|Connects the mouth and the stomach|Une la boca y el estómago|Relie la bouche à l’estomac|Unisce bocca e stomaco|Liga a boca ao estômago == Speiseröhre|Oesophagus|Esófago|Œsophage|Esofago|Esôfago ; ~ Esophagus ; ~ Gullet ; Ösophagus ; pt:Esófago
+
+T body-reaction | Was macht der Körper da?|What is the body doing?|¿Qué hace el cuerpo?|Que fait le corps ?|Che cosa fa il corpo?|O que o corpo está fazendo?
+„Gesundheit!“ sagt man danach|People say “Bless you!” after it|Después se dice «¡Salud!»|On répond « À vos souhaits ! »|Poi si dice «Salute!»|Depois se diz “Saúde!” == Niesen|Sneezing|Estornudar|Éternuer|Starnutire|Espirrar ; Nieser ~ Sneeze ; es:Estornudo ; fr:Éternuement ; it:Starnuto ; pt:Espirro
+Der Mund geht weit auf, und alle machen mit|The mouth opens wide, and it is contagious|La boca se abre y se contagia|La bouche s’ouvre et c’est contagieux|La bocca si spalanca ed è contagioso|A boca se abre e é contagioso == Gähnen|Yawning|Bostezar|Bâiller|Sbadigliare|Bocejar ; ~ Yawn ; es:Bostezo ; fr:Bâillement ; it:Sbadiglio ; pt:Bocejo
+Kühlt die Haut in der Sauna|Cools the skin in the sauna|Enfría la piel en la sauna|Rafraîchit la peau au sauna|Raffredda la pelle nella sauna|Refresca a pele na sauna == Schwitzen|Sweating|Sudar|Transpirer|Sudare|Suar ; Schweiß ~ Sweat ; es:Sudor ; fr:Transpiration ; fr:Suer ; it:Sudore ; pt:Suor ; es:Transpirar ; pt:Transpirar
+Die Härchen stellen sich bei Kälte auf|Little hairs stand up in the cold|Los pelitos se levantan con el frío|Les poils se dressent quand il fait froid|I peli si rizzano col freddo|Os pelinhos se levantam com o frio == Gänsehaut|Goose bumps|Piel de gallina|Chair de poule|Pelle d’oca|Arrepio ; ~ Goose pimples ; es:Carne de gallina ; pt:Pele de galinha ; pt:Arrepiar
+Die Wangen werden vor Scham rot|Cheeks turn red with embarrassment|Las mejillas se ponen rojas de vergüenza|Les joues deviennent rouges de honte|Le guance si fanno rosse per la vergogna|As bochechas ficam vermelhas de vergonha == Erröten|Blushing|Ruborizarse|Rougir|Arrossire|Corar ; Rot werden ~ Blush ; es:Sonrojarse ; es:Rubor ; pt:Ruborizar ; pt:Ficar vermelho ; it:Rossore
+Lautes Geräusch im Schlaf|Loud noise while asleep|Ruido fuerte al dormir|Bruit fort pendant le sommeil|Rumore forte nel sonno|Barulho alto durante o sono == Schnarchen|Snoring|Roncar|Ronfler|Russare|Roncar ; ~ Snore ; es:Ronquido ; fr:Ronflement ; pt:Ronco ; es:Ronquidos
+Tropfen aus den Augen bei Trauer oder Zwiebeln|Drops from the eyes: grief or onions|Gotas en los ojos: pena o cebolla|Gouttes aux yeux : chagrin ou oignon|Gocce dagli occhi: dolore o cipolla|Gotas dos olhos: tristeza ou cebola == Weinen|Crying|Llorar|Pleurer|Piangere|Chorar ; Tränen ~ Tears ; es:Lágrimas ; fr:Larmes ; it:Lacrime ; pt:Lágrimas ; Heulen
+Augen kurz schließen, etwa 15-mal pro Minute|Quickly shutting the eyes, about 15 times a minute|Cerrar un instante los ojos, unas 15 veces por minuto|Fermer brièvement les yeux, 15 fois par minute|Chiudere un attimo gli occhi, 15 volte al minuto|Fechar os olhos por um instante, 15 vezes por minuto == Blinzeln|Blinking|Parpadear|Cligner|Battere le palpebre|Piscar ; ~ Blink ; Zwinkern ; es:Parpadeo ; fr:Clignement ; fr:Cligner des yeux ; it:Ammiccare
+Ein Muskel zieht sich schmerzhaft zusammen, oft in der Wade|Painful tightening of a muscle, often in the calf|Contracción dolorosa de un músculo, a menudo en la pantorrilla|Contraction douloureuse d’un muscle, souvent au mollet|Contrazione dolorosa di un muscolo, spesso al polpaccio|Contração dolorosa de um músculo, muitas vezes na panturrilha == Krampf|Cramp|Calambre|Crampe|Crampo|Cãibra ; Muskelkrampf ~ Muscle cramp ; Wadenkrampf
+Bohnen und Kohl sind oft schuld|Beans and cabbage are often to blame|Las alubias y la col suelen tener la culpa|Haricots et chou en sont souvent la cause|Spesso è colpa di fagioli e cavoli|Feijão e repolho costumam ser os culpados == Blähungen|Flatulence|Flatulencia|Flatulences|Flatulenza|Gases ; Pupsen ~ Farting ; Furzen ~ Wind ; ~ Gas ; es:Gases ; fr:Gaz ; fr:Ballonnements ; it:Gas ; it:Meteorismo ; pt:Flatulência ; es:Pedos ; fr:Péter ; it:Scoregge ; pt:Pum ; Furz ~ Fart
+Erhöhte Temperatur über 38 °C im Kampf gegen Viren|Temperature above 38 °C to fight viruses|Temperatura de más de 38 °C contra los virus|Température de plus de 38 °C contre les virus|Temperatura oltre 38 °C contro i virus|Temperatura acima de 38 °C contra os vírus == Fieber|Fever|Fiebre|Fièvre|Febbre|Febre
+
+T medical-tools | Medizin: Was ist gemeint?|Medicine: what is it?|Medicina: ¿qué es?|Médecine : qu’est-ce que c’est ?|Medicina: che cos’è?|Medicina: o que é?
+Damit hört die Ärztin das Herz ab|The doctor listens to your heart with it|Con él se ausculta el corazón|Le médecin écoute le cœur avec|Serve per auscultare il cuore|Com ele o médico escuta o coração == Stethoskop|Stethoscope|Estetoscopio|Stéthoscope|Stetoscopio|Estetoscópio ; es:Fonendoscopio
+Kleines Gerät in der Brust gegen Rhythmusstörungen|Small device in the chest that keeps the rhythm|Aparatito en el pecho que mantiene el ritmo|Petit appareil dans la poitrine qui garde le rythme|Piccolo dispositivo nel petto che tiene il ritmo|Pequeno aparelho no peito que mantém o ritmo == Herzschrittmacher|Pacemaker|Marcapasos|Pacemaker|Pacemaker|Marca-passo ; Schrittmacher ; fr:Stimulateur cardiaque ; pt:Pacemaker
+Messer für die Operation|Knife for surgery|Cuchillo de quirófano|Couteau de chirurgien|Coltello da sala operatoria|Faca de cirurgia == Skalpell|Scalpel|Bisturí|Scalpel|Bisturi|Bisturi ; fr:Bistouri
+Piks mit abgeschwächtem Erreger|Jab with a weakened germ|Pinchazo con un germen debilitado|Piqûre avec un microbe affaibli|Puntura con un germe indebolito|Picada com um germe enfraquecido == Impfung|Vaccination|Vacuna|Vaccin|Vaccino|Vacina ; Impfen ~ Vaccine ; Impfstoff ~ Immunisation ; es:Vacunación ; fr:Vaccination ; it:Vaccinazione ; pt:Vacinação ; Spritze ~ Injection
+Macht vor der Operation bewusstlos|Makes you unconscious before surgery|Te duerme antes de operar|Endort avant l’opération|Addormenta prima dell’operazione|Faz dormir antes da operação == Narkose|Anaesthetic|Anestesia|Anesthésie|Anestesia|Anestesia ; Anästhesie ~ Anaesthesia ; ~ Anesthesia ; Vollnarkose ~ General anaesthetic ; Betäubung ~ Anesthetic ; Narkosemittel
+Scheinmedikament ohne Wirkstoff|Fake drug without an active ingredient|Falso medicamento sin principio activo|Faux médicament sans principe actif|Finto farmaco senza principio attivo|Falso remédio sem princípio ativo == Placebo|Placebo|Placebo|Placebo|Placebo|Placebo ; Placebopräparat
+Macht Babys im Bauch sichtbar, ohne Strahlung|Shows babies in the womb, without radiation|Muestra al bebé en el vientre, sin radiación|Montre le bébé dans le ventre, sans rayons|Mostra il bebè nella pancia, senza radiazioni|Mostra o bebê na barriga, sem radiação == Ultraschall|Ultrasound|Ecografía|Échographie|Ecografia|Ultrassom ; Sonografie ~ Sonogram ; Sonographie ; es:Ultrasonido ; fr:Ultrason ; it:Ultrasuoni ; pt:Ultrassonografia ; pt:Ecografia
+Hält den gebrochenen Arm wochenlang still|Keeps a broken arm still for weeks|Inmoviliza el brazo roto durante semanas|Immobilise le bras cassé pendant des semaines|Tiene fermo il braccio rotto per settimane|Imobiliza o braço quebrado por semanas == Gips|Plaster cast|Escayola|Plâtre|Gesso|Gesso ; Gipsverband ~ Cast ; ~ Plaster ; es:Yeso ; fr:Attelle
+Reinigt das Blut, wenn die Nieren versagen|Cleans the blood when the kidneys fail|Limpia la sangre cuando fallan los riñones|Nettoie le sang quand les reins lâchent|Pulisce il sangue quando i reni non funzionano|Limpa o sangue quando os rins falham == Dialyse|Dialysis|Diálisis|Dialyse|Dialisi|Diálise ; Hämodialyse ; Blutwäsche
+Geburt durch einen Bauchschnitt|Birth through a cut in the belly|Parto con un corte en el vientre|Naissance par une incision du ventre|Parto in sala operatoria attraverso l’addome|Parto por um corte na barriga == Kaiserschnitt|Caesarean section|Cesárea|Césarienne|Taglio cesareo|Cesariana ; Sectio ~ C-section ; ~ Caesarean ; ~ Cesarean ; it:Cesareo ; pt:Cesárea
+Gezacktes Bild des Herzschlags auf Papier|Jagged picture of the heartbeat on paper|Gráfico en zigzag del latido en papel|Tracé en zigzag des battements sur papier|Tracciato a zigzag del battito su carta|Gráfico em zigue-zague das batidas em papel == EKG|ECG|Electrocardiograma|Électrocardiogramme|Elettrocardiogramma|Eletrocardiograma ; Elektrokardiogramm ~ Electrocardiogram ; ~ EKG ; es:ECG ; fr:ECG ; it:ECG ; pt:ECG
+
+T people-words | Wie nennt man so jemanden?|What do you call such a person?|¿Cómo se llama a una persona así?|Comment appelle-t-on une telle personne ?|Come si chiama una persona così?|Como se chama uma pessoa assim?
+Isst weder Fleisch noch Fisch|Eats neither meat nor fish|No come carne ni pescado|Ne mange ni viande ni poisson|Non mangia né carne né pesce|Não come carne nem peixe == Vegetarier|Vegetarian|Vegetariano|Végétarien|Vegetariano|Vegetariano ; Vegetarierin ; Vegetarisch ; Veganer ~ Vegan ; es:Vegetariana ; fr:Végétarienne ; it:Vegetariana ; pt:Vegetariana
+Steht nachts auf und läuft umher, ohne wach zu sein|Gets up at night and wanders around, still asleep|Se levanta de noche y anda dormido|Se lève la nuit et marche en dormant|Si alza di notte e cammina dormendo|Levanta-se à noite e anda dormindo == Schlafwandler|Sleepwalker|Sonámbulo|Somnambule|Sonnambulo|Sonâmbulo ; Schlafwandlerin ; Mondsüchtig ; es:Sonámbula ; it:Sonnambula ; pt:Sonâmbula
+Glaubt ständig, krank zu sein|Always believes they are ill|Siempre cree estar enfermo|Se croit toujours malade|Crede sempre di essere malato|Sempre acha que está doente == Hypochonder|Hypochondriac|Hipocondríaco|Hypocondriaque|Ipocondriaco|Hipocondríaco ; Hypochonderin ; Eingebildeter Kranker
+Muss zwanghaft stehlen|Has a compulsion to steal|Roba de forma compulsiva|Vole de façon compulsive|Ruba in modo compulsivo|Rouba compulsivamente == Kleptomane|Kleptomaniac|Cleptómano|Kleptomane|Cleptomane|Cleptomaníaco ; Kleptomanin ; fr:Cleptomane ; es:Cleptómana
+Kann nicht lesen und schreiben|Cannot read or write|No sabe leer ni escribir|Ne sait ni lire ni écrire|Non sa leggere né scrivere|Não sabe ler nem escrever == Analphabet|Illiterate|Analfabeto|Analphabète|Analfabeta|Analfabeto ; Analphabetin ; ~ Illiterate person ; es:Analfabeta ; fr:Illettré
+Verschmiert beim Schreiben die Tinte, etwa jeder Zehnte|Smudges the ink when writing, about one in ten|Emborrona la tinta al escribir, uno de cada diez|Étale l’encre en écrivant, environ un sur dix|Sbava l’inchiostro scrivendo, circa uno su dieci|Borra a tinta ao escrever, cerca de um em cada dez == Linkshänder|Left-hander|Zurdo|Gaucher|Mancino|Canhoto ; Linkshänderin ~ Left-handed ; ~ Lefty ; es:Zurda ; fr:Gauchère ; it:Mancina ; pt:Canhota
+Sitzt auch am Sonntag im Büro und kann nicht abschalten|Is at the office even on Sundays, cannot switch off|Está en la oficina hasta los domingos|Est au bureau même le dimanche|Sta in ufficio anche la domenica|Está no escritório até no domingo == Workaholic|Workaholic|Adicto al trabajo|Accro au travail|Stacanovista|Viciado em trabalho ; Arbeitssüchtiger ; Workaholiker ; es:Trabajólico ; fr:Bourreau de travail ; it:Maniaco del lavoro ; pt:Workaholic ; it:Workaholic ; es:Workaholic ; fr:Workaholic
+Findet sich selbst großartig und braucht Bewunderung|Thinks they are wonderful and needs admiration|Se cree maravilloso y necesita admiración|Se trouve formidable et veut être admiré|Si crede meraviglioso e vuole ammirazione|Acha-se maravilhoso e precisa de admiração == Narzisst|Narcissist|Narcisista|Narcissique|Narcisista|Narcisista ; Narzisstin ; fr:Narcisse ; ~ Egomaniac ; Egozentriker
+Kann rechts und links gleich gut benutzen|Uses both hands equally well|Usa igual de bien ambas manos|Se sert aussi bien des deux mains|Usa ugualmente bene entrambe le mani|Usa as duas mãos igualmente bem == Beidhänder|Ambidextrous|Ambidiestro|Ambidextre|Ambidestro|Ambidestro ; Beidhändig ; Ambidexter ; es:Ambidextro ; Beidhänderin
+Haut, Haare und Augen ohne Farbstoff|Skin, hair and eyes without pigment|Piel, pelo y ojos sin pigmento|Peau, cheveux et yeux sans pigment|Pelle, capelli e occhi senza pigmento|Pele, cabelo e olhos sem pigmento == Albino|Albino|Albino|Albinos|Albino|Albino ; Mensch mit Albinismus ~ Person with albinism ; Albinismus ~ Albinism ; es:Albina ; it:Albina ; pt:Albina
+Sieht überall das Schlechte kommen|Always expects the worst|Siempre espera lo peor|S’attend toujours au pire|Si aspetta sempre il peggio|Sempre espera o pior == Pessimist|Pessimist|Pesimista|Pessimiste|Pessimista|Pessimista ; Pessimistin ; Schwarzseher ; Schwarzmaler
+
+T psychology | Psychologie: Was ist gemeint?|Psychology: what is it?|Psicología: ¿qué es?|Psychologie : qu’est-ce que c’est ?|Psicologia: che cos’è?|Psicologia: o que é?
+Das Gefühl, etwas genau so schon erlebt zu haben|The feeling of having lived this before|La sensación de haber vivido ya algo|L’impression de vivre la scène une seconde fois|La sensazione di aver già vissuto qualcosa|A sensação de já ter vivido algo == !Déjà-vu
+Geisel entwickelt Sympathie für den Täter|Hostage starts to like the kidnapper|El rehén se encariña con su captor|L’otage se prend d’affection pour son ravisseur|L’ostaggio si affeziona al rapitore|O refém se afeiçoa ao sequestrador == Stockholm-Syndrom|Stockholm syndrome|Síndrome de Estocolmo|Syndrome de Stockholm|Sindrome di Stoccolma|Síndrome de Estocolmo ; Stockholmsyndrom
+Völlige Erschöpfung durch den Job|Total exhaustion from work|Agotamiento total por el trabajo|Épuisement total dû au travail|Esaurimento totale da lavoro|Esgotamento total pelo trabalho == !Burnout ; Burn-out ; Burn-out-Syndrom
+Gedächtnisverlust, z. B. nach einem Unfall|Loss of memory, e.g. after an accident|Pérdida de memoria, p. ej. tras un accidente|Perte de mémoire, par ex. après un accident|Perdita di memoria, ad es. dopo un incidente|Perda de memória, p. ex. após um acidente == Amnesie|Amnesia|Amnesia|Amnésie|Amnesia|Amnésia
+Freuds Begriff: Sohn begehrt die Mutter|Freud’s term: a son desires his mother|Término de Freud: el hijo desea a la madre|Terme de Freud : le fils désire sa mère|Termine di Freud: il figlio desidera la madre|Termo de Freud: o filho deseja a mãe == Ödipuskomplex|Oedipus complex|Complejo de Edipo|Complexe d’Œdipe|Complesso di Edipo|Complexo de Édipo
+Tintenkleckse werden gedeutet|Test in which ink blots are interpreted|Test en el que se interpretan manchas|Test où l’on interprète des taches d’encre|Test in cui si interpretano macchie|Teste em que se interpretam manchas == Rorschachtest|Rorschach test|Test de Rorschach|Test de Rorschach|Test di Rorschach|Teste de Rorschach ; Rorschach ; Tintenkleckstest ~ Inkblot test
+Zahl für die Intelligenz, im Schnitt 100|Number for intelligence, 100 on average|Cifra de lo listo que eres, 100 de media|Chiffre de l’intelligence, 100 en moyenne|Numero dell’intelligenza, in media 100|Número da inteligência, 100 em média == IQ|IQ|Cociente intelectual|QI|QI|QI ; Intelligenzquotient ~ Intelligence quotient ; es:CI ; es:Coeficiente intelectual ; fr:Quotient intellectuel ; it:Quoziente intellettivo ; pt:Quociente de inteligência
+Plötzliche Todesangst mit Herzrasen|Sudden fear of dying with a racing heart|Miedo repentino a morir, con el corazón acelerado|Peur soudaine de mourir, cœur qui s’emballe|Paura improvvisa di morire, col cuore a mille|Medo repentino de morrer, com o coração acelerado == Panikattacke|Panic attack|Ataque de pánico|Crise de panique|Attacco di panico|Ataque de pânico ; Panik ~ Panic ; fr:Attaque de panique ; Angstattacke ~ Anxiety attack ; es:Crisis de pánico ; es:Crisis de ansiedad ; pt:Crise de pânico
+Zählen, kontrollieren, waschen: immer wieder|Counting, checking, washing, again and again|Contar, comprobar, lavarse, una y otra vez|Compter, vérifier, se laver, encore et encore|Contare, controllare, lavarsi, ancora e ancora|Contar, verificar, lavar, várias e várias vezes == Zwangsstörung|OCD|TOC|TOC|DOC|TOC ; Zwang ~ Obsessive-compulsive disorder ; Zwangsneurose ~ Compulsion ; es:Trastorno obsesivo compulsivo ; fr:Trouble obsessionnel compulsif ; it:Disturbo ossessivo compulsivo ; pt:Transtorno obsessivo-compulsivo ; Zwangserkrankung
+Sehnsucht nach zu Hause, wenn man weit weg ist|Longing you feel when you are far from your family|Lo que se siente al estar lejos de los tuyos|Ce qu’on ressent loin des siens|Ciò che si prova lontano dai propri cari|O que se sente longe dos seus == Heimweh|Homesickness|Nostalgia|Mal du pays|Nostalgia|Saudade ; es:Añoranza ; es:Morriña ; it:Nostalgia di casa ; pt:Saudade de casa ; pt:Nostalgia ; fr:Nostalgie
+Bei Freud die innere Stimme der Regeln und Verbote|In Freud’s model, the inner voice of rules and bans|En Freud, la voz interior de normas y prohibiciones|Chez Freud, la voix intérieure des règles|In Freud, la voce interiore di regole e divieti|Em Freud, a voz interior das regras e proibições == Über-Ich|Superego|Superyó|Surmoi|Super-io|Superego ; ~ Super-ego ; Überich ; es:Superego ; it:Superego ; Gewissen ~ Conscience
+
+T medicine-people | Medizin: Wer ist gemeint?|Medicine: who is it?|Medicina: ¿quién es?|Médecine : de qui s’agit-il ?|Medicina: di chi si tratta?|Medicina: quem é?
+Auf ihn geht der Eid der Ärzte zurück|Doctors’ oath goes back to him|De él viene el juramento de los médicos|Le serment des médecins vient de lui|A lui risale il giuramento dei medici|Dele vem o juramento dos médicos == Hippokrates|Hippocrates|Hipócrates|Hippocrate|Ippocrate|Hipócrates
+Entdeckte den Schimmelpilz, der Bakterien tötet|Discovered the mould that kills bacteria|Descubrió el moho que mata bacterias|Découvrit la moisissure qui tue les bactéries|Scoprì la muffa che uccide i batteri|Descobriu o mofo que mata bactérias == Alexander Fleming
+„Retter der Mütter“, wollte saubere Ärztehände|Told doctors in Vienna to wash their hands|Pidió a los médicos de Viena lavarse las manos|Demanda aux médecins viennois de se laver les mains|Chiese ai medici di Vienna di lavarsi le mani|Pediu aos médicos de Viena que lavassem as mãos == !Ignaz Semmelweis ; Semmelweis
+Verpflanzte 1967 das erste Herz|Transplanted the first heart in 1967|Trasplantó el primer corazón en 1967|Greffa le premier cœur en 1967|Trapiantò il primo cuore nel 1967|Transplantou o primeiro coração em 1967 == !Christiaan Barnard ; Barnard
+Urwaldarzt in Lambaréné, Friedensnobelpreis|Jungle doctor in Lambaréné, Nobel Peace Prize|Médico de la selva en Lambaréné, Nobel de la Paz|Médecin de brousse à Lambaréné, Nobel de la paix|Medico della giungla a Lambaréné, Nobel per la pace|Médico da selva em Lambaréné, Nobel da Paz == !Albert Schweitzer ; Schweitzer
+Erfand die Psychoanalyse|Invented psychoanalysis|Inventó el psicoanálisis|Inventa la psychanalyse|Inventò la psicoanalisi|Inventou a psicanálise == Sigmund Freud
+Pflegte im Krimkrieg, „Dame mit der Lampe“|Nurse in the Crimean War, “the Lady with the Lamp”|Enfermera en Crimea, «la dama de la lámpara»|Infirmière en Crimée, « la dame à la lampe »|Infermiera in Crimea, «la signora con la lampada»|Enfermeira na Crimeia, “a dama da lâmpada” == Florence Nightingale
+Impfte 1796 mit Kuhpocken|Vaccinated with cowpox in 1796|Vacunó con viruela bovina en 1796|Vaccina avec la variole de la vache en 1796|Vaccinò con il vaiolo bovino nel 1796|Vacinou com varíola bovina em 1796 == Edward Jenner
+„Die Dosis macht das Gift“|“The dose makes the poison”|«La dosis hace el veneno»|« C’est la dose qui fait le poison »|«È la dose che fa il veleno»|“A dose faz o veneno” == Paracelsus|Paracelsus|Paracelso|Paracelse|Paracelso|Paracelso ; Theophrastus von Hohenheim
+Entdeckte das Tuberkulose-Bakterium|Discovered the tuberculosis bacterium|Descubrió la bacteria de la tuberculosis|Découvrit la bactérie de la tuberculose|Scoprì il batterio della tubercolosi|Descobriu a bactéria da tuberculose == Robert Koch
+Machte Milch durch Erhitzen haltbar|Made milk last longer by heating it|Hizo durar la leche calentándola|Fit durer le lait en le chauffant|Fece durare il latte scaldandolo|Fez o leite durar aquecendo-o == Louis Pasteur
+
+T vitamins h | Welches Vitamin ist gemeint?|Which vitamin is it?|¿Qué vitamina es?|De quelle vitamine s’agit-il ?|Di quale vitamina si tratta?|Que vitamina é?
+Bildet die Haut in der Sonne|Made by the skin in sunlight|La forma la piel al sol|Produite par la peau au soleil|La produce la pelle al sole|A pele a produz ao sol == Vitamin D|Vitamin D|Vitamina D|Vitamine D|Vitamina D|Vitamina D ; D ; D3
+Ohne sie bekamen Seeleute Skorbut|Sailors got scurvy without it|Sin ella los marineros sufrían escorbuto|Sans elle, les marins avaient le scorbut|Senza, i marinai prendevano lo scorbuto|Sem ela, os marinheiros tinham escorbuto == Vitamin C|Vitamin C|Vitamina C|Vitamine C|Vitamina C|Vitamina C ; C ; Ascorbinsäure ~ Ascorbic acid
+Steckt als Vorstufe in Karotten|Carrots contain its precursor|Las zanahorias tienen su precursor|La carotte contient son précurseur|Le carote contengono il suo precursore|A cenoura contém seu precursor == Vitamin A|Vitamin A|Vitamina A|Vitamine A|Vitamina A|Vitamina A ; A ; Retinol
+Nehmen Veganer meist als Tablette|Vegans usually take it as a pill|Los veganos suelen tomarla en pastilla|Les véganes la prennent souvent en comprimé|I vegani di solito la prendono in pillole|Veganos costumam tomá-la em comprimido == Vitamin B12|Vitamin B12|Vitamina B12|Vitamine B12|Vitamina B12|Vitamina B12 ; B12 ; Cobalamin
+Sorgt dafür, dass Blut gerinnt|Makes blood clot|Hace que la sangre coagule|Fait coaguler le sang|Fa coagulare il sangue|Faz o sangue coagular == Vitamin K|Vitamin K|Vitamina K|Vitamine K|Vitamina K|Vitamina K ; K
+Folsäure: wichtig in der Schwangerschaft|Folic acid: important in pregnancy|Ácido fólico: importante en el embarazo|Acide folique : important pendant la grossesse|Acido folico: importante in gravidanza|Ácido fólico: importante na gravidez == Vitamin B9|Vitamin B9|Vitamina B9|Vitamine B9|Vitamina B9|Vitamina B9 ; B9 ; B11
+Tocopherol: in Nüssen und Pflanzenöl|Tocopherol: in nuts and plant oil|Tocoferol: en frutos secos y aceites|Tocophérol : dans les noix et les huiles|Tocoferolo: in noci e oli vegetali|Tocoferol: em nozes e óleos vegetais == Vitamin E|Vitamin E|Vitamina E|Vitamine E|Vitamina E|Vitamina E ; E
+Thiamin: Mangel führt zu Beriberi|Thiamine: a lack causes beriberi|Tiamina: su falta causa beriberi|Thiamine : sa carence cause le béribéri|Tiamina: la carenza causa il beriberi|Tiamina: a falta causa beribéri == Vitamin B1|Vitamin B1|Vitamina B1|Vitamine B1|Vitamina B1|Vitamina B1 ; B1
+Riboflavin: färbt Lebensmittel gelb (E 101)|Riboflavin: colours food yellow (E 101)|Riboflavina: colorante amarillo (E 101)|Riboflavine : colorant jaune (E 101)|Riboflavina: colorante giallo (E 101)|Riboflavina: corante amarelo (E 101) == Vitamin B2|Vitamin B2|Vitamina B2|Vitamine B2|Vitamina B2|Vitamina B2 ; B2
+Biotin: beworben für Haare und Nägel|Biotin: advertised for hair and nails|Biotina: anunciada para pelo y uñas|Biotine : vantée pour les cheveux et les ongles|Biotina: pubblicizzata per capelli e unghie|Biotina: anunciada para cabelo e unhas == Vitamin B7|Vitamin B7|Vitamina B7|Vitamine B7|Vitamina B7|Vitamina B7 ; B7 ; H ; Vitamin H ; fr:Vitamine B8 ; B8 ; it:Vitamina H
+Niacin: Mangel führt zu Pellagra|Niacin: a lack causes pellagra|Niacina: su falta causa pelagra|Niacine : sa carence cause la pellagre|Niacina: la carenza causa la pellagra|Niacina: a falta causa pelagra == Vitamin B3|Vitamin B3|Vitamina B3|Vitamine B3|Vitamina B3|Vitamina B3 ; B3 ; PP ; it:Vitamina PP
+
+T idioms-body g | Welcher Körperteil fehlt in der Redewendung?|Which body part is missing in the saying?
+Jemandem die … drücken|Rule of … == Daumen|Thumb ; ~ Thumbs
+Die … voll haben|Stick your … into other people’s business == Nase|Nose
+Auf großem … leben|Put your best … forward == Fuß|Foot ; ~ Feet ; Füße
+Bis über beide … verliebt|Play it by … == Ohren|Ear ; ~ Ears ; Ohr
+Haare auf den … haben|Fight … and nail == Zähne|Tooth ; Zähnen ~ Teeth ; Zahn
+Etwas auf die leichte … nehmen|Give someone the cold … == Schulter|Shoulder
+Es liegt mir auf der …|On the tip of my … == Zunge|Tongue
+Jemandem den … verdrehen|Turn someone’s … == Kopf|Head
+Ein … zudrücken|Turn a blind … == Auge|Eye
+Lügen haben kurze …|Pull someone’s … == Beine|Leg ; Bein ~ Legs
+Sich ein … fassen|Wear your … on your sleeve == Herz|Heart
+
+F muscles | Ist es ein Muskel?|Is it a muscle?|¿Es un músculo?|Est-ce un muscle ?|È un muscolo?|É um músculo?
+Bizeps|Biceps|Bíceps|Biceps|Bicipite|Bíceps == +
+Trizeps|Triceps|Tríceps|Triceps|Tricipite|Tríceps == +
+Zwerchfell|Diaphragm|Diafragma|Diaphragme|Diaframma|Diafragma == +
+Herz|Heart|Corazón|Cœur|Cuore|Coração == +
+Quadrizeps|Quadriceps|Cuádriceps|Quadriceps|Quadricipite|Quadríceps == +
+Gluteus maximus|Gluteus maximus|Glúteo mayor|Grand fessier|Grande gluteo|Glúteo máximo == +
+Zunge|Tongue|Lengua|Langue|Lingua|Língua == + ## besteht aus mehreren Muskeln|made up of several muscles|formada por varios músculos|composée de plusieurs muscles|formata da più muscoli|formada por vários músculos
+Meniskus|Meniscus|Menisco|Ménisque|Menisco|Menisco == - ## Knorpel|cartilage|cartílago|cartilage|cartilagine|cartilagem
+Milz|Spleen|Bazo|Rate|Milza|Baço == - ## Organ|organ|órgano|organe|organo|órgão
+Achillessehne|Achilles tendon|Tendón de Aquiles|Tendon d’Achille|Tendine d’Achille|Tendão de Aquiles == -
+Speiche|Radius (bone)|Radio (hueso)|Radius (os)|Radio (osso)|Rádio (osso) == - ## Knochen|bone|hueso|os|osso|osso
+
+F digestion | Gehört es zum Verdauungssystem?|Is it part of the digestive system?|¿Forma parte del aparato digestivo?|Fait-il partie du système digestif ?|Fa parte dell’apparato digerente?|Faz parte do sistema digestório?
+Dünndarm|Small intestine|Intestino delgado|Intestin grêle|Intestino tenue|Intestino delgado == +
+Leber|Liver|Hígado|Foie|Fegato|Fígado == +
+Bauchspeicheldrüse|Pancreas|Páncreas|Pancréas|Pancreas|Pâncreas == +
+Speiseröhre|Oesophagus|Esófago|Œsophage|Esofago|Esôfago == +
+Gallenblase|Gallbladder|Vesícula biliar|Vésicule biliaire|Cistifellea|Vesícula biliar == +
+Speicheldrüsen|Salivary glands|Glándulas salivales|Glandes salivaires|Ghiandole salivari|Glândulas salivares == +
+Zwölffingerdarm|Duodenum|Duodeno|Duodénum|Duodeno|Duodeno == +
+Milz|Spleen|Bazo|Rate|Milza|Baço == - ## Immunsystem|immune system|sistema inmunitario|système immunitaire|sistema immunitario|sistema imunológico
+Luftröhre|Windpipe|Tráquea|Trachée|Trachea|Traqueia == -
+Nieren|Kidneys|Riñones|Reins|Reni|Rins == - ## Harnsystem|urinary system|sistema urinario|système urinaire|sistema urinario|sistema urinário
+Schilddrüse|Thyroid|Tiroides|Thyroïde|Tiroide|Tireoide == -
+
+F contagious e | Ist es ansteckend?|Is it contagious?|¿Es contagioso?|Est-ce contagieux ?|È contagioso?|É contagioso?
+Masern|Measles|Sarampión|Rougeole|Morbillo|Sarampo == +
+Grippe|Flu|Gripe|Grippe|Influenza|Gripe == +
+Kopfläuse|Head lice|Piojos|Poux|Pidocchi|Piolhos == +
+Windpocken|Chickenpox|Varicela|Varicelle|Varicella|Catapora == +
+Scharlach|Scarlet fever|Escarlatina|Scarlatine|Scarlattina|Escarlatina == +
+Fußpilz|Athlete’s foot|Pie de atleta|Pied d’athlète|Piede d’atleta|Frieira == +
+Asthma|Asthma|Asma|Asthme|Asma|Asma == -
+Diabetes|Diabetes|Diabetes|Diabète|Diabete|Diabetes == -
+Migräne|Migraine|Migraña|Migraine|Emicrania|Enxaqueca == -
+Heuschnupfen|Hay fever|Fiebre del heno|Rhume des foins|Raffreddore da fieno|Rinite alérgica == -
+Bluthochdruck|High blood pressure|Hipertensión|Hypertension|Ipertensione|Pressão alta == -
+
+F ear-eye | Gehört es zum Auge?|Is it part of the eye?|¿Forma parte del ojo?|Fait-il partie de l’œil ?|Fa parte dell’occhio?|Faz parte do olho?
+Netzhaut|Retina|Retina|Rétine|Retina|Retina == +
+Hornhaut|Cornea|Córnea|Cornée|Cornea|Córnea == +
+Gelber Fleck|Macula|Mácula|Macula|Macula|Mácula == +
+Glaskörper|Vitreous body|Cuerpo vítreo|Corps vitré|Corpo vitreo|Corpo vítreo == +
+Iris|Iris|Iris|Iris|Iride|Íris == +
+Linse|Lens|Cristalino|Cristallin|Cristallino|Cristalino == +
+Zapfen und Stäbchen|Rods and cones|Conos y bastones|Cônes et bâtonnets|Coni e bastoncelli|Cones e bastonetes == +
+Schnecke|Cochlea|Cóclea|Cochlée|Coclea|Cóclea == - ## Ohr|ear|oído|oreille|orecchio|ouvido
+Steigbügel|Stirrup bone|Estribo|Étrier|Staffa|Estribo == - ## Ohr|ear|oído|oreille|orecchio|ouvido
+Zäpfchen|Uvula|Úvula|Luette|Ugola|Úvula == - ## Rachen|throat|garganta|gorge|gola|garganta
+Bogengänge|Semicircular canals|Canales semicirculares|Canaux semi-circulaires|Canali semicircolari|Canais semicirculares == - ## Ohr|ear|oído|oreille|orecchio|ouvido
+
+F health-myths | Gesundheit: Stimmt das?|Health: is it true?|Salud: ¿es verdad?|Santé : vrai ou faux ?|Salute: è vero?|Saúde: é verdade?
+Knacken mit den Fingern macht Arthrose|Cracking your knuckles causes arthritis|Crujirse los dedos causa artrosis|Se craquer les doigts donne de l’arthrose|Scrocchiare le dita fa venire l’artrosi|Estalar os dedos causa artrose == -
+Rasierte Haare wachsen dicker nach|Shaved hair grows back thicker|El pelo afeitado crece más grueso|Les poils rasés repoussent plus épais|I peli rasati ricrescono più spessi|O pelo raspado cresce mais grosso == -
+Wir nutzen nur 10 Prozent unseres Gehirns|We only use 10 per cent of our brain|Solo usamos el 10 % del cerebro|On n’utilise que 10 % de son cerveau|Usiamo solo il 10% del cervello|Usamos só 10% do cérebro == -
+Verschluckter Kaugummi bleibt sieben Jahre im Magen|Swallowed gum stays in you for seven years|Un chicle tragado se queda siete años dentro|Un chewing-gum avalé reste sept ans dans le ventre|Una gomma ingoiata resta dentro sette anni|Chiclete engolido fica sete anos na barriga == -
+Ein Teil der Menschen muss bei hellem Licht niesen|Bright light makes some people sneeze|La luz fuerte hace estornudar a algunas personas|La lumière vive fait éternuer certaines personnes|La luce forte fa starnutire alcune persone|A luz forte faz algumas pessoas espirrar == + ## photischer Niesreflex, rund 1 von 4|photic sneeze reflex, about 1 in 4|reflejo fótico, 1 de cada 4|réflexe photique, environ 1 sur 4|riflesso fotico, circa 1 su 4|reflexo fótico, cerca de 1 em 4
+Antibiotika helfen nicht gegen Viren|Antibiotics do not work against viruses|Los antibióticos no sirven contra los virus|Les antibiotiques n’agissent pas sur les virus|Gli antibiotici non servono contro i virus|Antibióticos não funcionam contra vírus == +
+Morgens ist man etwas größer als abends|You are slightly taller in the morning than at night|Por la mañana somos algo más altos que por la noche|On est un peu plus grand le matin que le soir|Al mattino si è un po’ più alti che alla sera|De manhã somos um pouco mais altos que à noite == + ## rund 1 cm|about 1 cm|cerca de 1 cm|environ 1 cm|circa 1 cm|cerca de 1 cm
+Man kann eine Niere spenden und gut weiterleben|You can donate a kidney and live well|Se puede donar un riñón y vivir bien|On peut donner un rein et bien vivre|Si può donare un rene e vivere bene|É possível doar um rim e viver bem == +
+Eine Erkältung bekommt man allein durch Kälte|Cold weather alone gives you a cold|El frío por sí solo causa un resfriado|Le froid suffit à donner un rhume|Il freddo da solo fa venire il raffreddore|O frio sozinho causa resfriado == - ## Es braucht Viren|it takes viruses|hacen falta virus|il faut des virus|servono i virus|são necessários vírus
+Zucker macht Kinder nachweislich hyperaktiv|Sugar is proven to make children hyperactive|Está probado que el azúcar vuelve hiperactivos a los niños|Il est prouvé que le sucre rend les enfants hyperactifs|È provato che lo zucchero rende iperattivi i bambini|Está provado que o açúcar deixa as crianças hiperativas == -
+Mit Blutgruppe 0 negativ kann man fast allen spenden|People with O negative can give blood to almost anyone|El grupo 0 negativo puede donar a casi todos|Le groupe O négatif peut donner à presque tous|Il gruppo 0 negativo può donare a quasi tutti|O tipo O negativo pode doar para quase todos == +
+
+R pandemics | Ordne die Seuchen chronologisch.|Order the epidemics by date.|Ordena las epidemias por fecha.|Classe les épidémies par date.|Ordina le epidemie per data.|Ordene as epidemias pela data.|@early
+Justinianische Pest|Plague of Justinian|Peste de Justiniano|Peste de Justinien|Peste di Giustiniano|Peste de Justiniano # 541
+Schwarzer Tod erreicht Europa|Black Death reaches Europe|La peste negra llega a Europa|La peste noire atteint l’Europe|La peste nera arriva in Europa|A peste negra chega à Europa # 1347
+Pocken im Aztekenreich|Smallpox in the Aztec Empire|Viruela en el Imperio azteca|Variole dans l’Empire aztèque|Vaiolo nell’Impero azteco|Varíola no Império Asteca # 1520
+Große Pest von London|Great Plague of London|Gran peste de Londres|Grande peste de Londres|Grande peste di Londra|Grande peste de Londres # 1665
+Erste Cholera-Pandemie|First cholera pandemic|Primera pandemia de cólera|Première pandémie de choléra|Prima pandemia di colera|Primeira pandemia de cólera # 1817
+Spanische Grippe|Spanish flu|Gripe española|Grippe espagnole|Influenza spagnola|Gripe espanhola # 1918
+Hongkong-Grippe|Hong Kong flu|Gripe de Hong Kong|Grippe de Hong Kong|Influenza di Hong Kong|Gripe de Hong Kong # 1968
+Aids wird erstmals beschrieben|AIDS first described|Primera descripción del sida|Première description du sida|Prima descrizione dell’AIDS|Primeira descrição da aids # 1981
+Vogelgrippe H5N1 beim Menschen|Bird flu H5N1 in humans|Gripe aviar H5N1 en humanos|Grippe aviaire H5N1 chez l’homme|Aviaria H5N1 nell’uomo|Gripe aviária H5N1 em humanos # 1997
+Ebola-Epidemie in Westafrika|Ebola epidemic in West Africa|Epidemia de ébola en África occidental|Épidémie d’Ebola en Afrique de l’Ouest|Epidemia di ebola in Africa occidentale|Epidemia de ebola na África Ocidental # 2014
+Covid-19 # 2020
+
+R kid-steps | Ordne nach dem Lebensalter, in dem es typisch ist.|Order by the age at which it is typical.|Ordena por la edad en que es típico.|Classe selon l’âge auquel c’est typique.|Ordina per l’età in cui è tipico.|Ordene pela idade em que é típico.|@early
+Erstes Lächeln|First smile|Primera sonrisa|Premier sourire|Primo sorriso|Primeiro sorriso # ca. 6 Wochen|c. 6 weeks|aprox. 6 semanas|env. 6 semaines|circa 6 settimane|cerca de 6 semanas
+Erster Milchzahn|First baby tooth|Primer diente de leche|Première dent de lait|Primo dentino|Primeiro dentinho # ca. 6 Monate|c. 6 months|aprox. 6 meses|env. 6 mois|circa 6 mesi|cerca de 6 meses
+Erste Schritte|First steps|Primeros pasos|Premiers pas|Primi passi|Primeiros passos # ca. 12 Monate|c. 12 months|aprox. 12 meses|env. 12 mois|circa 12 mesi|cerca de 12 meses
+„Trotzphase“|“Terrible twos”|Edad de las rabietas|« Crise des deux ans »|«Terribili due anni»|“Crise dos 2 anos” # ca. 2 Jahre|c. 2 years|aprox. 2 años|env. 2 ans|circa 2 anni|cerca de 2 anos
+Erste Zahnlücke|First tooth falls out|Se cae el primer diente|Chute de la première dent|Cade il primo dente|Cai o primeiro dente # ca. 6 Jahre|c. 6 years|aprox. 6 años|env. 6 ans|circa 6 anni|cerca de 6 anos
+Stimmbruch|Voice breaks|Cambio de voz|Mue de la voix|Cambio della voce|Mudança da voz # ca. 13 Jahre|c. 13 years|aprox. 13 años|env. 13 ans|circa 13 anni|cerca de 13 anos
+Weisheitszähne|Wisdom teeth|Muelas del juicio|Dents de sagesse|Denti del giudizio|Dentes do siso # ca. 20 Jahre|c. 20 years|aprox. 20 años|env. 20 ans|circa 20 anni|cerca de 20 anos
+„Midlife-Crisis“|Midlife crisis|Crisis de los cuarenta|Crise de la quarantaine|Crisi di mezza età|Crise da meia-idade # ca. 45 Jahre|c. 45 years|aprox. 45 años|env. 45 ans|circa 45 anni|cerca de 45 anos
+Wechseljahre|Menopause|Menopausia|Ménopause|Menopausa|Menopausa # ca. 51 Jahre|c. 51 years|aprox. 51 años|env. 51 ans|circa 51 anni|cerca de 51 anos
+Rente|Retirement|Jubilación|Retraite|Pensione|Aposentadoria # ca. 65 Jahre|c. 65 years|aprox. 65 años|env. 65 ans|circa 65 anni|cerca de 65 anos
+Dreistelliger Geburtstag|Birthday with three digits|Cumpleaños de tres cifras|Anniversaire à trois chiffres|Compleanno a tre cifre|Aniversário de três dígitos # 100 Jahre|100 years|100 años|100 ans|100 anni|100 anos
+
+R loudness | Ordne nach Lautstärke.|Order by loudness.|Ordena por volumen de sonido.|Classe par niveau sonore.|Ordina per rumorosità.|Ordene pelo volume do som.|@loud
+Atmen|Breathing|Respiración|Respiration|Respiro|Respiração # 10 dB
+Flüstern|Whispering|Susurro|Chuchotement|Sussurro|Sussurro # 30 dB
+Kühlschrank|Fridge|Nevera|Réfrigérateur|Frigorifero|Geladeira # 40 dB
+Gespräch|Conversation|Conversación|Conversation|Conversazione|Conversa # 60 dB
+Staubsauger|Vacuum cleaner|Aspiradora|Aspirateur|Aspirapolvere|Aspirador de pó # 75 dB
+Rasenmäher|Lawnmower|Cortacésped|Tondeuse|Tosaerba|Cortador de grama # 90 dB
+Disco|Club|Discoteca|Discothèque|Discoteca|Balada # 100 dB
+Kettensäge|Chainsaw|Motosierra|Tronçonneuse|Motosega|Motosserra # 110 dB
+Sirene|Siren|Sirena|Sirène|Sirena|Sirene # 120 dB
+Startendes Düsenflugzeug|Jet taking off|Avión a reacción al despegar|Avion à réaction au décollage|Jet al decollo|Jato decolando # 140 dB
+Gewehrschuss|Rifle shot|Disparo de fusil|Coup de fusil|Colpo di fucile|Tiro de fuzil # 160 dB
+
+N health-numbers | Gesundheit in Zahlen|Health in numbers|La salud en cifras|La santé en chiffres|La salute in numeri|A saúde em números
+Notrufnummer in ganz Europa|Emergency number across Europe|Número de emergencias en toda Europa|Numéro d’urgence dans toute l’Europe|Numero di emergenza in tutta Europa|Número de emergência em toda a Europa == 112
+Herzdruckmassagen, dann 2 Beatmungen (Erwachsene)|Chest compressions, then 2 breaths (adults)|Compresiones y luego 2 insuflaciones (adultos)|Compressions, puis 2 insufflations (adultes)|Compressioni, poi 2 insufflazioni (adulti)|Compressões e depois 2 ventilações (adultos) == 30
+Zähne im Milchgebiss|Milk teeth of a child|Dientes de leche de un niño|Dents de lait d’un enfant|Denti da latte di un bambino|Dentes de leite de uma criança == 20
+Zähne eines Erwachsenen mit allen Weisheitszähnen|Adult teeth, including all wisdom teeth|Dientes de un adulto con las muelas del juicio|Dents d’un adulte, dents de sagesse comprises|Denti di un adulto, compresi quelli del giudizio|Dentes de um adulto, incluindo os do siso == 32
+Wochen einer Schwangerschaft (gerechnet ab letzter Regel)|Weeks of pregnancy (from the last period)|Semanas de embarazo (desde la última regla)|Semaines de grossesse (depuis les dernières règles)|Settimane di gravidanza (dall’ultimo ciclo)|Semanas de gravidez (desde a última menstruação) == 40
+Blutgruppen im AB0-System|Blood groups in the ABO system|Grupos sanguíneos del sistema AB0|Groupes sanguins du système ABO|Gruppi sanguigni del sistema AB0|Grupos sanguíneos do sistema ABO == 4
+Kammern des Herzens (mit Vorhöfen)|Chambers of the heart|Cavidades del corazón|Cavités du cœur|Cavità del cuore|Cavidades do coração == 4
+Kilokalorien in einem Gramm Fett (gerundet)|Calories (kcal) in a gram of fat (rounded)|Kilocalorías en un gramo de grasa (redondeado)|Kilocalories dans un gramme de lipides (arrondi)|Chilocalorie in un grammo di grassi (arrotondato)|Quilocalorias em um grama de gordura (arredondado) == 9
+Kilokalorien in einem Gramm Zucker|Calories (kcal) in a gram of sugar|Kilocalorías en un gramo de azúcar|Kilocalories dans un gramme de sucre|Chilocalorie in un grammo di zucchero|Quilocalorias em um grama de açúcar == 4
+Halswirbel des Menschen|Vertebrae in the human neck|Vértebras cervicales humanas|Vertèbres du cou humain|Vertebre cervicali umane|Vértebras do pescoço humano == 7
+Obst- und Gemüseportionen am Tag laut bekannter Regel|Portions of fruit and veg a day, as the slogan says|Raciones de fruta y verdura al día, según el lema|Fruits et légumes par jour, selon le slogan|Porzioni di frutta e verdura al giorno, secondo la regola|Porções de frutas e verduras por dia, segundo a regra == 5
+
+C body-region | Zu welcher Körperregion gehört es?|Which part of the body is it in?|¿A qué parte del cuerpo pertenece?|À quelle partie du corps appartient-il ?|A quale parte del corpo appartiene?|A que parte do corpo pertence?
+ch: k | Kopf|Head|Cabeza|Tête|Testa|Cabeça ; Schädel ; Gesicht
+ch: r | Rumpf|Torso|Tronco|Tronc|Tronco|Tronco ; Oberkörper ; Körpermitte
+ch: a | Arm und Hand|Arm and hand|Brazo y mano|Bras et main|Braccio e mano|Braço e mão ; Arm ; Hand
+ch: b | Bein und Fuß|Leg and foot|Pierna y pie|Jambe et pied|Gamba e piede|Perna e pé ; Bein ; Fuß ; Leg ; Foot
+Elle|Ulna|Cúbito|Cubitus (ulna)|Ulna|Ulna == a
+Jochbein|Cheekbone|Pómulo|Pommette|Zigomo|Osso da maçã do rosto == k
+Brustbein|Breastbone|Esternón|Sternum|Sterno|Esterno == r
+Quadrizeps|Quadriceps|Cuádriceps|Quadriceps|Quadricipite|Quadríceps == b
+Bizeps|Biceps|Bíceps|Biceps|Bicipite|Bíceps == a
+Amboss|Anvil bone|Yunque|Enclume|Incudine|Bigorna == k
+Steißbein|Tailbone|Cóccix|Coccyx|Coccige|Cóccix == r
+Meniskus|Meniscus|Menisco|Ménisque|Menisco|Menisco == b
+Zwerchfell|Diaphragm|Diafragma|Diaphragme|Diaframma|Diafragma == r
+Speiche|Radius (bone)|Radio (hueso)|Radius (os)|Radio (osso)|Rádio (osso) == a
+Achillessehne|Achilles tendon|Tendón de Aquiles|Tendon d’Achille|Tendine d’Achille|Tendão de Aquiles == b
+
+T phobia-senses | Körper und Gefühl: Wie nennt man das?|Body and feelings: what is it called?|Cuerpo y sensaciones: ¿cómo se llama?|Corps et sensations : comment dit-on ?|Corpo e sensazioni: come si chiama?|Corpo e sensações: como se chama?
+Müdigkeit nach einem Langstreckenflug|Tiredness after a long-haul flight|Cansancio tras un vuelo muy largo|Fatigue après un vol long-courrier|Stanchezza dopo un volo intercontinentale|Cansaço depois de um voo longo == Jetlag|Jet lag|Jet lag|Décalage horaire|Jet lag|Jet lag ; fr:Jet lag ; fr:Jetlag ; es:Jetlag ; es:Desfase horario ; it:Jetlag ; pt:Fuso horário
+Tut am Tag nach dem Sport bei jedem Schritt weh|Hurts with every step the day after sport|Duele a cada paso el día después del deporte|Fait mal à chaque pas le lendemain du sport|Fa male a ogni passo il giorno dopo lo sport|Incomoda a cada passo no dia seguinte ao esporte == Muskelkater|Muscle soreness|Agujetas|Courbatures|Indolenzimento muscolare|Dor muscular tardia ; ~ Soreness ; ~ DOMS ; ~ Sore muscles ; es:Tirones ; fr:Courbature ; it:Acido lattico ; it:DOMS ; pt:Dor muscular ; pt:Dores musculares
+Kopfweh und Übelkeit nach zu viel Alkohol|Headache and nausea after too much alcohol|Dolor de cabeza tras beber demasiado|Mal de tête après trop d’alcool|Mal di testa dopo troppo alcol|Dor de cabeça depois de beber demais == Kater|Hangover|Resaca|Gueule de bois|Postumi della sbornia|Ressaca ; Katerstimmung ; es:Cruda ; es:Guayabo ; es:Ratón ; it:Sbornia ; it:Dopo sbornia ; it:Hangover
+Kribbeln, wenn ein Bein abgedrückt war|Tingling when your leg has been squashed|Sensación cuando se te duerme la pierna|Picotement quand la jambe s’engourdit|Sensazione quando la gamba si addormenta|Sensação quando a perna fica dormente == Eingeschlafener Fuß|Pins and needles|Hormigueo|Fourmis|Formicolio|Formigamento ; Ameisenlaufen ~ Tingling ; Kribbeln ~ Numbness ; Eingeschlafenes Bein ; Taubheit ; es:Entumecimiento ; fr:Fourmillement ; fr:Fourmillements ; fr:Avoir des fourmis ; it:Intorpidimento ; pt:Dormência
+Rote, heiße Haut nach einem Tag am Strand|Red, hot skin after a day at the beach|Piel roja y caliente tras un día de playa|Peau rouge et brûlante après la plage|Pelle rossa e calda dopo un giorno al mare|Pele vermelha e quente depois da praia == Sonnenbrand|Sunburn|Quemadura solar|Coup de soleil|Scottatura|Queimadura de sol ; es:Quemadura ; es:Quemadura de sol ; es:Insolación ; fr:Brûlure ; it:Eritema solare ; it:Eritema ; it:Ustione ; pt:Queimadura solar ; pt:Queimadura ; pt:Insolação
+Panik im Aufzug (umgangssprachlich)|Fear of tight spaces|Miedo a los espacios cerrados|Peur des espaces clos|Paura degli spazi chiusi|Medo de lugares fechados == Platzangst|Claustrophobia|Claustrofobia|Claustrophobie|Claustrofobia|Claustrofobia ; Klaustrophobie ; Raumangst
+Stundenlang wach im Bett, Nacht für Nacht|Lying awake night after night|No poder dormir, noche tras noche|Ne pas réussir à dormir, nuit après nuit|Non riuscire a dormire, notte dopo notte|Não conseguir dormir, noite após noite == Schlaflosigkeit|Insomnia|Insomnio|Insomnie|Insonnia|Insônia ; Schlafstörung ~ Sleeplessness ; Insomnie ; Schlafstörungen ; pt:Insónia ; fr:Insomnies
+Zittern vor Kälte bei steigendem Fieber|Shivering as a fever rises|Temblores cuando sube la fiebre|Tremblements quand la fièvre monte|Tremore quando sale la febbre|Tremores quando a febre sobe == Schüttelfrost|Chills|Escalofríos|Frissons|Brividi|Calafrios ; Frösteln ~ Shivers ; ~ The shivers ; ~ The chills ; es:Escalofrío ; es:Tiritona ; fr:Frisson ; it:Brivido ; pt:Calafrio
+Juckende Beule nach einer Sommernacht am See|Itchy bump after a summer night by the lake|Bulto molesto tras una noche de verano|Bouton qui gratte après une nuit d’été|Ponfo che prude dopo una sera d’estate al lago|Caroço que coça depois de uma noite de verão == Mückenstich|Mosquito bite|Picadura de mosquito|Piqûre de moustique|Puntura di zanzara|Picada de mosquito ; Gelsenstich ~ Insect bite ; Insektenstich ~ Midge bite ; Stich ~ Bite ; es:Picadura ; es:Picadura de insecto ; es:Roncha ; fr:Piqûre ; fr:Piqûre d’insecte ; it:Puntura d’insetto ; it:Puntura ; pt:Picada ; pt:Picada de inseto ; pt:Picada de pernilongo ; Gelsentippel ; Bremsenstich ~ Horsefly bite
+Drehgefühl auf dem hohen Turm|Dizzy, spinning feeling on a high tower|Malestar al mirar desde una torre alta|Tête qui tourne en haut d’une tour|Capogiro in cima a una torre|Tontura no alto de uma torre == Schwindel|Vertigo|Vértigo|Vertige|Vertigini|Vertigem ; Höhenschwindel ~ Dizziness ; Höhenangst ~ Fear of heights ; es:Mareo ; es:Acrofobia ; fr:Le vertige ; fr:Vertiges ; fr:Acrophobie ; it:Vertigine ; it:Acrofobia ; pt:Acrofobia ; pt:Tontura ; Akrophobie ~ Acrophobia
+Übelkeit im Auto oder auf dem Schiff|Feeling queasy in a car or on a boat|Náuseas en coche o en barco|Nausée en voiture ou en bateau|Nausea in viaggio, tra curve e onde|Enjoo no carro ou no navio == Reisekrankheit|Travel sickness|Mareo por movimiento|Mal des transports|Mal d’auto|Cinetose ; Seekrankheit ~ Motion sickness ; Reiseübelkeit ~ Seasickness ; ~ Car sickness ; Seekrank ~ Carsickness ; es:Mareo ; es:Cinetosis ; fr:Mal de mer ; fr:Mal de la route ; it:Mal di mare ; it:Cinetosi ; it:Mal di macchina ; pt:Enjoo ; pt:Enjoo de movimento
+
+F body-odd | Der menschliche Körper: Stimmt das?|The human body: is it true?|El cuerpo humano: ¿es verdad?|Le corps humain : vrai ou faux ?|Il corpo umano: è vero?|O corpo humano: é verdade?
+Kinder haben weniger Zähne als Erwachsene|Children have fewer teeth than adults|Los niños tienen menos dientes que los adultos|Les enfants ont moins de dents que les adultes|I bambini hanno meno denti degli adulti|Crianças têm menos dentes que adultos == + ## 20 / 32
+Morgens ist man etwas größer als abends|You are slightly taller in the morning|Por la mañana somos algo más altos|On est un peu plus grand le matin|Al mattino si è un po’ più alti|De manhã somos um pouco mais altos == +
+Der stärkste Knochen ist der Oberschenkelknochen|The strongest bone is the thigh bone|El hueso más fuerte es el fémur|L’os le plus solide est le fémur|L’osso più resistente è il femore|O osso mais forte é o fêmur == +
+Die Haut ist das größte Organ|The skin is the largest organ|La piel es el órgano más grande|La peau est le plus grand organe|La pelle è l’organo più grande|A pele é o maior órgão == +
+Jeder Mensch hat einen blinden Fleck im Auge|Everyone has a blind spot in each eye|Todos tenemos un punto ciego en cada ojo|Chacun a un point aveugle dans chaque œil|Tutti abbiamo un punto cieco in ogni occhio|Todos temos um ponto cego em cada olho == +
+Eineiige Zwillinge haben denselben Fingerabdruck|Identical twins have the same fingerprints|Los gemelos idénticos comparten huellas dactilares|Les vrais jumeaux ont les mêmes empreintes|I gemelli identici hanno le stesse impronte|Gêmeos idênticos têm as mesmas digitais == -
+Die Zunge besteht aus einem einzigen Muskel|The tongue is a single muscle|La lengua es un solo músculo|La langue n’est qu’un seul muscle|La lingua è un solo muscolo|A língua é um só músculo == - ## acht|eight|ocho|huit|otto|oito
+Das Blut fließt nur einmal am Tag durch das Herz|Blood passes through the heart once a day|La sangre pasa por el corazón una vez al día|Le sang passe par le cœur une fois par jour|Il sangue passa dal cuore una volta al giorno|O sangue passa pelo coração uma vez por dia == - ## Etwa einmal pro Minute|about once a minute|cerca de una vez por minuto|environ une fois par minute|circa una volta al minuto|cerca de uma vez por minuto
+Zahnschmelz wächst nach|Tooth enamel grows back|El esmalte dental vuelve a crecer|L’émail des dents repousse|Lo smalto dei denti ricresce|O esmalte dos dentes volta a crescer == -
+Das Herz bleibt beim Niesen stehen|The heart stops when you sneeze|El corazón se para al estornudar|Le cœur s’arrête quand on éternue|Il cuore si ferma quando si starnutisce|O coração para quando espirramos == -
+Mit einer Niere kann man leben|You can live with one kidney|Se puede vivir con un solo riñón|On peut vivre avec un seul rein|Si può vivere con un solo rene|Dá para viver com um só rim == +

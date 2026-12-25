@@ -1,0 +1,393 @@
+T film-plot-1 | Welcher Film ist gemeint?|Which film is it?|¿Qué película es?|De quel film s’agit-il ?|Di quale film si tratta?|Que filme é?
+Mann erlebt denselben Tag immer wieder|A man relives the same day over and over|Un hombre revive el mismo día una y otra vez|Un homme revit sans cesse la même journée|Un uomo rivive sempre lo stesso giorno|Um homem revive o mesmo dia sem parar == Und täglich grüßt das Murmeltier|Groundhog Day|Atrapado en el tiempo|Un jour sans fin|Ricomincio da capo|Feitiço do Tempo ; Murmeltier ; Täglich grüßt das Murmeltier ; es:El día de la marmota ; es:Hechizo del tiempo
+Achtjähriger wird Weihnachten daheim vergessen|Eight-year-old left behind at Christmas|Niño de ocho años olvidado en Navidad|Un garçon de huit ans oublié à Noël|Bambino di otto anni dimenticato a Natale|Menino de oito anos defende a casa no Natal == Kevin – Allein zu Haus|Home Alone|Solo en casa|Maman, j’ai raté l’avion !|Mamma, ho perso l’aereo|Esqueceram de Mim ; Kevin allein zu Haus ; Kevin allein zu Hause ; Kevin ; fr:Maman j’ai raté l’avion ; es:Mi pobre angelito
+Vor Amity Island ist Baden plötzlich lebensgefährlich|Swimming off Amity Island is suddenly deadly|Bañarse en Amity Island es de pronto mortal|Se baigner à Amity Island devient mortel|Fare il bagno ad Amity Island diventa mortale|Nadar em Amity Island de repente é mortal == Der weiße Hai|Jaws|Tiburón|Les Dents de la mer|Lo squalo|Tubarão ; Jaws
+Vier Jahre allein mit dem Volleyball „Wilson“|Four years alone with a volleyball called Wilson|Cuatro años solo con el balón «Wilson»|Quatre ans avec le ballon « Wilson » pour ami|Quattro anni da solo col pallone «Wilson»|Quatro anos sozinho com a bola “Wilson” == Cast Away|Cast Away|Náufrago|Seul au monde|Cast Away|Náufrago ; Verschollen ; Castaway ; es:Cast Away ; fr:Cast Away
+Assistentin leidet unter Miranda Priestly|An assistant suffers under Miranda Priestly|Una asistente sufre con Miranda Priestly|Une assistante souffre sous Miranda Priestly|Un’assistente soffre con Miranda Priestly|Uma assistente sofre com Miranda Priestly == Der Teufel trägt Prada|The Devil Wears Prada|El diablo viste de Prada|Le diable s’habille en Prada|Il diavolo veste Prada|O Diabo Veste Prada
+Ein Mann ahnt nicht, dass sein ganzes Leben gefilmt wird|A man has no idea his whole life is being filmed|Un hombre no sabe que filman toda su vida|Un homme ignore que toute sa vie est filmée|Un uomo non sa che tutta la sua vita è filmata|Um homem não sabe que filmam toda a sua vida == Die Truman Show|The Truman Show|El show de Truman|The Truman Show|The Truman Show|O Show de Truman ; Truman Show ; pt:Show de Truman
+Diebe dringen in Träume ein|Thieves break into people’s dreams|Ladrones que entran en los sueños|Des voleurs s’introduisent dans les rêves|Ladri che entrano nei sogni|Ladrões que invadem sonhos == Inception|Inception|Origen|Inception|Inception|A Origem ; es:El origen ; es:Inception
+„Ich sehe tote Menschen“|“I see dead people”|«En ocasiones veo muertos»|« Je vois des gens qui sont morts »|«Vedo la gente morta»|“Eu vejo gente morta” == The Sixth Sense|The Sixth Sense|El sexto sentido|Sixième Sens|The Sixth Sense|O Sexto Sentido ; Der sechste Sinn ; fr:Le Sixième Sens ; it:Il sesto senso
+Junge sitzt mit einem Tiger im Rettungsboot|A boy shares a lifeboat with a tiger|Un chico y un tigre en un bote salvavidas|Un garçon et un tigre dans un canot|Un ragazzo e una tigre su una scialuppa|Um garoto e um tigre num bote salva-vidas == Life of Pi|Life of Pi|La vida de Pi|L’Odyssée de Pi|Vita di Pi|As Aventuras de Pi ; Schiffbruch mit Tiger ; it:La vita di Pi
+Mann hat die Wahl: rote oder blaue Pille|A man must choose: red pill or blue pill|Un hombre elige: pastilla roja o azul|Un homme doit choisir : pilule rouge ou bleue|Un uomo sceglie: pillola rossa o blu|Um homem escolhe: pílula vermelha ou azul == Matrix|The Matrix|Matrix|Matrix|Matrix|Matrix ; ~ Matrix
+Astronaut baut auf einem Planeten Kartoffeln an|A stranded astronaut grows potatoes|Un astronauta abandonado cultiva patatas|Un astronaute abandonné cultive des patates|Un astronauta abbandonato coltiva patate|Um astronauta abandonado planta batatas == Der Marsianer|The Martian|Marte|Seul sur Mars|Sopravvissuto|Perdido em Marte ; Marsianer ; Rettet Mark Watney ; it:Sopravvissuto ; it:Sopravvissuto - The Martian ; es:The Martian ; es:Misión rescate
+
+T film-plot-2 | Welcher Film ist gemeint?|Which film is it?|¿Qué película es?|De quel film s’agit-il ?|Di quale film si tratta?|Que filme é?
+Im DeLorean ins Jahr 1955|To 1955 in a DeLorean|A 1955 en un DeLorean|En 1955 à bord d’une DeLorean|Nel 1955 a bordo di una DeLorean|Para 1955 num DeLorean == Zurück in die Zukunft|Back to the Future|Regreso al futuro|Retour vers le futur|Ritorno al futuro|De Volta para o Futuro ; es:Volver al futuro
+Arme Familie nistet sich bei einer reichen ein (Seoul)|A poor family moves in on a rich one (Seoul)|Una familia pobre se cuela en casa de una rica (Seúl)|Une famille pauvre s’incruste chez des riches (Séoul)|Una famiglia povera si insinua da una ricca (Seul)|Uma família pobre se infiltra na de uma rica (Seul) == Parasite|Parasite|Parásitos|Parasite|Parasite|Parasita ; es:Parasite
+Reicher Gelähmter und sein Pfleger Driss|A rich quadriplegic and his carer Driss|Un tetrapléjico rico y su cuidador Driss|Un riche tétraplégique et son auxiliaire Driss|Un ricco tetraplegico e il suo badante Driss|Um tetraplégico rico e seu cuidador Driss == Ziemlich beste Freunde|The Intouchables|Intocable|Intouchables|Quasi amici|Intocáveis ; ~ Intouchables ; ~ Untouchable ; es:Amigos intocables
+Junggesellenabschied, Tiger im Bad, Bräutigam weg|Stag party, a tiger in the bathroom, no groom|Despedida de soltero, tigre en el baño, sin novio|Un tigre dans la salle de bains, plus de marié|Addio al celibato, tigre in bagno, sposo sparito|Despedida de solteiro, tigre no banheiro, sem noivo == Hangover|The Hangover|Resacón en Las Vegas|Very Bad Trip|Una notte da leoni|Se Beber, Não Case! ; ~ Hangover ; es:Qué pasó ayer
+Vater verkleidet sich als Kindermädchen|A father disguises himself as a nanny|Un padre se disfraza de niñera|Un père se déguise en nounou|Un padre si traveste da tata|Um pai se disfarça de senhora para ver os filhos == Mrs. Doubtfire|Mrs. Doubtfire|Señora Doubtfire|Madame Doubtfire|Mrs. Doubtfire|Uma Babá Quase Perfeita ; Doubtfire ; Das stachelige Kindermädchen ; es:Papá por siempre
+Bus darf nicht langsamer als 80 km/h fahren|A bus must not drop below 50 mph|Un autobús no puede bajar de 80 km/h|Un bus ne doit pas passer sous les 80 km/h|Un autobus non può scendere sotto gli 80 km/h|Um ônibus não pode andar a menos de 80 km/h == Speed|Speed|Speed|Speed|Speed|Velocidade Máxima ; es:Máxima velocidad
+Brettspiel lässt den Dschungel ins Haus|A board game unleashes the jungle|Un juego de mesa desata la selva|Un jeu de société libère la jungle|Un gioco da tavolo scatena la giungla|Um jogo de tabuleiro solta a selva == Jumanji
+Eine Ballerina verliert vor der Premiere den Verstand|A ballerina loses her mind before opening night|Una bailarina pierde la razón antes del estreno|Une ballerine perd la raison avant la première|Una ballerina perde la ragione prima del debutto|Uma bailarina perde a razão antes da estreia == Black Swan|Black Swan|Cisne negro|Black Swan|Il cigno nero|Cisne Negro ; es:El cisne negro ; fr:Le Cygne noir ; it:Black Swan
+Stotternder Monarch findet einen Sprachlehrer|A stammering monarch gets help from an Australian|Un monarca tartamudo y su logopeda|Un monarque bègue et son orthophoniste|Un monarca balbuziente e il suo logopedista|Um monarca gago e seu fonoaudiólogo == The King’s Speech|The King’s Speech|El discurso del rey|Le Discours d’un roi|Il discorso del re|O Discurso do Rei
+Der kranken Mutter wird die DDR vorgespielt|A son hides the end of East Germany from his mother|Un hijo finge ante su madre que la RDA aún existe|Un fils fait croire à sa mère que la RDA existe encore|Un figlio finge con la madre che la DDR esista ancora|Um filho finge para a mãe que a RDA ainda existe == Good Bye, Lenin!|Good Bye, Lenin!|Good Bye, Lenin!|Good Bye, Lenin!|Good Bye, Lenin!|Adeus, Lênin! ; Goodbye Lenin ; pt:Good Bye Lenin ; es:Adiós a Lenin
+„Mein Baby gehört zu mir“, Tanzfilm von 1987|“Nobody puts Baby in a corner”, 1987|«No permitiré que nadie te arrincone», 1987|« On ne laisse pas Bébé dans un coin », 1987|«Nessuno può mettere Baby in un angolo», 1987|“Ninguém coloca a Baby de lado”, 1987 == Dirty Dancing|Dirty Dancing|Dirty Dancing|Dirty Dancing|Dirty Dancing|Dirty Dancing ; pt:Ritmo Quente
+
+T film-classics | Filmklassiker: Welcher Film ist gemeint?|Classic films: which one is it?|Clásicos del cine: ¿qué película es?|Grands classiques : quel est ce film ?|Classici del cinema: quale film è?|Clássicos do cinema: que filme é?
+Mord unter der Dusche im Motel|Murder in a motel shower|Asesinato en la ducha de un motel|Meurtre sous la douche d’un motel|Omicidio nella doccia di un motel|Assassinato no chuveiro de um motel == Psycho|Psycho|Psicosis|Psychose|Psyco|Psicose
+„Schau mir in die Augen, Kleines“|“Here’s looking at you, kid”|«Siempre nos quedará París»|« Nous aurons toujours Paris »|«Avremo sempre Parigi»|“Sempre teremos Paris” == Casablanca
+Zwei Musiker fliehen als Frauen verkleidet|Two musicians flee dressed as women|Dos músicos huyen vestidos de mujer|Deux musiciens fuient déguisés en femmes|Due musicisti in fuga vestiti da donna|Dois músicos fogem vestidos de mulher == Manche mögen’s heiß|Some Like It Hot|Con faldas y a lo loco|Certains l’aiment chaud|A qualcuno piace caldo|Quanto Mais Quente Melhor
+Scarlett O’Hara im Bürgerkrieg|Scarlett O’Hara in the Civil War|Escarlata O’Hara en la guerra de Secesión|Scarlett O’Hara pendant la guerre de Sécession|Rossella O’Hara nella guerra civile|Scarlett O’Hara na Guerra Civil == Vom Winde verweht|Gone with the Wind|Lo que el viento se llevó|Autant en emporte le vent|Via col vento|E o Vento Levou ; pt:…E o Vento Levou
+Zweiter Weltkrieg unter Wasser, von W. Petersen|War under water, by Wolfgang Petersen|La Segunda Guerra Mundial bajo el agua, de W. Petersen|Équipage d’un sous-marin, de W. Petersen|Equipaggio di un sottomarino, di W. Petersen|Tripulação de um submarino, de W. Petersen == Das Boot|Das Boot|El submarino|Das Boot|U-Boot 96|O Barco: Inferno no Mar ; es:Das Boot ; it:Das Boot ; fr:Le Bateau ; pt:O Barco ; ~ The Boat ; pt:Das Boot
+Elf sind für „schuldig“, einer hat Zweifel|A jury argues over a murder charge|Un jurado delibera sobre un asesinato|Un jury délibère sur un meurtre|Una giuria discute di un omicidio|Um júri discute um assassinato == Die zwölf Geschworenen|12 Angry Men|Doce hombres sin piedad|Douze Hommes en colère|La parola ai giurati|12 Homens e uma Sentença ; 12 Geschworene ; ~ Twelve Angry Men ; fr:12 hommes en colère ; es:12 hombres sin piedad ; es:Doce hombres en pugna ; pt:Doze Homens e uma Sentença
+Bordcomputer HAL 9000 dreht durch|Ship’s computer HAL 9000 turns deadly|El ordenador HAL 9000 enloquece|L’ordinateur HAL 9000 devient fou|Il computer HAL 9000 impazzisce|O computador HAL 9000 enlouquece == 2001: Odyssee im Weltraum|2001: A Space Odyssey|2001: Una odisea del espacio|2001, l’Odyssée de l’espace|2001: Odissea nello spazio|2001: Uma Odisseia no Espaço ; 2001 ; Odyssee im Weltraum ~ Space Odyssey ; es:Odisea del espacio ; it:Odissea nello spazio ; fr:L’Odyssée de l’espace
+Boxer aus Philadelphia rennt die Treppen hoch|Philadelphia boxer runs up the steps|Boxeador de Filadelfia sube corriendo la escalinata|Un boxeur de Philadelphie gravit les marches|Pugile di Filadelfia corre su per la scalinata|Boxeador da Filadélfia sobe a escadaria == !Rocky
+Mafiafamilie Corleone|The Corleone mafia family|La familia mafiosa Corleone|La famille mafieuse Corleone|La famiglia mafiosa Corleone|A família mafiosa Corleone == Der Pate|The Godfather|El padrino|Le Parrain|Il padrino|O Poderoso Chefão ; ~ Godfather ; Pate ; pt:O Padrinho
+Riesenaffe am Empire State Building|Giant ape on the Empire State Building|Simio gigante en el Empire State|Singe géant sur l’Empire State Building|Scimmione sull’Empire State Building|Macaco gigante no Empire State == King Kong
+Dorothy, Toto und die gelbe Ziegelsteinstraße|Dorothy, Toto and the yellow brick road|Dorothy, Toto y el camino de baldosas amarillas|Dorothy, Toto et la route de briques jaunes|Dorothy, Totò e la strada di mattoni gialli|Dorothy, Totó e a estrada de tijolos amarelos == Der Zauberer von Oz|The Wizard of Oz|El mago de Oz|Le Magicien d’Oz|Il mago di Oz|O Mágico de Oz ; Zauberer von Oz ; ~ Wizard of Oz ; Das zauberhafte Land
+
+T series-plot-1 | Welche Serie ist gemeint?|Which series is it?|¿Qué serie es?|De quelle série s’agit-il ?|Di quale serie si tratta?|Que série é?
+Chemielehrer kocht Crystal Meth|A chemistry teacher cooks crystal meth|Un profesor de química cocina metanfetamina|Un prof de chimie fabrique de la méthamphétamine|Un prof di chimica produce metanfetamina|Um professor de química produz metanfetamina == Breaking Bad
+456 Verschuldete in grünen Trainingsanzügen (Südkorea)|456 people in debt, all in green tracksuits (Korea)|456 endeudados en chándal verde (Corea del Sur)|456 endettés en survêtement vert (Corée du Sud)|456 indebitati in tuta verde (Corea del Sud)|456 endividados de agasalho verde (Coreia do Sul) == Squid Game|Squid Game|El juego del calamar|Squid Game|Squid Game|Round 6 ; es:Squid Game ; pt:Squid Game
+Bankräuber mit Dalí-Masken in Madrid|Robbers in Dalí masks in Madrid|Atracadores con máscaras de Dalí en Madrid|Braqueurs aux masques de Dalí à Madrid|Rapinatori con maschere di Dalí a Madrid|Assaltantes com máscaras de Dalí em Madri == Haus des Geldes|Money Heist|La casa de papel|La casa de papel|La casa di carta|La Casa de Papel ; La casa de papel
+Flugzeugabsturz auf einer rätselhaften Insel|Plane crash on a mysterious island|Accidente de avión en una isla misteriosa|Un avion s’écrase sur une île mystérieuse|Un aereo precipita su un’isola misteriosa|Um avião cai numa ilha misteriosa == Lost|Lost|Perdidos|Lost|Lost|Lost ; es:Lost ; fr:Les Disparus
+Werbeagentur in New York, 1960er-Jahre|New York advertising agency in the 1960s|Agencia de publicidad en Nueva York, años 60|Agence de pub à New York, années 1960|Agenzia pubblicitaria a New York, anni ’60|Agência de publicidade em Nova York, anos 60 == Mad Men
+Mürrischer Arzt mit Gehstock löst Krankheitsrätsel|Grumpy doctor with a cane solves medical puzzles|Médico gruñón con bastón, enigmas médicos|Médecin grincheux à canne, énigmes médicales|Medico scontroso col bastone, enigmi medici|Médico ranzinza de bengala, enigmas médicos == Dr. House|House|House|Dr House|Dr. House|House ; House ; ~ Dr House ; ~ House MD ; es:Doctor House ; pt:Dr. House
+Vier Freundinnen, New York, Schuhe und Männer|Four friends, New York, shoes and men|Cuatro amigas, Manhattan, zapatos y hombres|Quatre amies, New York, des chaussures, des hommes|Quattro amiche, New York, scarpe e uomini|Quatro amigas, Nova York, sapatos e homens == Sex and the City|Sex and the City|Sexo en Nueva York|Sex and the City|Sex and the City|Sex and the City ; es:Sex and the City
+Kinder in Hawkins jagen ein Monster|Kids in Hawkins fight a monster from another world|Unos niños de Hawkins luchan contra un monstruo|À Hawkins, des enfants traquent un monstre|A Hawkins dei ragazzi affrontano un mostro|Em Hawkins, crianças enfrentam um monstro == Stranger Things
+Gangsterbrüder in Birmingham, 1919|Gangster brothers in Birmingham, 1919|Hermanos gánsteres en Birmingham, 1919|Des frères gangsters à Birmingham, 1919|Fratelli gangster a Birmingham, 1919|Irmãos gângsteres em Birmingham, 1919 == Peaky Blinders
+Forensiker ist nachts Serienmörder|A forensic analyst is a serial killer by night|Un forense que de noche es asesino en serie|Un expert de la police, tueur en série la nuit|Un perito che di notte è un serial killer|Um perito que à noite é serial killer == Dexter
+Das Leben der Windsors ab 1947|The life of the Windsors from 1947|La vida de los Windsor desde 1947|La vie des Windsor à partir de 1947|La vita dei Windsor dal 1947|A vida dos Windsor a partir de 1947 == The Crown
+
+T series-places | Zu welcher Serie gehört der Ort?|Which series does the place belong to?|¿A qué serie pertenece el lugar?|À quelle série appartient ce lieu ?|A quale serie appartiene il luogo?|A que série pertence o lugar?
+Central Perk (Café)|Central Perk (coffee house)|Central Perk (cafetería)|Central Perk (café)|Central Perk (caffè)|Central Perk (café) == Friends
+MacLaren’s Pub == How I Met Your Mother|How I Met Your Mother|Cómo conocí a vuestra madre|How I Met Your Mother|How I Met Your Mother|How I Met Your Mother ; HIMYM ; es:Cómo conocí a tu madre ; it:E alla fine arriva mamma ; pt:Como Eu Conheci Sua Mãe ; es:How I Met Your Mother
+Winterfell == Game of Thrones|Game of Thrones|Juego de tronos|Game of Thrones|Il Trono di Spade|Game of Thrones ; GoT ; es:Game of Thrones ; fr:Le Trône de fer ; it:Game of Thrones ; pt:A Guerra dos Tronos
+Wisteria Lane == Desperate Housewives|Desperate Housewives|Mujeres desesperadas|Desperate Housewives|Desperate Housewives|Desperate Housewives ; es:Desperate Housewives ; pt:Donas de Casa Desesperadas
+Bikini Bottom|Bikini Bottom|Fondo de Bikini|Bikini Bottom|Bikini Bottom|Fenda do Biquíni == SpongeBob Schwammkopf|SpongeBob SquarePants|Bob Esponja|Bob l’éponge|SpongeBob|Bob Esponja ; SpongeBob ; it:Spongebob Squarepants
+Krankenhaus Seattle Grace|Seattle Grace Hospital|Hospital Seattle Grace|Hôpital Seattle Grace|Ospedale Seattle Grace|Hospital Seattle Grace == Grey’s Anatomy|Grey’s Anatomy|Anatomía de Grey|Grey’s Anatomy|Grey’s Anatomy|Grey’s Anatomy ; es:Grey’s Anatomy ; pt:A Anatomia de Grey
+Papierfirma Dunder Mifflin|Dunder Mifflin paper company|Papelera Dunder Mifflin|Papeterie Dunder Mifflin|Dunder Mifflin (carta)|Dunder Mifflin (papel) == The Office ; ~ Office
+Baker Street 221b|221B Baker Street|Baker Street 221B|221B Baker Street|Baker Street 221B|Baker Street 221B == Sherlock ; Sherlock Holmes
+Bar „Bada Bing!“ in New Jersey|“Bada Bing!” club in New Jersey|Club «Bada Bing!» en Nueva Jersey|Le club « Bada Bing ! » dans le New Jersey|Il club «Bada Bing!» nel New Jersey|Clube “Bada Bing!” em Nova Jersey == Die Sopranos|The Sopranos|Los Soprano|Les Soprano|I Soprano|Família Soprano ; Sopranos ; pt:The Sopranos ; es:The Sopranos ; fr:The Sopranos ; pt:Os Sopranos
+!USS Enterprise == Star Trek ; Raumschiff Enterprise ; pt:Jornada nas Estrelas
+Kleinstadt Capeside|Town of Capeside|Pueblo de Capeside|Petite ville de Capeside|Cittadina di Capeside|Cidadezinha de Capeside == Dawson’s Creek|Dawson’s Creek|Dawson crece|Dawson|Dawson’s Creek|Dawson’s Creek ; es:Dawson’s Creek ; fr:Dawson’s Creek
+
+T animated-films | Welcher Zeichentrick- oder Animationsfilm ist gemeint?|Which animated film is it?|¿Qué película de animación es?|De quel film d’animation s’agit-il ?|Di quale film d’animazione si tratta?|Que filme de animação é?
+Ratte kocht in einem Pariser Restaurant|A rat cooks in a Paris restaurant|Una rata cocina en un restaurante de París|Un rat cuisine dans un restaurant parisien|Un topo cucina in un ristorante di Parigi|Um rato cozinha num restaurante de Paris == Ratatouille|Ratatouille|Ratatouille|Ratatouille|Ratatouille|Ratatouille
+Haus fliegt mit Tausenden Luftballons davon|A house floats off with thousands of balloons|Una casa vuela con miles de globos|Une maison s’envole avec des milliers de ballons|Una casa vola con migliaia di palloncini|Uma casa voa com milhares de balões == Oben|Up|Up|Là-haut|Up|Up: Altas Aventuras ; Up ; pt:Up
+Freude, Kummer und Wut steuern ein Mädchen|Emotions live in a girl’s head|Las emociones viven en la cabeza de una niña|Des émotions dans la tête d’une fille|Le emozioni nella testa di una bambina|As emoções na cabeça de uma menina == Alles steht Kopf|Inside Out|Del revés|Vice-versa|Inside Out|Divertida Mente ; es:Intensa-Mente ; es:Inside Out
+Grüner Oger holt eine Prinzessin, Esel redet zu viel|Green ogre, princess and a talkative donkey|Ogro verde, princesa y un burro parlanchín|Ogre vert, princesse et âne bavard|Orco verde, principessa e asino chiacchierone|Ogro verde, princesa e burro falante == Shrek
+Vater durchquert das Meer, um seinen Sohn zu retten|A father crosses the sea to rescue his son|Un padre cruza el mar para salvar a su hijo|Un père traverse la mer pour sauver son fils|Un padre attraversa il mare per salvare il figlio|Um pai cruza o mar para salvar o filho == Findet Nemo|Finding Nemo|Buscando a Nemo|Le Monde de Nemo|Alla ricerca di Nemo|Procurando Nemo ; Nemo
+Einsamer Müllroboter auf der Erde|A lonely rubbish robot on Earth|Un robot basurero solo en la Tierra|Un robot éboueur seul sur Terre|Un robot spazzino solo sulla Terra|Um robô lixeiro sozinho na Terra == WALL·E|WALL·E|WALL·E|WALL·E|WALL·E|WALL·E ; Wall E ; Wall-E
+Gelbe Helferlein mit Latzhosen und Brille|Yellow helpers in dungarees and goggles|Ayudantes amarillos con peto y gafas|Petits assistants jaunes en salopette|Aiutanti gialli in salopette e occhialoni|Ajudantes amarelos de macacão e óculos == Ich – Einfach unverbesserlich|Despicable Me|Gru, mi villano favorito|Moi, moche et méchant|Cattivissimo me|Meu Malvado Favorito ; Minions ; Einfach unverbesserlich ; Die Minions ~ The Minions ; es:Los Minions ; es:Mi villano favorito ; fr:Les Minions ; it:I Minion ; it:Minion ; es:Gru
+Säbelzahntiger, Mammut und Faultier|Sabre-toothed tiger, mammoth and sloth|Tigre dientes de sable, mamut y perezoso|Tigre à dents de sabre, mammouth et paresseux|Tigre dai denti a sciabola, mammut e bradipo|Tigre-dentes-de-sabre, mamute e preguiça == Ice Age|Ice Age|Ice Age|L’Âge de glace|L’era glaciale|A Era do Gelo ; es:La era de hielo
+Mexikanischer Junge landet im Totenreich|A Mexican boy ends up in the Land of the Dead|Un niño mexicano llega a la Tierra de los Muertos|Un garçon mexicain au pays des morts|Un bambino messicano nella Terra dei Morti|Um menino mexicano na Terra dos Mortos == Coco|Coco|Coco|Coco|Coco|Viva: A Vida É uma Festa ; Coco – Lebendiger als das Leben ; pt:Coco ; pt:Viva ; pt:Viva - A Vida é uma Festa
+Zootiere stranden auf einer Insel|Zoo animals are stranded on an island|Animales del zoo varados en una isla|Des animaux de zoo échoués sur une île|Animali dello zoo su un’isola|Animais do zoológico numa ilha == Madagascar|Madagascar|Madagascar|Madagascar|Madagascar|Madagáscar ; pt:Madagascar
+Familie mit Superkräften, Mutter ist dehnbar|Family with superpowers, stretchy mum|Familia con superpoderes, madre elástica|Famille à superpouvoirs, mère élastique|Famiglia con superpoteri, mamma elastica|Família com superpoderes, mãe elástica == Die Unglaublichen|The Incredibles|Los Increíbles|Les Indestructibles|Gli Incredibili|Os Incríveis ; ~ Incredibles ; Die Unglaublichen – The Incredibles
+
+T movie-quotes | Aus welchem Film stammt der Satz?|Which film is the line from?|¿De qué película es la frase?|De quel film vient cette réplique ?|Da quale film viene la frase?|De que filme é a frase?
+„Ich komme wieder.“ (Cyborg)|“I’ll be back.” (cyborg)|«Volveré.» (cíborg)|« Je reviendrai. » (cyborg)|«I’ll be back.» (cyborg)|“Eu voltarei.” (ciborgue) == Terminator|The Terminator|Terminator|Terminator|Terminator|O Exterminador do Futuro ; ~ Terminator ; pt:Exterminador do Futuro ; pt:Terminator
+„Ich bin der König der Welt!“|“I’m the king of the world!”|«¡Soy el rey del mundo!»|« Je suis le maître du monde ! »|«Sono il re del mondo!»|“Eu sou o rei do mundo!” == Titanic
+„Das Leben ist wie eine Schachtel Pralinen.“|“Life was like a box of chocolates.”|«La vida es como una caja de bombones.»|« La vie, c’est comme une boîte de chocolats. »|«La vita è come una scatola di cioccolatini.»|“A vida é como uma caixa de bombons.” == Forrest Gump
+„Houston, wir haben ein Problem.“|“Houston, we have a problem.”|«Houston, tenemos un problema.»|« Houston, on a un problème. »|«Houston, abbiamo un problema.»|“Houston, temos um problema.” == Apollo 13|Apollo 13|Apollo 13|Apollo 13|Apollo 13|Apollo 13 ; es:Apolo 13
+„Nach Hause telefonieren.“|“Phone home.”|«Mi casa, teléfono.»|« Téléphone maison. »|«Telefono casa.»|“Telefone, minha casa.” == E.T.|E.T.|E.T.|E.T.|E.T.|E.T. ; E.T. – Der Außerirdische ~ E.T. the Extra-Terrestrial ; ET ; es:E.T. el extraterrestre ; fr:E.T. l’extra-terrestre ; it:E.T. l’extraterrestre ; pt:E.T. o Extraterrestre
+„Du kommst nicht vorbei!“ (Gandalf)|“You shall not pass!” (Gandalf)|«¡No puedes pasar!» (Gandalf)|« Vous ne passerez pas ! » (Gandalf)|«Tu non puoi passare!» (Gandalf)|“Você não vai passar!” (Gandalf) == Der Herr der Ringe|The Lord of the Rings|El Señor de los Anillos|Le Seigneur des anneaux|Il Signore degli Anelli|O Senhor dos Anéis ; Herr der Ringe ~ Lord of the Rings ; Die Gefährten ~ The Fellowship of the Ring ; es:La Comunidad del Anillo ; fr:La Communauté de l’anneau ; it:La Compagnia dell’Anello ; pt:A Sociedade do Anel ; LOTR
+„Regel Nr. 1: Ihr verliert kein Wort darüber.“|“The first rule: you do not talk about it.”|«Primera regla: no se habla de ello.»|« Première règle : on n’en parle pas. »|«Prima regola: non se ne parla.»|“Primeira regra: não se fala disso.” == Fight Club|Fight Club|El club de la lucha|Fight Club|Fight Club|Clube da Luta ; es:El club de la pelea ; es:Fight Club
+„Ich mache ihm ein Angebot, das er nicht ablehnen kann.“|“I’m gonna make him an offer he can’t refuse.”|«Le haré una oferta que no podrá rechazar.»|« Une offre qu’il ne pourra pas refuser. »|«Un’offerta che non può rifiutare.»|“Uma proposta que ele não pode recusar.” == Der Pate|The Godfather|El padrino|Le Parrain|Il padrino|O Poderoso Chefão ; ~ Godfather ; Pate ; pt:O Padrinho
+„Luke, ich bin dein Vater“ (so ähnlich)|“No, I am your father.”|«Yo soy tu padre.»|« Je suis ton père. »|«Io sono tuo padre.»|“Eu sou seu pai.” == Star Wars ; Krieg der Sterne ; Das Imperium schlägt zurück ~ The Empire Strikes Back ; es:La guerra de las galaxias ; es:El Imperio contraataca ; fr:La Guerre des étoiles ; fr:L’Empire contre-attaque ; it:Guerre stellari ; it:L’Impero colpisce ancora ; pt:Guerra nas Estrelas ; pt:O Império Contra-Ataca
+„Warum so ernst?“ (Joker)|“Why so serious?” (Joker)|«¿Por qué tan serio?» (Joker)|« Pourquoi cet air si sérieux ? » (Joker)|«Perché sei così serio?» (Joker)|“Por que tão sério?” (Coringa) == The Dark Knight|The Dark Knight|El caballero oscuro|The Dark Knight|Il cavaliere oscuro|Batman: O Cavaleiro das Trevas ; Batman ; Dark Knight ; fr:Le Chevalier noir ; pt:O Cavaleiro das Trevas ; pt:Cavaleiro das Trevas ; es:Batman: el caballero de la noche ; es:El caballero de la noche
+„Yippie-ya-yeah, Schweinebacke!“|“Yippee-ki-yay …” (John McClane)|«Yipi ka yei…» (John McClane)|« Yippee-ki-yay… » (John McClane)|«Yippee ki-yay…» (John McClane)|“Yippee-ki-yay…” (John McClane) == Stirb langsam|Die Hard|Jungla de cristal|Piège de cristal|Trappola di cristallo|Duro de Matar ; Die Hard ; es:Duro de matar ; it:Die Hard
+
+T film-roles | Wer spielte diese Rolle?|Who played this role?|¿Quién interpretó este papel?|Qui a joué ce rôle ?|Chi ha interpretato questo ruolo?|Quem interpretou este papel?
+Jack Dawson in „Titanic“|Jack Dawson in “Titanic”|Jack Dawson en «Titanic»|Jack Dawson dans « Titanic »|Jack Dawson in «Titanic»|Jack Dawson em “Titanic” == Leonardo DiCaprio
+Katniss Everdeen == !Jennifer Lawrence
+Neo in „Matrix“|Neo in “The Matrix”|Neo en «Matrix»|Neo dans « Matrix »|Neo in «Matrix»|Neo em “Matrix” == !Keanu Reeves
+Mia Wallace in „Pulp Fiction“|Mia Wallace in “Pulp Fiction”|Mia Wallace en «Pulp Fiction»|Mia Wallace dans « Pulp Fiction »|Mia Wallace in «Pulp Fiction»|Mia Wallace em “Pulp Fiction” == !Uma Thurman
+Der Joker, 2008|The Joker, 2008|El Joker, 2008|Le Joker, 2008|Joker, 2008|O Coringa, 2008 == !Heath Ledger
+Barbie, 2023 == !Margot Robbie
+Edward Cullen == !Robert Pattinson
+J. Robert Oppenheimer, 2023 == !Cillian Murphy
+Maria in „The Sound of Music“|Maria in “The Sound of Music”|Maria en «Sonrisas y lágrimas»|Maria dans « La Mélodie du bonheur »|Maria in «Tutti insieme appassionatamente»|Maria em “A Noviça Rebelde” == !Julie Andrews
+Hannibal Lecter, 1991 == Anthony Hopkins
+Wednesday Addams, 2022|Wednesday Addams, 2022|Miércoles Addams, 2022|Mercredi Addams, 2022|Mercoledì Addams, 2022|Wandinha Addams, 2022 == !Jenna Ortega
+
+T actor-three-films | Welcher Star spielt in allen drei Filmen mit?|Which star is in all three films?|¿Qué estrella sale en las tres películas?|Quelle star joue dans les trois films ?|Quale star recita in tutti e tre i film?|Que estrela está nos três filmes?
+Top Gun, Mission: Impossible, Rain Man == !Tom Cruise
+Notting Hill, Pretty Woman, Erin Brockovich|Notting Hill, Pretty Woman, Erin Brockovich|Notting Hill, Pretty Woman, Erin Brockovich|Notting Hill, Pretty Woman, Erin Brockovich|Notting Hill, Pretty Woman, Erin Brockovich|Notting Hill, Uma Linda Mulher, Erin Brockovich == !Julia Roberts
+Pulp Fiction, Grease, Face/Off == !John Travolta
+Taxi Driver, Casino, Heat == Robert De Niro
+Gladiator, Joker, Her|Gladiator, Joker, Her|Gladiator, Joker, Her|Gladiator, Joker, Her|Gladiator, Joker, Her|Gladiador, Coringa, Ela == !Joaquin Phoenix
+Bohemian Rhapsody, Mr. Robot, James Bond (2021) == !Rami Malek
+Speed, Gravity, Miss Undercover|Speed, Gravity, Miss Congeniality|Speed, Gravity, Miss Agente Especial|Speed, Gravity, Miss Détective|Speed, Gravity, Miss Detective|Velocidade Máxima, Gravidade, Miss Simpatia == !Sandra Bullock
+Mamma Mia!, Die Eiserne Lady, Jenseits von Afrika|Mamma Mia!, The Iron Lady, Out of Africa|Mamma Mia!, La dama de hierro, Memorias de África|Mamma Mia!, La Dame de fer, Out of Africa|Mamma Mia!, The Iron Lady, La mia Africa|Mamma Mia!, A Dama de Ferro, Entre Dois Amores == Meryl Streep
+Men in Black, Ali, Independence Day == !Will Smith
+Inglourious Basterds, Django Unchained, Big Eyes|Inglourious Basterds, Django Unchained, Big Eyes|Malditos bastardos, Django desencadenado, Big Eyes|Inglourious Basterds, Django Unchained, Big Eyes|Bastardi senza gloria, Django Unchained, Big Eyes|Bastardos Inglórios, Django Livre, Grandes Olhos == Christoph Waltz
+La La Land, Cruella, Poor Things|La La Land, Cruella, Poor Things|La La Land, Cruella, Pobres criaturas|La La Land, Cruella, Pauvres créatures|La La Land, Cruella, Povere creature!|La La Land, Cruella, Pobres Criaturas == !Emma Stone
+
+T directors-clue | Regie: Wer ist gemeint?|Directors: who is it?|Directores: ¿quién es?|Réalisateurs : de qui s’agit-il ?|Registi: di chi si tratta?|Diretores: quem é?
+„Django Unchained“ und „Kill Bill“|“Django Unchained” and “Kill Bill”|«Django desencadenado» y «Kill Bill»|« Django Unchained » et « Kill Bill »|«Django Unchained» e «Kill Bill»|“Django Livre” e “Kill Bill” == Quentin Tarantino
+„Gladiator“, „Alien“ und „Blade Runner“|“Gladiator”, “Alien” and “Blade Runner”|«Gladiator», «Alien» y «Blade Runner»|« Gladiator », « Alien » et « Blade Runner »|«Il gladiatore», «Alien» e «Blade Runner»|“Gladiador”, “Alien” e “Blade Runner” == !Ridley Scott ; Scott
+„Terminator“ und „Avatar“|“The Terminator” and “Avatar”|«Terminator» y «Avatar»|« Terminator » et « Avatar »|«Terminator» e «Avatar»|“O Exterminador do Futuro” e “Avatar” == James Cameron
+„Grand Budapest Hotel“, alles pastellfarben|“The Grand Budapest Hotel”, all in pastels|«El gran hotel Budapest», todo en tonos pastel|« The Grand Budapest Hotel », tout en pastel|«Grand Budapest Hotel», tutto color pastello|“O Grande Hotel Budapeste”, tudo em tons pastel == !Wes Anderson ; Anderson
+„Der Stadtneurotiker“ und „Manhattan“|“Annie Hall” and “Manhattan”|«Annie Hall» y «Manhattan»|« Annie Hall » et « Manhattan »|«Io e Annie» e «Manhattan»|“Noivo Neurótico, Noiva Nervosa” e “Manhattan” == !Woody Allen ; Allen
+Meister des Suspense, tritt selbst kurz auf|Master of suspense with tiny cameos|Maestro del suspense, con breves cameos|Maître du suspense, adepte des caméos|Maestro della suspense, con brevi cameo|Mestre do suspense, com breves aparições == Alfred Hitchcock
+„Shining“ und „Uhrwerk Orange“|“The Shining” and “A Clockwork Orange”|«El resplandor» y «La naranja mecánica»|« Shining » et « Orange mécanique »|«Shining» e «Arancia meccanica»|“O Iluminado” e “Laranja Mecânica” == Stanley Kubrick
+„Edward mit den Scherenhänden“, mag es schaurig|“Edward Scissorhands” and other spooky tales|«Eduardo Manostijeras» y otros cuentos góticos|« Edward aux mains d’argent », univers gothique|«Edward mani di forbice», amante del gotico|“Edward Mãos de Tesoura”, amante do gótico == !Tim Burton ; Burton
+Japaner hinter „Chihiros Reise ins Zauberland“|Japanese animator of “Spirited Away”|Animador japonés de «El viaje de Chihiro»|Le Japonais du « Voyage de Chihiro »|Il giapponese della «Città incantata»|O japonês de “A Viagem de Chihiro” == !Hayao Miyazaki ; Miyazaki
+„Volver“ und andere bunte Dramen aus Spanien|“Volver” and other colourful Spanish dramas|«Volver» y otros dramas llenos de color|« Volver » et autres drames hauts en couleur|«Volver» e altri drammi pieni di colore|“Volver” e outros dramas cheios de cor == !Pedro Almodóvar ; Almodóvar ; Almodovar
+„Independence Day“ und andere Weltuntergänge, Schwabe|German behind “Independence Day” and other disasters|El alemán de «Independence Day» y otras catástrofes|L’Allemand d’« Independence Day » et autres catastrophes|Il tedesco di «Independence Day» e altri disastri|O alemão de “Independence Day” e outras catástrofes == !Roland Emmerich ; Emmerich
+
+T biopics | Um welche echte Person geht es in dem Film?|Which real person is the film about?|¿Sobre qué persona real trata la película?|Quelle personne réelle est au centre du film ?|Su quale persona reale è il film?|Sobre que pessoa real é o filme?
+Bohemian Rhapsody == Freddie Mercury ; Queen
+Walk the Line|Walk the Line|En la cuerda floja|Walk the Line|Quando l’amore brucia l’anima|Walk the Line, com Joaquin Phoenix == Johnny Cash ; June Carter
+Rocketman == Elton John
+The Social Network|The Social Network|La red social|The Social Network|The Social Network|A Rede Social == Mark Zuckerberg
+Die Entdeckung der Unendlichkeit|The Theory of Everything|La teoría del todo|Une merveilleuse histoire du temps|La teoria del tutto|A Teoria de Tudo == Stephen Hawking
+The Imitation Game|The Imitation Game|Descifrando Enigma|Imitation Game|The Imitation Game|O Jogo da Imitação == Alan Turing
+Die Eiserne Lady|The Iron Lady|La dama de hierro|La Dame de fer|The Iron Lady|A Dama de Ferro == Margaret Thatcher
+Amadeus == Wolfgang Amadeus Mozart ; Antonio Salieri ; Salieri
+Blond (2022)|Blonde (2022)|Blonde (2022)|Blonde (2022)|Blonde (2022)|Blonde (2022) == Marilyn Monroe ; Norma Jeane Baker ; Norma Jeane
+Like a Complete Unknown (2024)|A Complete Unknown (2024)|A Complete Unknown (2024)|Un parfait inconnu (2024)|A Complete Unknown (2024)|Um Completo Desconhecido (2024) == Bob Dylan
+La vie en rose (Marion Cotillard) == Édith Piaf
+
+T harry-potter-clue | Harry Potter: Wer oder was ist gemeint?|Harry Potter: who or what is it?|Harry Potter: ¿quién o qué es?|Harry Potter : de qui ou de quoi s’agit-il ?|Harry Potter: chi o che cos’è?|Harry Potter: quem ou o que é?
+Harrys Schneeeule|Harry’s snowy owl|La lechuza de Harry|La chouette de Harry|La civetta di Harry|A coruja de Harry == Hedwig|Hedwig|Hedwig|Hedwige|Edvige|Edwiges
+Spiegel, der die größte Sehnsucht zeigt|Mirror that shows your deepest desire|Espejo que muestra tu mayor deseo|Miroir qui montre le plus grand désir|Specchio che mostra il desiderio più grande|Espelho que mostra o maior desejo == Nerhegeb|Mirror of Erised|Espejo de Oesed|Miroir du Riséd|Specchio delle Brame|Espelho de Ojesed ; Der Spiegel Nerhegeb ~ Erised ; Spiegel Nerhegeb ~ The Mirror of Erised ; es:Oesed ; fr:Riséd ; it:Specchio delle brame ; pt:Ojesed
+Zauberer, dessen Namen man nicht nennen darf|Wizard whose name must not be spoken|Mago cuyo nombre no se debe pronunciar|Sorcier dont on ne doit pas dire le nom|Mago di cui non si dice il nome|Bruxo cujo nome não se deve dizer == !Lord Voldemort ; Voldemort ; Tom Riddle ; Tom Riddell ; Tom Vorlost Riddle ; fr:Tom Jedusor ; pt:Tom Servolo Riddle
+Hauself, der sich über eine Socke freut|House-elf who is delighted by a sock|Elfo doméstico feliz con un calcetín|Elfe de maison ravi d’une chaussette|Elfo domestico felice per un calzino|Elfo doméstico feliz com uma meia == Dobby
+Harrys Pate, entkam aus dem Gefängnis|Harry’s godfather, an escaped prisoner|Padrino de Harry, preso fugado|Parrain de Harry, prisonnier évadé|Padrino di Harry, evaso dal carcere|Padrinho de Harry, preso foragido == !Sirius Black ; Sirius ; Black
+Riesenhafter Wildhüter|Giant gamekeeper|Guardabosques gigante|Garde-chasse géant|Guardiacaccia gigante|Guarda-caça gigante == Rubeus Hagrid|Rubeus Hagrid|Rubeus Hagrid|Rubeus Hagrid|Rubeus Hagrid|Rúbeo Hagrid ; Hagrid
+Professor für Zaubertränke, erst Feind, dann Held|Potions master, foe or hero?|Profesor de Pociones, ¿villano o héroe?|Professeur de potions, traître ou héros ?|Professore di Pozioni, nemico o eroe?|Professor de Poções, vilão ou herói? == Severus Snape|Severus Snape|Severus Snape|Severus Rogue|Severus Piton|Severo Snape ; Snape ; fr:Rogue ; it:Piton
+Wächter von Askaban|Guards of Azkaban|Guardianes de Azkaban|Gardiens d’Azkaban|Guardiani di Azkaban|Guardas de Azkaban == Dementoren|Dementors|Dementores|Détraqueurs|Dissennatori|Dementadores ; ~ Dementor ; fr:Détraqueur
+Bankiers der Zaubererbank Gringotts|Bankers at Gringotts|Banqueros de Gringotts|Banquiers de Gringotts|Banchieri della Gringott|Banqueiros de Gringotes == Kobolde|Goblins|Duendes|Gobelins|Goblin|Duendes ; ~ Goblin
+Kluge Freundin, Tochter von Zahnärzten|Clever friend, daughter of dentists|Amiga lista, hija de dentistas|Amie brillante, fille de dentistes|Amica brillante, figlia di dentisti|Amiga inteligente, filha de dentistas == Hermine Granger|Hermione Granger|Hermione Granger|Hermione Granger|Hermione Granger|Hermione Granger ; Hermine ~ Hermione ; Granger ~ Granger ; es:Hermione ; fr:Hermione ; it:Hermione ; pt:Hermione
+Blonder Rivale aus reicher Familie|Blond rival from a rich family|Rival rubio de familia rica|Rival blond de famille riche|Rivale biondo di famiglia ricca|Rival loiro de família rica == Draco Malfoy|Draco Malfoy|Draco Malfoy|Drago Malefoy|Draco Malfoy|Draco Malfoy ; Malfoy ; Draco ; fr:Drago ; fr:Malefoy
+
+T film-crew | Wer macht das beim Film?|Who does this on a film?|¿Quién hace esto en el cine?|Qui fait cela au cinéma ?|Chi lo fa nel cinema?|Quem faz isso no cinema?
+Leitet den Dreh und die Schauspieler|Leads the shoot and guides the actors|Dirige el rodaje y a los actores|Dirige le tournage et les acteurs|Guida le riprese e gli attori|Comanda a filmagem e os atores == Regisseur|Director|Director|Réalisateur|Regista|Diretor ; Regie ; Regisseurin ; es:Directora ; fr:Réalisatrice ; fr:Metteur en scène ; pt:Diretora
+Springt für den Star aus dem Fenster|Jumps out of the window for the star|Salta por la ventana en lugar de la estrella|Saute par la fenêtre à la place de la star|Salta dalla finestra al posto della star|Pula da janela no lugar da estrela == Stuntman|Stunt performer|Especialista|Cascadeur|Stuntman|Dublê ; Stuntfrau ~ Stuntman ; Stuntdouble ~ Stunt double ; Double ; ~ Stuntwoman ; es:Doble ; fr:Doublure ; it:Controfigura ; it:Cascatore ; it:Stuntwoman ; es:Stuntman
+Schreibt die Dialoge und die Handlung|Writes the plot and the dialogue|Escribe la trama y los diálogos|Écrit l’histoire et les dialogues|Scrive la trama e i dialoghi|Escreve a trama e os diálogos == Drehbuchautor|Screenwriter|Guionista|Scénariste|Sceneggiatore|Roteirista ; Autor ~ Writer ; Drehbuchautorin ~ Scriptwriter ; Drehbuch ; it:Sceneggiatrice ; es:Escritor
+Besorgt das Geld und die Leute|Gets the money and the people together|Consigue el dinero y al equipo|Réunit l’argent et l’équipe|Trova i soldi e le persone|Consegue o dinheiro e a equipe == Produzent|Producer|Productor|Producteur|Produttore|Produtor ; Produzentin ; es:Productora ; fr:Productrice ; it:Produttrice ; pt:Produtora
+Setzt aus stundenlangem Material den Film zusammen|Turns hours of footage into one film|Convierte horas de material en una película|Transforme des heures d’images en un film|Trasforma ore di riprese in un film|Transforma horas de filmagem num filme == Cutter|Editor|Montador|Monteur|Montatore|Montador ; Editor ; Cutterin ~ Film editor ; Schnitt ; Schnittmeister ; es:Editor ; es:Montaje ; fr:Monteuse ; it:Montaggio ; pt:Editor
+Läuft im Hintergrund durchs Bild|Walks past in the background|Pasa por el fondo de la escena|Passe à l’arrière-plan|Passa sullo sfondo|Passa ao fundo da cena == Statist|Extra|Extra|Figurant|Comparsa|Figurante ; Komparse ~ Background actor ; Statistin ; Komparsin ; es:Figurante ; fr:Figurante
+Leiht dem Star in der eigenen Sprache die Stimme|Lends the star a voice in another language|Pone voz a la estrella en otro idioma|Prête sa voix à la star dans une autre langue|Dà la voce alla star in un’altra lingua|Dá voz à estrela em outra língua == Synchronsprecher|Voice actor|Actor de doblaje|Doubleur|Doppiatore|Dublador ; Sprecher ; Synchronsprecherin ~ Dubbing artist ; Synchronstimme ~ Voice artist ; es:Doblador ; fr:Doubleuse ; fr:Comédien de doublage ; it:Doppiatrice ; pt:Dubladora
+Nimmt die Bilder auf|Films the pictures|Filma las imágenes|Filme les images|Filma le immagini|Filma as imagens == Kameramann|Camera operator|Cámara|Cadreur|Operatore|Cinegrafista ; Kamerafrau ~ Cameraman ; ~ Cinematographer ; ~ Camerawoman ; es:Operador de cámara ; es:Camarógrafo ; fr:Caméraman ; fr:Cameraman ; it:Cameraman ; it:Operatore di ripresa ; pt:Câmera ; pt:Operador de câmera ; Kamera
+Vertont Schritte mit Schuhen und Hufe mit Kokosnüssen|Makes hooves with coconuts and steps with shoes|Hace cascos con cocos y pasos con zapatos|Imite les sabots avec des noix de coco|Imita gli zoccoli con noci di cocco|Imita cascos com cocos e passos com sapatos == Geräuschemacher|Foley artist|Artista de foley|Bruiteur|Rumorista|Artista de foley ; ~ Foley ; Foley Artist ~ Sound effects artist ; Tontechniker ~ Sound engineer ; es:Foley ; pt:Foley ; pt:Sonoplasta ; es:Efectos de sala
+Sucht aus, wer die Rolle bekommt (Fachwort)|The search for the right actors (one word)|Búsqueda de los actores adecuados|La recherche des bons acteurs|La ricerca degli attori giusti|A busca pelos atores certos == !Casting ; Besetzung ; Vorsprechen ~ Audition ; es:Audición ; fr:Audition ; it:Provino ; pt:Seleção de elenco ; fr:Distribution ; Casting-Direktor ~ Casting director
+Chef über alle Lampen und Scheinwerfer|Head of the lighting crew|Jefe de los focos y las luces|Responsable des projecteurs|Responsabile di fari e luci|Responsável por todas as luzes == Oberbeleuchter|Gaffer|Gaffer|Chef électricien|Gaffer|Gaffer ; Gaffer ; Beleuchter ~ Lighting technician ; es:Jefe de eléctricos ; es:Iluminador ; fr:Éclairagiste ; it:Capo elettricista ; it:Tecnico delle luci ; pt:Eletricista-chefe ; pt:Iluminador
+
+T film-animals | Aus welchem Film oder welcher Serie kennt man das Tier?|Which film or series is the animal from?|¿De qué película o serie es el animal?|De quel film ou quelle série vient cet animal ?|Da quale film o serie viene l’animale?|De que filme ou série é o animal?
+Hund Toto|Toto the dog|Perro Toto|Le chien Toto|Il cane Totò|Cachorro Totó == Der Zauberer von Oz|The Wizard of Oz|El mago de Oz|Le Magicien d’Oz|Il mago di Oz|O Mágico de Oz ; Zauberer von Oz ; ~ Wizard of Oz
+Ohnezahn (Drache)|Toothless|Desdentao|Krokmou|Sdentato|Banguela == Drachenzähmen leicht gemacht|How to Train Your Dragon|Cómo entrenar a tu dragón|Dragons|Dragon Trainer|Como Treinar o Seu Dragão ; Dragons ; ~ Dragons ; Drachenzähmen
+Spinne Kankra|Shelob the spider|Araña Ella-Laraña|L’araignée Arachne|Il ragno Shelob|Aranha Laracna == Der Herr der Ringe|The Lord of the Rings|El Señor de los Anillos|Le Seigneur des anneaux|Il Signore degli Anelli|O Senhor dos Anéis ; Herr der Ringe ~ Lord of the Rings ; Die Rückkehr des Königs ~ The Return of the King ; es:El retorno del rey ; fr:Le Retour du roi ; it:Il ritorno del re ; pt:O Retorno do Rei ; LOTR
+Glücksdrache Fuchur|Falkor the luckdragon|Dragón Fújur|Le dragon Falkor|Il drago Falkor|Dragão Falkor == Die unendliche Geschichte|The NeverEnding Story|La historia interminable|L’Histoire sans fin|La storia infinita|A História sem Fim ; Unendliche Geschichte ~ NeverEnding Story ; es:La historia sin fin
+Schimpanse Cheeta|Cheeta the chimpanzee|Chimpancé Chita|Le chimpanzé Cheeta|Lo scimpanzé Cita|Chimpanzé Chita == Tarzan|Tarzan|Tarzán|Tarzan|Tarzan|Tarzan
+Bär Balu|Baloo the bear|Oso Baloo|L’ours Baloo|L’orso Baloo|Urso Balu == Das Dschungelbuch|The Jungle Book|El libro de la selva|Le Livre de la jungle|Il libro della giungla|O Livro da Selva ; Dschungelbuch ~ Jungle Book ; pt:Mogli, o Menino Lobo ; pt:Mogli
+Riesenwal Monstro|Monstro the whale|La ballena Monstruo|La baleine Monstro|La balena Monstro|A baleia Monstro == Pinocchio|Pinocchio|Pinocho|Pinocchio|Pinocchio|Pinóquio
+Drei Drachen: Drogon, Rhaegal, Viserion|Three dragons: Drogon, Rhaegal, Viserion|Tres dragones: Drogon, Rhaegal, Viserion|Trois dragons : Drogon, Rhaegal, Viserion|Tre draghi: Drogon, Rhaegal, Viserion|Três dragões: Drogon, Rhaegal, Viserion == Game of Thrones|Game of Thrones|Juego de tronos|Game of Thrones|Il Trono di Spade|Game of Thrones ; GoT ; es:Game of Thrones ; fr:Le Trône de fer ; it:Game of Thrones ; pt:A Guerra dos Tronos
+Bernhardiner bei Familie Newton|St Bernard living with the Newtons|San bernardo de la familia Newton|Saint-bernard de la famille Newton|San bernardo della famiglia Newton|São-bernardo da família Newton == Ein Hund namens Beethoven|Beethoven|Beethoven|Beethoven|Beethoven|Beethoven ; Beethoven
+Kater Salem|Salem the cat|Gato Salem|Le chat Salem|Il gatto Salem|Gato Salem == Sabrina|Sabrina the Teenage Witch|Sabrina, cosas de brujas|Sabrina, l’apprentie sorcière|Sabrina, vita da strega|Sabrina, Aprendiz de Feiticeira ; Sabrina – total verhext! ~ Sabrina ; es:Sabrina ; fr:Sabrina ; it:Sabrina ; pt:Sabrina ; Sabrina total verhext ; es:Sabrina, la bruja adolescente
+Affe Jack mit Piratenkapitän Barbossa|Jack the monkey, with Captain Barbossa|Mono Jack, del capitán Barbossa|Le singe Jack, du capitaine Barbossa|La scimmia Jack, di capitan Barbossa|Macaco Jack, do capitão Barbossa == Fluch der Karibik|Pirates of the Caribbean|Piratas del Caribe|Pirates des Caraïbes|Pirati dei Caraibi|Piratas do Caribe
+
+T film-cars | Von welcher Marke ist das Auto aus Film oder Fernsehen?|What make is the car from film or TV?|¿De qué marca es el coche de cine o televisión?|De quelle marque est cette voiture de cinéma ou de télé ?|Di che marca è l’auto del cinema o della TV?|De que marca é o carro do cinema ou da TV?
+Herbie == !Volkswagen ; VW ; fr:Coccinelle ; it:Maggiolino
+Dienstwagen von James Bond in „Goldfinger“|James Bond’s car in “Goldfinger”|Coche de James Bond en «Goldfinger»|Voiture de James Bond dans « Goldfinger »|Auto di James Bond in «Goldfinger»|Carro de James Bond em “Goldfinger” == !Aston Martin
+Roter Sportwagen von Magnum (Hawaii)|Magnum’s red sports car (Hawaii)|Deportivo rojo de Magnum (Hawái)|Bolide rouge de Magnum (Hawaï)|Auto sportiva rossa di Magnum P.I.|Esportivo vermelho de Magnum (Havaí) == !Ferrari
+Kleinwagen in „The Italian Job“|Small cars in “The Italian Job”|Cochecitos de «The Italian Job»|Petites voitures de « Braquage à l’italienne »|Utilitarie di «The Italian Job»|Carrinhos de “Uma Saída de Mestre” == !Mini ; Mini Cooper ; Austin
+Auto von Mr. Bean (hellgrün)|Mr Bean’s car (lime green)|Coche de Mr. Bean (verde lima)|Voiture de Mr Bean (vert citron)|Auto di Mr. Bean (verde)|Carro do Mr. Bean (verde) == !Mini ; Mini Cooper ; Austin ; British Leyland
+Zeitmaschine aus „Zurück in die Zukunft“|Time machine from “Back to the Future”|Máquina del tiempo de «Regreso al futuro»|Machine de « Retour vers le futur »|Macchina di «Ritorno al futuro»|Máquina de “De Volta para o Futuro” == !DeLorean ; DMC ; De Lorean
+Altes Cabrio von Inspektor Columbo|Lieutenant Columbo’s old convertible|Viejo descapotable de Colombo|Vieux cabriolet de Columbo|Vecchia cabriolet del tenente Colombo|Velho conversível de Columbo == !Peugeot
+Gelber „Bumblebee“ in „Transformers“ (2007)|Yellow Bumblebee in “Transformers” (2007)|Bumblebee amarillo en «Transformers» (2007)|Bumblebee jaune dans « Transformers » (2007)|Bumblebee giallo in «Transformers» (2007)|Bumblebee amarelo em “Transformers” (2007) == !Chevrolet ; Camaro ; Chevy ; Chevrolet Camaro
+Sprechendes Auto K.I.T.T.|K.I.T.T., the talking car|K.I.T.T., el coche que habla|K.I.T.T., la voiture qui parle|K.I.T.T., l’auto parlante|K.I.T.T., o carro falante == !Pontiac ; Pontiac Firebird
+Kombi der „Ghostbusters“|The “Ghostbusters” car|Coche de «Los cazafantasmas»|Voiture de « S.O.S. Fantômes »|Auto dei «Ghostbusters»|Carro de “Os Caça-Fantasmas” == !Cadillac
+Bus von „Little Miss Sunshine“|The van in “Little Miss Sunshine”|Furgoneta de «Pequeña Miss Sunshine»|Le van de « Little Miss Sunshine »|Pulmino di «Little Miss Sunshine»|Kombi de “Pequena Miss Sunshine” == !Volkswagen ; VW
+
+T film-country-setting | In welchem Land spielt der Film hauptsächlich?|Which country is the film mainly set in?|¿En qué país transcurre la película?|Dans quel pays se passe surtout le film ?|In quale paese è ambientato il film?|Em que país se passa o filme?
+Slumdog Millionär|Slumdog Millionaire|Slumdog Millionaire|Slumdog Millionaire|The Millionaire|Quem Quer Ser um Milionário? == India
+Mamma Mia! == Greece
+Der Pianist|The Pianist|El pianista|Le Pianiste|Il pianista|O Pianista == Poland
+City of God|City of God|Ciudad de Dios|La Cité de Dieu|City of God|Cidade de Deus == Brazil
+Braveheart|Braveheart|Braveheart|Braveheart|Braveheart|Coração Valente == Scotland
+Gorillas im Nebel|Gorillas in the Mist|Gorilas en la niebla|Gorilles dans la brume|Gorilla nella nebbia|Nas Montanhas dos Gorilas == Rwanda
+Blood Diamond|Blood Diamond|Diamante de sangre|Blood Diamond|Blood Diamond – Diamanti di sangue|Diamante de Sangue == Sierra Leone
+Lost in Translation == Japan
+The Sound of Music|The Sound of Music|Sonrisas y lágrimas|La Mélodie du bonheur|Tutti insieme appassionatamente|A Noviça Rebelde == Austria
+Mulan == China
+Borat (Heimat der Titelfigur)|Borat (the hero’s homeland)|Borat (patria del protagonista)|Borat (pays du héros)|Borat (patria del protagonista)|Borat (terra do protagonista) == Kazakhstan
+
+T simpsons e | Die Simpsons: Wer ist gemeint?|The Simpsons: who is it?|Los Simpson: ¿quién es?|Les Simpson : de qui s’agit-il ?|I Simpson: di chi si tratta?|Os Simpsons: quem é?
+Vater, isst Donuts und arbeitet im Atomkraftwerk|Father who eats doughnuts and works at a nuclear plant|Padre, come rosquillas y trabaja en la central nuclear|Le père, amateur de donuts, travaille à la centrale|Il padre, mangia ciambelle e lavora alla centrale|O pai, come rosquinhas e trabalha na usina nuclear == Homer Simpson|Homer Simpson|Homer Simpson|Homer Simpson|Homer Simpson|Homer Simpson ; Homer ; es:Homero ; es:Homero Simpson
+Mutter mit blauer Turmfrisur|Mother with a tower of blue hair|Madre con un alto peinado azul|La mère à la haute coiffure bleue|La madre con l’alta chioma blu|A mãe do penteado azul altíssimo == !Marge Simpson ; Marge
+Sohn mit Skateboard|Son with a skateboard|Hijo con monopatín|Le fils au skateboard|Il figlio con lo skateboard|O filho do skate == !Bart Simpson ; Bart
+Kluge Tochter mit Saxofon|Clever daughter with a saxophone|Hija lista con saxofón|La fille douée au saxophone|La figlia intelligente col sassofono|A filha esperta do saxofone == !Lisa Simpson ; Lisa
+Baby mit Schnuller|Baby with a dummy|Bebé con chupete|Le bébé à la tétine|La bimba col ciuccio|O bebê da chupeta == !Maggie Simpson ; Maggie
+Frommer Nachbar mit Schnurrbart|Pious neighbour with a moustache|Vecino beato con bigote|Le voisin pieux à moustache|Il vicino devoto coi baffi|O vizinho religioso de bigode == !Ned Flanders ; Ned ; Flanders
+Wirt der Kneipe|Barman at the tavern|Dueño del bar|Le patron du bar|Il proprietario del bar|O dono do bar == Moe|Moe|Moe|Moe|Boe|Moe ; Moe Szyslak ; Moe Szyslak ; it:Moe ; it:Boe Szyslak
+Fieser Chef mit Hakennase|Evil hook-nosed boss|Jefe malvado de nariz ganchuda|Le méchant patron au nez crochu|Il capo cattivo dal naso adunco|O chefe malvado de nariz adunco == Mr. Burns|Mr Burns|Señor Burns|M. Burns|Signor Burns|Sr. Burns ; Burns ; Montgomery Burns ; Mr. Burns
+Clown im Fernsehen|Clown on television|Payaso de la televisión|Le clown de la télé|Il clown della TV|O palhaço da TV == Krusty|Krusty|Krusty|Krusty|Krusty|Krusty ; Krusty der Clown ~ Krusty the Clown
+Barts bester Freund mit Brille|Bart’s best friend with glasses|Mejor amigo de Bart, con gafas|Le meilleur ami de Bart, à lunettes|Il migliore amico di Bart, con gli occhiali|O melhor amigo do Bart, de óculos == !Milhouse ; Milhouse Van Houten
+Ladenbesitzer im Kwik-E-Mart|Runs the Kwik-E-Mart|Dueño del Badulaque|Le gérant du Kwik-E-Mart|Gestisce il Jet Market|Dono do Kwik-E-Mart == !Apu ; Apu Nahasapeemapetilon
+
+T series-people-clue | Seriencharaktere: Wer ist gemeint?|TV characters: who is it?|Personajes de series: ¿quién es?|Personnages de séries : de qui s’agit-il ?|Personaggi delle serie: di chi si tratta?|Personagens de séries: quem é?
+Physikgenie aus „The Big Bang Theory“, klopft dreimal|“The Big Bang Theory” genius who knocks three times|Genio de «The Big Bang Theory», llama tres veces|Génie de « The Big Bang Theory », frappe trois fois|Genio di «The Big Bang Theory», bussa tre volte|Gênio de “The Big Bang Theory”, bate três vezes == !Sheldon Cooper ; Sheldon ; Cooper
+„How you doin’?“ in „Friends“|“How you doin’?” in “Friends”|«How you doin’?» en «Friends»|« How you doin’? » dans « Friends »|«How you doin’?» in «Friends»|“How you doin’?” em “Friends” == !Joey Tribbiani ; Joey
+Mutter der Drachen|Mother of Dragons|Madre de dragones|La Mère des dragons|La Madre dei Draghi|A Mãe dos Dragões == !Daenerys Targaryen ; Daenerys ; Khaleesi
+Nennt sich „Heisenberg“|Calls himself “Heisenberg”|Se hace llamar «Heisenberg»|Se fait appeler « Heisenberg »|Si fa chiamare «Heisenberg»|Usa o nome “Heisenberg” == !Walter White
+„Legen… es kommt gleich… där!“ in „How I Met Your Mother“|“Legen… wait for it… dary!” in “How I Met Your Mother”|«Legen… espera… dario» en «Cómo conocí a vuestra madre»|« Légen… attends… daire ! » (« How I Met Your Mother »)|«Leggen… aspettate… dario!» («How I Met Your Mother»)|“Lendá… espere… rio!” (“How I Met Your Mother”) == !Barney Stinson ; Barney ; Stinson
+Mädchen mit Superkräften, liebt Waffeln (Stranger Things)|Girl with powers who loves waffles (Stranger Things)|Chica con poderes, adora los gofres (Stranger Things)|Fille à pouvoirs, adore les gaufres (Stranger Things)|Ragazza con poteri, adora i waffle (Stranger Things)|Garota com poderes, adora waffles (Stranger Things) == Eleven|Eleven|Once|Onze|Undici|Onze ; Elf ; Elfi ; es:Eleven ; fr:Eleven ; it:Eleven ; pt:Eleven ; Elf / Eleven
+Kolumnistin mit Manolo-Blahnik-Schuhen|Columnist in Manolo Blahnik shoes|Columnista con zapatos Manolo Blahnik|Chroniqueuse en Manolo Blahnik|Editorialista con le Manolo Blahnik|Colunista de sapatos Manolo Blahnik == !Carrie Bradshaw ; Carrie
+Vulkanier mit spitzen Ohren|Vulcan with pointed ears|Vulcano de orejas puntiagudas|Vulcain aux oreilles pointues|Vulcaniano dalle orecchie a punta|Vulcano de orelhas pontudas == !Spock ; Mr. Spock
+Tochter der Addams Family mit zwei Zöpfen|Addams daughter with two plaits|Hija de los Addams con dos trenzas|Fille des Addams aux deux tresses|Figlia degli Addams con due trecce|Filha dos Addams de duas tranças == Wednesday Addams|Wednesday Addams|Miércoles Addams|Mercredi Addams|Mercoledì Addams|Wandinha Addams ; Wednesday ; es:Miércoles ; es:Merlina ; fr:Mercredi ; it:Mercoledì ; pt:Wandinha
+Außerirdischer mit Appetit auf Katzen|Furry alien who wants to eat the cat|Extraterrestre peludo que quiere comerse al gato|Extraterrestre poilu qui veut manger le chat|Alieno peloso che vuole mangiare il gatto|Alienígena peludo que quer comer o gato == ALF|ALF|ALF|Alf|ALF|ALF ; Gordon Shumway
+Bastelt aus Kaugummi und Taschenmesser alles|Can build anything from gum and a penknife|Lo arregla todo con chicle y una navaja|Bricole tout avec un chewing-gum et un canif|Costruisce tutto con gomma e coltellino|Faz tudo com chiclete e canivete == !MacGyver ; McGyver ; Angus MacGyver
+
+T german-films g | Deutschsprachige Filme und Serien: Was ist gemeint?|German-language films and series: which one is it?
+Lehrer Zeki Müller und die Chaosklasse|Teacher Zeki Müller and the chaos class == Fack ju Göhte|Suck Me Shakespeer ; Fack ju Goethe ~ Fack ju Göhte
+Zwei Todkranke wollen ans Meer (Til Schweiger)|Two terminally ill men drive to the sea == !Knockin’ on Heaven’s Door
+Zeitreisen in Winden, von Netflix|Time travel in the town of Winden, on Netflix == !Dark
+Kaiserin mit Romy Schneider|Empress played by Romy Schneider == !Sissi ; Sisi
+Tschechisches Märchen, jedes Weihnachten im Fernsehen|Czech fairy tale, on TV every Christmas == Drei Haselnüsse für Aschenbrödel|Three Wishes for Cinderella ; Aschenbrödel ~ Cinderella ; Drei Nüsse für Aschenbrödel
+Stasi-Mann belauscht ein Paar, Oscar 2007|Stasi man listens in on a couple, Oscar 2007 == Das Leben der Anderen|The Lives of Others
+Franka Potente hat 20 Minuten für 100.000 Mark|Franka Potente has 20 minutes to find 100,000 marks == !Lola rennt|Run Lola Run ; Lola ; ~ Lola Runs
+Experiment eines Lehrers mit Diktatur|A teacher’s classroom experiment with dictatorship == Die Welle|The Wave ; Welle
+Schäferhund klaut in Wien Wurstsemmeln und löst Mordfälle|Dog steals sausage rolls in Vienna and solves murders == Kommissar Rex|Inspector Rex ; Rex
+Jeden Silvester: „Same procedure as every year“|Every New Year’s Eve: “Same procedure as every year” == !Dinner for One ; Der 90. Geburtstag
+Beuteltier, Kommunist und WG-Mitbewohner|A communist marsupial as a flatmate == Die Känguru-Chroniken|The Kangaroo Chronicles ; Känguru-Chroniken ; Känguru Chroniken
+
+F oscar-actors | Hat die Person einen Oscar fürs Schauspielen gewonnen?|Has the person won an acting Oscar?|¿Ha ganado un Óscar como intérprete?|Cette personne a-t-elle gagné un Oscar d’interprétation ?|Ha vinto un Oscar come interprete?|A pessoa ganhou um Oscar de atuação?
+Leonardo DiCaprio == + ## The Revenant
+Anthony Hopkins == +
+Natalie Portman == + ## 2011
+Penélope Cruz == + ## Vicky Cristina Barcelona
+Nicolas Cage == + ## Leaving Las Vegas
+Cillian Murphy == + ## Oppenheimer
+Will Smith == + ## King Richard
+Bradley Cooper == -
+Johnny Depp == -
+Scarlett Johansson == -
+Hugh Grant == -
+
+F best-picture h | Gewann der Film den Oscar als bester Film?|Did it win the Oscar for Best Picture?|¿Ganó el Óscar a la mejor película?|A-t-il gagné l’Oscar du meilleur film ?|Ha vinto l’Oscar come miglior film?|Ganhou o Oscar de melhor filme?
+Titanic == +
+Parasite|Parasite|Parásitos|Parasite|Parasite|Parasita == +
+Forrest Gump == +
+Gladiator|Gladiator|Gladiator|Gladiator|Il gladiatore|Gladiador == +
+Oppenheimer == +
+The King’s Speech|The King’s Speech|El discurso del rey|Le Discours d’un roi|Il discorso del re|O Discurso do Rei == +
+Avatar == - ## verlor gegen „Tödliches Kommando“|lost to “The Hurt Locker”|ganó «En tierra hostil»|battu par « Démineurs »|vinse «The Hurt Locker»|perdeu para “Guerra ao Terror”
+Pulp Fiction == - ## verlor gegen „Forrest Gump“|lost to “Forrest Gump”|ganó «Forrest Gump»|battu par « Forrest Gump »|vinse «Forrest Gump»|perdeu para “Forrest Gump”
+La La Land == - ## wurde erst irrtümlich ausgerufen|announced by mistake|anunciada por error|annoncé par erreur|annunciato per errore|anunciado por engano
+E.T.|E.T.|E.T.|E.T.|E.T.|E.T. == -
+Barbie == -
+
+F film-facts | Kino: Stimmt das?|Cinema: is it true?|Cine: ¿es verdad?|Cinéma : vrai ou faux ?|Cinema: è vero?|Cinema: é verdade?
+Darth Vader sagt nie „Luke, ich bin dein Vater“|Darth Vader never says “Luke, I am your father”|Darth Vader nunca dice «Luke, yo soy tu padre»|Dark Vador ne dit jamais « Luke, je suis ton père »|Darth Vader non dice mai «Luke, io sono tuo padre»|Darth Vader nunca diz “Luke, eu sou seu pai” == + ## „Nein, ich bin dein Vater“|“No, I am your father”|«No, yo soy tu padre»|« Non, je suis ton père »|«No, io sono tuo padre»|“Não, eu sou seu pai”
+Das „Hollywood“-Schild war Werbung für Häuser|The Hollywood sign began as an advert for houses|El letrero de Hollywood anunciaba casas|Le panneau Hollywood vantait des maisons|La scritta Hollywood pubblicizzava case|O letreiro de Hollywood anunciava casas == + ## 1923: „Hollywoodland“|1923: “Hollywoodland”|1923: «Hollywoodland»|1923 : « Hollywoodland »|1923: «Hollywoodland»|1923: “Hollywoodland”
+Bollywood dreht mehr Filme als Hollywood|India makes more films than Hollywood|La India rueda más películas que Hollywood|L’Inde tourne plus de films qu’Hollywood|L’India gira più film di Hollywood|A Índia faz mais filmes que Hollywood == +
+Der Oscar ist aus massivem Gold|The Oscar statuette is solid gold|La estatuilla del Óscar es de oro macizo|La statuette des Oscars est en or massif|La statuetta degli Oscar è d’oro massiccio|A estatueta do Oscar é de ouro maciço == - ## vergoldete Bronze|gold-plated bronze|bronce bañado en oro|bronze plaqué or|bronzo placcato oro|bronze banhado a ouro
+„Der Zauberer von Oz“ war der erste Tonfilm|“The Wizard of Oz” was the first sound film|«El mago de Oz» fue la primera película sonora|« Le Magicien d’Oz » fut le premier film parlant|«Il mago di Oz» fu il primo film sonoro|“O Mágico de Oz” foi o primeiro filme sonoro == - ## „The Jazz Singer“, 1927|“The Jazz Singer”, 1927|«El cantor de jazz», 1927|« Le Chanteur de jazz », 1927|«Il cantante di jazz», 1927|“O Cantor de Jazz”, 1927
+Das Blut in „Psycho“ war Schokoladensirup|The blood in “Psycho” was chocolate syrup|La sangre de «Psicosis» era sirope de chocolate|Le sang de « Psychose » était du sirop de chocolat|Il sangue di «Psyco» era sciroppo di cioccolato|O sangue de “Psicose” era calda de chocolate == +
+Ein Schauspieler gewann den Oscar nach seinem Tod|An actor won an Oscar after his death|Un actor ganó el Óscar tras su muerte|Un acteur a gagné l’Oscar après sa mort|Un attore vinse l’Oscar dopo la morte|Um ator ganhou o Oscar após a morte == + ## Heath Ledger, Peter Finch
+„Titanic“ dauert länger als drei Stunden|“Titanic” runs longer than three hours|«Titanic» dura más de tres horas|« Titanic » dure plus de trois heures|«Titanic» dura più di tre ore|“Titanic” dura mais de três horas == + ## 194 min
+Kermit ist ein Krokodil|Kermit is a crocodile|Kermit es un cocodrilo|Kermit est un crocodile|Kermit è un coccodrillo|Kermit é um crocodilo == - ## Frosch|frog|rana|grenouille|rana|sapo
+Für „Der weiße Hai“ trainierte man echte Haie|Real sharks were trained for “Jaws”|Para «Tiburón» se amaestraron tiburones|On a dressé de vrais requins pour « Les Dents de la mer »|Per «Lo squalo» furono addestrati squali veri|Tubarões reais foram treinados para “Tubarão” == -
+Walt Disney war die erste Stimme von Micky Maus|Walt Disney was the first voice of Mickey Mouse|Walt Disney fue la primera voz de Mickey Mouse|Walt Disney fut la première voix de Mickey|Walt Disney fu la prima voce di Topolino|Walt Disney foi a primeira voz do Mickey == +
+
+F bond-actors | Spielte er in einem Kinofilm James Bond?|Did he play James Bond on the big screen?|¿Hizo de James Bond en el cine?|A-t-il joué James Bond au cinéma ?|Ha interpretato James Bond al cinema?|Ele fez James Bond no cinema?
+Sean Connery == +
+Roger Moore == +
+Timothy Dalton == +
+Pierce Brosnan == +
+Daniel Craig == +
+George Lazenby == +
+Idris Elba == -
+Hugh Jackman == -
+Colin Firth == -
+Christopher Lee == - ## Bösewicht Scaramanga|the villain Scaramanga|el villano Scaramanga|le méchant Scaramanga|il cattivo Scaramanga|o vilão Scaramanga
+Jason Statham == -
+
+R film-lengths h | Ordne die Filme nach Laufzeit.|Order the films by running time.|Ordena las películas por duración.|Classe les films par durée.|Ordina i film per durata.|Ordene os filmes pela duração.|@short
+Dumbo (1941) # 64 min
+Der König der Löwen (1994)|The Lion King (1994)|El rey león (1994)|Le Roi lion (1994)|Il re leone (1994)|O Rei Leão (1994) # 88 min
+Shrek (2001) # 90 min
+Casablanca # 102 min
+Barbie (2023) # 114 min
+Matrix|The Matrix|Matrix|Matrix|Matrix|Matrix # 136 min
+Pulp Fiction # 154 min
+Der Pate|The Godfather|El padrino|Le Parrain|Il padrino|O Poderoso Chefão # 175 min
+Titanic (1997) # 194 min
+Ben Hur (1959)|Ben-Hur (1959)|Ben-Hur (1959)|Ben-Hur (1959)|Ben-Hur (1959)|Ben-Hur (1959) # 212 min
+Vom Winde verweht|Gone with the Wind|Lo que el viento se llevó|Autant en emporte le vent|Via col vento|E o Vento Levou # 238 min
+
+R film-decades | Ordne die Filme nach Erscheinen.|Order the films by release.|Ordena las películas por estreno.|Classe les films par sortie.|Ordina i film per uscita.|Ordene os filmes por lançamento.|@early
+Metropolis|Metropolis|Metrópolis|Metropolis|Metropolis|Metrópolis # 1927
+King Kong (Original)|King Kong (original)|King Kong (original)|King Kong (original)|King Kong (originale)|King Kong (original) # 1933
+Cinderella (Disney)|Cinderella (Disney)|La Cenicienta (Disney)|Cendrillon (Disney)|Cenerentola (Disney)|Cinderela (Disney) # 1950
+Mary Poppins # 1964
+Der weiße Hai|Jaws|Tiburón|Les Dents de la mer|Lo squalo|Tubarão # 1975
+Ghostbusters|Ghostbusters|Los cazafantasmas|SOS Fantômes|Ghostbusters|Os Caça-Fantasmas # 1984
+Pretty Woman|Pretty Woman|Pretty Woman|Pretty Woman|Pretty Woman|Uma Linda Mulher # 1990
+Shrek # 2001
+Inception|Inception|Origen|Inception|Inception|A Origem # 2010
+Joker|Joker|Joker|Joker|Joker|Coringa # 2019
+Oppenheimer # 2023
+
+R harry-potter-order | Ordne die Harry-Potter-Bände und -Ableger nach Erscheinen.|Order the Harry Potter books and spin-offs by publication.|Ordena los libros de Harry Potter y derivados por publicación.|Classe les Harry Potter et dérivés par parution.|Ordina i libri di Harry Potter e derivati per uscita.|Ordene os Harry Potter e derivados por lançamento.|@early
+Der Stein der Weisen (Buch)|The Philosopher’s Stone (book)|La piedra filosofal (libro)|L’école des sorciers (livre)|La pietra filosofale (libro)|A Pedra Filosofal (livro) # 1997
+Die Kammer des Schreckens (Buch)|The Chamber of Secrets (book)|La cámara secreta (libro)|La Chambre des secrets (livre)|La camera dei segreti (libro)|A Câmara Secreta (livro) # 1998
+Der Gefangene von Askaban (Buch)|The Prisoner of Azkaban (book)|El prisionero de Azkaban (libro)|Le Prisonnier d’Azkaban (livre)|Il prigioniero di Azkaban (libro)|O Prisioneiro de Azkaban (livro) # 1999
+Der Feuerkelch (Buch)|The Goblet of Fire (book)|El cáliz de fuego (libro)|La Coupe de feu (livre)|Il calice di fuoco (libro)|O Cálice de Fogo (livro) # 2000
+Erster Kinofilm|First cinema film|Primera película|Premier film|Primo film|Primeiro filme # 2001
+Der Orden des Phönix (Buch)|The Order of the Phoenix (book)|La Orden del Fénix (libro)|L’Ordre du Phénix (livre)|L’Ordine della Fenice (libro)|A Ordem da Fênix (livro) # 2003
+Der Halbblutprinz (Buch)|The Half-Blood Prince (book)|El misterio del príncipe (libro)|Le Prince de sang-mêlé (livre)|Il principe mezzosangue (libro)|O Enigma do Príncipe (livro) # 2005
+Die Heiligtümer des Todes (Buch)|The Deathly Hallows (book)|Las Reliquias de la Muerte (libro)|Les Reliques de la Mort (livre)|I Doni della Morte (libro)|As Relíquias da Morte (livro) # 2007
+Letzter Kinofilm der Hauptreihe|Last film of the main series|Última película de la saga|Dernier film de la saga|Ultimo film della saga|Último filme da saga # 2011
+Phantastische Tierwesen (Film)|Fantastic Beasts (film)|Animales fantásticos (película)|Les Animaux fantastiques (film)|Animali fantastici (film)|Animais Fantásticos (filme) # 2016
+Hogwarts Legacy (Videospiel)|Hogwarts Legacy (video game)|Hogwarts Legacy (videojuego)|Hogwarts Legacy (jeu vidéo)|Hogwarts Legacy (videogioco)|Hogwarts Legacy (videogame) # 2023
+
+R series-seasons h | Ordne nach Zahl der Staffeln.|Order by number of seasons.|Ordena por número de temporadas.|Classe par nombre de saisons.|Ordina per numero di stagioni.|Ordene pelo número de temporadas.|@few
+Chernobyl # 1
+Fleabag # 2
+Dark # 3
+Sherlock # 4
+Breaking Bad # 5
+Lost|Lost|Perdidos|Lost|Lost|Lost # 6
+Mad Men # 7
+Game of Thrones # 8
+How I Met Your Mother|How I Met Your Mother|Cómo conocí a vuestra madre|How I Met Your Mother|How I Met Your Mother|How I Met Your Mother # 9
+Friends # 10
+The Big Bang Theory # 12
+
+N film-numbers | Film und Fernsehen: Wie viele?|Film and TV: how many?|Cine y televisión: ¿cuántos?|Cinéma et télévision : combien ?|Cinema e TV: quanti?|Cinema e TV: quantos?
+Oscars für „Titanic“|Oscars for “Titanic”|Óscar de «Titanic»|Oscars pour « Titanic »|Oscar per «Titanic»|Oscars de “Titanic” == 11
+Staffeln von „Friends“|Seasons of “Friends”|Temporadas de «Friends»|Saisons de « Friends »|Stagioni di «Friends»|Temporadas de “Friends” == 10
+Harry-Potter-Filme (Hauptreihe)|Harry Potter films (main series)|Películas de Harry Potter (saga)|Films Harry Potter (saga principale)|Film di Harry Potter (saga)|Filmes de Harry Potter (saga) == 8
+Ringe für die Menschen in „Der Herr der Ringe“|Rings for men in “The Lord of the Rings”|Anillos para los hombres en «El Señor de los Anillos»|Anneaux des hommes dans « Le Seigneur des anneaux »|Anelli per gli uomini nel «Signore degli Anelli»|Anéis dos homens em “O Senhor dos Anéis” == 9
+Zwerge bei Schneewittchen|Dwarfs in Snow White|Enanitos de Blancanieves|Nains de Blanche-Neige|Nani di Biancaneve|Anões da Branca de Neve == 7
+Finger einer Hand bei Homer Simpson|Fingers on Homer Simpson’s hand (with thumb)|Dedos en una mano de Homer Simpson|Doigts à une main de Homer Simpson|Dita di una mano di Homer Simpson|Dedos numa mão de Homer Simpson == 4
+Kinofilme mit Daniel Craig als Bond|Bond films starring Daniel Craig|Películas de Bond con Daniel Craig|Films de Bond avec Daniel Craig|Film di Bond con Daniel Craig|Filmes de Bond com Daniel Craig == 5
+Geschworene im Klassiker von Sidney Lumet|Jurors in Sidney Lumet’s classic|Miembros del jurado en el clásico de Sidney Lumet|Jurés dans le classique de Sidney Lumet|Giurati nel classico di Sidney Lumet|Jurados no clássico de Sidney Lumet == 12
+Bilder pro Sekunde im klassischen Kinofilm|Frames per second in classic cinema|Fotogramas por segundo en el cine clásico|Images par seconde au cinéma classique|Fotogrammi al secondo nel cinema classico|Quadros por segundo no cinema clássico == 24
+Dienstnummer von James Bond (ohne Nullen)|James Bond’s number (without the zeros)|Número de James Bond (sin los ceros)|Matricule de James Bond (sans les zéros)|Numero di James Bond (senza zeri)|Número de James Bond (sem os zeros) == 7
+Jahre Haft von Andy in „Die Verurteilten“|Years Andy spends in Shawshank|Años de Andy en la cárcel de Shawshank|Années d’Andy à Shawshank|Anni di Andy a Shawshank|Anos de Andy em Shawshank == 19
+
+C saga-choice | Zu welcher Filmreihe gehört das?|Which film series does it belong to?|¿A qué saga pertenece?|À quelle saga cela appartient-il ?|A quale saga appartiene?|A que saga pertence?
+ch: w | Star Wars ; Krieg der Sterne
+ch: h | Harry Potter
+ch: r | Der Herr der Ringe|The Lord of the Rings|El Señor de los Anillos|Le Seigneur des anneaux|Il Signore degli Anelli|O Senhor dos Anéis ; Herr der Ringe ; Lord of the Rings
+ch: m | Marvel ; Marvel-Filme
+Thanos == m
+Nimbus 2000|Nimbus 2000|Nimbus 2000|Nimbus 2000|Nimbus 2000|Nimbus 2000 == h
+Todesstern|Death Star|Estrella de la Muerte|Étoile de la Mort|Morte Nera|Estrela da Morte == w
+Mordor|Mordor|Mordor|Mordor|Mordor|Mordor == r
+Mjölnir (Hammer)|Mjölnir (hammer)|Mjolnir (martillo)|Mjöllnir (marteau)|Mjolnir (martello)|Mjölnir (martelo) == m
+Millennium-Falke|Millennium Falcon|Halcón Milenario|Faucon Millenium|Millennium Falcon|Millennium Falcon == w
+Legolas == r
+Infinity-Steine|Infinity Stones|Gemas del Infinito|Pierres d’infinité|Gemme dell’Infinito|Joias do Infinito == m
+Wookiees == w
+Hippogreif Seidenschnabel|Buckbeak the hippogriff|Hipogrifo Buckbeak|L’hippogriffe Buck|L’ippogrifo Fierobecco|Hipogrifo Bicuço == h
+Ents (sprechende Bäume)|Ents (talking trees)|Ents (árboles que hablan)|Ents (arbres parlants)|Ent (alberi parlanti)|Ents (árvores falantes) == r
+
+T three-words-film | Drei Stichwörter, ein Film: Welcher?|Three clues, one film: which?|Tres pistas, una película: ¿cuál?|Trois indices, un film : lequel ?|Tre indizi, un film: quale?|Três pistas, um filme: qual?
+Rote oder blaue Pille, Neo, grüner Code|Red or blue pill, Neo, green code|Pastilla roja o azul, Neo, código verde|Pilule rouge ou bleue, Neo, code vert|Pillola rossa o blu, Neo, codice verde|Pílula vermelha ou azul, Neo, código verde == !Matrix ; The Matrix ; Die Matrix ; fr:La matrice
+Bank, Pralinenschachtel, Laufen|Bench, box of chocolates, running|Banco, caja de bombones, correr|Banc, boîte de chocolats, courir|Panchina, scatola di cioccolatini, corsa|Banco, caixa de bombons, correr == Forrest Gump
+DeLorean, 88 Meilen, Fluxkompensator|DeLorean, 88 miles, flux capacitor|DeLorean, 88 millas, condensador de fluzo|DeLorean, 88 miles, convecteur temporel|DeLorean, 88 miglia, flusso canalizzatore|DeLorean, 88 milhas, capacitor de fluxo == Zurück in die Zukunft|Back to the Future|Regreso al futuro|Retour vers le futur|Ritorno al futuro|De Volta para o Futuro ; es:Volver al futuro
+Hakuna Matata, Savanne, böser Onkel|Hakuna matata, savanna, evil uncle|Hakuna matata, sabana, tío malvado|Hakuna matata, savane, oncle méchant|Hakuna matata, savana, zio cattivo|Hakuna matata, savana, tio malvado == Der König der Löwen|The Lion King|El rey león|Le Roi lion|Il re leone|O Rei Leão ; König der Löwen ~ Lion King ; es:Rey león
+Fahrrad, Mond, nach Hause telefonieren|Bicycle, Moon, phone home|Bicicleta, Luna, teléfono, mi casa|Vélo, Lune, téléphone maison|Bicicletta, Luna, telefono casa|Bicicleta, Lua, telefone, minha casa == E.T.|E.T.|E.T.|E.T.|E.T.|E.T. ; E.T. – Der Außerirdische ~ E.T. the Extra-Terrestrial ; es:E.T., el extraterrestre ; fr:E.T., l’extra-terrestre ; it:E.T. l’extra-terrestre ; pt:E.T. – O Extraterrestre
+Barfuß, Glasscherben, Hochhaus|Bare feet, broken glass, skyscraper|Descalzo, conductos de aire, rascacielos|Pieds nus, éclats de verre, gratte-ciel|Piedi nudi, vetri rotti, grattacielo|Descalço, cacos de vidro, arranha-céu == Stirb langsam|Die Hard|Jungla de cristal|Piège de cristal|Trappola di cristallo|Duro de Matar ; Die Hard ; es:Duro de matar ; pt:Assalto ao Arranha-Céus
+Töpferscheibe, Geist, „Unchained Melody“|Potter’s wheel, spirit, “Unchained Melody”|Torno de alfarero, espíritu, «Unchained Melody»|Tour de potier, fantôme, « Unchained Melody »|Tornio, spirito, «Unchained Melody»|Torno de oleiro, espírito, “Unchained Melody” == Ghost – Nachricht von Sam|Ghost|Ghost|Ghost|Ghost|Ghost: Do Outro Lado da Vida ; Ghost ; Nachricht von Sam ; es:Ghost: más allá del amor ; es:La sombra del amor ; it:Ghost - Fantasma ; pt:Ghost
+Wassermelone, Tanzlehrer, Hebefigur|Watermelon, summer resort, the lift|Sandía, profesor de baile, salto final|Pastèque, prof de danse, le porté final|Anguria, maestro di ballo, presa finale|Melancia, hotel de verão, salto final == !Dirty Dancing
+Insel, Dinosaurier, Mücke in Bernstein|Island, dinosaurs, mosquito in amber|Isla, dinosaurios, mosquito en ámbar|Île, dinosaures, moustique dans l’ambre|Isola, dinosauri, zanzara nell’ambra|Ilha, dinossauros, mosquito em âmbar == Jurassic Park|Jurassic Park|Parque Jurásico|Jurassic Park|Jurassic Park|Jurassic Park ; es:Jurassic Park ; Jurassic World ; pt:Parque dos Dinossauros ; pt:O Parque dos Dinossauros
+Ohne Eltern, Farbeimer, zwei Einbrecher|No parents, paint cans, two burglars|Sin padres, botes de pintura, dos ladrones|Sans parents, pots de peinture, deux voleurs|Senza genitori, barattoli di vernice, due ladri|Sem os pais, latas de tinta, dois ladrões == Kevin – Allein zu Haus|Home Alone|Solo en casa|Maman, j’ai raté l’avion !|Mamma, ho perso l’aereo|Esqueceram de Mim ; Kevin allein zu Haus ; Kevin allein zu Hause ; Kevin ; Kevin allein in New York ~ Home Alone 2 ; es:Mi pobre angelito ; fr:Maman j’ai raté l’avion ; it:Mamma ho perso l’aereo ; pt:Sozinho em Casa
+Blaue Wesen, Pandora, 3-D-Brille|Blue beings, Pandora, 3D glasses|Seres azules, Pandora, gafas 3D|Êtres bleus, Pandora, lunettes 3D|Esseri blu, Pandora, occhiali 3D|Seres azuis, Pandora, óculos 3D == Avatar

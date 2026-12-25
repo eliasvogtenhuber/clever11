@@ -24,20 +24,26 @@
     return r;
   }
   // optimal string alignment distance (a swap of two neighbours counts as one typo)
+  let R0 = new Uint16Array(64), R1 = new Uint16Array(64), R2 = new Uint16Array(64); // three rows of the table, used again and again
   function dist(a, b) {
     if (a === b) return 0;
     const m = a.length, n = b.length;
     if (!m) return n; if (!n) return m;
-    let p2 = null, p = Array.from({ length: n + 1 }, (_, j) => j);
+    if (n >= R0.length) { R0 = new Uint16Array(n + 32); R1 = new Uint16Array(n + 32); R2 = new Uint16Array(n + 32); }
+    let p2 = R0, p = R1, c = R2;
+    for (let j = 0; j <= n; j++) p[j] = j;
     for (let i = 1; i <= m; i++) {
-      const c = [i];
+      const x = a.charCodeAt(i - 1), y = i > 1 ? a.charCodeAt(i - 2) : -1;
+      c[0] = i;
       for (let j = 1; j <= n; j++) {
-        const cost = a[i - 1] === b[j - 1] ? 0 : 1;
-        let v = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + cost);
-        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) v = Math.min(v, p2[j - 2] + 1);
-        c.push(v);
+        const z = b.charCodeAt(j - 1);
+        let v = p[j - 1] + (x === z ? 0 : 1);
+        if (p[j] + 1 < v) v = p[j] + 1;
+        if (c[j - 1] + 1 < v) v = c[j - 1] + 1;
+        if (i > 1 && j > 1 && x === b.charCodeAt(j - 2) && y === z && p2[j - 2] + 1 < v) v = p2[j - 2] + 1;
+        c[j] = v;
       }
-      p2 = p; p = c;
+      const t = p2; p2 = p; p = c; c = t;
     }
     return p[n];
   }
@@ -58,6 +64,7 @@
     for (const a of answers) for (const f of forms(a)) if (f) good.add(f);
     let best = Infinity, bestLen = 0;
     for (const fi of inF) for (const fa of good) {
+      if (Math.abs(fi.length - fa.length) > 2) continue; // too far off anyway
       const d = dist(fi, fa);
       if (d < best || (d === best && fa.length > bestLen)) { best = d; bestLen = fa.length; }
     }

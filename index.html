@@ -27,7 +27,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Das Clever11-Rad mit elf bunten Feldern">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://clever11-quiz.web.app/#site","name":"Clever11","alternateName":["Clever 11","clever11-quiz.web.app"],"url":"https://clever11-quiz.web.app/","inLanguage":["de","en","es","fr","it","pt"]},{"@type":["WebApplication","Game"],"name":"Clever11","url":"https://clever11-quiz.web.app/","description":"Kostenloses Quizspiel mit elf Antworten auf einem Rad: jeden Tag eine neue Karte, dazu Partyquiz an einem Handy oder online mit Freunden. Ohne Anmeldung.","image":"https://clever11-quiz.web.app/img/site/vorschau.png","applicationCategory":"GameApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"de","isAccessibleForFree":true,"numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":8},"offers":{"@type":"Offer","price":0,"priceCurrency":"EUR"},"isPartOf":{"@id":"https://clever11-quiz.web.app/#site"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Was kostet Clever11?","acceptedAnswer":{"@type":"Answer","text":"Nichts. Clever11 ist kostenlos und ohne Werbung. Du brauchst weder eine Anmeldung noch eine App, auch nicht für die Rangliste. Mit einem kostenlosen Konto hast du deine Statistik auf jedem Gerät."}},{"@type":"Question","name":"Wann gibt es eine neue Tages-Challenge?","acceptedAnswer":{"@type":"Answer","text":"Jeden Tag um Mitternacht deutscher Zeit. Alle bekommen dieselbe Karte und haben einen Versuch."}},{"@type":"Question","name":"Zählen Tippfehler als falsch?","acceptedAnswer":{"@type":"Answer","text":"Kleine Tippfehler werden verziehen, Groß- und Kleinschreibung ist egal. Auch gängige andere Namen und englische Antworten zählen."}},{"@type":"Question","name":"Wie viele Personen können mitspielen?","acceptedAnswer":{"@type":"Answer","text":"Die Tages-Challenge spielst du allein. Mit Freunden spielt ihr zu zweit bis zu acht, an einem Gerät oder online mit einem Code oder Link."}},{"@type":"Question","name":"Auf welchen Geräten läuft das Quiz?","acceptedAnswer":{"@type":"Answer","text":"Im Browser auf Handy, Tablet und Computer. Installieren musst du nichts."}},{"@type":"Question","name":"Was wird über mich gespeichert?","acceptedAnswer":{"@type":"Answer","text":"Ohne Konto liegt deine Statistik nur auf deinem Gerät. In der Rangliste stehen Punkte und Zeit deiner Tages-Challenge unter einer Zufallsnummer oder einem Namen deiner Wahl, und du kannst dich dort ausblenden. Mit Konto speichern wir außerdem deine E-Mail-Adresse und deine Ergebnisse. Du kannst es jederzeit selbst löschen."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://clever11-quiz.web.app/#site","name":"Clever11","alternateName":["Clever 11","clever11-quiz.web.app"],"url":"https://clever11-quiz.web.app/","inLanguage":["de","en","es","fr","it","pt"]},{"@type":["WebApplication","Game"],"name":"Clever11","url":"https://clever11-quiz.web.app/","description":"Kostenloses Quizspiel mit elf Antworten auf einem Rad: jeden Tag eine neue Karte, dazu Partyquiz an einem Handy oder online mit Freunden. Ohne Anmeldung.","image":"https://clever11-quiz.web.app/img/site/vorschau.png","applicationCategory":"GameApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"de","isAccessibleForFree":true,"numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":8},"offers":{"@type":"Offer","price":0,"priceCurrency":"EUR"},"isPartOf":{"@id":"https://clever11-quiz.web.app/#site"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Was kostet Clever11?","acceptedAnswer":{"@type":"Answer","text":"Nichts. Clever11 ist kostenlos und ohne Werbung. Du brauchst weder eine Anmeldung noch eine App, auch nicht für die Rangliste. Mit einem kostenlosen Konto hast du deine Statistik auf jedem Gerät."}},{"@type":"Question","name":"Wann gibt es eine neue Tages-Challenge?","acceptedAnswer":{"@type":"Answer","text":"Jeden Tag um Mitternacht deutscher Zeit. Alle bekommen dieselbe Karte und haben einen Versuch."}},{"@type":"Question","name":"Zählen Tippfehler als falsch?","acceptedAnswer":{"@type":"Answer","text":"Kleine Tippfehler werden verziehen, Groß- und Kleinschreibung ist egal. Auch gängige andere Namen und englische Antworten zählen."}},{"@type":"Question","name":"Wie viele Personen können mitspielen?","acceptedAnswer":{"@type":"Answer","text":"Die Tages-Challenge spielst du allein. Mit Freunden spielt ihr zu zweit bis zu acht, an einem Gerät oder online mit einem Code oder Link."}},{"@type":"Question","name":"Auf welchen Geräten läuft das Quiz?","acceptedAnswer":{"@type":"Answer","text":"Im Browser auf Handy, Tablet und Computer. Installieren musst du nichts."}},{"@type":"Question","name":"Was wird über mich gespeichert?","acceptedAnswer":{"@type":"Answer","text":"Ohne Konto liegt deine Statistik nur auf deinem Gerät. In der Rangliste stehen Punkte und Zeit deiner Tages-Challenge unter einer Zufallsnummer oder einem Namen deiner Wahl, und du kannst dich dort ausblenden. Für die Prozente im Rad zählen wir außerdem, welche Felder richtig waren. Mit Konto speichern wir außerdem deine E-Mail-Adresse und deine Ergebnisse. Du kannst es jederzeit selbst löschen."}}]}]}</script>
 <!-- /SEO -->
 <script>/* old address and Firebase's second address → the main one; invite links, the running game and the cards already seen come along */
 (function(h){if(!/^eliasvogtenhuber\.github\.io$|\.firebaseapp\.com$/.test(h))return;var m=location.hash;try{if(!m){var o={},k,v;for(k of ['clever11.state.v1','clever11.seen.v1'])if(v=localStorage.getItem(k))o[k]=JSON.parse(v);if(Object.keys(o).length)m='#alt='+encodeURIComponent(JSON.stringify(o))}}catch(e){}
@@ -101,6 +101,7 @@ main{max-width:1180px;margin:auto;padding:0 16px 48px}
 .dot{width:14px;height:14px;border-radius:50%;flex:none;background:var(--pc)}
 input{font:700 16px Nunito,system-ui,sans-serif;color:var(--ink);background:var(--field);border:2px solid var(--line);border-radius:12px;padding:10px 12px;min-height:44px;width:100%}
 .chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.lvs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;width:min(100%,430px)}.lvs .chip{display:grid;gap:1px;align-content:center;justify-items:center;padding:6px 0;line-height:1.15;font-size:clamp(14px,4vw,16px)}.lvs small{font-weight:600;opacity:.75;font-size:13px}
 .chip{min-width:46px;min-height:44px;border-radius:12px;border:2px solid var(--line);background:none;color:var(--ink);font-weight:800}
 #tCustom{width:84px}
 .sub{display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:space-between;align-items:center;color:var(--soft);font-size:14px}
@@ -142,6 +143,14 @@ input{font:700 16px Nunito,system-ui,sans-serif;color:var(--ink);background:var(
 .sl.open:focus-visible{stroke:#fff;stroke-width:2.5}
 .sl.ok,.sl.bad,.sl.void{filter:saturate(.3) brightness(1.18)}
 .sl.rev{filter:saturate(.6) brightness(1.1)}
+.pct .sl{filter:none;fill-opacity:.3}.pct .wsvg{background:radial-gradient(#fff 69%,transparent 70%)}
+.fill{pointer-events:none}.grow .fill{animation:fillup .9s cubic-bezier(.2,.7,.2,1) calc(var(--k)*70ms - var(--el,0ms)) backwards}
+.edges{fill:none;stroke:var(--bg);stroke-width:1.3;pointer-events:none}.pct .lab{width:16.4%}.pct .lab .lt{font-size:max(8.5px,.86em)!important}
+@keyframes fillup{from{transform:scale(var(--s))}}
+.pcn{position:absolute;transform:translate(-50%,-50%);font:800 1em/1 var(--head);color:#17172b;background:#fff;border-radius:999px;padding:.22em .45em;box-shadow:0 1px 3px rgba(0,0,0,.3);white-space:nowrap;pointer-events:none}
+.pcnote{margin:10px auto 0;max-width:44ch;text-align:center;font-size:15px;line-height:1.35}
+.pcr{display:flex;align-items:center;gap:8px}.pcr i{flex:none;width:64px;height:7px;border-radius:9px;background:linear-gradient(90deg,var(--ok) var(--p),var(--line) 0)}
+@media(prefers-reduced-motion:reduce){.grow .fill{animation:none}}
 .hubbg{fill:var(--hub)}
 .lab{position:absolute;transform:translate(-50%,-50%);width:19.5%;text-align:center;pointer-events:none;color:#17172b;display:flex;flex-direction:column;align-items:center;gap:.2em;line-height:1.08;font-weight:800}
 .lt{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;hyphens:auto;overflow-wrap:anywhere}
@@ -275,7 +284,7 @@ figcaption{font-size:13px;color:var(--soft);margin-top:4px}
 .sumb{margin-top:10px}.setdlg{display:grid;gap:16px;margin:12px 0}.setdlg input[type=number]{width:84px}
 .turnbar{margin:-16px -20px 14px;padding:9px 20px;border-radius:22px 22px 0 0;background:color-mix(in oklab,var(--pc) 88%,#000);color:#fff;font:800 22px/1.2 var(--head);overflow-wrap:anywhere}
 .turnbar span{font-size:.8em;margin-right:.15em}.turnbar.me{font-size:27px}
-.wheel.turn .hubbg{fill:color-mix(in oklab,var(--pc) 88%,#000)}.wheel.turn .hub,.wheel.turn .hn{color:#fff}.wheel.turn .hubbtn{background:#fff;color:#15173a}
+.wheel.turn .hn::before{content:"";display:inline-block;width:.62em;height:.62em;border-radius:50%;background:var(--pc);margin-right:.35em;vertical-align:.02em}
 body.myturn::after{content:"";position:fixed;inset:0;border:5px solid var(--turn);pointer-events:none;z-index:40}
 #news{position:fixed;inset:64px 0 auto;z-index:70;display:grid;justify-items:center;gap:8px;padding:0 14px;pointer-events:none}
 .flash{display:flex;align-items:center;gap:14px;max-width:100%;padding:12px 22px 12px 18px;border-radius:20px;border:3px solid #fff;background:color-mix(in oklab,var(--pc) 88%,#000);color:#fff;box-shadow:0 12px 34px rgba(0,0,0,.45);animation:flashout .3s 3.3s both}
@@ -365,7 +374,7 @@ nav button.ava:hover{background:#ffe066}
 .status .good{color:#8ce99a}.status .neg{color:#ffc9c9}
 /* daily result */
 .dres{display:grid;gap:20px;justify-items:center}
-.dres .wheelwrap{grid-area:auto;width:100%}.dres .wheel{width:min(92vw,60vh,560px)}
+.dres .wheelwrap{grid-area:auto;width:100%;flex-direction:column;align-items:center}.dres .wheel{width:min(92vw,60vh,560px)}
 .dside{display:grid;gap:14px;width:min(100%,440px);align-content:center}
 .dside .hdate{margin:0}.nextin{margin:0;font-weight:800}
 .squares{display:flex;gap:6px;margin:0}.squares i{flex:1;aspect-ratio:1;max-width:34px;border-radius:7px;background:rgba(255,255,255,.28)}
@@ -470,7 +479,7 @@ a.ghost{display:grid;place-items:center;text-decoration:none}
     <div><h3>Online mit Freunden</h3><p>Erstelle einen Raum und verschicke den Code oder Link. Alle spielen auf dem eigenen Gerät, auch wenn ihr nicht am selben Ort seid.</p></div>
     <div><h3>Tages-Challenge</h3><p>Jeden Tag gibt es eine neue Karte, für alle dieselbe. Du hast einen Versuch und fünfeinhalb Minuten Zeit. Danach siehst du alle Lösungen und deinen Platz in der Rangliste.</p></div>
   </div>
-  <h3>453 Fragen in 21 Kategorien</h3>
+  <h3>1000 Fragen in 21 Kategorien</h3>
   <p>Länder, Geschichte, Filme, Musik, Sport, Tiere, Weltall, Technik, Essen und mehr: Spielt alles bunt gemischt oder wählt eure Lieblingskategorien. Im Partymodus denkt ihr euch die Antworten selbst aus, und die Runde stimmt ab, ob sie zählen. Das alles in sechs Sprachen.</p>
   <h2>Häufige Fragen</h2>
   <details><summary>Was kostet Clever11?</summary><p>Nichts. Clever11 ist kostenlos und ohne Werbung. Du brauchst weder eine Anmeldung noch eine App, auch nicht für die Rangliste. Mit einem kostenlosen Konto hast du deine Statistik auf jedem Gerät.</p></details>
@@ -478,7 +487,7 @@ a.ghost{display:grid;place-items:center;text-decoration:none}
   <details><summary>Zählen Tippfehler als falsch?</summary><p>Kleine Tippfehler werden verziehen, Groß- und Kleinschreibung ist egal. Auch gängige andere Namen und englische Antworten zählen.</p></details>
   <details><summary>Wie viele Personen können mitspielen?</summary><p>Die Tages-Challenge spielst du allein. Mit Freunden spielt ihr zu zweit bis zu acht, an einem Gerät oder online mit einem Code oder Link.</p></details>
   <details><summary>Auf welchen Geräten läuft das Quiz?</summary><p>Im Browser auf Handy, Tablet und Computer. Installieren musst du nichts.</p></details>
-  <details><summary>Was wird über mich gespeichert?</summary><p>Ohne Konto liegt deine Statistik nur auf deinem Gerät. In der Rangliste stehen Punkte und Zeit deiner Tages-Challenge unter einer Zufallsnummer oder einem Namen deiner Wahl, und du kannst dich dort ausblenden. Mit Konto speichern wir außerdem deine E-Mail-Adresse und deine Ergebnisse. Du kannst es jederzeit selbst löschen.</p></details>
+  <details><summary>Was wird über mich gespeichert?</summary><p>Ohne Konto liegt deine Statistik nur auf deinem Gerät. In der Rangliste stehen Punkte und Zeit deiner Tages-Challenge unter einer Zufallsnummer oder einem Namen deiner Wahl, und du kannst dich dort ausblenden. Für die Prozente im Rad zählen wir außerdem, welche Felder richtig waren. Mit Konto speichern wir außerdem deine E-Mail-Adresse und deine Ergebnisse. Du kannst es jederzeit selbst löschen.</p></details>
   <p class="alt"><a href="en/" hreflang="en" lang="en">English</a> · <a href="es/" hreflang="es" lang="es">Español</a> · <a href="fr/" hreflang="fr" lang="fr">Français</a> · <a href="it/" hreflang="it" lang="it">Italiano</a> · <a href="pt/" hreflang="pt" lang="pt">Português</a> · <a href="datenschutz.html">Datenschutz und Impressum</a></p>
 </section>
 <!-- /ABOUT -->
@@ -490,13 +499,17 @@ a.ghost{display:grid;place-items:center;text-decoration:none}
 <script src="cards-text2b.js?v=3"></script>
 <script src="cards-text2c.js?v=3"></script>
 <script src="cards-new3.js?v=1"></script>
-<script src="cats.js?v=1"></script>
+<script src="cards-4a.js?v=1"></script>
+<script src="cards-4b.js?v=1"></script>
+<script src="cards-4c.js?v=1"></script>
+<script src="cats.js?v=2"></script>
+<script src="cats-2.js?v=1"></script>
 <script src="party.js?v=1"></script>
-<script src="words.js?v=1"></script>
+<script src="words.js?v=2"></script>
 <script src="credits.js?v=2"></script>
-<script src="match.js?v=5"></script>
+<script src="match.js?v=6"></script>
 <script src="net.js?v=1"></script>
-<script src="account.js?v=2"></script>
-<script src="app.js?v=32"></script>
+<script src="account.js?v=3"></script>
+<script src="app.js?v=33"></script>
 </body>
 </html>

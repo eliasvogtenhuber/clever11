@@ -9,6 +9,8 @@ service cloud.firestore {
     function me(uid) { return request.auth != null && request.auth.uid == uid; }
     function guest() { return request.auth.token.firebase.sign_in_provider == 'anonymous'; }
     function okName(n) { return n is string && n.size() >= 1 && n.size() <= 18 && n.matches('[^\\s\\p{C}](.*[^\\s\\p{C}])?') && !n.matches('(?s).*[\\p{C}].*'); }
+    /* which of the answers 0 to 10 were right, plus 11 as a mark: as many as there are points, none twice (older versions of the page don't send it) */
+    function okRight(d) { return !('r' in d) || (d.r is list && d.r.size() == d.score + 1 && d.r.toSet().size() == d.r.size() && 11 in d.r && d.r.hasOnly([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11])); }
     function midnight(day) { return timestamp.date(int(day[0:4]), int(day[5:7]), int(day[8:10])); } // in UTC
     /* the German day starts 1 h (winter) or 2 h (summer) before midnight UTC; an attempt started just before the end may run 5:30 more */
     function running(day) {
@@ -30,11 +32,12 @@ service cloud.firestore {
     match /days/{day}/results/{uid} {
       allow read: if true;
       allow create: if me(uid) && running(day)
-        && request.resource.data.keys().hasOnly(['name', 'score', 'ms', 'p', 'at'])
+        && request.resource.data.keys().hasOnly(['name', 'score', 'ms', 'p', 'at', 'r'])
         && okName(request.resource.data.name)
         && request.resource.data.score is int && request.resource.data.score >= 0 && request.resource.data.score <= 11
         && request.resource.data.ms is int && request.resource.data.ms >= 5000 && request.resource.data.ms <= 330000
         && request.resource.data.p == request.resource.data.score * 1000000 - request.resource.data.ms
+        && okRight(request.resource.data)
         && request.resource.data.at == request.time;
       allow update: if me(uid)
         && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name'])

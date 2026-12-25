@@ -1,0 +1,368 @@
+T animal-clue-1 | Welches Tier ist gemeint?|Which animal is it?|¿Qué animal es?|De quel animal s’agit-il ?|Di quale animale si tratta?|Que animal é?
+Baut Dämme und fällt Bäume|Builds dams and fells trees|Construye presas y tala árboles|Construit des barrages et abat des arbres|Costruisce dighe e abbatte alberi|Constrói represas e derruba árvores == Beaver
+Größte Raubkatze Amerikas|Largest cat in the Americas|El mayor felino de América|Le plus grand félin d’Amérique|Il più grande felino d’America|O maior felino das Américas == Jaguar|Jaguar|Jaguar|Jaguar|Giaguaro|Onça-pintada ; pt:Jaguar ; pt:Onça
+Trägt einen Panzer und rollt sich zur Kugel|Wears armour and rolls into a ball|Lleva coraza y se hace una bola|Porte une carapace et se roule en boule|Ha una corazza e si appallottola|Tem carapaça e se enrola como uma bola == Armadillo
+Zieht zu Hunderttausenden durch die Serengeti|Migrates across the Serengeti in huge herds|Cruza el Serengueti en manadas enormes|Migre en immenses troupeaux dans le Serengeti|Migra in mandrie enormi nel Serengeti|Migra em enormes manadas pelo Serengeti == Gnu|Wildebeest|Ñu|Gnou|Gnu|Gnu ; ~ Gnu
+Schwarz-weiß, verspritzt zur Abwehr ein übles Sekret|Black and white, sprays a foul liquid in defence|Negro y blanco, se defiende con un líquido apestoso|Noir et blanc, se défend avec un liquide infect|Bianco e nero, si difende con un liquido puzzolente|Preto e branco, defende-se com um líquido fedorento == Stinktier|Skunk|Mofeta|Mouffette|Moffetta|Gambá ; Skunk ; fr:Moufette ; pt:Cangambá ; es:Zorrillo ; pt:Jaritataca
+Klingt nachts, als würde es lachen|Its call sounds like laughter|Su grito parece una risa|Son cri ressemble à un rire|Il suo verso sembra una risata|Seu grito parece uma risada == Hyena
+Wird wegen seines Horns gewildert|Poached for its horn|Cazado furtivamente por su cuerno|Braconné pour sa corne|Cacciato di frodo per il suo corno|Caçado ilegalmente pelo chifre == Rhinoceros
+Blind, faltig, lebt in Kolonien unter der Erde|Blind, wrinkly, lives in underground colonies|Ciega, arrugada, vive en colonias bajo tierra|Aveugle, ridé, vit en colonies sous terre|Cieco, rugoso, vive in colonie sotterranee|Cego, enrugado, vive em colônias subterrâneas == Nacktmull|Naked mole-rat|Rata topo desnuda|Rat-taupe nu|Eterocefalo glabro|Rato-toupeira-pelado ; Nacktmulle ; es:Rata topo ; it:Talpa senza pelo ; it:Ratto talpa nudo ; pt:Rato-toupeira
+Stellt sich bei Gefahr tot|Plays dead when in danger|Se hace el muerto ante el peligro|Fait le mort en cas de danger|Si finge morto in caso di pericolo|Finge-se de morto quando há perigo == Opossum|Opossum|Zarigüeya|Opossum|Opossum|Gambá ; Possum ; Beutelratte ; fr:Sarigue ; pt:Sariguê
+Steht oft aufrecht Wache, bekannt durch Timon|Stands guard upright, known from Timon|Hace guardia de pie, como Timón|Monte la garde debout, comme Timon|Fa la guardia in piedi, come Timon|Fica de guarda em pé, como Timão == Erdmännchen|Meerkat|Suricata|Suricate|Suricato|Suricato ; ~ Suricate ; pt:Suricata
+Punxsutawney Phil ist eines|Punxsutawney Phil is one|Punxsutawney Phil es una|Punxsutawney Phil en est une|Punxsutawney Phil è una di loro|Punxsutawney Phil é uma == Murmeltier|Groundhog|Marmota|Marmotte|Marmotta|Marmota ; Waldmurmeltier ~ Marmot ; ~ Woodchuck
+
+T animal-clue-2 | Welches Tier ist gemeint?|Which animal is it?|¿Qué animal es?|De quel animal s’agit-il ?|Di quale animale si tratta?|Que animal é?
+Schnellstes Landtier|Fastest land animal|El animal terrestre más rápido|L’animal terrestre le plus rapide|L’animale terrestre più veloce|O animal terrestre mais rápido == Cheetah
+Kreuzung aus Eselhengst und Pferdestute|Offspring of a male donkey and a mare|Cría de burro y yegua|Petit d’un âne et d’une jument|Figlio di un asino e di una cavalla|Filhote de jumento e égua == Maultier|Mule|Mula|Mule|Mulo|Mula ; Muli ; fr:Mulet
+Plündert nachts Mülltonnen und trägt eine Maske|Raids dustbins at night and wears a mask|Asalta la basura de noche y lleva antifaz|Pille les poubelles la nuit et porte un masque|Saccheggia i bidoni di notte e ha una maschera|Revira o lixo à noite e usa máscara == Waschbär|Raccoon|Mapache|Raton laveur|Procione|Guaxinim ; pt:Mão-pelada
+Nächster Verwandter des Menschen neben dem Bonobo|Closest relative of humans besides the bonobo|El pariente más cercano del humano junto al bonobo|Plus proche parent de l’homme avec le bonobo|Il parente più stretto dell’uomo con il bonobo|O parente mais próximo do ser humano, com o bonobo == Chimpanzee
+Größtes Tier, das je gelebt hat|Largest animal that ever lived|El animal más grande de la historia|Le plus grand animal de tous les temps|Il più grande animale mai esistito|O maior animal que já existiu == Blue whale
+Trägt ein Geweih und zieht Weihnachtsschlitten|Has antlers and pulls Santa’s sleigh|Tiene cuernos y tira del trineo de Papá Noel|Porte des bois et tire le traîneau du père Noël|Ha le corna e tira la slitta di Babbo Natale|Tem galhada e puxa o trenó do Papai Noel == Reindeer
+Rotgesichtiger Affe, badet in Japan in heißen Quellen|Red-faced monkey that bathes in hot springs in Japan|Mono de cara roja que se baña en aguas termales|Singe à face rouge qui se baigne en sources chaudes|Scimmia dal viso rosso che fa il bagno alle terme|De cara vermelha, banha-se em fontes termais no Japão == Makak|Macaque|Macaco|Macaque|Macaco|Macaco ; Japanmakak ~ Japanese macaque ; Schneeaffe ~ Snow monkey ; es:Macaco japonés
+Roter Menschenaffe von Borneo|Red great ape of Borneo|Gran simio rojo de Borneo|Grand singe roux de Bornéo|Grande scimmia rossa del Borneo|Grande primata ruivo de Bornéu == Orangutan
+Furchtloser Räuber von Bienenstöcken|Fearless raider of beehives|Ladrón temerario de colmenas|Pilleur de ruches sans peur|Impavido ladro di alveari|Destemido ladrão de colmeias == Honigdachs|Honey badger|Tejón melero|Ratel|Tasso del miele|Texugo-do-mel ; Ratel ; ~ Badger ; Dachs
+Größter lebender Hirsch|Largest living deer|El mayor ciervo vivo|Le plus grand cervidé vivant|Il più grande cervo vivente|O maior cervo vivo == Moose
+Pumbaa aus „Der König der Löwen“ ist eines|Pumbaa from “The Lion King” is one|Pumba, de «El rey león», es uno|Pumbaa, dans « Le Roi lion », en est un|Pumbaa del «Re Leone» è uno di loro|Pumba, de “O Rei Leão”, é um == Warzenschwein|Warthog|Facóquero|Phacochère|Facocero|Javali-africano ; es:Facócero ; pt:Facochero ; pt:Facócero
+
+T sea-animals | Welches Meeres- bzw. Wassertier ist gemeint?|Which sea or water animal is it?|¿Qué animal acuático es?|De quel animal aquatique s’agit-il ?|Di quale animale acquatico si tratta?|Que animal aquático é?
+Schwarz-weißer Jäger, bekannt durch „Free Willy“|Black-and-white hunter from “Free Willy”|Cazador blanco y negro de «Liberad a Willy»|Chasseur noir et blanc de « Sauvez Willy »|Predatore bianco e nero di «Free Willy»|Caçador preto e branco de “Free Willy” == Schwertwal|Orca|Orca|Orque|Orca|Orca ; Orca ~ Killer whale ; Killerwal ; Schwertwale
+„Einhorn der Meere“|“Unicorn of the sea”|El «unicornio del mar»|La « licorne des mers »|L’«unicorno del mare»|O “unicórnio do mar” == Narwal|Narwhal|Narval|Narval|Narvalo|Narval
+Friedlicher Riese, Vorbild der Meerjungfrauen|Gentle giant once taken for a mermaid|Gigante manso, confundido con sirenas|Doux géant, jadis pris pour une sirène|Gigante mite scambiato per una sirena|Gigante manso, confundido com sereias == Seekuh|Manatee|Manatí|Lamantin|Lamantino|Peixe-boi ; Manati ~ Sea cow ; Dugong ; fr:Vache de mer ; it:Mucca di mare ; es:Vaca marina ; es:Dugongo ; it:Dugongo
+Lähmt Beute mit 600 Volt, lebt im Amazonas|Stuns prey with 600 volts in the Amazon|Aturde a sus presas con 600 voltios en el Amazonas|Assomme ses proies avec 600 volts en Amazonie|Stordisce le prede con 600 volt in Amazzonia|Atordoa presas com 600 volts na Amazônia == Zitteraal|Electric eel|Anguila eléctrica|Anguille électrique|Anguilla elettrica|Poraquê ; pt:Enguia elétrica ; ~ Eel ; Aal
+Schwimmt zum Laichen flussaufwärts|Swims upriver to spawn|Remonta los ríos para desovar|Remonte les rivières pour frayer|Risale i fiumi per riprodursi|Sobe os rios para desovar == Lachs|Salmon|Salmón|Saumon|Salmone|Salmão
+Giftige Delikatesse in Japan (Fugu)|Poisonous delicacy in Japan (fugu)|Manjar venenoso de Japón (fugu)|Mets toxique du Japon (fugu)|Prelibatezza velenosa in Giappone (fugu)|Iguaria venenosa do Japão (fugu) == Kugelfisch|Pufferfish|Pez globo|Poisson-globe|Pesce palla|Baiacu ; ~ Blowfish ; fr:Fugu ; pt:Peixe-balão
+Besteht fast nur aus Wasser und hat Nesselfäden|Almost all water, with stinging tentacles|Es casi todo agua y tiene tentáculos urticantes|Presque que de l’eau, avec des tentacules urticants|È quasi tutta acqua e ha tentacoli urticanti|Tem 95% de líquido e tentáculos que queimam == Jellyfish
+Wohnt in fremden Schneckenhäusern|Lives in empty snail shells|Vive en conchas ajenas|Vit dans des coquilles vides|Vive in conchiglie vuote|Vive em conchas vazias == Einsiedlerkrebs|Hermit crab|Cangrejo ermitaño|Bernard-l’ermite|Paguro|Caranguejo-eremita ; Krebs ~ Crab ; es:Ermitaño ; it:Bernardo l’eremita ; pt:Bernardo-eremita ; pt:Paguro ; pt:Caranguejo-ermitão
+Kopf in Form eines Werkzeugs|Shark with a tool-shaped head|Tiburón con cabeza de herramienta|Requin à tête en forme d’outil|Squalo con la testa a forma di attrezzo|Tubarão com cabeça em forma de ferramenta == Hammerhai|Hammerhead shark|Tiburón martillo|Requin-marteau|Squalo martello|Tubarão-martelo ; ~ Hammerhead ; it:Pesce martello
+Kann verlorene Arme nachwachsen lassen und hat meist fünf|Usually has five arms and can regrow them|Suele tener cinco brazos y los regenera|A souvent cinq bras et les fait repousser|Di solito ha cinque braccia e le rigenera|Costuma ter cinco braços e os regenera == Seestern|Starfish|Estrella de mar|Étoile de mer|Stella marina|Estrela-do-mar ; ~ Sea star
+Baut Riffe und stirbt bei „Bleiche“|Builds reefs and suffers from bleaching|Construye arrecifes y sufre blanqueo|Construit des récifs et souffre du blanchissement|Costruisce barriere e soffre di sbiancamento|Constrói recifes e sofre branqueamento == Koralle|Coral|Coral|Corail|Corallo|Coral ; Korallen ~ Corals ; it:Coralli ; fr:Coraux ; es:Corales ; pt:Corais
+
+T small-animals | Welches kleine Tier ist gemeint?|Which small creature is it?|¿Qué animalito es?|De quelle petite bête s’agit-il ?|Di quale animaletto si tratta?|Que bichinho é?
+Überträgt Borreliose|Spreads Lyme disease|Transmite la enfermedad de Lyme|Transmet la maladie de Lyme|Trasmette la malattia di Lyme|Transmite a doença de Lyme == Zecke|Tick|Garrapata|Tique|Zecca|Carrapato ; Holzbock
+Überträgt Malaria|Spreads malaria|Transmite la malaria|Transmet le paludisme|Trasmette la malaria|Transmite a malária == Mücke|Mosquito|Mosquito|Moustique|Zanzara|Mosquito ; Stechmücke ; Gelse ; Moskito ; Anophelesmücke ~ Anopheles ; fr:Anophèle ; it:Anofele ; pt:Pernilongo ; es:Zancudo
+Leuchtet in Sommernächten|Glows on summer nights|Brilla en las noches de verano|Brille les nuits d’été|Brilla nelle notti d’estate|Brilha nas noites de verão == Glühwürmchen|Firefly|Luciérnaga|Luciole|Lucciola|Vaga-lume ; Leuchtkäfer ~ Glow-worm ; pt:Pirilampo ; fr:Ver luisant
+Roter Glücksbringer mit schwarzen Punkten|Red lucky charm with black dots|Amuleto rojo con puntos negros|Porte-bonheur rouge à points noirs|Portafortuna rosso a puntini neri|Amuleto vermelho com pintas pretas == Marienkäfer|Ladybird|Mariquita|Coccinelle|Coccinella|Joaninha ; ~ Ladybug
+Springt weit und trinkt das Blut von Haustieren|Jumps far and drinks pets’ blood|Salta lejos y chupa sangre de las mascotas|Saute loin et suce le sang des animaux|Salta lontano e succhia sangue agli animali|Salta longe e suga sangue dos animais == Floh|Flea|Pulga|Puce|Pulce|Pulga
+Frisst Holz und baut meterhohe Hügel|Eats wood and builds tall mounds|Come madera y construye montículos altos|Mange du bois et bâtit de hauts monticules|Mangia il legno e costruisce alti cumuli|Come madeira e constrói montes altos == Termite|Termite|Termita|Termite|Termite|Cupim ; pt:Térmita
+Lockert als „Gärtner“ den Boden|Loosens the soil like a gardener|Airea la tierra del jardín|Aère le sol du jardin|Smuove la terra del giardino|Areja a terra do jardim == Regenwurm|Earthworm|Lombriz|Ver de terre|Lombrico|Minhoca ; Wurm ~ Worm ; fr:Lombric
+Frisst Löcher in Wollpullover|Eats holes in woollen jumpers|Hace agujeros en los jerséis de lana|Fait des trous dans les pulls en laine|Fa buchi nei maglioni di lana|Faz furos nos casacos de lã == Motte|Moth|Polilla|Mite|Tarma|Traça ; Kleidermotte ~ Clothes moth ; it:Tarme ; it:Tignola ; fr:Mites
+Fliegt wie ein Hubschrauber über Teiche|Hovers over ponds like a helicopter|Vuela sobre estanques como un helicóptero|Vole au-dessus des étangs comme un hélicoptère|Vola sugli stagni come un elicottero|Voa sobre lagoas como um helicóptero == Libelle|Dragonfly|Libélula|Libellule|Libellula|Libélula
+Spinne, deren Weibchen das Männchen fressen soll|Spider whose female is said to eat the male|Araña cuya hembra se comería al macho|Araignée dont la femelle mangerait le mâle|Ragno la cui femmina mangerebbe il maschio|Aranha cuja fêmea comeria o macho == Schwarze Witwe|Black widow|Viuda negra|Veuve noire|Vedova nera|Viúva-negra
+Biblische Plage, die in Schwärmen Felder kahl frisst|Biblical plague that strips fields in swarms|Plaga bíblica que arrasa campos en enjambres|Fléau biblique qui ravage les champs en essaims|Piaga biblica che divora i campi in sciami|Praga bíblica que devora plantações em nuvens == Heuschrecke|Locust|Langosta|Criquet|Locusta|Gafanhoto ; ~ Grasshopper ; Heuschrecken ~ Locusts ; Wanderheuschrecke ; fr:Sauterelle ; it:Cavalletta ; es:Saltamontes
+
+T bird-clue | Welcher Vogel ist gemeint?|Which bird is it?|¿Qué ave es?|De quel oiseau s’agit-il ?|Di quale uccello si tratta?|Que ave é?
+Größter Vogel der Welt|Largest bird in the world|El ave más grande del mundo|Le plus grand oiseau du monde|L’uccello più grande del mondo|A maior ave do mundo == Ostrich
+Australien verlor 1932 einen „Krieg“ gegen ihn|Australia lost a “war” against it in 1932|Australia perdió una «guerra» contra él en 1932|L’Australie perdit une « guerre » contre lui en 1932|Nel 1932 l’Australia perse una «guerra» contro di lui|A Austrália perdeu uma “guerra” contra ele em 1932 == Emu|Emu|Emú|Émeu|Emù|Emu ; fr:Emeu
+Großer Kehlsack zum Fischen|Big throat pouch for fishing|Gran bolsa en el pico para pescar|Grande poche sous le bec pour pêcher|Grande sacca sotto il becco per pescare|Grande bolsa no bico para pescar == Pelikan|Pelican|Pelícano|Pélican|Pellicano|Pelicano
+Riesiger bunter Schnabel, Regenwald Südamerikas|Huge colourful bill, South American rainforest|Enorme pico de colores, selva sudamericana|Énorme bec coloré, forêt sud-américaine|Enorme becco colorato, foresta sudamericana|Enorme bico colorido, floresta sul-americana == Tukan|Toucan|Tucán|Toucan|Tucano|Tucano
+Flugunfähiges Wappentier Neuseelands|Flightless symbol of New Zealand|Símbolo no volador de Nueva Zelanda|Symbole néo-zélandais qui ne vole pas|Simbolo della Nuova Zelanda che non vola|Símbolo da Nova Zelândia que não voa == Kiwi|Kiwi|Kiwi|Kiwi|Kiwi|Kiwi
+Singt im Dunkeln am schönsten, auch bei Romeo und Julia|Sings best in the dark, also for Romeo and Juliet|Canta mejor a oscuras, también para Romeo y Julieta|Chante au mieux dans le noir, aussi pour Roméo|Canta meglio al buio, anche per Romeo e Giulietta|Canta melhor no escuro, também para Romeu e Julieta == Nachtigall|Nightingale|Ruiseñor|Rossignol|Usignolo|Rouxinol
+„Eine macht noch keinen Sommer“|One of them does not make a summer|Una sola no hace verano|Une seule ne fait pas le printemps|Una sola non fa primavera|Uma só não faz verão == Swallow
+Schwarz-weiß mit buntem Schnabel, brütet auf Island|Black and white with a colourful bill, nests in Iceland|Blanco y negro con pico de colores, anida en Islandia|Noir et blanc au bec coloré, niche en Islande|Bianco e nero col becco colorato, nidifica in Islanda|Preto e branco com bico colorido, faz ninho na Islândia == Papageitaucher|Puffin|Frailecillo|Macareux|Pulcinella di mare|Papagaio-do-mar ; fr:Macareux moine ; Papageientaucher
+Wappentier der USA|National bird of the USA|Ave nacional de EE. UU.|Emblème des États-Unis|Simbolo degli Stati Uniti|Ave-símbolo dos EUA == Weißkopfseeadler|Bald eagle|Águila calva|Pygargue à tête blanche|Aquila di mare testabianca|Águia-careca ; Adler ~ Eagle ; Seeadler ; es:Águila ; fr:Aigle ; it:Aquila ; pt:Águia ; it:Aquila calva ; fr:Aigle à tête blanche
+Größter Pinguin, brütet im antarktischen Winter|Largest penguin, breeds in the Antarctic winter|El pingüino más grande, cría en el invierno antártico|Le plus grand manchot, niche en hiver antarctique|Il pinguino più grande, cova nell’inverno antartico|O maior pinguim, choca no inverno antártico == Kaiserpinguin|Emperor penguin|Pingüino emperador|Manchot empereur|Pinguino imperatore|Pinguim-imperador ; ~ Emperor
+Greift am Strand gern nach Pommes|Steals chips at the seaside|Roba patatas fritas en la playa|Vole des frites au bord de la mer|Ruba patatine in riva al mare|Rouba batatas fritas na praia == Möwe|Seagull|Gaviota|Mouette|Gabbiano|Gaivota ; ~ Gull ; fr:Goéland ; Silbermöwe
+
+T prehistoric | Urzeit: Welches Tier ist gemeint?|Prehistoric times: which animal is it?|Prehistoria: ¿qué animal es?|Préhistoire : de quel animal s’agit-il ?|Preistoria: di quale animale si tratta?|Pré-história: que animal é?
+Riesiger Räuber mit winzigen Armen|Huge predator with tiny arms|Enorme depredador de brazos diminutos|Énorme prédateur aux bras minuscules|Enorme predatore con braccia minuscole|Enorme predador de braços minúsculos == Tyrannosaurus rex|Tyrannosaurus rex|Tyrannosaurus rex|Tyrannosaurus rex|Tyrannosaurus rex|Tyrannosaurus rex ; T. rex ; Tyrannosaurus ; Tyrannosaurier ; es:Tiranosaurio ; fr:Tyrannosaure ; it:Tirannosauro ; pt:Tiranossauro ; Trex
+Pflanzenfresser mit drei Hörnern|Plant-eater with three horns|Herbívoro de tres cuernos|Herbivore à trois cornes|Erbivoro con tre corna|Herbívoro de três chifres == Triceratops|Triceratops|Triceratops|Tricératops|Triceratopo|Tricerátopo ; it:Triceratops ; es:Tricerátops ; pt:Triceratops
+Knochenplatten auf dem Rücken|Bony plates along its back|Placas óseas en el lomo|Plaques osseuses sur le dos|Placche ossee sul dorso|Placas ósseas nas costas == Stegosaurus|Stegosaurus|Estegosaurio|Stégosaure|Stegosauro|Estegossauro ; Stegosaurier
+Jagt im Film „Jurassic Park“ Kinder in der Küche|Hunts children in the kitchen in “Jurassic Park”|Acecha a los niños en la cocina en «Parque Jurásico»|Traque les enfants dans la cuisine de « Jurassic Park »|Caccia i bambini in cucina in «Jurassic Park»|Caça as crianças na cozinha em “Jurassic Park” == Velociraptor|Velociraptor|Velociraptor|Vélociraptor|Velociraptor|Velociraptor ; Raptor
+Zotteliger Elefant der Eiszeit|Shaggy elephant of the Ice Age|Elefante lanudo de la Edad de Hielo|Éléphant laineux de l’ère glaciaire|Elefante lanoso dell’era glaciale|Elefante peludo da Era do Gelo == Mammut|Mammoth|Mamut|Mammouth|Mammut|Mamute ; Wollhaarmammut ~ Woolly mammoth
+Raubkatze mit riesigen Eckzähnen|Big cat with huge canine teeth|Felino de colmillos enormes|Félin aux canines géantes|Felino dai canini enormi|Felino de caninos enormes == Säbelzahntiger|Sabre-toothed cat|Tigre dientes de sable|Tigre à dents de sabre|Tigre dai denti a sciabola|Tigre-dentes-de-sabre ; Säbelzahnkatze ~ Sabre-toothed tiger ; Smilodon ; ~ Saber-toothed tiger ; it:Smilodonte
+Flugunfähiger Vogel von Mauritius|Flightless bird from Mauritius|Ave no voladora de Mauricio|Oiseau de Maurice incapable de voler|Uccello di Mauritius incapace di volare|Ave de Maurício que não voava == Dodo|Dodo|Dodo|Dodo|Dodo|Dodô ; Dronte ; pt:Dodo
+Urvogel mit Zähnen und Federn|Early bird with teeth and feathers|Ave primitiva con dientes y plumas|Oiseau primitif à dents et à plumes|Uccello primitivo con denti e piume|Ave primitiva com dentes e penas == Archaeopteryx|Archaeopteryx|Archaeopteryx|Archéoptéryx|Archaeopteryx|Archaeopteryx ; Archäopteryx ; es:Arqueoptérix ; it:Archeopterige ; pt:Arqueópterix
+Riesenhai mit handgroßen Zähnen|Giant shark with hand-sized teeth|Tiburón gigante de dientes como manos|Requin géant aux dents grandes comme la main|Squalo gigante con denti grandi come una mano|Tubarão gigante com dentes do tamanho da mão == Megalodon|Megalodon|Megalodón|Mégalodon|Megalodonte|Megalodonte
+Dreilappiges Tier, häufiges Fossil|Three-lobed creature, a common fossil|Animal de tres lóbulos, fósil frecuente|Animal à trois lobes, fossile fréquent|Animale a tre lobi, fossile comune|Animal de três lobos, fóssil comum == Trilobit|Trilobite|Trilobite|Trilobite|Trilobite|Trilobita ; Trilobiten ~ Trilobites ; es:Trilobites
+Spiralförmige Schale, häufig auf Alpensteinen zu finden|Spiral shell found as a fossil in the Alps|Concha en espiral, fósil en los Alpes|Coquille en spirale, fossile dans les Alpes|Conchiglia a spirale, fossile nelle Alpi|Concha em espiral, fóssil nos Alpes == Ammonit|Ammonite|Amonites|Ammonite|Ammonite|Amonite ; Ammoniten ~ Ammonites ; es:Amonite ; es:Ammonites
+
+T tree-clue | Welcher Baum ist gemeint?|Which tree is it?|¿Qué árbol es?|De quel arbre s’agit-il ?|Di quale albero si tratta?|Que árvore é?
+Weiße Rinde, typisch für Finnland|White bark, typical of Finland|Corteza blanca, típico de Finlandia|Écorce blanche, typique de Finlande|Corteccia bianca, tipica della Finlandia|Casca branca, típica da Finlândia == Birke|Birch|Abedul|Bouleau|Betulla|Bétula
+Gebuchtete Blätter, Früchte für Wildschweine|Bears acorns|Da bellotas|Porte des glands|Fa le ghiande|Dá bolotas == Eiche|Oak|Roble|Chêne|Quercia|Carvalho ; es:Encina
+Sein Blatt ist auf Kanadas Flagge|Its leaf is on Canada’s flag|Su hoja está en la bandera de Canadá|Sa feuille orne le drapeau canadien|La sua foglia è sulla bandiera del Canada|Sua folha está na bandeira do Canadá == Ahorn|Maple|Arce|Érable|Acero|Bordo ; Zuckerahorn ~ Sugar maple ; pt:Ácer
+Koalas leben von ihm|Koalas live on its leaves|Los koalas comen sus hojas|Les koalas se nourrissent de ses feuilles|I koala mangiano le sue foglie|Os coalas comem suas folhas == Eukalyptus|Eucalyptus|Eucalipto|Eucalyptus|Eucalipto|Eucalipto
+Dicker Stamm, in Afrika zu Hause, bedroht den Kleinen Prinzen|Thick-trunked “upside-down tree” of Africa|Árbol africano de tronco enorme, en «El principito»|Arbre africain au tronc énorme du « Petit Prince »|Albero africano dal tronco enorme del «Piccolo Principe»|Árvore africana de tronco enorme do “Pequeno Príncipe” == Baobab|Baobab|Baobab|Baobab|Baobab|Baobá ; Affenbrotbaum ; pt:Baobab
+Fächerförmige Blätter, „lebendes Fossil“ aus China|Fan-shaped leaves, “living fossil” from China|Hojas en abanico, «fósil viviente» de China|Feuilles en éventail, « fossile vivant » de Chine|Foglie a ventaglio, «fossile vivente» dalla Cina|Folhas em leque, “fóssil vivo” da China == Ginkgo|Ginkgo|Ginkgo|Ginkgo|Ginkgo|Ginkgo ; Ginko ; Gingko
+Nadelbaum, der im Herbst seine Nadeln verliert|Conifer that sheds its needles in autumn|Conífera que pierde las agujas en otoño|Conifère qui perd ses aiguilles en automne|Conifera che perde gli aghi in autunno|Conífera que perde as agulhas no outono == Lärche|Larch|Alerce|Mélèze|Larice|Lariço ; pt:Larício
+Lässt seine Zweige bis ins Wasser hängen|Its branches droop down to the water|Sus ramas cuelgan hasta el agua|Ses branches pendent jusqu’à l’eau|I suoi rami pendono fino all’acqua|Seus galhos pendem até a água == Trauerweide|Weeping willow|Sauce llorón|Saule pleureur|Salice piangente|Salgueiro-chorão ; Weide ~ Willow ; es:Sauce ; fr:Saule ; it:Salice ; pt:Salgueiro ; pt:Chorão
+Seine Frucht liefert Öl und steht für Athen und den Frieden|Its fruit gives oil, its branch stands for peace|Su fruto da aceite, su rama simboliza la paz|Son fruit donne de l’huile, son rameau symbolise la paix|Il suo frutto dà olio, il suo ramo è simbolo di pace|Seu fruto dá óleo, seu ramo simboliza a paz == Olivenbaum|Olive tree|Olivo|Olivier|Ulivo|Oliveira ; Olive ; Ölbaum ; it:Olivo
+Mediterrane Säule auf Friedhöfen und in der Toskana|Slim column of Tuscany and cemeteries|Columna verde de la Toscana y los cementerios|Colonne verte de Toscane et des cimetières|Colonna verde della Toscana e dei cimiteri|Coluna verde da Toscana e dos cemitérios == Zypresse|Cypress|Ciprés|Cyprès|Cipresso|Cipreste
+Süße Früchte in Oasen Nordafrikas|Sweet fruit in the oases of North Africa|Frutos dulces en los oasis del norte de África|Fruits sucrés des oasis d’Afrique du Nord|Frutti dolci nelle oasi del Nord Africa|Frutos doces nos oásis do norte da África == Dattelpalme|Date palm|Palmera datilera|Palmier dattier|Palma da datteri|Tamareira ; Palme ~ Palm ; es:Palmera ; fr:Palmier ; it:Palma ; pt:Palmeira ; fr:Dattier
+
+T flower-clue | Welche Pflanze ist gemeint?|Which plant is it?|¿Qué planta es?|De quelle plante s’agit-il ?|Di quale pianta si tratta?|Que planta é?
+Löste 1637 in Holland einen Börsencrash aus|Caused a market crash in Holland in 1637|Causó un crac en Holanda en 1637|Provoqua un krach en Hollande en 1637|Causò un crollo in borsa in Olanda nel 1637|Causou uma quebra na Holanda em 1637 == Tulpe|Tulip|Tulipán|Tulipe|Tulipano|Tulipa ; Tulpen ~ Tulips
+Alpenblume aus dem Musical „The Sound of Music“|Alpine flower in a “Sound of Music” song|Flor alpina de «Sonrisas y lágrimas»|Fleur des Alpes de « La Mélodie du bonheur »|Fiore di montagna di «Tutti insieme appassionatamente»|Flor dos Alpes de “A Noviça Rebelde” == Edelweiß|Edelweiss|Edelweiss|Edelweiss|Stella alpina|Edelvais ; it:Edelweiss ; pt:Edelweiss
+Liefert Opium|Source of opium|Da opio|Donne l’opium|Dà l’oppio|Dá ópio == Mohn|Poppy|Amapola|Pavot|Papavero|Papoula ; Schlafmohn ~ Opium poppy ; es:Adormidera ; fr:Coquelicot
+Wird zur Pusteblume|Turns into a fluffy seed head you blow on|Se sopla y vuelan sus semillas|On souffle dessus et ses graines s’envolent|Ci soffi sopra e volano i semi|Sopra-se e as sementes voam == Löwenzahn|Dandelion|Diente de león|Pissenlit|Dente di leone|Dente-de-leão ; it:Tarassaco ; it:Soffione ; fr:Dent-de-lion
+Lila Felder in der Provence|Purple fields in Provence|Campos violetas en la Provenza|Champs violets en Provence|Campi viola in Provenza|Campos roxos na Provença == Lavendel|Lavender|Lavanda|Lavande|Lavanda|Lavanda
+Riesige gelbe Blüte, mehrfach von van Gogh gemalt|Huge yellow bloom, painted many times by Van Gogh|Enorme flor amarilla, pintada varias veces por Van Gogh|Énorme fleur jaune, peinte plusieurs fois par Van Gogh|Enorme fiore giallo, dipinto più volte da Van Gogh|Enorme flor amarela, pintada várias vezes por Van Gogh == Sonnenblume|Sunflower|Girasol|Tournesol|Girasole|Girassol ; Sonnenblumen ~ Sunflowers
+Klappt zu, sobald ein Insekt ihre Härchen berührt|Shuts as soon as an insect touches its hairs|Se cierra en cuanto un insecto toca sus pelillos|Se referme dès qu’un insecte touche ses poils|Si chiude appena un insetto tocca i suoi peli|Fecha-se assim que um inseto toca seus pelos == Venusfliegenfalle|Venus flytrap|Venus atrapamoscas|Dionée attrape-mouche|Venere acchiappamosche|Vênus-papa-moscas ; ~ Venus fly trap ; Fliegenfalle ; Fleischfressende Pflanze ; es:Dionaea ; fr:Dionée ; it:Dionea ; pt:Dioneia ; es:Atrapamoscas ; it:Venere acchiappamosche
+Unter dieser Pflanze küsst man sich zu Weihnachten|People kiss under it at Christmas|Bajo ella se besan en Navidad|On s’embrasse dessous à Noël|Ci si bacia sotto a Natale|As pessoas se beijam sob ela no Natal == Mistel|Mistletoe|Muérdago|Gui|Vischio|Visco ; Mistelzweig
+Erste weiße Blüte des Jahres, oft schon im Januar|First white bloom of the year, often in January|Primera flor blanca del año, a menudo ya en enero|Première fleur blanche de l’année, souvent dès janvier|Primo fiore bianco dell’anno, spesso già a gennaio|Primeira flor branca do ano, muitas vezes em janeiro == Schneeglöckchen|Snowdrop|Campanilla de invierno|Perce-neige|Bucaneve|Galanto ; es:Galanto ; pt:Campânula-branca
+Heilige Seerose des Buddhismus|Sacred water plant of Buddhism|Planta acuática sagrada del budismo|Plante aquatique sacrée du bouddhisme|Pianta acquatica sacra del buddismo|Planta aquática sagrada do budismo == Lotus|Lotus|Loto|Lotus|Loto|Lótus ; Lotos ; Lotosblume ~ Lotus flower ; Lotusblume ; es:Flor de loto ; it:Fior di loto ; pt:Flor de lótus
+Wächst einen Meter am Tag, Futter der Pandas|Can grow a metre a day, food for pandas|Puede crecer un metro al día, comida de los pandas|Peut pousser d’un mètre par jour, repas des pandas|Può crescere un metro al giorno, cibo dei panda|Pode crescer um metro por dia, comida dos pandas == Bambus|Bamboo|Bambú|Bambou|Bambù|Bambu
+
+T breeds | Zu welchem Haus- bzw. Nutztier gehört die Rasse?|Which domestic animal is the breed?|¿De qué animal doméstico es la raza?|De quel animal domestique est-ce une race ?|Di quale animale domestico è una razza?|De que animal doméstico é a raça?
+Maine Coon == Cat
+Haflinger == Horse
+Merino == Schaf|Sheep|Oveja|Mouton|Pecora|Ovelha
+Mangalica|Mangalica|Mangalica|Mangalica|Mangalica|Mangalica == Pig
+Barsoi|Borzoi|Borzoi|Barzoï|Borzoi|Borzoi == Dog
+Holstein|Holstein|Holstein|Holstein|Holstein|Holandesa == Cow
+Lipizzaner|Lipizzan|Lipizzano|Lipizzan|Lipizzano|Lipizzaner == Horse
+Ragdoll == Cat
+Leghorn == Chicken
+Shiba Inu == Dog
+Kaschmir|Cashmere|Cachemira|Cachemire|Cashmere|Caxemira == Goat
+
+T dog-origin h | Aus welchem Land stammt die Hunderasse?|Which country does the dog breed come from?|¿De qué país es la raza de perro?|De quel pays vient cette race de chien ?|Da quale paese viene la razza canina?|De que país é a raça de cachorro?
+Chihuahua|Chihuahua|Chihuahua|Chihuahua|Chihuahua|Chihuahua == Mexico
+Akita == Japan
+Rottweiler == Germany
+Bernhardiner|St. Bernard|San Bernardo|Saint-bernard|San Bernardo|São-bernardo == Switzerland ; Italien ~ Italy ; es:Italia ; fr:Italie ; pt:Itália
+Dalmatiner|Dalmatian|Dálmata|Dalmatien|Dalmata|Dálmata == Croatia
+Puli == Hungary
+Mops|Pug|Carlino|Carlin|Carlino|Pug == China
+Corgi == Wales ; Vereinigtes Königreich ~ United Kingdom ; Großbritannien ~ Great Britain ; es:Reino Unido ; fr:Royaume-Uni ; it:Regno Unito ; pt:Reino Unido
+Siberian Husky == Russia
+Boston Terrier == USA
+Basenji == DR Congo
+
+T male-animals g | Von welchem Tier ist das das Männchen?|Which animal is this the male of?
+Erpel|Drake == Ente|Duck ; Stockente
+Ganter|Gander == Gans|Goose
+Keiler|Tusker (in the forest) == Wildschwein|Wild boar ; Schwein ~ Pig
+Bulle|Bull == Rind|Cattle ; Kuh ~ Cow
+Kater|Tom == Katze|Cat
+Hengst|Stallion == Pferd|Horse ; Esel ~ Donkey ; Zebra
+Widder|Ram == Schaf|Sheep
+Drohne|Drone == Biene|Bee ; Honigbiene ~ Honey bee
+Gockel|Cockerel == Huhn|Chicken
+Rammler|Buck (long ears) == Kaninchen|Rabbit ; Hase ~ Hare
+Milchner|Milter == Fisch|Fish
+
+F nocturnal | Ist das Tier vor allem nachts oder in der Dämmerung aktiv?|Is the animal mainly active at night or dusk?|¿Es activo sobre todo de noche o al anochecer?|Est-il surtout actif la nuit ou au crépuscule ?|È attivo soprattutto di notte o al crepuscolo?|É ativo principalmente à noite ou no crepúsculo?
+Hedgehog == +
+Badger == +
+Hamster == +
+Waschbär|Raccoon|Mapache|Raton laveur|Procione|Guaxinim == +
+Fledermaus|Bat|Murciélago|Chauve-souris|Pipistrello|Morcego == +
+Koala == +
+Squirrel == -
+Cheetah == -
+Erdmännchen|Meerkat|Suricata|Suricate|Suricato|Suricato == -
+Murmeltier|Groundhog|Marmota|Marmotte|Marmotta|Marmota == -
+Gorilla|Gorilla|Gorila|Gorille|Gorilla|Gorila == -
+
+F herbivores | Frisst das Tier (fast) nur Pflanzen?|Does the animal eat (almost) only plants?|¿Come (casi) solo plantas?|Mange-t-il (presque) uniquement des plantes ?|Mangia (quasi) solo piante?|Come (quase) só plantas?
+Rhinoceros == +
+Seekuh|Manatee|Manatí|Lamantin|Lamantino|Peixe-boi == +
+Beaver == +
+Hippopotamus == +
+Großer Panda|Giant panda|Panda gigante|Panda géant|Panda gigante|Panda-gigante == +
+Pig == - ## Allesfresser|omnivore|omnívoro|omnivore|onnivoro|onívoro
+Hedgehog == - ## Insekten, Würmer|insects, worms|insectos, gusanos|insectes, vers|insetti, vermi|insetos, minhocas
+Armadillo == - ## vor allem Insekten|mostly insects|sobre todo insectos|surtout des insectes|soprattutto insetti|sobretudo insetos
+Braunbär|Brown bear|Oso pardo|Ours brun|Orso bruno|Urso-pardo == - ## Allesfresser|omnivore|omnívoro|omnivore|onnivoro|onívoro
+Mole == - ## Regenwürmer|earthworms|lombrices|vers de terre|lombrichi|minhocas
+Chimpanzee == - ## jagt auch kleine Affen|also hunts small monkeys|también caza monos pequeños|chasse aussi de petits singes|caccia anche piccole scimmie|também caça macacos pequenos
+
+F lays-eggs | Legt das Tier Eier?|Does the animal lay eggs?|¿Pone huevos?|Pond-il des œufs ?|Depone uova?|Bota ovos?
+Platypus == +
+Ameisenigel|Echidna|Equidna|Échidné|Echidna|Equidna == +
+Penguin == +
+Crocodile == +
+Seepferdchen|Seahorse|Caballito de mar|Hippocampe|Cavalluccio marino|Cavalo-marinho == + ## Das Männchen trägt sie aus|the male carries them|los incuba el macho|le mâle les porte|le porta il maschio|o macho as carrega
+Komodowaran|Komodo dragon|Dragón de Komodo|Dragon de Komodo|Drago di Komodo|Dragão-de-komodo == +
+Bat == -
+Dolphin == -
+Kreuzotter|Common adder|Víbora europea|Vipère péliade|Marasso|Víbora-europeia == - ## Junge kommen lebend zur Welt|gives birth to live young|pare crías vivas|met au monde des petits vivants|partorisce piccoli vivi|dá à luz filhotes vivos
+Weißer Hai|Great white shark|Tiburón blanco|Grand requin blanc|Squalo bianco|Tubarão-branco == - ## Junge schlüpfen im Bauch|young hatch inside the mother|las crías nacen dentro de la madre|les petits éclosent dans la mère|i piccoli si schiudono nella madre|os filhotes nascem dentro da mãe
+Hedgehog == -
+
+F in-australia | Lebt das Tier wild in Australien?|Does the animal live wild in Australia?|¿Vive en libertad en Australia?|Vit-il à l’état sauvage en Australie ?|Vive in natura in Australia?|Vive solto na Austrália?
+Dingo == +
+Camel == + ## Eingeführt, heute Hunderttausende|introduced, now hundreds of thousands|introducidos, hoy cientos de miles|introduits, des centaines de milliers aujourd’hui|introdotti, oggi centinaia di migliaia|introduzidos, hoje centenas de milhares
+Beutelteufel|Tasmanian devil|Demonio de Tasmania|Diable de Tasmanie|Diavolo della Tasmania|Demônio-da-tasmânia == +
+Wombat == +
+Leistenkrokodil|Saltwater crocodile|Cocodrilo marino|Crocodile marin|Coccodrillo marino|Crocodilo-de-água-salgada == +
+Kakadu|Cockatoo|Cacatúa|Cacatoès|Cacatua|Cacatua == +
+!Kiwi|Kiwi|Kiwi|Kiwi|Kiwi|Kiwi == - ## New Zealand
+Orangutan == - ## Borneo, Sumatra|Borneo, Sumatra|Borneo, Sumatra|Bornéo, Sumatra|Borneo, Sumatra|Bornéu, Sumatra
+Sloth == - ## South America
+Lemur|Lemur|Lémur|Lémurien|Lemure|Lêmure == - ## Madagaskar|Madagascar|=|=|=|Madagáscar
+Tiger == - ## Asia
+
+F in-africa | Lebt das Tier wild in Afrika?|Does the animal live wild in Africa?|¿Vive en libertad en África?|Vit-il à l’état sauvage en Afrique ?|Vive in natura in Africa?|Vive solto na África?
+Okapi == +
+Chimpanzee == +
+Penguin == + ## Brillenpinguine in Südafrika|African penguins in South Africa|pingüinos africanos en Sudáfrica|manchots du Cap en Afrique du Sud|pinguini africani in Sudafrica|pinguins-africanos na África do Sul
+Pavian|Baboon|Babuino|Babouin|Babbuino|Babuíno == +
+Erdferkel|Aardvark|Cerdo hormiguero|Oryctérope|Oritteropo|Porco-formigueiro == +
+Schuppentier|Pangolin|Pangolín|Pangolin|Pangolino|Pangolim == +
+Tiger == - ## Asia
+Jaguar|Jaguar|Jaguar|Jaguar|Giaguaro|Onça-pintada == - ## South America
+Orangutan == - ## Borneo, Sumatra|Borneo, Sumatra|Borneo, Sumatra|Bornéo, Sumatra|Borneo, Sumatra|Bornéu, Sumatra
+Wasserschwein|Capybara|Capibara|Capybara|Capibara|Capivara == - ## South America
+Waschbär|Raccoon|Mapache|Raton laveur|Procione|Guaxinim == - ## North America
+
+F extinct | Ist die Tierart ausgestorben?|Is the species extinct?|¿Está extinguida la especie?|L’espèce est-elle éteinte ?|La specie è estinta?|A espécie está extinta?
+Dodo|Dodo|Dodo|Dodo|Dodo|Dodô == +
+Beutelwolf (Tasmanischer Tiger)|Tasmanian tiger (thylacine)|Tigre de Tasmania (tilacino)|Tigre de Tasmanie (thylacine)|Tigre della Tasmania (tilacino)|Tigre-da-tasmânia (tilacino) == + ## 1936
+Auerochse|Aurochs|Uro|Aurochs|Uro|Auroque == + ## 1627
+Wandertaube|Passenger pigeon|Paloma migratoria|Tourte voyageuse|Piccione migratore|Pombo-passageiro == + ## 1914
+Riesenalk|Great auk|Alca gigante|Grand pingouin|Alca impenne|Arau-gigante == + ## um 1844|c. 1844|hacia 1844|vers 1844|circa 1844|c. 1844
+Quastenflosser|Coelacanth|Celacanto|Cœlacanthe|Celacanto|Celacanto == - ## 1938 wiederentdeckt|rediscovered in 1938|redescubierto en 1938|redécouvert en 1938|riscoperto nel 1938|redescoberto em 1938
+Wisent|European bison|Bisonte europeo|Bison d’Europe|Bisonte europeo|Bisão-europeu == -
+Kalifornischer Kondor|California condor|Cóndor de California|Condor de Californie|Condor della California|Condor-da-califórnia == -
+Sumatra-Tiger|Sumatran tiger|Tigre de Sumatra|Tigre de Sumatra|Tigre di Sumatra|Tigre-de-sumatra == -
+Przewalski-Pferd|Przewalski’s horse|Caballo de Przewalski|Cheval de Przewalski|Cavallo di Przewalski|Cavalo-de-przewalski == -
+Brückenechse (Tuatara)|Tuatara|Tuátara|Tuatara|Tuatara|Tuatara == -
+
+F cat-family | Gehört das Tier zu den Katzen?|Is it a member of the cat family?|¿Pertenece a los felinos?|Fait-il partie des félins ?|Appartiene ai felini?|Pertence aos felinos?
+Lynx == +
+Puma|Puma|Puma|Puma|Puma|Puma == +
+Ozelot|Ocelot|Ocelote|Ocelot|Ocelot|Jaguatirica == +
+Serval == +
+Karakal|Caracal|Caracal|Caracal|Caracal|Caracal == +
+Cheetah == +
+Hyena == - ## eigene Familie|a family of its own|familia propia|famille à part|famiglia a sé|família própria
+Fossa|Fossa|Fosa|Fossa|Fossa|Fossa == - ## Raubtier aus Madagaskar|predator from Madagascar|depredador de Madagascar|prédateur de Madagascar|predatore del Madagascar|predador de Madagáscar
+Marder|Marten|Marta|Martre|Martora|Marta == -
+Erdmännchen|Meerkat|Suricata|Suricate|Suricato|Suricato == -
+Ginsterkatze|Genet|Gineta|Genette|Genetta|Gineta == - ## eine Schleichkatze|related to civets|es un vivérrido|c’est un viverridé|è un viverride|é um viverrídeo
+
+F mushrooms h | Ist der Pilz giftig?|Is the mushroom poisonous?|¿Es venenosa la seta?|Ce champignon est-il toxique ?|Il fungo è velenoso?|O cogumelo é venenoso?
+Fliegenpilz|Fly agaric|Matamoscas|Amanite tue-mouches|Ovolo malefico|Agárico-mosca == +
+Grüner Knollenblätterpilz|Death cap|Oronja verde|Amanite phalloïde|Tignosa verdognola|Cicuta-verde == +
+Satans-Röhrling|Devil’s bolete|Boleto de Satanás|Bolet Satan|Porcino di Satana|Boleto-de-satanás == +
+Pantherpilz|Panther cap|Amanita pantera|Amanite panthère|Tignosa bruna|Amanita-pantera == +
+Frühjahrs-Giftlorchel|False morel|Falsa colmenilla|Gyromitre|Falsa spugnola|Falsa-morchela == +
+Steinpilz|Penny bun (porcini)|Boleto comestible|Cèpe de Bordeaux|Porcino|Porcini == -
+Pfifferling|Chanterelle|Rebozuelo|Girolle|Finferlo|Cantarelo == -
+Shiitake == -
+Parasol|Parasol mushroom|Apagador|Lépiote élevée|Mazza di tamburo|Parassol == -
+Austernpilz|Oyster mushroom|Seta de ostra|Pleurote|Fungo ostrica|Shimeji (cogumelo-ostra) == -
+Morchel|Morel|Colmenilla|Morille|Spugnola|Morchela == -
+
+F true-berries h | Ist die Frucht botanisch gesehen eine Beere?|Is the fruit a berry, botanically speaking?|¿Es una baya, según la botánica?|Est-ce une baie au sens botanique ?|È una bacca, in senso botanico?|É uma baga, do ponto de vista botânico?
+Banana == +
+Tomate|Tomato|Tomate|Tomate|Pomodoro|Tomate == +
+Avocado == +
+Aubergine|Aubergine|Berenjena|Aubergine|Melanzana|Berinjela == +
+Weintraube|Grape|Uva|Raisin|Uva|Uva == +
+Kürbis|Pumpkin|Calabaza|Citrouille|Zucca|Abóbora == + ## „Panzerbeere“|a hard-shelled berry|una baya de cáscara dura|une baie à écorce dure|una bacca dalla buccia dura|uma baga de casca dura
+Erdbeere|Strawberry|Fresa|Fraise|Fragola|Morango == - ## Sammelnussfrucht|an aggregate of nutlets|agregado de aquenios|un ensemble d’akènes|insieme di acheni|conjunto de aquênios
+Himbeere|Raspberry|Frambuesa|Framboise|Lampone|Framboesa == - ## viele kleine Steinfrüchte|many tiny stone fruits|muchas drupas pequeñas|plein de petites drupes|tante piccole drupe|muitas drupas pequenas
+Brombeere|Blackberry|Mora|Mûre|Mora|Amora == - ## viele kleine Steinfrüchte|many tiny stone fruits|muchas drupas pequeñas|plein de petites drupes|tante piccole drupe|muitas drupas pequenas
+Cherry == - ## Steinfrucht|a stone fruit|una drupa|une drupe|una drupa|uma drupa
+Apfel|Apple (fruit)|Manzana|Pomme|Mela|Maçã == -
+
+F plant-facts | Pflanzen und Pilze: Stimmt das?|Plants and fungi: is it true?|Plantas y hongos: ¿es verdad?|Plantes et champignons : vrai ou faux ?|Piante e funghi: è vero?|Plantas e fungos: é verdade?
+Pilze sind Pflanzen|Mushrooms are plants|Los hongos son plantas|Les champignons sont des plantes|I funghi sono piante|Os cogumelos são plantas == - ## ein eigenes Reich|a kingdom of their own|un reino propio|un règne à part|un regno a parte|um reino próprio
+Manche Bäume sind über 4.000 Jahre alt|Some trees are over 4,000 years old|Hay árboles de más de 4000 años|Certains arbres ont plus de 4 000 ans|Alcuni alberi hanno più di 4000 anni|Há árvores com mais de 4 mil anos == +
+Das größte Lebewesen der Welt ist ein Pilz|One of the largest living things is a fungus|Uno de los seres vivos más grandes es un hongo|L’un des plus grands êtres vivants est un champignon|Uno dei più grandi esseri viventi è un fungo|Um dos maiores seres vivos é um fungo == + ## in Oregon, fast 10 km²|in Oregon, almost 10 km²|en Oregón, casi 10 km²|dans l’Oregon, près de 10 km²|in Oregon, quasi 10 km²|no Oregon, quase 10 km²
+Karotten waren ursprünglich lila oder gelb|Carrots were originally purple or yellow|Las zanahorias eran moradas o amarillas|Les carottes étaient d’abord violettes ou jaunes|Le carote in origine erano viola o gialle|As cenouras eram roxas ou amarelas == +
+Kakteen kommen aus Afrika|Cacti come from Africa|Los cactus vienen de África|Les cactus viennent d’Afrique|I cactus vengono dall’Africa|Os cactos vêm da África == - ## aus Amerika|from the Americas|de América|d’Amérique|dall’America|das Américas
+Ananas wächst auf Bäumen|Pineapples grow on trees|La piña crece en árboles|L’ananas pousse sur un arbre|L’ananas cresce sugli alberi|O abacaxi dá em árvore == - ## am Boden|on the ground|en el suelo|au sol|a terra|no chão
+Erdnüsse reifen unter der Erde|Peanuts ripen underground|Los cacahuetes maduran bajo tierra|Les cacahuètes mûrissent sous terre|Le arachidi maturano sotto terra|O amendoim amadurece debaixo da terra == +
+Grüner und schwarzer Tee stammen von derselben Pflanze|Green and black tea come from the same plant|El té verde y el negro vienen de la misma planta|Thé vert et thé noir viennent de la même plante|Tè verde e tè nero vengono dalla stessa pianta|Chá verde e chá preto vêm da mesma planta == +
+Rote und grüne Paprika sind verschiedene Arten|Red and green peppers are different species|El pimiento rojo y el verde son especies distintas|Poivrons rouges et verts sont des espèces différentes|Peperoni rossi e verdi sono specie diverse|Pimentão vermelho e verde são espécies diferentes == - ## Grüne sind unreif|green ones are unripe|los verdes están sin madurar|les verts ne sont pas mûrs|i verdi sono acerbi|os verdes não estão maduros
+Kaffeebohnen sind die Samen einer Kirsche|Coffee beans are the seeds of a cherry-like fruit|Los granos de café son semillas de un fruto parecido a la cereza|Les grains de café sont les graines d’un fruit semblable à la cerise|I chicchi di caffè sono semi di un frutto simile alla ciliegia|Os grãos de café são sementes de um fruto parecido com a cereja == +
+Mammutbäume sind die höchsten Bäume der Welt|Coast redwoods are the tallest trees on Earth|Las secuoyas son los árboles más altos|Les séquoias sont les arbres les plus hauts|Le sequoie sono gli alberi più alti|As sequoias são as árvores mais altas == + ## über 115 m|over 115 m|más de 115 m|plus de 115 m|oltre 115 m|mais de 115 m
+
+R animal-speed | Ordne nach Höchstgeschwindigkeit.|Order by top speed.|Ordena por velocidad máxima.|Classe par vitesse maximale.|Ordina per velocità massima.|Ordene pela velocidade máxima.|@slow
+Snail # 0,003 km/h|0.003 km/h|0,003 km/h|0,003 km/h|0,003 km/h|0,003 km/h
+Sloth # 0,3 km/h|0.3 km/h|0,3 km/h|0,3 km/h|0,3 km/h|0,3 km/h
+Mouse # 13 km/h
+Eselspinguin (Wasser)|Gentoo penguin (water)|Pingüino juanito (agua)|Manchot papou (eau)|Pinguino papua (acqua)|Pinguim-gentoo (água) # 36 km/h
+Usain Bolt # 44 km/h
+Wolf # 60 km/h
+Rennpferd|Racehorse|Caballo de carreras|Cheval de course|Cavallo da corsa|Cavalo de corrida # 70 km/h
+Gabelbock|Pronghorn|Berrendo|Antilope d’Amérique|Antilocapra|Antilocapra # 88 km/h
+Cheetah # 110 km/h
+Steinadler im Sturzflug|Golden eagle in a dive|Águila real en picado|Aigle royal en piqué|Aquila reale in picchiata|Águia-real em mergulho # 240 km/h
+Wanderfalke im Sturzflug|Peregrine falcon in a dive|Halcón peregrino en picado|Faucon pèlerin en piqué|Falco pellegrino in picchiata|Falcão-peregrino em mergulho # 320 km/h
+
+R sea-length | Ordne die Wassertiere nach Länge.|Order the sea creatures by length.|Ordena los animales acuáticos por longitud.|Classe les animaux aquatiques par longueur.|Ordina gli animali acquatici per lunghezza.|Ordene os animais aquáticos pelo comprimento.|@short
+Clownfisch|Clownfish|Pez payaso|Poisson-clown|Pesce pagliaccio|Peixe-palhaço # 10 cm
+Hering|Herring|Arenque|Hareng|Aringa|Arenque # 30 cm
+Lachs|Salmon|Salmón|Saumon|Salmone|Salmão # 80 cm
+Großer Tümmler (Delfin)|Bottlenose dolphin|Delfín mular|Grand dauphin|Tursiope (delfino)|Golfinho-roaz # 3 m
+Weißer Hai|Great white shark|Tiburón blanco|Grand requin blanc|Squalo bianco|Tubarão-branco # 5 m
+Schwertwal|Orca|Orca|Orque|Orca|Orca # 7 m
+Riesenhai|Basking shark|Tiburón peregrino|Requin pèlerin|Squalo elefante|Tubarão-frade # 9 m
+Walhai|Whale shark|Tiburón ballena|Requin-baleine|Squalo balena|Tubarão-baleia # 12 m
+Buckelwal|Humpback whale|Ballena jorobada|Baleine à bosse|Megattera|Baleia-jubarte # 15 m
+Pottwal|Sperm whale|Cachalote|Cachalot|Capodoglio|Cachalote # 18 m
+Blue whale # 30 m
+
+C animal-continent e | Auf welchem Kontinent lebt das Tier von Natur aus?|On which continent does the animal live naturally?|¿En qué continente vive de forma natural?|Sur quel continent vit-il à l’origine ?|In quale continente vive in natura?|Em que continente vive naturalmente?
+ch: as | Asia
+ch: af | Afrika|Africa|África|Afrique|Africa|África
+ch: na | North America
+ch: sa | South America
+ch: au | Australia
+Llama == sa
+Zebra == af
+Kangaroo == au
+Großer Panda|Giant panda|Panda gigante|Panda géant|Panda gigante|Panda-gigante == as
+Grizzly|Grizzly bear|Oso grizzly|Grizzly|Orso grizzly|Urso-pardo (grizzly) == na
+Gorilla|Gorilla|Gorila|Gorille|Gorilla|Gorila == af
+Koala == au
+Orangutan == as
+Sloth == sa
+Hippopotamus == af
+Präriehund|Prairie dog|Perrito de las praderas|Chien de prairie|Cane della prateria|Cão-da-pradaria == na
+
+R animal-sleep h | Wie lange schläft das Tier am Tag? Ordne.|Order by hours of sleep per day.|¿Cuántas horas duerme al día? Ordena.|Combien d’heures dort-il par jour ? Classe.|Quante ore dorme al giorno? Ordina.|Quantas horas dorme por dia? Ordene.|@few
+African elephant # ca. 2 h|c. 2 h|2 h|env. 2 h|circa 2 h|2 h
+Pferd|Horse|Caballo|Cheval|Cavallo|Cavalo # ca. 3 h|c. 3 h|3 h|env. 3 h|circa 3 h|3 h
+Mensch (Erwachsene)|Human adult|Persona adulta|Humain adulte|Essere umano adulto|Ser humano adulto # ca. 7,5 h|c. 7.5 h|7,5 h|env. 7,5 h|circa 7,5 h|7,5 h
+Kaninchen|Rabbit|Conejo|Lapin|Coniglio|Coelho # ca. 8,5 h|c. 8.5 h|8,5 h|env. 8,5 h|circa 8,5 h|8,5 h
+Schimpanse|Chimpanzee|Chimpancé|Chimpanzé|Scimpanzé|Chimpanzé # ca. 9,5 h|c. 9.5 h|9,5 h|env. 9,5 h|circa 9,5 h|9,5 h
+Dog # ca. 11 h|c. 11 h|11 h|env. 11 h|circa 11 h|11 h
+Hauskatze|Domestic cat|Gato doméstico|Chat domestique|Gatto domestico|Gato doméstico # ca. 12,5 h|c. 12.5 h|12,5 h|env. 12,5 h|circa 12,5 h|12,5 h
+Hamster|Hamster|Hámster|Hamster|Criceto|Hamster # ca. 14 h|c. 14 h|14 h|env. 14 h|circa 14 h|14 h
+Tiger|Tiger|Tigre|Tigre|Tigre|Tigre # ca. 16 h|c. 16 h|16 h|env. 16 h|circa 16 h|16 h
+Riesengürteltier|Giant armadillo|Armadillo gigante|Tatou géant|Armadillo gigante|Tatu-canastra # ca. 18 h|c. 18 h|18 h|env. 18 h|circa 18 h|18 h
+Koala|Koala|Koala|Koala|Koala|Coala # ca. 20 h|c. 20 h|20 h|env. 20 h|circa 20 h|20 h
+
+R teeth h | Ordne die Tiere nach Zahl der Zähne (ausgewachsen).|Order the animals by number of teeth (adults).|Ordena los animales por número de dientes (adultos).|Classe les animaux par nombre de dents (adultes).|Ordina gli animali per numero di denti (adulti).|Ordene os animais pelo número de dentes (adultos).|@few
+Chicken # 0
+Mouse # 16
+Kaninchen|Rabbit|Conejo|Lapin|Coniglio|Coelho # 28
+Hauskatze|Domestic cat|Gato doméstico|Chat domestique|Gatto domestico|Gato doméstico # 30
+Mensch|Human|Ser humano|Être humain|Essere umano|Ser humano # 32
+Dog # 42
+Pig # 44
+Opossum (Nordamerika)|Opossum (North America)|Zarigüeya (Norteamérica)|Opossum (Amérique du Nord)|Opossum (Nord America)|Gambá (América do Norte) # 50
+Großer Tümmler (Delfin)|Bottlenose dolphin|Delfín mular|Grand dauphin|Tursiope (delfino)|Golfinho-roaz # ca. 90|c. 90|unos 90|env. 90|circa 90|cerca de 90
+Weißer Hai|Great white shark|Tiburón blanco|Grand requin blanc|Squalo bianco|Tubarão-branco # ca. 300|c. 300|unos 300|env. 300|circa 300|cerca de 300
+Schnecke (Zähnchen auf der Zunge)|Snail (tiny teeth on its tongue)|Caracol (dientecitos en la lengua)|Escargot (petites dents sur la langue)|Chiocciola (dentini sulla lingua)|Caracol (dentinhos na língua) # ca. 14.000|c. 14,000|unos 14 000|env. 14 000|circa 14.000|cerca de 14.000
+
+T animal-homes e | Welches Tier baut das oder wohnt darin?|Which animal builds this or lives in it?|¿Qué animal lo construye o vive ahí?|Quel animal construit cela ou y habite ?|Quale animale lo costruisce o ci vive?|Que animal constrói isto ou mora aí?
+Damm aus Ästen quer durch den Bach|Dam of branches across a stream|Presa de ramas en un arroyo|Barrage de branches sur un ruisseau|Diga di rami in un ruscello|Represa de galhos num riacho == Biber|Beaver|Castor|Castor|Castoro|Castor
+Klebriges Netz zum Fangen von Fliegen|Sticky web for catching flies|Tela pegajosa para atrapar moscas|Toile collante pour attraper les mouches|Tela appiccicosa per catturare mosche|Teia pegajosa para pegar moscas == Spinne|Spider|Araña|Araignée|Ragno|Aranha
+Sechseckige Waben aus Wachs|Six-sided cells made of wax|Celdas hexagonales de cera|Alvéoles hexagonales en cire|Celle esagonali di cera|Alvéolos hexagonais de cera == Biene|Bee|Abeja|Abeille|Ape|Abelha ; Honigbiene ~ Honeybee ; es:Abeja melífera ; it:Ape da miele
+Haus auf dem eigenen Rücken, immer dabei|Carries its spiral house on its back|Lleva su casa en espiral a cuestas|Porte sa maison en spirale sur le dos|Porta la casa a spirale sulla schiena|Leva a casa em espiral nas costas == Schnecke|Snail|Caracol|Escargot|Chiocciola|Caracol ; Weinbergschnecke ; it:Lumaca ; Schildkröte ~ Tortoise ; ~ Turtle
+Hügel aus Nadeln und Erde im Wald, Tausende Bewohner|Hill of pine needles with thousands living in it|Montículo del bosque con miles de habitantes|Dôme d’aiguilles de pin aux milliers d’habitants|Mucchio di aghi di pino con migliaia di abitanti|Montinho de terra com milhares de moradores == Ameise|Ant|Hormiga|Fourmi|Formica|Formiga ; Waldameise ~ Wood ant ; Termite ~ Termite ; Ameisen ~ Ants ; es:Hormigas ; fr:Fourmis ; it:Formiche ; pt:Formigas ; es:Termita ; pt:Cupim
+Lange Gänge unter der Wiese, oben Erdhaufen|Long tunnels under the lawn, heaps of soil on top|Túneles bajo el césped y montones de tierra|Galeries sous la pelouse, tas de terre dessus|Gallerie sotto il prato, mucchi di terra sopra|Túneis sob o gramado e montes de terra == Maulwurf|Mole|Topo|Taupe|Talpa|Toupeira ; Wühlmaus ~ Vole ; ~ Gopher
+Großes Nest auf Dächern und Masten, der Bewohner klappert|Huge nest on chimneys, its owner clatters its beak|Gran nido en los campanarios|Grand nid sur les cheminées et les clochers|Grande nido su tetti e campanili|Ninho grande no alto das torres == Storch|Stork|Cigüeña|Cigogne|Cicogna|Cegonha ; Weißstorch ~ White stork ; es:Cigüeña blanca
+Kobel hoch im Baum, für Nüsse und Nachwuchs|Ball-shaped nest in a tree, close to its nuts|Nido redondo en un árbol, cerca de sus nueces|Nid rond dans un arbre, près de ses noisettes|Nido rotondo su un albero, vicino alle noci|Ninho redondo na árvore, perto das nozes == Eichhörnchen|Squirrel|Ardilla|Écureuil|Scoiattolo|Esquilo
+Löcher im Baumstamm, mit dem Schnabel gehämmert|Hole in a tree trunk, hammered with its beak|Agujero en un tronco, hecho con el pico|Trou dans un tronc, creusé au bec|Buco nel tronco, scavato col becco|Buraco no tronco, feito com o bico == Specht|Woodpecker|Pájaro carpintero|Pic|Picchio|Pica-pau ; Buntspecht ; es:Carpintero ; es:Pito ; fr:Pivert ; fr:Pic-vert ; fr:Pic épeiche
+Leeres Schneckenhaus am Meeresgrund|Borrowed shell on the sea floor|Concha prestada en el fondo del mar|Coquille empruntée au fond de la mer|Conchiglia presa in prestito sul fondale|Concha emprestada no fundo do mar == Einsiedlerkrebs|Hermit crab|Cangrejo ermitaño|Bernard-l’ermite|Paguro|Caranguejo-eremita ; Krebs ~ Crab ; es:Ermitaño ; es:Cangrejo ; fr:Crabe ; it:Granchio ; it:Bernardo l’eremita ; pt:Caranguejo ; pt:Ermitão ; pt:Paguro ; pt:Caranguejo-ermitão
+Wohnt in der Seeanemone, orange-weiß gestreift|Lives in a sea anemone, orange and white stripes|Vive en una anémona, a rayas naranjas y blancas|Vit dans une anémone, rayé orange et blanc|Vive nell’anemone, a strisce arancioni e bianche|Vive na anêmona, listrado de laranja e branco == Clownfisch|Clownfish|Pez payaso|Poisson-clown|Pesce pagliaccio|Peixe-palhaço ; Anemonenfisch ~ Clown fish ; ~ Anemonefish ; Fisch
+
+T latin-animals h | Welches Tier hat diesen lateinischen Namen?|Which animal has this Latin name?|¿Qué animal tiene este nombre en latín?|Quel animal porte ce nom latin ?|Quale animale ha questo nome latino?|Que animal tem este nome em latim?
+Canis lupus == Wolf|Wolf|Lobo|Loup|Lupo|Lobo ; Grauwolf ~ Grey wolf ; ~ Gray wolf ; es:Lobo gris ; fr:Loup gris ; it:Lupo grigio
+Panthera leo == Löwe|Lion|León|Lion|Leone|Leão
+Ursus maritimus == Eisbär|Polar bear|Oso polar|Ours polaire|Orso polare|Urso-polar ; fr:Ours blanc ; it:Orso bianco
+Vulpes vulpes == Fuchs|Fox|Zorro|Renard|Volpe|Raposa ; Rotfuchs ~ Red fox ; es:Zorro rojo ; fr:Renard roux ; it:Volpe rossa ; pt:Raposa-vermelha
+Apis mellifera == Honigbiene|Honey bee|Abeja melífera|Abeille à miel|Ape da miele|Abelha-europeia ; Biene ~ Bee ; es:Abeja ; fr:Abeille ; it:Ape ; pt:Abelha ; fr:Abeille européenne ; es:Abeja europea ; ~ Honeybee
+Felis catus == Cat ; Hauskatze ~ Domestic cat ; ~ House cat ; es:Gato doméstico ; fr:Chat domestique ; it:Gatto domestico ; pt:Gato doméstico
+Bos taurus == Rind|Cattle|Vaca o toro|Bovin (vache, taureau)|Bovino|Boi ou vaca ; Kuh ~ Cow ; Hausrind ~ Bull ; Stier ~ Ox ; es:Vaca ; es:Toro ; es:Res ; es:Buey ; fr:Vache ; fr:Bovin ; fr:Taureau ; fr:Bœuf ; it:Mucca ; it:Toro ; it:Bue ; it:Vacca ; pt:Boi ; pt:Vaca ; pt:Touro
+Aquila chrysaetos == Steinadler|Golden eagle|Águila real|Aigle royal|Aquila reale|Águia-real ; Adler ~ Eagle ; es:Águila ; fr:Aigle ; it:Aquila ; pt:Águia ; pt:Águia-dourada
+Bubo bubo == Uhu|Eagle-owl|Búho real|Grand-duc d’Europe|Gufo reale|Bufo-real ; Eule ~ Owl ; ~ Eurasian eagle-owl ; es:Búho ; fr:Hibou ; fr:Hibou grand-duc ; fr:Grand-duc ; it:Gufo ; pt:Coruja ; es:Lechuza ; fr:Chouette
+Delphinus delphis == Delfin|Dolphin|Delfín|Dauphin|Delfino|Golfinho ; Gemeiner Delfin ~ Common dolphin ; es:Delfín común ; fr:Dauphin commun ; it:Delfino comune ; pt:Golfinho-comum
+Homo sapiens == Mensch|Human|Ser humano|Être humain|Essere umano|Ser humano ; Moderner Mensch ~ Humans ; ~ Man ; ~ Human being ; es:Humano ; es:Hombre ; fr:Homme ; fr:Humain ; it:Uomo ; it:Umano ; pt:Humano ; pt:Homem

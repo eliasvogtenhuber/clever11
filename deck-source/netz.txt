@@ -1,0 +1,315 @@
+T emoji-films | Welcher Film steckt in den Emojis?|Which film do the emojis show?|¿Qué película muestran los emojis?|Quel film se cache dans ces emojis ?|Quale film è nascosto negli emoji?|Que filme está nos emojis?
+🚢🧊💔 == !Titanic
+🦁👑🌅 == Der König der Löwen|The Lion King|El rey león|Le Roi lion|Il re leone|O Rei Leão ; König der Löwen ~ Lion King
+🦈🏖️😱 == Der weiße Hai|Jaws|Tiburón|Les Dents de la mer|Lo squalo|Tubarão ; Weißer Hai ; es:Tiburon
+🐠🔍🌊 == Findet Nemo|Finding Nemo|Buscando a Nemo|Le Monde de Nemo|Alla ricerca di Nemo|Procurando Nemo ; Nemo ; Findet Dorie ~ Finding Dory
+👻🚫🔫 == Ghostbusters|Ghostbusters|Los cazafantasmas|SOS Fantômes|Ghostbusters|Os Caça-Fantasmas ; Ghostbusters – Die Geisterjäger ; es:Cazafantasmas ; es:Ghostbusters ; fr:Ghostbusters ; it:Acchiappafantasmi ; pt:Caça-Fantasmas ; pt:Ghostbusters
+🦖🏝️🚙 == Jurassic Park|Jurassic Park|Parque Jurásico|Jurassic Park|Jurassic Park|Jurassic Park ; Jurassic World ; es:Jurassic Park ; pt:Parque dos Dinossauros
+🧙‍♂️💍🌋 == Der Herr der Ringe|The Lord of the Rings|El Señor de los Anillos|Le Seigneur des anneaux|Il Signore degli Anelli|O Senhor dos Anéis ; Herr der Ringe ~ Lord of the Rings
+🐀👨‍🍳🍲 == !Ratatouille
+🏠🎈👴 == Oben|Up|Up|Là-haut|Up|Up: Altas Aventuras ; es:Up: una aventura de altura ; pt:Up ; Up
+❄️👸⛄ == Die Eiskönigin|Frozen|Frozen|La Reine des neiges|Frozen|Frozen ; Die Eiskönigin – Völlig unverfroren ; Eiskönigin ; Frozen ; it:Frozen – Il regno di ghiaccio ; pt:Frozen: Uma Aventura Congelante ; es:Frozen: el reino del hielo
+🍫🏭🎩 == Charlie und die Schokoladenfabrik|Charlie and the Chocolate Factory|Charlie y la fábrica de chocolate|Charlie et la Chocolaterie|La fabbrica di cioccolato|A Fantástica Fábrica de Chocolate ; Wonka ~ Willy Wonka ; Willy Wonka ; it:Willy Wonka e la fabbrica di cioccolato ; ~ Willy Wonka and the Chocolate Factory
+
+T emoji-films-2 | Welcher Film oder welche Serie steckt in den Emojis?|Which film or series do the emojis show?|¿Qué película o serie muestran los emojis?|Quel film ou quelle série dans ces emojis ?|Quale film o serie negli emoji?|Que filme ou série está nos emojis?
+⚡👓🦉 == !Harry Potter
+🕷️👦🏙️ == Spider-Man|Spider-Man|Spider-Man|Spider-Man|Spider-Man|Homem-Aranha ; Spiderman ; es:Hombre Araña ; it:Uomo Ragno ; pt:Spider-Man
+🤠🚀🧸 == !Toy Story
+🐼🥋🍜 == !Kung Fu Panda
+🦑🎮💰 == Squid Game|Squid Game|El juego del calamar|Squid Game|Squid Game|Round 6 ; es:Squid Game ; pt:Squid Game
+🐉👑🗡️❄️ == Game of Thrones|Game of Thrones|Juego de tronos|Game of Thrones|Il Trono di Spade|Game of Thrones ; House of the Dragon ; Das Lied von Eis und Feuer ; es:Game of Thrones ; fr:Le Trône de fer ; it:Game of Thrones ; pt:Guerra dos Tronos
+🃏🦇🏙️ == Batman|Batman|Batman|Batman|Batman|Batman ; Joker ; The Dark Knight ~ The Dark Knight ; es:El caballero oscuro ; it:Il cavaliere oscuro ; pt:O Cavaleiro das Trevas
+🚗⚡⏰🧑‍🔬 == Zurück in die Zukunft|Back to the Future|Regreso al futuro|Retour vers le futur|Ritorno al futuro|De Volta para o Futuro ; es:Volver al futuro
+⚗️👨‍🏫💎🏜️ == !Breaking Bad
+🌹👹📚 == Die Schöne und das Biest|Beauty and the Beast|La bella y la bestia|La Belle et la Bête|La bella e la bestia|A Bela e a Fera
+🍎👸7️⃣ == Schneewittchen|Snow White|Blancanieves|Blanche-Neige|Biancaneve|Branca de Neve ; Schneewittchen und die sieben Zwerge ~ Snow White and the Seven Dwarfs ; es:Blancanieves y los siete enanitos ; fr:Blanche-Neige et les Sept Nains ; it:Biancaneve e i sette nani ; pt:Branca de Neve e os Sete Anões
+
+T emoji-tales e | Welches Märchen oder Buch steckt in den Emojis?|Which tale or book do the emojis show?|¿Qué cuento o libro muestran los emojis?|Quel conte ou livre dans ces emojis ?|Quale fiaba o libro negli emoji?|Que conto ou livro está nos emojis?
+👧🧺🐺👵 == Rotkäppchen|Little Red Riding Hood|Caperucita Roja|Le Petit Chaperon rouge|Cappuccetto Rosso|Chapeuzinho Vermelho ; ~ Red Riding Hood
+👠🎃🐁🕛 == Aschenputtel|Cinderella|Cenicienta|Cendrillon|Cenerentola|Cinderela ; Cinderella ; es:La Cenicienta
+👫🍬🏠🧙‍♀️ == Hänsel und Gretel|Hansel and Gretel|Hansel y Gretel|Hansel et Gretel|Hänsel e Gretel|João e Maria ; it:Hansel e Gretel
+🐸💋🤴 == Der Froschkönig|The Frog Prince|El príncipe rana|Le Roi Grenouille|Il principe ranocchio|O Príncipe Sapo ; Froschkönig ~ Frog Prince ; es:El rey rana ; fr:Le Prince Grenouille ; pt:A Princesa e o Sapo ; ~ The Princess and the Frog ; it:Il principe rospo
+👸😴🌹💯 == Dornröschen|Sleeping Beauty|La bella durmiente|La Belle au bois dormant|La bella addormentata|A Bela Adormecida ; it:La bella addormentata nel bosco ; pt:Bela Adormecida
+👱‍♀️🗼💇 == Rapunzel|Rapunzel|Rapunzel|Raiponce|Raperonzolo|Rapunzel ; it:Rapunzel
+🐋⚓👨‍✈️ == Moby Dick|Moby Dick|Moby Dick|Moby Dick|Moby Dick|Moby Dick
+🐇🕳️🎩☕ == Alice im Wunderland|Alice in Wonderland|Alicia en el país de las maravillas|Alice au pays des merveilles|Alice nel paese delle meraviglie|Alice no País das Maravilhas ; ~ Alice’s Adventures in Wonderland
+🌹🪐👑👦 == Der kleine Prinz|The Little Prince|El principito|Le Petit Prince|Il piccolo principe|O Pequeno Príncipe
+🎈🌍8️⃣0️⃣ == In 80 Tagen um die Welt|Around the World in Eighty Days|La vuelta al mundo en ochenta días|Le Tour du monde en quatre-vingts jours|Il giro del mondo in ottanta giorni|A Volta ao Mundo em Oitenta Dias ; In achtzig Tagen um die Welt ; Reise um die Erde in 80 Tagen ~ Around the World in 80 Days ; es:La vuelta al mundo en 80 días ; fr:Le Tour du monde en 80 jours ; it:Il giro del mondo in 80 giorni ; pt:A Volta ao Mundo em 80 Dias
+🧛🏰🦇 == Dracula|Dracula|Drácula|Dracula|Dracula|Drácula
+
+T emoji-places e | Welche Stadt oder welches Land ist gemeint?|Which city or country is it?|¿Qué ciudad o país es?|De quelle ville ou de quel pays s’agit-il ?|Quale città o paese è?|Que cidade ou país é?
+🗽🍎🚕 == New York ; ~ New York City ; USA
+🗼🥐❤️ == Paris ; Frankreich ~ France ; es:Francia ; fr:France ; it:Francia ; pt:França
+🍕🏛️⛲🛵 == Rome ; Italien ~ Italy ; es:Italia ; fr:Italie ; it:Italia ; pt:Itália
+🦘🐨🏄 == Australia
+🍣🗻🌸 == Japan
+🎰🎲🏜️ == Las Vegas
+🎬⭐🌴 == Los Angeles ; Hollywood ; LA
+🐫🔺🔺 == Egypt ; Kairo ~ Cairo ; Gizeh ~ Giza ; es:El Cairo ; fr:Le Caire ; it:Il Cairo ; pt:Cairo
+🍁🏒🦫 == Canada
+☕🎻🎡 == Vienna ; Österreich ~ Austria ; fr:Autriche ; pt:Áustria
+🌉🌁🚋🦭 == San Francisco
+
+T app-clue | Welche App oder Website ist gemeint?|Which app or website is it?|¿Qué aplicación o web es?|De quelle appli ou quel site s’agit-il ?|Quale app o sito è?|Que app ou site é?
+Nach rechts wischen heißt „gefällt mir“|Swipe right if you like someone|Deslizar a la derecha si te gusta alguien|On balaie à droite quand quelqu’un plaît|Si scorre a destra se qualcuno piace|Deslize para a direita se gostar de alguém == !Tinder ; Bumble
+Lied erkennen, indem man das Handy hinhält|Names the song that is playing near you|Reconoce la canción que está sonando|Reconnaît la chanson qui passe|Riconosce la canzone che si sente|Reconhece a música que está tocando == !Shazam ; SoundHound
+Musikstreaming aus Schweden|Music streaming from Sweden|Música en streaming de Suecia|Musique en streaming de Suède|Musica in streaming dalla Svezia|Streaming de música da Suécia == Spotify
+Freies Lexikon, an dem alle mitschreiben|Free encyclopaedia anyone can edit|Enciclopedia libre que todos pueden editar|Encyclopédie libre que chacun peut modifier|Enciclopedia libera che tutti possono modificare|Enciclopédia livre que todos podem editar == Wikipedia|Wikipedia|Wikipedia|Wikipédia|Wikipedia|Wikipédia
+Zimmer bei Privatleuten buchen|Book a room in somebody’s home|Reservar una habitación en casa de alguien|Réserver une chambre chez l’habitant|Prenotare una stanza in casa di qualcuno|Reservar um quarto na casa de alguém == !Airbnb
+Fotos verschwinden nach dem Ansehen|Photos vanish once they are viewed|Las fotos desaparecen al verlas|Les photos disparaissent une fois vues|Le foto spariscono dopo averle viste|As fotos somem depois de vistas == !Snapchat
+Kurze Videos, früher Musical.ly|Short videos, formerly Musical.ly|Vídeos cortos, antes Musical.ly|Vidéos courtes, ex-Musical.ly|Video brevi, un tempo Musical.ly|Vídeos curtos, antes Musical.ly == !TikTok ; Tik Tok
+Beruf, Lebenslauf und Netzwerken|Jobs, CVs and professional networking|Trabajo, currículum y contactos profesionales|Emploi, CV et réseau professionnel|Lavoro, curriculum e contatti professionali|Emprego, currículo e contatos profissionais == !LinkedIn ; Xing
+Fahrdienst per App aus San Francisco, seit 2009|Ride-hailing app from San Francisco, since 2009|Coches con conductor, de San Francisco, desde 2009|Voitures avec chauffeur, San Francisco, 2009|Auto con autista, di San Francisco, dal 2009|Carros com motorista, de San Francisco, desde 2009 == !Uber ; Lyft
+Pinnwände voller Bilder und Ideen|Boards full of pictures and ideas|Tableros llenos de imágenes e ideas|Des tableaux d’images et d’idées|Bacheche piene di immagini e idee|Painéis cheios de imagens e ideias == !Pinterest
+Chatten in „Servern“, beliebt bei Gamern|Chat “servers” loved by gamers|Chat con «servidores», favorito de los jugadores|Discussion par « serveurs », chère aux joueurs|Chat a «server», amata dai giocatori|Chat em “servidores”, favorito dos gamers == !Discord
+
+T ai-companies | Welche Firma steckt hinter der KI?|Which company is behind the AI?|¿Qué empresa está detrás de la IA?|Quelle entreprise est derrière cette IA ?|Quale azienda c’è dietro l’IA?|Que empresa está por trás da IA?
+ChatGPT == !OpenAI ; Open AI
+Claude == !Anthropic
+Gemini == Google ; Google DeepMind ; Alphabet
+Copilot == Microsoft ; GitHub
+Llama == !Meta ; Facebook
+Grok == !xAI ; X ; SpaceX
+Siri == Apple
+Alexa == Amazon
+Sora (Videos)|Sora (videos)|Sora (vídeos)|Sora (vidéos)|Sora (video)|Sora (vídeos) == !OpenAI ; Open AI
+AlphaGo == DeepMind|DeepMind|DeepMind|DeepMind|DeepMind|DeepMind ; Google ; Google DeepMind ; Alphabet
+Watson (gewann „Jeopardy!“)|Watson (won “Jeopardy!”)|Watson (ganó «Jeopardy!»)|Watson (gagna « Jeopardy! »)|Watson (vinse «Jeopardy!»)|Watson (venceu o “Jeopardy!”) == !IBM
+
+T device-makers | Von welcher Firma ist das Gerät?|Which company makes the device?|¿De qué empresa es el aparato?|De quelle entreprise est cet appareil ?|Di quale azienda è il dispositivo?|De que empresa é o aparelho?
+Kindle == Amazon
+PlayStation == Sony
+Xbox == Microsoft
+Switch == Nintendo
+Galaxy S25 == Samsung
+iPad == Apple
+Pixel (Handy)|Pixel (phone)|Pixel (móvil)|Pixel (téléphone)|Pixel (telefono)|Pixel (celular) == Google
+ThinkPad == !Lenovo ; IBM
+Walkman == Sony
+Roomba == !iRobot
+Quest (VR-Brille)|Quest (VR headset)|Quest (gafas de RV)|Quest (casque de RV)|Quest (visore VR)|Quest (óculos de RV) == !Meta ; Oculus ; Facebook
+
+T net-words | Internet: Welcher Begriff ist gemeint?|Internet: which term is it?|Internet: ¿qué término es?|Internet : de quel terme s’agit-il ?|Internet: di quale termine si tratta?|Internet: que termo é?
+Selbst aufgenommenes Foto von sich|Photo you take of yourself|Foto que te haces a ti mismo|Photo que l’on prend de soi-même|Foto che ti fai da solo|Foto que você tira de si mesmo == Selfie|Selfie|Selfi|Selfie|Selfie|Selfie ; es:Selfie ; es:Autofoto ; fr:Égoportrait ; it:Autoscatto
+Mehrere Folgen am Stück schauen|Getting through a whole season in one night|Ver muchos episodios de una sentada|Regarder des tas d’épisodes d’affilée|Guardare tante puntate di fila|Ver muitos episódios de uma vez == Binge-Watching|Binge-watching|Maratón de series|Binge-watching|Binge watching|Maratona de séries ; Bingen ~ Bingeing ; Serienmarathon ~ Marathon ; Komaglotzen ; es:Maratón ; es:Binge-watching ; es:Atracón de series ; fr:Marathon de séries ; fr:Visionnage en rafale ; it:Maratona ; pt:Maratona ; pt:Maratonar ; pt:Binge-watching ; it:Abbuffata di serie
+Provoziert im Netz absichtlich andere|Someone who provokes others online for fun|Quien provoca a otros en la red por diversión|Personne qui provoque les autres en ligne|Chi provoca gli altri online per divertimento|Quem provoca os outros na internet por diversão == Troll|Troll|Trol|Troll|Troll|Troll ; es:Troll ; Hater ~ Hater
+Schlagwort mit Rautezeichen davor|Keyword with a pound sign in front|Palabra clave con almohadilla delante|Mot-clé précédé d’un croisillon|Parola chiave preceduta da un cancelletto|Palavra-chave precedida de um jogo da velha == !Hashtag ; es:Etiqueta ; fr:Mot-dièse
+Hörsendung zum Abonnieren|Audio show you can subscribe to|Programa de audio al que te suscribes|Émission audio à laquelle on s’abonne|Programma audio a cui ci si abbona|Programa de áudio que se assina == Podcast|Podcast|Pódcast|Podcast|Podcast|Podcast ; es:Podcast ; fr:Balado
+Verdient Geld mit Followern und Werbung|Earns money from followers and advertising|Gana dinero con seguidores y publicidad|Gagne de l’argent grâce à ses abonnés|Guadagna con follower e pubblicità|Ganha dinheiro com seguidores e publicidade == Influencer|Influencer|Influencer|Influenceur|Influencer|Influenciador ; Influencerin ; es:Influente ; es:Influencers ; fr:Influenceuse ; fr:Influencer ; pt:Influencer ; pt:Influenciadora ; pt:Influenciador digital ; Creator ~ Content creator
+Titel wie „Du wirst nicht glauben, was dann geschah“|Headline like “You won’t believe what happened next”|Titular tipo «No vas a creer lo que pasó después»|Titre du genre « Vous n’allez pas en croire vos yeux »|Titolo tipo «Non crederai mai a cosa è successo»|Título tipo “Você não vai acreditar no que houve” == Clickbait|Clickbait|Ciberanzuelo|Piège à clics|Clickbait|Clickbait ; es:Clickbait ; es:Cebo de clics ; fr:Clickbait ; fr:Putaclic ; pt:Caça-cliques ; Klickköder
+Plötzlich nicht mehr antworten und verschwinden|Suddenly cutting all contact without a word|Cortar todo contacto sin explicación|Couper tout contact sans explication|Sparire senza dare spiegazioni|Sumir sem dar explicação == Ghosting|Ghosting|Ghosting|Ghosting|Ghosting|Ghosting ; Ghosten ~ Ghost
+Kleine bewegte Bildchen im Chat|Short looping image in a chat|Imagen animada que se repite en el chat|Petite image animée en boucle|Immagine animata che si ripete in chat|Imagem animada que se repete no chat == !GIF ; Sticker
+Teil des Netzes, erreichbar mit dem Tor-Browser|Part of the web reached with the Tor browser|Parte de la red accesible con el navegador Tor|Partie du web accessible avec Tor|Parte della rete raggiungibile con Tor|Parte da rede acessada com o navegador Tor == Darknet|Dark web|Web oscura|Dark web|Dark web|Dark web ; Dark Web ~ Darknet ; Darkweb ~ Dark net ; Deep Web ~ Deep web ; es:Dark web ; es:Internet oscura ; fr:Darknet ; it:Darknet ; it:Web oscuro ; pt:Darknet ; es:Darknet ; pt:Deep web
+Mit falscher Identität online verlieben lassen|Luring someone online with a fake identity|Enamorar en la red con identidad falsa|Séduire en ligne sous une fausse identité|Sedurre online con una falsa identità|Seduzir alguém na rede com identidade falsa == !Catfishing ; Catfish ; Love Scamming ~ Romance scam ; Romance Scamming ; Love Scam ; Fakeprofil ~ Fake profile ; es:Suplantación de identidad ; Heiratsschwindel
+
+T shortcuts | Was macht die Tastenkombination (Windows)?|What does the keyboard shortcut do (Windows)?|¿Qué hace el atajo de teclado (Windows)?|Que fait ce raccourci clavier (Windows) ?|Che cosa fa la scorciatoia da tastiera (Windows)?|O que faz o atalho do teclado (Windows)?
+Strg + C|Ctrl + C|Ctrl + C|Ctrl + C|Ctrl + C|Ctrl + C == Kopieren|Copy|Copiar|Copier|Copiare|Copiar ; Kopiert ~ Copies ; it:Copia ; fr:Copie ; es:Copia ; pt:Copia
+Strg + V|Ctrl + V|Ctrl + V|Ctrl + V|Ctrl + V|Ctrl + V == Einfügen|Paste|Pegar|Coller|Incollare|Colar ; ~ Pastes ; ~ Insert ; it:Incolla ; es:Pega
+Strg + Z|Ctrl + Z|Ctrl + Z|Ctrl + Z|Ctrl + Z|Ctrl + Z == Rückgängig machen|Undo|Deshacer|Annuler|Annullare|Desfazer ; Rückgängig ~ Undo last action ; Zurück ~ Go back ; it:Annulla ; it:Annulla operazione ; fr:Annule ; es:Deshace
+Strg + X|Ctrl + X|Ctrl + X|Ctrl + X|Ctrl + X|Ctrl + X == Ausschneiden|Cut|Cortar|Couper|Tagliare|Recortar ; ~ Cuts ; it:Taglia ; es:Corta
+Strg + F|Ctrl + F|Ctrl + F|Ctrl + F|Ctrl + F|Ctrl + F == Suchen|Find|Buscar|Rechercher|Cercare|Localizar ; Suche ~ Search ; Finden ; es:Búsqueda ; fr:Chercher ; fr:Recherche ; fr:Trouver ; it:Cerca ; it:Trova ; it:Ricerca ; pt:Buscar ; pt:Procurar ; pt:Pesquisar ; es:Encontrar
+Strg + P|Ctrl + P|Ctrl + P|Ctrl + P|Ctrl + P|Ctrl + P == Drucken|Print|Imprimir|Imprimer|Stampare|Imprimir ; it:Stampa ; es:Impresión ; fr:Impression
+Strg + S|Ctrl + S (German: Strg + S)|Ctrl + S (en Office: Ctrl + G)|Ctrl + S|Ctrl + S (in Office: Maiusc + F12)|Ctrl + S (no Office: Ctrl + B) == Speichern|Save|Guardar|Enregistrer|Salvare|Salvar ; Abspeichern ; fr:Sauvegarder ; it:Salva ; es:Guarda ; es:Grabar
+Alt + Tab == Zwischen Fenstern wechseln|Switch windows|Cambiar de ventana|Changer de fenêtre|Cambiare finestra|Alternar janelas ; Fenster wechseln ~ Switch between windows ; Programm wechseln ~ Switch programs ; ~ Switch apps ; Fensterwechsel ~ Change window ; App wechseln ; ~ Change windows ; Programme wechseln ; es:Cambiar de programa ; es:Cambiar de aplicación ; fr:Changer d’application ; fr:Changer de programme ; it:Cambiare programma ; it:Cambia finestra ; pt:Trocar de janela ; pt:Mudar de janela ; pt:Trocar de programa ; Fenster umschalten
+Alt + F4 == Fenster schließen|Close window|Cerrar la ventana|Fermer la fenêtre|Chiudere la finestra|Fechar a janela ; Programm schließen ~ Close the program ; Schließen ~ Close ; Beenden ~ Quit ; Programm beenden ~ Exit ; ~ Close the window ; ~ Close app ; ~ Shut down ; Herunterfahren ; es:Cerrar ; es:Cerrar ventana ; es:Cerrar el programa ; fr:Fermer ; fr:Fermer le programme ; fr:Quitter ; it:Chiudere ; it:Chiudi ; it:Chiudi finestra ; it:Chiudere il programma ; pt:Fechar ; pt:Fechar janela ; pt:Fechar o programa
+F5 im Browser|F5 in a browser|F5 en el navegador|F5 dans un navigateur|F5 nel browser|F5 no navegador == Seite neu laden|Reload the page|Recargar la página|Recharger la page|Ricaricare la pagina|Recarregar a página ; Neu laden ~ Refresh ; Aktualisieren ~ Reload ; Seite aktualisieren ~ Refresh the page ; ~ Refresh page ; ~ Reload page ; es:Actualizar ; es:Recargar ; es:Actualizar la página ; fr:Actualiser ; fr:Recharger ; fr:Actualiser la page ; fr:Rafraîchir ; it:Aggiornare ; it:Aggiorna ; it:Ricaricare ; it:Ricarica ; it:Aggiornare la pagina ; pt:Atualizar ; pt:Recarregar ; pt:Atualizar a página ; ~ Refreshes the page ; Reload
+Windows-Taste + L|Windows key + L|Tecla Windows + L|Touche Windows + L|Tasto Windows + L|Tecla Windows + L == Bildschirm sperren|Lock the screen|Bloquear la pantalla|Verrouiller l’écran|Bloccare lo schermo|Bloquear a tela ; Sperren ~ Lock ; PC sperren ~ Lock the computer ; Computer sperren ~ Lock the PC ; ~ Lock screen ; es:Bloquear ; es:Bloquear el ordenador ; fr:Verrouiller ; fr:Verrouiller la session ; it:Bloccare ; it:Blocca ; it:Bloccare il PC ; pt:Bloquear ; pt:Bloquear o computador ; Abmelden
+
+T pc-parts | Computer: Was ist gemeint?|Computers: what is it?|Ordenadores: ¿qué es?|Informatique : de quoi s’agit-il ?|Computer: che cos’è?|Computadores: o que é?
+Das „Gehirn“ des Computers|The computer’s “brain”|El «cerebro» del ordenador|Le « cerveau » de l’ordinateur|Il «cervello» del computer|O “cérebro” do computador == Prozessor|Processor|Procesador|Processeur|Processore|Processador ; CPU ; Hauptprozessor ; ~ Chip ; es:Microprocesador ; fr:Microprocesseur ; it:Microprocessore
+Zeigegerät mit Rad und zwei Tasten|Pointing device with a wheel and two buttons|Aparato para apuntar, con rueda y dos botones|Dispositif de pointage à molette et deux boutons|Dispositivo di puntamento con rotella e due tasti|Aparelho para apontar, com rodinha e dois botões == Maus|Computer mouse|Ratón|Souris|Mouse|Mouse ; Computermaus ~ Mouse ; es:Mouse ; pt:Rato
+Darauf sitzen Prozessor, Speicher und alle Stecker|Holds the processor, the memory and all the sockets|En ella van el procesador, la memoria y los puertos|Porte le processeur, la mémoire et les prises|Ci si montano processore, memoria e connettori|Nela ficam o processador, a memória e as portas == Hauptplatine|Motherboard|Placa base|Carte mère|Scheda madre|Placa-mãe ; Mainboard ~ Mainboard ; Motherboard ; es:Placa madre ; es:Tarjeta madre
+Sorgt für Bilder und 3D in Spielen|Draws the images and 3D in games|Genera las imágenes y el 3D de los juegos|Produit les images et la 3D des jeux|Genera immagini e 3D nei giochi|Gera imagens e 3D nos jogos == Grafikkarte|Graphics card|Tarjeta gráfica|Carte graphique|Scheda grafica|Placa de vídeo ; GPU ; ~ Video card ; es:GPU ; es:Tarjeta de vídeo ; it:Scheda video ; pt:Placa gráfica ; Grafikchip
+Kühlt mit Rotorblättern und rauscht|Cools with spinning blades, and hums|Enfría con aspas y hace ruido|Refroidit avec des pales et ronronne|Raffredda con le pale e ronza|Resfria com hélices e faz barulho == Lüfter|Fan|Ventilador|Ventilateur|Ventola|Ventoinha ; Ventilator ~ Cooling fan ; Kühler ~ Cooler ; es:Disipador ; it:Ventilatore ; pt:Ventilador ; pt:Cooler
+Verteilt das Internet in der Wohnung|Spreads the internet around the home|Reparte internet por la casa|Distribue internet dans la maison|Distribuisce internet in casa|Distribui a internet pela casa == Router|Router|Router|Routeur|Router|Roteador ; WLAN-Router ~ Wi-Fi router ; Modem ~ Modem ; es:Rúter ; es:Módem ; fr:Box ; fr:Box internet ; it:Modem ; pt:Modem ; pt:Router ; ~ Hub ; Access Point
+Kleiner Datenspeicher für die Hosentasche|Small memory for your pocket|Guarda archivos y cabe en el bolsillo|Petite mémoire de poche|Piccola memoria tascabile|Pequena memória de bolso == USB-Stick|USB stick|Memoria USB|Clé USB|Chiavetta USB|Pen drive ; Stick ~ Flash drive ; ~ Memory stick ; ~ Thumb drive ; ~ USB drive ; ~ Pen drive ; es:Pendrive ; es:Pen drive ; es:USB ; it:Chiavetta ; it:Penna USB ; it:Pen drive ; pt:Pendrive ; Speicherstick
+Unter der Laptop-Tastatur, mit dem Finger bedient|Below a laptop’s keyboard, worked with a finger|Bajo el teclado del portátil, se usa con el dedo|Sous le clavier du portable, s’utilise au doigt|Sotto la tastiera del portatile, si usa col dito|Abaixo do teclado do notebook, usa-se com o dedo == Touchpad|Touchpad|Touchpad|Pavé tactile|Touchpad|Touchpad ; Trackpad ~ Trackpad ; es:Trackpad ; es:Panel táctil ; fr:Touchpad ; fr:Trackpad ; it:Trackpad ; pt:Trackpad
+Dreht sich im PC, wird von SSDs verdrängt|Spins inside the PC, being replaced by SSDs|Gira dentro del PC, los SSD lo sustituyen|Tourne dans le PC, remplacé par les SSD|Gira nel PC, sostituito dagli SSD|Gira dentro do PC, os SSDs o substituem == Festplatte|Hard drive|Disco duro|Disque dur|Disco rigido|Disco rígido ; HDD ; ~ Hard disk ; ~ Hard disk drive ; it:Hard disk ; pt:HD ; Harddisk
+Macht aus Papier digitale Bilder|Turns paper into digital images|Convierte papel en imágenes digitales|Transforme le papier en images numériques|Trasforma la carta in immagini digitali|Transforma papel em imagens digitais == Scanner|Scanner|Escáner|Scanner|Scanner|Scanner ; es:Scanner ; pt:Digitalizador ; fr:Scanneur
+Quadratischer Datenträger, heute Speichersymbol|Square, held 1.44 MB, lives on as the “save” icon|Disco cuadrado que aún es el icono de guardar|Carrée, 1,44 Mo, devenue l’icône « Enregistrer »|Disco quadrato rimasto come icona «Salva»|Disco quadrado que virou o ícone de salvar == Diskette|Floppy disk|Disquete|Disquette|Floppy disk|Disquete ; Floppy ~ Floppy ; Floppy Disk ~ Diskette ; it:Floppy ; it:Dischetto
+
+T tech-people | Technik: Wer ist gemeint?|Tech: who is it?|Tecnología: ¿quién es?|Tech : de qui s’agit-il ?|Tecnologia: chi è?|Tecnologia: quem é?
+Stellte 2007 im Rollkragenpulli das iPhone vor|Unveiled the iPhone in a black turtleneck, 2007|Presentó el iPhone con jersey de cuello alto, 2007|Dévoila l’iPhone en col roulé noir, 2007|Presentò l’iPhone col dolcevita nero, 2007|Apresentou o iPhone de gola alta preta, 2007 == Steve Jobs
+Gründete Microsoft, heute Stifter|Microsoft founder turned philanthropist|Fundador de Microsoft, hoy filántropo|Fondateur de Microsoft devenu philanthrope|Fondatore di Microsoft, ora filantropo|Fundador da Microsoft, hoje filantropo == Bill Gates
+Knackte die Enigma, Test für Maschinen|Broke Enigma, has an AI test named after him|Descifró Enigma y dio nombre a un test|Perça Enigma, un test porte son nom|Decifrò Enigma, un test porta il suo nome|Decifrou a Enigma, um teste leva seu nome == Alan Turing
+Schrieb 1843 das erste Computerprogramm|Wrote the first computer program in 1843|Escribió el primer programa informático, 1843|Écrivit le premier programme informatique, 1843|Scrisse il primo programma informatico, 1843|Escreveu o primeiro programa de computador, 1843 == !Ada Lovelace
+Erfand am CERN das World Wide Web|Invented the World Wide Web at CERN|Inventó la World Wide Web en el CERN|Inventa le World Wide Web au CERN|Inventò il World Wide Web al CERN|Inventou a World Wide Web no CERN == Tim Berners-Lee
+Kaufte 2022 Twitter und nannte es X|Bought Twitter in 2022 and renamed it X|Compró Twitter en 2022 y lo llamó X|Acheta Twitter en 2022 et le rebaptisa X|Comprò Twitter nel 2022 e lo chiamò X|Comprou o Twitter em 2022 e o chamou de X == Elon Musk
+Gründete Facebook im Studentenheim|Founded Facebook in his college dorm|Fundó Facebook en su residencia universitaria|Fonda Facebook dans sa chambre d’étudiant|Fondò Facebook nel dormitorio universitario|Fundou o Facebook no dormitório da faculdade == Mark Zuckerberg
+Begann mit einem Online-Buchladen|Started with an online bookshop|Empezó con una librería en línea|Débuta avec une librairie en ligne|Iniziò con una libreria online|Começou com uma livraria on-line == Jeff Bezos
+Finne, schrieb den Kern von Linux|Finn who wrote the Linux kernel|Finlandés que escribió el núcleo de Linux|Finlandais, auteur du noyau Linux|Finlandese, scrisse il kernel di Linux|Finlandês que escreveu o núcleo do Linux == Linus Torvalds
+Enthüllte 2013 die Überwachung durch die NSA|Exposed NSA surveillance in 2013|Reveló en 2013 el espionaje de la NSA|Révéla la surveillance de la NSA en 2013|Rivelò la sorveglianza della NSA nel 2013|Revelou a vigilância da NSA em 2013 == Edward Snowden
+Chef von OpenAI, wurde 2023 kurz gefeuert|OpenAI boss, briefly fired in 2023|Jefe de OpenAI, despedido unos días en 2023|Patron d’OpenAI, brièvement renvoyé en 2023|Capo di OpenAI, licenziato per pochi giorni nel 2023|Chefe da OpenAI, demitido por uns dias em 2023 == !Sam Altman
+
+T fiction-ai h | Roboter und Computer: Aus welchem Film oder welcher Serie?|Robots and computers: from which film or series?|Robots y ordenadores: ¿de qué película o serie?|Robots et ordinateurs : quel film ou série ?|Robot e computer: da quale film o serie?|Robôs e computadores: de que filme ou série?
+HAL 9000 == 2001: Odyssee im Weltraum|2001: A Space Odyssey|2001: Una odisea del espacio|2001, l’Odyssée de l’espace|2001: Odissea nello spazio|2001: Uma Odisseia no Espaço ; Odyssee im Weltraum ~ Space Odyssey ; 2001 ; es:Una odisea del espacio ; fr:L’Odyssée de l’espace ; it:Odissea nello spazio ; pt:Uma Odisseia no Espaço
+R2-D2 == Star Wars|Star Wars|Star Wars|Star Wars|Star Wars|Star Wars ; Krieg der Sterne ; es:La guerra de las galaxias ; fr:La Guerre des étoiles ; it:Guerre stellari ; pt:Guerra nas Estrelas
+T-800 == Terminator|The Terminator|Terminator|Terminator|Terminator|O Exterminador do Futuro ; Der Terminator ~ Terminator ; pt:Exterminador do Futuro ; pt:Terminator ; it:Terminator
+Agent Smith == Matrix|The Matrix|Matrix|Matrix|Matrix|Matrix ; ~ Matrix ; fr:The Matrix
+K.I.T.T. == Knight Rider|Knight Rider|El coche fantástico|K 2000|Supercar|A Super Máquina ; es:Knight Rider ; es:El auto fantástico ; fr:Knight Rider ; it:Knight Rider ; pt:Supermáquina ; pt:Knight Rider ; pt:Super Máquina
+Bender == !Futurama
+Marvin, der depressive Roboter|Marvin the depressed robot|Marvin, el robot deprimido|Marvin, le robot dépressif|Marvin, il robot depresso|Marvin, o robô deprimido == Per Anhalter durch die Galaxis|The Hitchhiker’s Guide to the Galaxy|Guía del autoestopista galáctico|H2G2 : le guide du voyageur galactique|Guida galattica per autostoppisti|O Guia do Mochileiro das Galáxias ; Anhalter durch die Galaxis ~ Hitchhiker’s Guide ; ~ Hitchhiker’s Guide to the Galaxy ; es:La guía del autoestopista galáctico ; fr:Le Guide du voyageur galactique ; pt:Guia do Mochileiro das Galáxias ; fr:H2G2
+Data (Androide auf der Enterprise)|Data (android on the Enterprise)|Data (androide del Enterprise)|Data (androïde de l’Enterprise)|Data (androide dell’Enterprise)|Data (androide da Enterprise) == !Star Trek ; Raumschiff Enterprise ; Star Trek: The Next Generation ; Star Trek The Next Generation ; pt:Jornada nas Estrelas
+J.A.R.V.I.S. == Iron Man|Iron Man|Iron Man|Iron Man|Iron Man|Homem de Ferro ; Avengers ~ Avengers ; Marvel ; The Avengers ; es:Los Vengadores ; pt:Vingadores ; pt:Iron Man ; es:Vengadores ; pt:Os Vingadores
+Samantha (Stimme im Betriebssystem)|Samantha (voice of an operating system)|Samantha (voz de un sistema operativo)|Samantha (voix d’un système)|Samantha (voce di un sistema operativo)|Samantha (voz de um sistema operacional) == Her|Her|Her|Her|Lei|Ela ; pt:Her ; it:Her ; es:Ella ; it:Lei – Her
+Sonny, träumt und hilft Will Smith|Sonny, who dreams and helps Will Smith|Sonny, que sueña y ayuda a Will Smith|Sonny, qui rêve et aide Will Smith|Sonny, che sogna e aiuta Will Smith|Sonny, que sonha e ajuda Will Smith == I, Robot|I, Robot|Yo, robot|I, Robot|Io, robot|Eu, Robô ; I Robot ; es:Yo robot ; it:Io robot ; it:I, Robot ; pt:Eu Robô
+
+T youth-words g | Jugendsprache: Welches Wort ist gemeint?|Gen Z slang: which word is it?
+Peinlich, zum Fremdschämen|Embarrassing, makes you squirm == Cringe | Cringe ; Cringy ~ Cringey ; Cringe sein
+Ahnungslos, verloren|Clueless, out of it == Lost | Lost ; Verpeilt ; Planlos
+Verdächtig, aus „Among Us“|Suspicious, from Among Us == Sus | Sus ; Suspekt ~ Suspicious
+Charme beim Flirten|Charm when flirting == Rizz | Rizz ; Charisma ~ Charisma
+Anrede unter Kumpels, aus Hamburg|Term for a friend, two letters shorter than brother == Digga | Bro ; Diggi ~ Bruh ; Digger ; Dicka ; Bro ; Bruder
+Entspann dich!|Relax! == Chill | Chill ; Chill mal ~ Chill out ; Chill dein Leben ; Chillen
+Angeben, protzen|To show off == Flexen | Flex ; Flex ~ Flexing
+Spöttisch für Ältere, die nichts mehr verstehen|What the young say to an out-of-touch older person == Boomer | OK boomer ; OK Boomer ~ Boomer ; Okay Boomer ~ Okay boomer
+Ernsthaft, ohne Witz|Seriously, no lie == No Cap | No cap ; Kein Cap ~ Cap ; Safe ; Wallah ; Ehrlich ; Auf Ehre
+Klar, ganz bestimmt (englisches Wort)|Extremely good (food) == Safe | Bussin ; Save ~ Bussing ; Sure ~ Fire
+„… dir!“ – sich etwas erlauben|Weird internet nonsense like Skibidi Toilet == Gönn | Brain rot ; Gönn dir ~ Brainrot ; Gönnen
+
+T old-tech | Welches Gerät oder Medium von früher ist gemeint?|Which old device or medium is it?|¿Qué aparato o soporte antiguo es?|Quel appareil ou support d’autrefois est-ce ?|Quale apparecchio o supporto di una volta è?|Que aparelho ou mídia antiga é?
+Band zum Zurückspulen, mit Bleistift retten|Could be rescued with a pencil when tangled|Cinta que se rebobinaba con un lápiz|Bande qu’on rembobinait au crayon|Nastro che si riavvolgeva con la matita|Rebobinava-se com um lápis, lado A e lado B == Kassette|Cassette|Casete|Cassette|Musicassetta|Fita cassete ; Musikkassette ~ Cassette tape ; Audiokassette ~ Audio cassette ; MC ; es:Cinta de casete ; es:Cassette ; es:Cinta ; it:Cassetta ; it:Audiocassetta ; pt:Cassete ; pt:K7 ; ~ Tape
+Hat Rillen, dreht sich 33-mal pro Minute|Has grooves, turns 33 times a minute|Con surcos, gira 33 veces por minuto|À sillon, tourne 33 fois par minute|Con solchi, gira 33 volte al minuto|Com sulcos, gira 33 vezes por minuto == Schallplatte|Record|Disco de vinilo|Disque vinyle|Disco in vinile|Disco de vinil ; Platte ~ LP ; LP ~ Vinyl record ; Vinyl ~ Vinyl ; ~ Gramophone record ; es:Vinilo ; es:Disco ; es:Elepé ; fr:Vinyle ; fr:33 tours ; fr:Disque ; it:Vinile ; it:Disco ; pt:Vinil ; pt:Disco ; Langspielplatte
+Schickt Papierseiten durchs Telefonnetz|Sends paper pages over the phone line|Envía hojas de papel por teléfono|Envoie des pages par le téléphone|Spedisce fogli di carta via telefono|Envia folhas de papel pelo telefone == Fax|Fax|Fax|Fax|Fax|Fax ; Faxgerät ~ Fax machine ; Telefax ; fr:Télécopieur ; es:Telefax
+Heimvideo-System, das Betamax besiegte|Home video system that beat Betamax|Sistema de vídeo que venció al Betamax|Système vidéo qui battit le Betamax|Sistema video che batté il Betamax|Sistema de vídeo que venceu o Betamax == !VHS ; Videokassette ~ Video cassette ; VHS-Kassette ~ VHS tape ; Video ~ Video tape ; Video Home System ; es:Vídeo ; it:Videocassetta ; fr:Cassette vidéo ; pt:Videocassete ; es:Videocasete
+Kleines Gerät, das piepst und eine Nummer zeigt|Small device that beeps and shows a number|Aparatito que pita y muestra un número|Porté à la ceinture, il sonne et affiche un numéro|Apparecchietto che suona e mostra un numero|Aparelhinho que apita e mostra um número == Pager|Pager|Buscapersonas|Bipeur|Cercapersone|Pager ; Piepser ~ Beeper ; Beeper ; Pieper ; Funkmeldeempfänger ; es:Busca ; es:Bíper ; es:Beeper ; fr:Pager ; it:Pager ; pt:Bipe ; pt:Bip
+Nachricht per Draht, Preis pro Wort|Message sent by wire and paid per word|Mensaje por cable que se pagaba por palabra|Message par fil, payé au mot|Messaggio via cavo pagato a parola|Mensagem por cabo paga por palavra == Telegramm|Telegram|Telegrama|Télégramme|Telegramma|Telegrama ; Depesche ~ Cable ; ~ Wire ; ~ Telegraph ; Telegraf ; es:Telégrafo ; fr:Télégraphe ; it:Telegrafo ; pt:Telégrafo
+Foto kommt sofort aus der Kamera|The photo comes straight out of the camera|La foto sale al instante de la cámara|La photo sort aussitôt de l’appareil|La foto esce subito dalla macchina|A foto sai na hora da câmera == Polaroid|Polaroid|Polaroid|Polaroid|Polaroid|Polaroid ; Sofortbildkamera ~ Instant camera ; Polaroidkamera ~ Polaroid camera ; es:Cámara instantánea ; it:Polaroid
+Klappert, und am Zeilenende macht es „pling“|Clatters, and goes “ping” at the end of each line|Repiquetea y hace «clin» al final de la línea|Cliquette et fait « ding » en fin de ligne|Ticchetta e fa «din» a fine riga|Faz barulho e um “plim” no fim da linha == Schreibmaschine|Typewriter|Máquina de escribir|Machine à écrire|Macchina da scrivere|Máquina de escrever
+Pfeift und rauscht beim Einwählen ins Internet|Screeches when dialling up to the internet|Chirría al conectarse a internet|Grésille quand on se connecte à Internet|Stride quando ci si collega a internet|Chia ao se conectar à internet == Modem|Modem|Módem|Modem|Modem|Modem ; es:Modem
+Tragbarer Kassettenspieler von Sony, 1979|Portable tape player by Sony, 1979|Reproductor portátil de Sony, 1979|Baladeur de Sony, 1979|Lettore portatile di Sony, 1979|Toca-fitas portátil da Sony, 1979 == Walkman
+Weißer Musikspieler mit Klickrad, 2001|White music player with a click wheel, 2001|Reproductor blanco con rueda, 2001|Baladeur blanc à molette, 2001|Lettore bianco con la ghiera, 2001|Tocador branco com roda de clique, 2001 == !iPod
+
+F net-facts | Internet und Handy: Stimmt das?|Internet and phones: is it true?|Internet y móviles: ¿es verdad?|Internet et téléphone : vrai ou faux ?|Internet e telefoni: è vero?|Internet e celular: é verdade?
+Die erste SMS lautete „Merry Christmas“|The first text message said “Merry Christmas”|El primer SMS decía «Merry Christmas»|Le premier SMS disait « Merry Christmas »|Il primo SMS diceva «Merry Christmas»|O primeiro SMS dizia “Merry Christmas” == + ## 1992
+Die erste Webcam filmte eine Kaffeekanne|The first webcam watched a coffee pot|La primera webcam vigilaba una cafetera|La première webcam filmait une cafetière|La prima webcam riprendeva una caffettiera|A primeira webcam filmava uma cafeteira == + ## Cambridge
+„Emoji“ kommt vom englischen „emotion“|“Emoji” comes from the word “emotion”|«Emoji» viene de «emoción»|« Emoji » vient d’« émotion »|«Emoji» viene da «emozione»|“Emoji” vem de “emoção” == - ## japanisch: Bild + Zeichen|Japanese: picture + character|japonés: imagen + carácter|japonais : image + caractère|giapponese: immagine + carattere|japonês: imagem + caractere
+Amazon verkaufte anfangs nur Bücher|Amazon only sold books at first|Amazon al principio solo vendía libros|Amazon ne vendait d’abord que des livres|All’inizio Amazon vendeva solo libri|A Amazon no início só vendia livros == +
+Auf Niederländisch heißt das @ „Affenschwanz“|The Dutch call the @ sign a “monkey’s tail”|En neerlandés, la @ se llama «cola de mono»|En néerlandais, l’arobase s’appelle « queue de singe »|In olandese la @ si chiama «coda di scimmia»|Em holandês, a @ se chama “rabo de macaco” == +
+Netflix verschickte anfangs DVDs per Post|Netflix started by posting DVDs|Netflix empezó enviando DVD por correo|Netflix a débuté en envoyant des DVD par la poste|Netflix iniziò spedendo DVD per posta|A Netflix começou enviando DVDs pelo correio == +
+Das erste Handy wog über ein Kilo|The first mobile phone weighed over a kilo|El primer móvil pesaba más de un kilo|Le premier portable pesait plus d’un kilo|Il primo cellulare pesava più di un chilo|O primeiro celular pesava mais de um quilo == + ## Motorola, 1973
+QWERTZ-Tastaturen sind alphabetisch sortiert|QWERTY keyboards are in alphabetical order|El teclado QWERTY sigue el alfabeto|Le clavier AZERTY suit l’alphabet|La tastiera QWERTY segue l’alfabeto|O teclado QWERTY segue o alfabeto == -
+Der Name Google kommt von einer 1 mit 100 Nullen|Google’s name comes from a 1 with 100 zeros|El nombre Google viene de un 1 con 100 ceros|Le nom Google vient d’un 1 suivi de 100 zéros|Il nome Google viene da un 1 con 100 zeri|O nome Google vem de um 1 com 100 zeros == +
+Der erste Tweet stammt von Elon Musk|Elon Musk wrote the first tweet|Elon Musk escribió el primer tuit|Elon Musk a écrit le premier tweet|Elon Musk scrisse il primo tweet|Elon Musk escreveu o primeiro tuíte == - ## Jack Dorsey, 2006
+Wi-Fi steht für „Wireless Fidelity Institute“|Wi-Fi stands for “wireless fidelity institute”|Wi-Fi significa «Wireless Fidelity Institute»|Wi-Fi veut dire « Wireless Fidelity Institute »|Wi-Fi sta per «Wireless Fidelity Institute»|Wi-Fi significa “Wireless Fidelity Institute” == - ## reiner Fantasiename|just a made-up name|nombre inventado|nom inventé|nome inventato|nome inventado
+
+F net-security e | Ist das eine gute Idee?|Is this a good idea?|¿Es buena idea?|Est-ce une bonne idée ?|È una buona idea?|É uma boa ideia?
+Für jedes Konto ein eigenes Passwort|A different password for every account|Una contraseña distinta para cada cuenta|Un mot de passe différent par compte|Una password diversa per ogni account|Uma senha diferente para cada conta == +
+Zwei-Faktor-Anmeldung einschalten|Turning on two-factor login|Activar la verificación en dos pasos|Activer la double authentification|Attivare la verifica in due passaggi|Ativar a verificação em duas etapas == +
+Updates gleich installieren|Installing updates straight away|Instalar las actualizaciones enseguida|Installer vite les mises à jour|Installare subito gli aggiornamenti|Instalar logo as atualizações == +
+Passwort-Manager benutzen|Using a password manager|Usar un gestor de contraseñas|Utiliser un gestionnaire de mots de passe|Usare un gestore di password|Usar um gerenciador de senhas == +
+Lange Passwörter aus mehreren Wörtern|Long passwords made of several words|Contraseñas largas de varias palabras|De longs mots de passe de plusieurs mots|Password lunghe di più parole|Senhas longas com várias palavras == +
+PIN per Telefon an die „Bank“ sagen|Telling the “bank” your PIN by phone|Decir el PIN al «banco» por teléfono|Donner son code à la « banque » par téléphone|Dire il PIN alla «banca» al telefono|Dizer a senha ao “banco” por telefone == -
+Gefundenen USB-Stick gleich anstecken|Plugging in a USB stick you found|Conectar un USB encontrado|Brancher une clé USB trouvée|Inserire una chiavetta trovata|Conectar um pen drive achado == -
+Backup auf derselben Festplatte speichern|Keeping the backup on the same drive|Guardar la copia en el mismo disco|Garder la sauvegarde sur le même disque|Tenere il backup sullo stesso disco|Guardar o backup no mesmo disco == -
+Geburtsdatum als Passwort|Your date of birth as your password|La fecha de nacimiento como contraseña|Sa date de naissance comme mot de passe|La data di nascita come password|A data de nascimento como senha == -
+Unbekannten Anhang „Rechnung.exe“ öffnen|Opening an unknown “invoice.exe”|Abrir un «factura.exe» desconocido|Ouvrir un « facture.exe » inconnu|Aprire un «fattura.exe» sconosciuto|Abrir um “fatura.exe” desconhecido == -
+Foto der Bordkarte posten|Posting a photo of your boarding pass|Publicar una foto de la tarjeta de embarque|Publier une photo de sa carte d’embarquement|Pubblicare una foto della carta d’imbarco|Postar uma foto do cartão de embarque == -
+
+F google-graves h | Hat Google den Dienst eingestellt?|Has Google shut this down?|¿Cerró Google este servicio?|Google a-t-il arrêté ce service ?|Google ha chiuso questo servizio?|O Google encerrou este serviço?
+Google+ == + ## 2019
+Stadia (Spiele)|Stadia (games)|Stadia (juegos)|Stadia (jeux)|Stadia (giochi)|Stadia (jogos) == + ## 2023
+Google Reader == + ## 2013
+Picasa == + ## 2016
+Google Glass == + ## 2023
+Hangouts == + ## 2022
+Google Earth == -
+Google Lens == -
+Google Scholar == -
+Chromecast (Gerät)|Chromecast (device)|Chromecast (aparato)|Chromecast (appareil)|Chromecast (dispositivo)|Chromecast (aparelho) == + ## 2024
+Google Docs == -
+
+R resolutions h | Ordne nach Zahl der Pixel.|Order by number of pixels.|Ordena por número de píxeles.|Classe par nombre de pixels.|Ordina per numero di pixel.|Ordene pelo número de pixels.|@small
+Game Boy (1989) # 160 × 144
+Commodore 64 # 320 × 200
+VGA # 640 × 480
+SVGA # 800 × 600
+XGA # 1024 × 768
+HD (720p) # 1280 × 720
+Full HD # 1920 × 1080
+WQHD # 2560 × 1440
+4K (UHD) # 3840 × 2160
+5K # 5120 × 2880
+8K # 7680 × 4320
+
+R tech-history | Ordne nach dem Jahr.|Order by year.|Ordena por año.|Classe par année.|Ordina per anno.|Ordene pelo ano.|@early
+Erste E-Mail mit @|First e-mail with @|Primer correo con @|Premier e-mail avec @|Prima e-mail con la @|Primeiro e-mail com @ # 1971
+Erstes tragbares Handy vorgestellt|First handheld mobile phone shown|Primer móvil portátil|Premier téléphone portable|Primo cellulare portatile|Primeiro celular portátil # 1973
+Erster IBM-PC|First IBM PC|Primer IBM PC|Premier IBM PC|Primo PC IBM|Primeiro IBM PC # 1981
+Erste Website geht online|First website goes online|Primera página web|Premier site web|Primo sito web|Primeiro site no ar # 1991
+Gründung von Amazon|Amazon is founded|Fundación de Amazon|Fondation d’Amazon|Fondazione di Amazon|Fundação da Amazon # 1994
+Gründung von Google|Google is founded|Fundación de Google|Fondation de Google|Fondazione di Google|Fundação do Google # 1998
+Start der Wikipedia|Wikipedia is launched|Nace la Wikipedia|Lancement de Wikipédia|Nasce Wikipedia|Lançamento da Wikipédia # 2001
+Gründung von Facebook|Facebook is founded|Fundación de Facebook|Fondation de Facebook|Fondazione di Facebook|Fundação do Facebook # 2004
+Bitcoin startet|Bitcoin is launched|Nace el bitcoin|Lancement du bitcoin|Nasce il bitcoin|Lançamento do bitcoin # 2009
+AlphaGo besiegt den Go-Meister Lee Sedol|AlphaGo beats Go master Lee Sedol|AlphaGo vence al maestro Lee Sedol|AlphaGo bat le maître Lee Sedol|AlphaGo batte il maestro Lee Sedol|AlphaGo vence o mestre Lee Sedol # 2016
+ChatGPT erscheint|ChatGPT is released|Sale ChatGPT|Sortie de ChatGPT|Esce ChatGPT|Lançamento do ChatGPT # 2022
+
+T tech-abbr-2 h | Wofür steht die Abkürzung?|What does the abbreviation stand for?|¿Qué significa la sigla?|Que signifie le sigle ?|Che cosa significa la sigla?|O que significa a sigla?
+KI|AI|IA|IA|IA|IA == Künstliche Intelligenz|Artificial intelligence|Inteligencia artificial|Intelligence artificielle|Intelligenza artificiale|Inteligência artificial
+LED == Leuchtdiode|Light-emitting diode|Diodo emisor de luz|Diode électroluminescente|Diodo a emissione di luce|Diodo emissor de luz ; Light Emitting Diode ; Light-emitting diode ; es:Diodo emisor de luz ; it:Diodo luminoso ; it:Diodo emettitore di luce
+PC == Personal Computer|Personal computer|Ordenador personal|Personal computer|Personal computer|Computador pessoal ; fr:Ordinateur personnel ; es:Computadora personal ; es:Computador personal ; es:Personal computer ; pt:Personal computer
+PIN == Persönliche Identifikationsnummer|Personal identification number|Número de identificación personal|Personal identification number|Personal identification number|Número de identificação pessoal ; Personal Identification Number ; fr:Numéro d’identification personnel ; it:Numero di identificazione personale ; es:Personal identification number ; pt:Personal identification number
+HD == High Definition|High definition|Alta definición|Haute définition|Alta definizione|Alta definição ; Hochauflösend ; es:High definition ; fr:High definition ; it:High definition ; pt:High definition
+UFO == Unbekanntes Flugobjekt|Unidentified flying object|Objeto volador no identificado|Objet volant non identifié|Oggetto volante non identificato|Objeto voador não identificado ; Unidentifiziertes Flugobjekt ; Unidentified Flying Object
+DJ == Disc Jockey|Disc jockey|Disc-jockey|Disc-jockey|Disc jockey|Disc jockey ; Discjockey ~ Disk jockey ; Diskjockey ; es:Pinchadiscos ; it:Disk jockey ; pt:Disc-jóquei ; fr:Disc jockey
+VIP == Very Important Person|Very important person|Persona muy importante|Personne très importante|Persona molto importante|Pessoa muito importante ; Sehr wichtige Person ; es:Very important person ; fr:Very important person ; it:Very important person ; pt:Very important person
+AGB|T&C|T&C|CGV|T&C|T&C == Allgemeine Geschäftsbedingungen|Terms and conditions|Términos y condiciones|Conditions générales de vente|Termini e condizioni|Termos e condições ; ~ Terms & conditions ; es:Terms and conditions ; it:Terms and conditions ; pt:Terms and conditions
+HIV (das „I“ steht für …)|HIV (the “I” stands for …)|VIH (la «I» es de…)|VIH (le « I » de…)|HIV (la «I» sta per…)|HIV (o “I” é de…) == Immunschwäche|Immunodeficiency|Inmunodeficiencia|Immunodéficience|Immunodeficienza|Imunodeficiência ; Immundefizienz ~ Immune deficiency ; Immun ~ Immune ; Immunodeficiency
+GmbH|Ltd|S. L.|SARL|S.r.l.|Ltda. == Gesellschaft mit beschränkter Haftung|Limited|Sociedad limitada|Société à responsabilité limitée|Società a responsabilità limitata|Limitada ; ~ Limited company ; es:Sociedad de responsabilidad limitada ; pt:Sociedade limitada
+
+T memes | Internet-Kult: Wer oder was ist gemeint?|Internet legends: who or what is it?|Leyendas de internet: ¿quién o qué es?|Légendes d’Internet : qui ou quoi ?|Leggende del web: chi o che cosa è?|Lendas da internet: quem ou o que é?
+Shiba-Hund, Gesicht einer Kryptowährung|Shiba dog, face of a cryptocurrency|Perro shiba, cara de una criptomoneda|Chien shiba, visage d’une cryptomonnaie|Cane shiba, volto di una criptovaluta|Cachorro shiba, rosto de uma criptomoeda == !Doge ; Dogecoin ; Kabosu
+Mürrisch schauende Katze|Cat with a permanent frown|Gata con cara de enfado permanente|Chatte à l’air toujours grognon|Gatta dall’espressione sempre imbronciata|Gata de cara sempre emburrada == !Grumpy Cat
+Song von Rick Astley, der als Falle verlinkt wird|Rick Astley song used as a prank link|Canción de Rick Astley usada como broma|Chanson de Rick Astley utilisée comme piège|Canzone di Rick Astley usata come scherzo|Música de Rick Astley usada como pegadinha == !Never Gonna Give You Up ; Rickroll ; Rickrolling
+Kübel mit Eiswasser über den Kopf, 2014|Soaking yourself for ALS research, summer 2014|Un cubo de agua helada en la cabeza, 2014|Un seau d’eau glacée sur la tête, 2014|Un secchio d’acqua gelata in testa, 2014|Um balde de água gelada na cabeça, 2014 == !Ice Bucket Challenge ; ALS Challenge ; Ice Bucket ; Ice-Bucket-Challenge
+Lied aus Korea, erstes Video mit 1 Milliarde Klicks|Korean hit, first video to reach 1 billion views|Éxito coreano, primer vídeo con mil millones|Tube coréen, première vidéo au milliard de vues|Successo coreano, primo video da un miliardo|Hit coreano, primeiro vídeo com 1 bilhão == !Gangnam Style ; Psy
+Lied über eine Hai-Familie, meistgesehenes Video|Doo doo doo: children’s song, most watched video|Canción de una familia de tiburones|Chanson d’une famille de requins|Canzone su una famiglia di squali|Música de uma família de tubarões == !Baby Shark
+YouTuber, verschenkt Millionen in Challenges|YouTuber who gives away millions in challenges|Youtuber que regala millones en retos|Youtubeur qui distribue des millions en défis|Youtuber che regala milioni nelle sfide|Youtuber que dá milhões em desafios == !MrBeast ; Mr Beast ; Mr. Beast ; Jimmy Donaldson
+Senegalese, der Life-Hacks stumm verspottet|Silently mocks silly life hacks on TikTok|Se burla en silencio de los trucos absurdos|Se moque en silence des astuces absurdes|Prende in giro in silenzio i life hack|Zomba em silêncio dos truques absurdos == !Khaby Lame ; Khaby
+Kleid: Blau-Schwarz oder …?|The 2015 dress: blue and black, or …?|El vestido de 2015: ¿azul y negro o…?|La robe de 2015 : bleu et noir, ou… ?|Il vestito del 2015: blu e nero o…?|O vestido de 2015: azul e preto ou…? == Weiß-Gold|White and gold|Blanco y dorado|Blanc et doré|Bianco e oro|Branco e dourado ; Weiß und Gold ~ White gold ; Gold-Weiß ~ Gold and white ; es:Dorado y blanco ; fr:Blanc et or ; fr:Doré et blanc ; it:Oro e bianco ; pt:Dourado e branco ; es:Blanco y oro ; Weißgold
+Kopf aus der Kloschüssel, Hit bei Kindern 2023|Singing heads in the bathroom, 2023 craze|Cabeza que sale de un váter, furor de 2023|Têtes chantantes dans les WC, folie de 2023|Testa che esce da un water, mania del 2023|Cabeça que sai da privada, febre de 2023 == !Skibidi Toilet ; Skibidi
+Gorilla, 2016 im Zoo von Cincinnati erschossen|Gorilla shot at Cincinnati Zoo in 2016|Gorila abatido en el zoo de Cincinnati en 2016|Gorille abattu au zoo de Cincinnati en 2016|Gorilla ucciso allo zoo di Cincinnati nel 2016|Gorila morto no zoológico de Cincinnati em 2016 == !Harambe
+
+C software-kind | Was für ein Programm ist das?|What kind of program is it?|¿Qué tipo de programa es?|Quel genre de programme est-ce ?|Che tipo di programma è?|Que tipo de programa é?
+ch: b | Browser|Browser|Navegador|Navigateur|Browser|Navegador
+ch: m | Messenger|Messaging app|Mensajería|Messagerie|Messaggistica|Mensageiro
+ch: f | Bild oder Video|Image or video|Imagen o vídeo|Image ou vidéo|Immagini o video|Imagem ou vídeo
+ch: s | Suchmaschine|Search engine|Buscador|Moteur de recherche|Motore di ricerca|Buscador
+Firefox == b
+Signal == m
+Photoshop == f
+Ecosia == s
+Threema == m
+Opera == b
+DuckDuckGo == s
+Final Cut Pro == f
+Telegram == m
+Bing == s
+Safari == b
+
+N net-numbers | Technik: Welche Zahl ist gesucht?|Tech: which number is it?|Tecnología: ¿qué número es?|Tech : quel est le nombre ?|Tecnologia: che numero è?|Tecnologia: que número é?
+Bits in einem Byte|Bits in a byte|Bits en un byte|Bits dans un octet|Bit in un byte|Bits num byte == 8
+Zeichen eines Tweets ganz am Anfang (max.)|Characters allowed in the first tweets|Caracteres máximos de los primeros tuits|Caractères maximum des premiers tweets|Caratteri massimi dei primi tweet|Caracteres máximos dos primeiros tuítes == 140
+Zeichen einer SMS (max.)|Characters in one text message (max.)|Caracteres máximos de un SMS|Caractères maximum d’un SMS|Caratteri massimi di un SMS|Caracteres máximos de um SMS == 160
+Fehlercode „Seite nicht gefunden“|Error code for “page not found”|Código de error «página no encontrada»|Code d’erreur « page introuvable »|Codice d’errore «pagina non trovata»|Código de erro “página não encontrada” == 404
+Jahr, in dem das erste iPhone erschien|Year the first iPhone came out|Año en que salió el primer iPhone|Année de sortie du premier iPhone|Anno d’uscita del primo iPhone|Ano de lançamento do primeiro iPhone == 2007
+Jahr, in dem YouTube startete|Year YouTube was launched|Año en que se lanzó YouTube|Année de lancement de YouTube|Anno in cui nacque YouTube|Ano em que o YouTube foi lançado == 2005
+Farben im Google-Logo|Colours in the Google logo|Colores del logo de Google|Couleurs du logo Google|Colori del logo di Google|Cores do logo do Google == 4
+F-Tasten auf einer normalen Tastatur|F keys on a normal keyboard|Teclas F de un teclado normal|Touches F d’un clavier normal|Tasti F di una tastiera normale|Teclas F de um teclado comum == 12
+Ziffern im Binärsystem|Digits in the binary system|Cifras del sistema binario|Chiffres du système binaire|Cifre del sistema binario|Dígitos do sistema binário == 2
+Felder in einer IP-Adresse (IPv4)|Numbers in an IPv4 address|Números de una dirección IPv4|Nombres dans une adresse IPv4|Numeri in un indirizzo IPv4|Números num endereço IPv4 == 4
+Watt in einem Kilowatt|Watts in a kilowatt|Vatios en un kilovatio|Watts dans un kilowatt|Watt in un kilowatt|Watts num quilowatt == 1000
+
+T emoji-proverbs g | Welches Sprichwort steckt in den Emojis?|Which saying do the emojis show?
+🍎🌳📏|🍎🌳 == Der Apfel fällt nicht weit vom Stamm | The apple doesn’t fall far from the tree ; Apfel fällt nicht weit vom Stamm ~ The apple never falls far from the tree
+🐦✋🕊️🏠|🐦✋🌳🐦🐦 == Lieber den Spatz in der Hand als die Taube auf dem Dach | A bird in the hand is worth two in the bush ; Besser den Spatz in der Hand als die Taube auf dem Dach ~ Bird in the hand
+🌅🐦🪱 == Der frühe Vogel fängt den Wurm | The early bird catches the worm ; Früher Vogel fängt den Wurm ~ Early bird catches the worm ; Der frühe Vogel ~ The early bird gets the worm ; ~ Early bird
+👨‍🍳👨‍🍳👨‍🍳🥣🤢 == Viele Köche verderben den Brei | Too many cooks spoil the broth ; Zu viele Köche verderben den Brei ~ Too many cooks
+🐶🗣️🚫🦷|🐶🗣️🚫🦷 == Hunde, die bellen, beißen nicht | Barking dogs seldom bite ; Bellende Hunde beißen nicht ~ Barking dogs never bite ; ~ His bark is worse than his bite ; ~ All bark and no bite
+🪞💔7️⃣ == Scherben bringen Glück | Seven years of bad luck ; Sieben Jahre Pech ~ 7 years bad luck ; 7 Jahre Pech ~ Seven years’ bad luck
+🐱🚫🏠🐭💃 == Wenn die Katze aus dem Haus ist, tanzen die Mäuse auf dem Tisch | When the cat’s away, the mice will play ; Ist die Katze aus dem Haus, tanzen die Mäuse auf dem Tisch ~ When the cat is away the mice will play ; Ist die Katze aus dem Haus, tanzen die Mäuse ~ While the cat’s away the mice will play ; Wenn die Katze aus dem Haus ist, tanzen die Mäuse
+🌧️➡️🌊|🌧️🐱🐶 == Vom Regen in die Traufe | It’s raining cats and dogs ; Vom Regen in die Traufe kommen ~ Raining cats and dogs
+🦷🎁🐴 == Einem geschenkten Gaul schaut man nicht ins Maul | Don’t look a gift horse in the mouth ; Geschenktem Gaul schaut man nicht ins Maul ~ Never look a gift horse in the mouth ; Einem geschenkten Gaul
+✨🚫🏅 == Es ist nicht alles Gold, was glänzt | All that glitters is not gold ; Nicht alles, was glänzt, ist Gold ~ Not all that glitters is gold ; Nicht alles Gold, was glänzt
+🥚🧺|🥚🥚🥚🧺 == Nicht alle Eier in einen Korb legen | Don’t put all your eggs in one basket ; Alle Eier in einen Korb legen ~ All your eggs in one basket ; ~ Putting all your eggs in one basket ; Man soll nicht alle Eier in einen Korb legen

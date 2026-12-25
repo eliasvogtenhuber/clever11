@@ -1,0 +1,13 @@
+/* Order cards: do the numbers next to the answers really go up (or down) all the way?  node tests/order.mjs */
+import fs from 'node:fs'; import vm from 'node:vm';
+const w = {}; w.window = w; vm.createContext(w); for (const m of fs.readFileSync('index.html', 'utf8').matchAll(/src="(cards[\w-]*\.js)/g)) vm.runInContext(fs.readFileSync(m[1], 'utf8'), w);
+const MON = 'January February March April May June July August September October November December'.split(' ');
+const UNIT = [[/million years|m years/, 1e6 * 365 * 864e2], [/bn years|billion years/, 1e9 * 365 * 864e2], [/years?\b/, 365 * 864e2], [/months?\b/, 30 * 864e2], [/weeks?\b/, 7 * 864e2], [/days?\b/, 864e2], [/\bh\b|hours?/, 3600], [/\bmin\b/, 60], [/\bs\b/, 1], [/\bms\b/, .001]], LEN = [[/\bnm\b/, 1e-9], [/\bmm\b/, 1e-3], [/\bcm\b/, .01], [/\bkm\b/, 1e3], [/\bm\b/, 1]], W = [[/\bmg\b/, 1e-3], [/\bkg\b/, 1e3], [/\bt\b/, 1e6], [/\bg\b/, 1]];
+function val(s) { s = String(s).replace(/−/g, '-').replace(/\s+/g, ' '); let m = /^(\d\d)\/(\d{4})$/.exec(s); if (m) return +m[2] + m[1] / 12; m = /1 in ([\d,.]+)( million)?/.exec(s); if (m) return -(+m[1].replace(/,/g, '')) * (m[2] ? 1e6 : 1); m = /^(?:(\d+) )?(\w+) (\d{4})$/.exec(s); if (m && MON.includes(m[2])) return +m[3] + MON.indexOf(m[2]) / 12 + (m[1] || 0) / 400;
+  m = /-?\d[\d,]*(\.\d+)?/.exec(s); if (!m) return null; let v = +m[0].replace(/,/g, ''); if (/\bBC\b/.test(s)) return -v; if (/° ?S|° ?W/.test(s)) return -v; if (/° ?[NE]/.test(s)) return v;
+  if (/\bbn\b|billion/.test(s)) v *= 1e9; else if (/\bm\b(?= ?(km|people|$))|million/.test(s) && !/^[\d.,c ]+ m$/.test(s)) v *= 1e6; if (/ago/.test(s)) return -v; if (/km²/.test(s)) return v * 1e6; if (/cm²/.test(s)) return v / 1e4; if (/m²/.test(s)) return v;
+  if (/:\d\d/.test(s)) { const p = /(\d+):(\d\d)/.exec(s); v = +p[1] + p[2] / 60; } if (/km\/h|\/min|%|dB|kcal|°C|mag\b/.test(s)) return v; for (const U of [UNIT, LEN, W]) for (const [r, f] of U) if (r.test(s)) return v * f; return v; }
+let bad = 0, n = 0, words = 0; const show = process.argv.includes('-v');
+for (const c of w.CARDS.filter(c => c.type === 'rank')) { n++; const e = v => (Array.isArray(v) ? v[1] ?? v[0] : v), t = c.o.map(o => String(e(o[1]))), v = t.map(val); if (v.some(x => x === null)) { words++; if (show) console.log('· ' + c.id, t.join(' | ')); }
+  const up = v.filter((x, i) => i && x !== null && v[i - 1] !== null && x < v[i - 1]), down = v.filter((x, i) => i && x !== null && v[i - 1] !== null && x > v[i - 1]); if (up.length && down.length) { bad++; console.log(c.id + ': ' + t.join(' | ')); } else if (v.some((x, i) => i && x === v[i - 1])) console.log('same: ' + c.id + ': ' + t.join(' | ')); }
+console.log(`${n} order cards, ${bad} to look at, ${words} without numbers`);

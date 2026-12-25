@@ -1,0 +1,333 @@
+T geo-terms-1 | Geografie: Welcher Begriff ist gemeint?|Geography: which term is it?|Geografía: ¿qué término es?|Géographie : de quel terme s’agit-il ?|Geografia: di quale termine si tratta?|Geografia: que termo é?
+Grüne Stelle mit Wasser in der Wüste|Green spot with water in the desert|Lugar verde con agua en el desierto|Coin vert avec de l’eau dans le désert|Luogo verde con acqua nel deserto|Lugar verde com água no deserto == Oase|Oasis|Oasis|Oasis|Oasi|Oásis
+Heiße Quelle, die Wasser in die Luft schießt|Hot spring that shoots water into the air|Fuente termal que lanza agua al aire|Source chaude qui projette de l’eau en l’air|Sorgente calda che spruzza acqua in aria|Fonte quente que lança água no ar == Geysir|Geyser|Géiser|Geyser|Geyser|Gêiser
+Ringförmiges Korallenriff mit Lagune|Ring-shaped coral reef with a lagoon|Arrecife de coral en forma de anillo con laguna|Récif corallien en anneau avec un lagon|Scogliera corallina ad anello con laguna|Recife de coral em anel com lagoa == Atoll|Atoll|Atolón|Atoll|Atollo|Atol
+Langer, schmaler Meeresarm zwischen Bergen|Long narrow sea inlet between mountains|Brazo de mar estrecho entre montañas|Bras de mer étroit entre des montagnes|Braccio di mare stretto tra i monti|Braço de mar estreito entre montanhas == Fjord|Fjord|Fiordo|Fjord|Fiordo|Fiorde
+Fächerförmige Flussmündung|Fan-shaped river mouth|Desembocadura en forma de abanico|Embouchure en éventail|Foce a ventaglio|Foz em forma de leque == Delta ; Flussdelta ~ River delta
+Trennt Nord- und Südhalbkugel|Divides the northern and southern hemispheres|Separa el hemisferio norte del sur|Sépare les hémisphères nord et sud|Divide l’emisfero nord da quello sud|Separa os hemisférios norte e sul == Äquator|Equator|Ecuador|Équateur|Equatore|Equador
+Inselgruppe|Group of islands|Grupo de islas|Groupe d’îles|Gruppo di isole|Grupo de ilhas == Archipel|Archipelago|Archipiélago|Archipel|Arcipelago|Arquipélago
+Boden in Sibirien, der nie ganz auftaut|Ground in Siberia that never fully thaws|Suelo de Siberia que nunca se descongela del todo|Sol de Sibérie qui ne dégèle jamais tout à fait|Suolo della Siberia che non si scongela mai del tutto|Solo da Sibéria que nunca descongela por completo == Permafrost|Permafrost|Permafrost|Pergélisol|Permafrost|Permafrost ; Dauerfrostboden ; fr:Permafrost ; es:Permahielo ; Permafrostboden
+Fließt ganz langsam durchs Gebirge und schmilzt weg|Flows very slowly down mountains and is melting away|Baja muy despacio por la montaña y se está derritiendo|Descend très lentement la montagne et fond peu à peu|Scende lentissimo dai monti e si sta sciogliendo|Desce bem devagar a montanha e está derretendo == Gletscher|Glacier|Glaciar|Glacier|Ghiacciaio|Geleira ; pt:Glaciar
+Land, das an drei Seiten vom Meer umgeben ist|Land with the sea on three sides|Tierra rodeada de mar por tres lados|Terre entourée par la mer sur trois côtés|Terra circondata dal mare su tre lati|Terra cercada de mar por três lados == Halbinsel|Peninsula|Península|Péninsule|Penisola|Península ; fr:Presqu’île
+Täglicher Wechsel des Meeresspiegels|Daily rise and fall of the sea|Subida y bajada diaria del mar|Montée et descente quotidiennes de la mer|Salita e discesa quotidiana del mare|Subida e descida diária do mar == Gezeiten|Tides|Mareas|Marées|Maree|Marés ; Tide ; Ebbe und Flut ~ High and low tide ; es:Marea ; fr:Marée ; it:Marea ; pt:Maré
+
+T geo-terms-2 | Naturphänomene: Was ist gemeint?|Natural phenomena: what is it?|Fenómenos naturales: ¿qué es?|Phénomènes naturels : qu’est-ce que c’est ?|Fenomeni naturali: che cos’è?|Fenômenos naturais: o que é?
+Riesenwelle nach einem Seebeben|Giant wave after an undersea earthquake|Ola gigante tras un maremoto|Vague géante après un séisme sous-marin|Onda gigante dopo un maremoto|Onda gigante após um maremoto == Tsunami
+Schneemassen stürzen den Hang hinunter|Masses of snow rush down a slope|Masas de nieve caen por la ladera|Des masses de neige dévalent la pente|Masse di neve precipitano dal pendio|Massas de neve descem a encosta == Lawine|Avalanche|Avalancha|Avalanche|Valanga|Avalanche ; Schneelawine ; es:Alud
+Kreisender Sog im Wasser|Swirling pull of water|El agua gira y lo succiona todo|L’eau tourne et aspire tout|L’acqua gira e risucchia tutto|A água gira e suga tudo == Strudel|Whirlpool|Remolino|Tourbillon|Vortice|Redemoinho ; Mahlstrom ~ Maelstrom ; Wirbel ~ Vortex ; it:Gorgo ; it:Mulinello
+Zapfen, die von der Höhlendecke hängen|They hang from cave ceilings|Cuelgan del techo de las cuevas|Elles pendent du plafond des grottes|Pendono dal soffitto delle grotte|Pendem do teto das cavernas == Stalaktiten|Stalactites|Estalactitas|Stalactites|Stalattiti|Estalactites ; Stalaktit ~ Stalactite ; Tropfsteine ~ Dripstones
+Geschmolzenes Gestein unter der Erde|Molten rock below the ground|Roca fundida bajo tierra|Roche en fusion sous terre|Roccia fusa sotto terra|Rocha derretida debaixo da terra == Magma
+Hoher Eisblock, der im Meer schwimmt|Tall block of ice floating in the sea|Bloque de hielo que flota en el mar|Bloc de glace flottant en mer|Blocco di ghiaccio che galleggia in mare|Bloco de gelo que flutua no mar == Eisberg|Iceberg|Iceberg|Iceberg|Iceberg|Iceberg
+Sieben Farben am Himmel, wenn Sonne auf Tropfen trifft|Seven colours in the sky when sun meets drops|Siete colores en el cielo si el sol da en las gotas|Sept couleurs en l’air quand le soleil perce la pluie|Sette colori in cielo quando il sole incontra le gocce|Sete cores no céu quando o sol encontra gotas == Regenbogen|Rainbow|Arcoíris|Arc-en-ciel|Arcobaleno|Arco-íris
+Sandhügel, vom Wind geformt|Sand hill shaped by the wind|Colina de arena formada por el viento|Colline de sable formée par le vent|Collina di sabbia formata dal vento|Monte de areia formado pelo vento == Düne|Dune|Duna|Dune|Duna|Duna ; Sanddüne ~ Sand dune
+Wird mit der Richterskala gemessen|Measured on the Richter scale|Se mide con la escala de Richter|Se mesure sur l’échelle de Richter|Si misura con la scala Richter|Mede-se com a escala Richter == Erdbeben|Earthquake|Terremoto|Séisme|Terremoto|Terremoto ; Beben ~ Quake ; es:Sismo ; fr:Tremblement de terre ; it:Sisma ; pt:Sismo
+Mittsommer am Nordkap: Es wird nie dunkel|Midsummer at the North Cape: it never gets dark|Pleno verano en el Cabo Norte: nunca oscurece|Plein été au cap Nord : il ne fait jamais noir|Piena estate a Capo Nord: non fa mai buio|Auge do verão no Cabo Norte: nunca escurece == Mitternachtssonne|Midnight sun|Sol de medianoche|Soleil de minuit|Sole di mezzanotte|Sol da meia-noite ; Polartag ~ Polar day ; Weiße Nächte ~ White nights
+Bäume an tropischen Küsten, stehen auf Stelzwurzeln|Coastal trees standing on stilt roots|Árboles costeros con raíces aéreas|Arbres côtiers à racines-échasses|Alberi costieri con radici a trampolo|Árvores costeiras com raízes aéreas == Mangroven|Mangroves|Manglares|Mangroves|Mangrovie|Manguezais ; Mangrove ; es:Mangle ; es:Manglar ; fr:Palétuviers ; pt:Mangue
+
+T mountain-clue | Welcher Berg ist gemeint?|Which mountain is it?|¿Qué montaña es?|De quelle montagne s’agit-il ?|Di quale monte si tratta?|Que montanha é?
+Auf der Toblerone zu sehen|Shown on Toblerone|Sale en el Toblerone|On le voit sur le Toblerone|Compare sul Toblerone|Aparece no Toblerone == Matterhorn|Matterhorn|Cervino|Cervin|Cervino|Matterhorn ; pt:Cervino
+Begrub 79 n. Chr. Pompeji|Buried Pompeii in AD 79|Sepultó Pompeya en el 79 d. C.|A enseveli Pompéi en 79|Seppellì Pompei nel 79 d.C.|Soterrou Pompeia em 79 d.C. == Vesuv|Vesuvius|Vesubio|Vésuve|Vesuvio|Vesúvio
+Zweithöchster Berg der Welt|Second-highest mountain in the world|La segunda montaña más alta del mundo|Deuxième sommet du monde|Secondo monte più alto del mondo|Segunda montanha mais alta do mundo == !K2 ; Chogori
+Hier strandete angeblich die Arche Noah|Noah’s Ark is said to have landed here|Aquí habría encallado el arca de Noé|L’arche de Noé s’y serait échouée|Qui si sarebbe arenata l’arca di Noè|Aqui teria encalhado a arca de Noé == Ararat|Ararat|Ararat|Ararat|Ararat|Ararat
+Heiliger roter Fels in Australien|Sacred red rock in Australia|Roca roja sagrada de Australia|Rocher rouge sacré d’Australie|Roccia rossa sacra in Australia|Rocha vermelha sagrada na Austrália == !Uluru ; Ayers Rock
+Moses erhielt hier die Zehn Gebote|Moses received the Ten Commandments here|Moisés recibió aquí los Diez Mandamientos|Moïse y reçut les Dix Commandements|Qui Mosè ricevette i Dieci Comandamenti|Aqui Moisés recebeu os Dez Mandamentos == Sinai|Mount Sinai|Monte Sinaí|Mont Sinaï|Monte Sinai|Monte Sinai ; Berg Sinai ~ Sinai ; Horeb ; es:Sinaí ; fr:Sinaï
+Seine Nordwand ist berüchtigt|Its north face is notorious|Su cara norte es temida|Sa face nord est redoutée|La sua parete nord è famigerata|Sua face norte é temida == !Eiger
+Vier Präsidentenköpfe aus Stein|Four presidents’ heads in stone|Cuatro cabezas de presidentes en piedra|Quatre têtes de présidents sculptées|Quattro teste di presidenti nella roccia|Quatro cabeças de presidentes na pedra == !Mount Rushmore ; Rushmore
+Größter Vulkan auf Sizilien|Largest volcano in Sicily|El mayor volcán de Sicilia|Le plus grand volcan de Sicile|Il più grande vulcano della Sicilia|O maior vulcão da Sicília == Ätna|Etna|Etna|Etna|Etna|Etna ; Mount Etna
+Legte 2010 Europas Flugverkehr lahm|Grounded Europe’s flights in 2010|Paralizó los vuelos en Europa en 2010|A cloué les avions au sol en Europe en 2010|Bloccò i voli in Europa nel 2010|Paralisou os voos na Europa em 2010 == !Eyjafjallajökull ; Eyjafjalla ; Eyjafjallajokull
+Einzeln stehender Riese in Tansania|Free-standing giant in Tanzania|Gigante solitario de Tanzania|Géant isolé de Tanzanie|Gigante isolato in Tanzania|Gigante isolado na Tanzânia == Kilimanjaro
+
+T island-clue | Welche Insel ist gemeint?|Which island is it?|¿Qué isla es?|De quelle île s’agit-il ?|Di quale isola si tratta?|Que ilha é?
+Hier starb Napoleon|Napoleon died here|Aquí murió Napoleón|Napoléon y mourut|Qui morì Napoleone|Aqui morreu Napoleão == St. Helena|Saint Helena|Santa Elena|Sainte-Hélène|Sant’Elena|Santa Helena
+Heimat des Minotaurus|Home of the Minotaur|La isla del Minotauro|L’île du Minotaure|L’isola del Minotauro|A ilha do Minotauro == Crete
+Partyinsel der Balearen|Party island in the Balearics|Isla de fiesta de las Baleares|L’île de la fête aux Baléares|Isola delle feste alle Baleari|Ilha das festas nas Baleares == Ibiza|Ibiza|Ibiza|Ibiza|Ibiza|Ibiza
+Hier war Nelson Mandela eingesperrt|Nelson Mandela was imprisoned here|Aquí estuvo preso Nelson Mandela|Nelson Mandela y fut emprisonné|Qui fu imprigionato Nelson Mandela|Aqui esteve preso Nelson Mandela == !Robben Island ; Robbeninsel
+Steinköpfe namens Moai|Stone heads called moai|Cabezas de piedra llamadas moáis|Têtes de pierre appelées moaï|Teste di pietra chiamate moai|Cabeças de pedra chamadas moais == Osterinsel|Easter Island|Isla de Pascua|Île de Pâques|Isola di Pasqua|Ilha de Páscoa ; Rapa Nui
+Weiße Häuser mit blauen Kuppeln über einem Vulkankrater|White houses and blue domes above a volcanic crater|Casas blancas y cúpulas azules sobre un cráter|Maisons blanches et dômes bleus au-dessus d’un cratère|Case bianche e cupole blu sopra un cratere|Casas brancas e cúpulas azuis sobre uma cratera == Santorin|Santorini|Santorini|Santorin|Santorini|Santorini ; Thira ~ Thera
+Seit 1974 geteilt, Hauptstadt Nikosia|Divided since 1974, capital Nicosia|Dividida desde 1974, capital Nicosia|Divisée depuis 1974, capitale Nicosie|Divisa dal 1974, capitale Nicosia|Dividida desde 1974, capital Nicósia == Cyprus
+Charles Darwin untersuchte hier Finken|Charles Darwin studied finches here|Charles Darwin estudió aquí pinzones|Charles Darwin y étudia des pinsons|Qui Charles Darwin studiò i fringuelli|Charles Darwin estudou aqui os tentilhões == Galápagos|Galápagos|Galápagos|Galápagos|Galápagos|Galápagos ; Galapagos-Inseln ~ Galapagos Islands
+Wall Street und Broadway liegen darauf|Wall Street and Broadway are on it|En ella están Wall Street y Broadway|Wall Street et Broadway s’y trouvent|Ci sono Wall Street e Broadway|Nela ficam Wall Street e Broadway == !Manhattan
+Napoleons erstes Exil, vor der Toskana|Napoleon’s first exile, off Tuscany|Primer exilio de Napoleón, frente a la Toscana|Premier exil de Napoléon, au large de la Toscane|Primo esilio di Napoleone, davanti alla Toscana|Primeiro exílio de Napoleão, perto da Toscana == Elba|Elba|Elba|Elbe|Elba|Elba ; fr:Île d’Elbe
+Blaue Grotte vor Neapel|Blue Grotto off Naples|La Gruta Azul, frente a Nápoles|La Grotte bleue, au large de Naples|La Grotta Azzurra, davanti a Napoli|A Gruta Azul, perto de Nápoles == !Capri
+
+T river-clue | Welcher Fluss ist gemeint?|Which river is it?|¿Qué río es?|De quel cours d’eau s’agit-il ?|Di quale fiume si tratta?|Que rio é?
+Heiliger Fluss der Hindus|Sacred river of the Hindus|Río sagrado de los hindúes|Fleuve sacré des hindous|Fiume sacro degli indù|Rio sagrado dos hindus == Ganges|Ganges|Ganges|Gange|Gange|Ganges
+Cäsar überschritt ihn: „Der Würfel ist gefallen“|Caesar crossed it: “The die is cast”|César lo cruzó: «La suerte está echada»|César le franchit : « Le sort en est jeté »|Cesare lo passò: «Il dado è tratto»|César o cruzou: “A sorte está lançada” == Rubikon|Rubicon|Rubicón|Rubicon|Rubicone|Rubicão
+Formte den Grand Canyon|Carved the Grand Canyon|Excavó el Gran Cañón|A creusé le Grand Canyon|Ha scavato il Grand Canyon|Escavou o Grand Canyon == !Colorado
+In ihm wurde Jesus getauft|Jesus was baptised in it|En él fue bautizado Jesús|Jésus y fut baptisé|Vi fu battezzato Gesù|Nele Jesus foi batizado == Jordan|Jordan River|Jordán|Jourdain|Giordano|Jordão ; ~ Jordan
+Fließt durch zehn Länder ins Schwarze Meer|Flows through ten countries to the Black Sea|Cruza diez países hasta el mar Negro|Traverse dix pays jusqu’à la mer Noire|Attraversa dieci paesi fino al Mar Nero|Atravessa dez países até o mar Negro == Danube
+Stürzt die Victoriafälle hinunter|Plunges over Victoria Falls|Cae por las cataratas Victoria|Forme les chutes Victoria|Forma le cascate Vittoria|Forma as Cataratas Vitória == Sambesi|Zambezi|Zambeze|Zambèze|Zambesi|Zambeze
+Der Loreley-Felsen ragt über ihm auf|The Lorelei rock rises above it|La roca de Loreley se alza sobre él|Le rocher de la Lorelei le domine|La rupe della Loreley lo sovrasta|O rochedo da Lorelei se ergue sobre ele == Rhine
+Tom Sawyer und Huckleberry Finn leben an ihm|Tom Sawyer and Huckleberry Finn live by it|Junto a él viven Tom Sawyer y Huckleberry Finn|Tom Sawyer et Huckleberry Finn vivent au bord|Ci vivono accanto Tom Sawyer e Huckleberry Finn|Às suas margens vivem Tom Sawyer e Huckleberry Finn == Mississippi
+Längster Fluss Europas|Longest river in Europe|El río más largo de Europa|Le plus long fleuve d’Europe|Il fiume più lungo d’Europa|O rio mais longo da Europa == Volga
+Die Drei-Schluchten-Talsperre staut ihn|Dammed by the Three Gorges Dam|Lo embalsa la presa de las Tres Gargantas|Le barrage des Trois-Gorges le retient|Lo sbarra la diga delle Tre Gole|A barragem das Três Gargantas o represa == Yangtze
+Kriegsfilm von 1957 über seine Brücke|1957 war film about its bridge|Película bélica de 1957 sobre su puente|Film de guerre de 1957 sur son pont|Film di guerra del 1957 sul suo ponte|Filme de guerra de 1957 sobre sua ponte == !Kwai ; River Kwai
+
+T lake-clue | Welcher See ist gemeint?|Which lake is it?|¿Qué lago es?|De quel lac s’agit-il ?|Di quale lago si tratta?|Que lago é?
+Schottischer See mit berühmtem Ungeheuer|Scottish lake with a famous monster|Lago escocés con un monstruo famoso|Lac écossais au monstre célèbre|Lago scozzese con un mostro famoso|Lago escocês com um monstro famoso == !Loch Ness
+Tiefster See der Welt|Deepest lake in the world|El lago más profundo del mundo|Le lac le plus profond du monde|Il lago più profondo del mondo|O lago mais profundo do mundo == Baikalsee|Lake Baikal|Lago Baikal|Lac Baïkal|Lago Bajkal|Lago Baikal ; Baikal ; fr:Baïkal ; it:Bajkal
+Zwischen Deutschland, Österreich und der Schweiz|Between Germany, Austria and Switzerland|Entre Alemania, Austria y Suiza|Entre l’Allemagne, l’Autriche et la Suisse|Tra Germania, Austria e Svizzera|Entre Alemanha, Áustria e Suíça == Bodensee|Lake Constance|Lago de Constanza|Lac de Constance|Lago di Costanza|Lago de Constança ; ~ Constance ; es:Constanza ; it:Costanza ; pt:Constança
+Hoch in den Anden zwischen Peru und Bolivien|High in the Andes between Peru and Bolivia|En los Andes, entre Perú y Bolivia|Dans les Andes, entre le Pérou et la Bolivie|Sulle Ande, tra Perù e Bolivia|Nos Andes, entre Peru e Bolívia == Titicacasee|Lake Titicaca|Lago Titicaca|Lac Titicaca|Lago Titicaca|Lago Titicaca ; Titicaca
+Größter See Afrikas|Largest lake in Africa|El mayor lago de África|Le plus grand lac d’Afrique|Il più grande lago dell’Africa|O maior lago da África == Victoriasee|Lake Victoria|Lago Victoria|Lac Victoria|Lago Vittoria|Lago Vitória ; Victoria ; Viktoriasee
+Größter See Italiens|Largest lake in Italy|El mayor lago de Italia|Le plus grand lac d’Italie|Il più grande lago d’Italia|O maior lago da Itália == Gardasee|Lake Garda|Lago de Garda|Lac de Garde|Lago di Garda|Lago de Garda ; Garda ; fr:Garde
+George Clooney hat hier eine Villa|George Clooney has a villa here|George Clooney tiene aquí una villa|George Clooney y possède une villa|George Clooney ha qui una villa|George Clooney tem aqui uma mansão == Comer See|Lake Como|Lago de Como|Lac de Côme|Lago di Como|Lago de Como ; ~ Como ; fr:Côme
+Einst viertgrößter See der Erde, heute fast ausgetrocknet|Once the fourth-largest, now almost dried up|Fue el cuarto mayor y hoy está casi seco|Jadis le quatrième du monde, presque asséché|Un tempo quarto al mondo, oggi quasi asciutto|Já foi o quarto maior e hoje está quase seco == Aralsee|Aral Sea|Mar de Aral|Mer d’Aral|Lago d’Aral|Mar de Aral ; Aral
+Ungarns „Meer“|Hungary’s “sea”|El «mar» de Hungría|La « mer » de la Hongrie|Il «mare» dell’Ungheria|O “mar” da Hungria == Plattensee|Lake Balaton|Lago Balatón|Lac Balaton|Lago Balaton|Lago Balaton ; Balaton
+Montreux und Lausanne liegen an ihm|Montreux and Lausanne are on its shore|En su orilla están Montreux y Lausana|Montreux et Lausanne sont sur ses rives|Vi si affacciano Montreux e Losanna|Às suas margens ficam Montreux e Lausanne == Genfer See|Lake Geneva|Lago Lemán|Lac Léman|Lago Lemano|Lago Léman ; es:Lago de Ginebra ; it:Lago di Ginevra ; pt:Lago de Genebra ; fr:Lac de Genève ; Lac Léman ; fr:Léman ; Genfersee
+Salzigster „See“, in dem man nicht untergeht|So salty that you cannot sink|Tan salado que nadie se hunde|Si salé qu’on ne peut pas y couler|Così salato che non si affonda|Tão salgado que ninguém afunda == Dead Sea
+
+T sea-clue | Welches Meer bzw. welcher Meeresteil ist gemeint?|Which sea or part of the ocean is it?|¿Qué mar es?|De quelle mer s’agit-il ?|Di quale mare si tratta?|Que mar é?
+Moses teilte es|Moses parted it|Moisés lo separó|Moïse l’ouvrit en deux|Mosè lo divise|Moisés o abriu == Red Sea
+Zwischen Italien und Kroatien|Between Italy and Croatia|Entre Italia y Croacia|Entre l’Italie et la Croatie|Tra Italia e Croazia|Entre a Itália e a Croácia == Adriatic Sea
+Zwischen Griechenland und der Türkei|Between Greece and Turkey|Entre Grecia y Turquía|Entre la Grèce et la Turquie|Tra Grecia e Turchia|Entre a Grécia e a Turquia == Ägäis|Aegean Sea|Mar Egeo|Mer Égée|Mar Egeo|Mar Egeu ; Ägäisches Meer ~ Aegean ; es:Egeo ; fr:Égée ; it:Egeo ; pt:Egeu
+Meer der Piraten und Bacardi-Inseln|Sea of the famous pirates|El mar de los piratas|La mer des pirates|Il mare dei pirati|O mar dos piratas == Caribbean Sea
+Größter Ozean der Erde|Largest ocean on Earth|El mayor océano de la Tierra|Le plus grand océan de la Terre|Il più grande oceano della Terra|O maior oceano da Terra == Pazifik|Pacific Ocean|Océano Pacífico|Océan Pacifique|Oceano Pacifico|Oceano Pacífico ; Pazifischer Ozean ~ Pacific ; Stiller Ozean ; es:Pacífico ; fr:Pacifique ; it:Pacifico ; pt:Pacífico
+Finnland, Polen und Estland liegen an ihr|Finland, Poland and Estonia lie on it|En él están Finlandia, Polonia y Estonia|La Finlande, la Pologne et l’Estonie la bordent|Vi si affacciano Finlandia, Polonia ed Estonia|Banha a Finlândia, a Polônia e a Estônia == Baltic Sea
+Meer ohne Küste, voller Braunalgen|Sea without a coast, full of brown algae|Mar sin costas, lleno de algas|Mer sans côtes, pleine d’algues|Mare senza coste, pieno di alghe|Mar sem costa, cheio de algas == Sargassosee|Sargasso Sea|Mar de los Sargazos|Mer des Sargasses|Mar dei Sargassi|Mar dos Sargaços ; Sargasso ; es:Sargazos ; fr:Sargasses ; it:Sargassi ; pt:Sargaços
+Kleines Meer bei Istanbul|Small sea near Istanbul|Pequeño mar junto a Estambul|Petite mer près d’Istanbul|Piccolo mare vicino a Istanbul|Pequeno mar perto de Istambul == Marmarameer|Sea of Marmara|Mar de Mármara|Mer de Marmara|Mar di Marmara|Mar de Mármara ; Marmara
+Odessa und Sotschi liegen an ihm|Odesa and Sochi lie on it|En él están Odesa y Sochi|Odessa et Sotchi s’y trouvent|Vi si affacciano Odessa e Soči|Nele ficam Odessa e Sóchi == Black Sea
+Kleinster Ozean, oft zugefroren|Smallest ocean, often frozen|El océano más pequeño, a menudo helado|Le plus petit océan, souvent gelé|L’oceano più piccolo, spesso ghiacciato|O menor oceano, muitas vezes congelado == Arktischer Ozean|Arctic Ocean|Océano Ártico|Océan Arctique|Oceano Artico|Oceano Ártico ; Arktis ~ Arctic ; Nordpolarmeer ; es:Ártico ; fr:Arctique ; it:Artico ; pt:Ártico ; es:Océano Glacial Ártico ; it:Mar Glaciale Artico
+Zwischen Australien und Neuseeland|Between Australia and New Zealand|Entre Australia y Nueva Zelanda|Entre l’Australie et la Nouvelle-Zélande|Tra Australia e Nuova Zelanda|Entre a Austrália e a Nova Zelândia == Tasmansee|Tasman Sea|Mar de Tasmania|Mer de Tasman|Mar di Tasman|Mar da Tasmânia ; Tasman ; es:Tasmania ; pt:Tasmânia ; Tasmanische See
+
+T coasts | In welchem Land liegt die Küste bzw. Bucht?|In which country is the coast or bay?|¿En qué país está la costa o bahía?|Dans quel pays se trouve la côte ou la baie ?|In quale paese si trova la costa o baia?|Em que país fica a costa ou baía?
+Costa Brava == Spain
+Algarve == Portugal
+Amalfiküste|Amalfi Coast|Costa Amalfitana|Côte amalfitaine|Costiera Amalfitana|Costa Amalfitana == Italy
+Côte d’Azur|French Riviera|Costa Azul|Côte d’Azur|Costa Azzurra|Costa Azul == France
+Dalmatien|Dalmatia|Dalmacia|Dalmatie|Dalmazia|Dalmácia == Croatia
+Skelettküste|Skeleton Coast|Costa de los Esqueletos|Côte des Squelettes|Costa degli Scheletri|Costa dos Esqueletos == Namibia
+Gold Coast == Australia
+Halong-Bucht|Ha Long Bay|Bahía de Ha Long|Baie d’Along|Baia di Ha Long|Baía de Ha Long == Vietnam
+Malabarküste|Malabar Coast|Costa Malabar|Côte de Malabar|Costa del Malabar|Costa do Malabar == India
+Türkische Riviera um Antalya und Alanya|Riviera around Antalya and Alanya|Riviera de Antalya y Alanya|Riviera d’Antalya et d’Alanya|Riviera di Antalya e Alanya|Riviera de Antália e Alanya == Turkey
+Big Sur == USA
+
+T capes h | In welchem Land liegt das Kap?|In which country is the cape?|¿En qué país está el cabo?|Dans quel pays se trouve le cap ?|In quale paese si trova il capo?|Em que país fica o cabo?
+Kap der Guten Hoffnung|Cape of Good Hope|Cabo de Buena Esperanza|Cap de Bonne-Espérance|Capo di Buona Speranza|Cabo da Boa Esperança == South Africa
+Nordkap|North Cape|Cabo Norte|Cap Nord|Capo Nord|Cabo Norte == Norway
+Kap Hoorn|Cape Horn|Cabo de Hornos|Cap Horn|Capo Horn|Cabo Horn == Chile
+Cape Canaveral|Cape Canaveral|Cabo Cañaveral|Cap Canaveral|Cape Canaveral|Cabo Canaveral == USA
+Cabo da Roca == Portugal
+Kap Finisterre|Cape Finisterre|Cabo Finisterre|Cap Finisterre|Capo Finisterre|Cabo Finisterra == Spain
+Kap Arkona|Cape Arkona|Cabo Arkona|Cap Arkona|Capo Arkona|Cabo Arkona == Germany
+Kap Sounion|Cape Sounion|Cabo Sunión|Cap Sounion|Capo Sunio|Cabo Súnio == Greece
+Cape York|Cape York|Cabo York|Cap York|Capo York|Cabo York == Australia
+Cabo San Lucas == Mexico
+Kap Farvel|Cape Farewell (Arctic)|Cabo Farvel|Cap Farvel|Capo Farvel|Cabo Farvel == Greenland ; Dänemark ~ Denmark ; es:Dinamarca ; fr:Danemark ; it:Danimarca ; pt:Dinamarca
+
+T river-source | In welchem Land entspringt der Fluss?|In which country does the river rise?|¿En qué país nace el río?|Dans quel pays le fleuve prend-il sa source ?|In quale paese nasce il fiume?|Em que país nasce o rio?
+Rhine == Switzerland
+Danube == Germany
+Elbe == Czechia
+Weichsel|Vistula|Vístula|Vistule|Vistola|Vístula == Poland
+Ganges|Ganges|Ganges|Gange|Gange|Ganges == India
+Amazonas|Amazon|Amazonas|Amazone|Rio delle Amazzoni|Amazonas == Peru
+Tajo|Tagus|Tajo|Tage|Tago|Tejo == Spain
+Po == Italy
+Seine == France
+Blauer Nil|Blue Nile|Nilo Azul|Nil Bleu|Nilo Azzurro|Nilo Azul == Ethiopia
+Volga == Russia
+
+F canaries | Gehört zu den Kanarischen Inseln?|Is it one of the Canary Islands?|¿Es una de las islas Canarias?|Fait-elle partie des îles Canaries ?|Fa parte delle Canarie?|É uma das ilhas Canárias?
+Teneriffa|Tenerife|Tenerife|Tenerife|Tenerife|Tenerife == +
+Lanzarote == +
+La Gomera == +
+El Hierro == +
+La Palma == +
+Fuerteventura == +
+Madeira == - ## Portugal
+Ibiza|Ibiza|Ibiza|Ibiza|Ibiza|Ibiza == - ## Balearen|Balearics|Baleares|Baléares|Baleari|Baleares
+Menorca|Menorca|Menorca|Minorque|Minorca|Menorca == - ## Balearen|Balearics|Baleares|Baléares|Baleari|Baleares
+São Miguel == - ## Azoren|Azores|Azores|Açores|Azzorre|Açores
+Boa Vista == - ## Cape Verde
+
+F greek-islands | Gehört die Insel zu Griechenland?|Does the island belong to Greece?|¿Pertenece la isla a Grecia?|L’île appartient-elle à la Grèce ?|L’isola appartiene alla Grecia?|A ilha pertence à Grécia?
+Rhodos|Rhodes|Rodas|Rhodes|Rodi|Rodes == +
+Korfu|Corfu|Corfú|Corfou|Corfù|Corfu == +
+Mykonos|Mykonos|Miconos|Mykonos|Mykonos|Mykonos == +
+Kos|Kos|Cos|Kos|Kos|Kos == +
+Lesbos|Lesbos|Lesbos|Lesbos|Lesbo|Lesbos == +
+Naxos == +
+Cyprus == -
+Capri == - ## Italy
+Hvar == - ## Croatia
+Gozo == - ## Malta
+Lampedusa == - ## Italy
+
+F longer-than-rhine | Ist der Fluss länger als der Rhein (1.230 km)?|Is the river longer than the Rhine (1,230 km)?|¿Es más largo que el Rin (1.230 km)?|Est-il plus long que le Rhin (1 230 km) ?|È più lungo del Reno (1.230 km)?|É mais longo que o Reno (1.230 km)?
+Indus|Indus|Indo|Indus|Indo|Indo == + ## 3.180 km|3,180 km|3.180 km|3 180 km|3.180 km|3.180 km
+Dnepr|Dnieper|Dniéper|Dniepr|Dnepr|Dniepre == + ## 2.200 km|2,200 km|2.200 km|2 200 km|2.200 km|2.200 km
+Euphrat|Euphrates|Éufrates|Euphrate|Eufrate|Eufrates == + ## 2.800 km|2,800 km|2.800 km|2 800 km|2.800 km|2.800 km
+Orinoco == + ## 2.140 km|2,140 km|2.140 km|2 140 km|2.140 km|2.140 km
+Danube == + ## 2.850 km|2,850 km|2.850 km|2 850 km|2.850 km|2.850 km
+Thames == - ## 346 km
+Elbe == - ## 1.094 km|1,094 km|1.094 km|1 094 km|1.094 km|1.094 km
+Seine == - ## 777 km
+Tiber == - ## 405 km
+Loire == - ## 1.006 km|1,006 km|1.006 km|1 006 km|1.006 km|1.006 km
+Tajo|Tagus|Tajo|Tage|Tago|Tejo == - ## 1.007 km|1,007 km|1.007 km|1 007 km|1.007 km|1.007 km
+
+F danube-tributary h | Ist ein Nebenfluss der Donau?|Is it a tributary of the Danube?|¿Es un afluente del Danubio?|Est-ce un affluent du Danube ?|È un affluente del Danubio?|É um afluente do Danúbio?
+Inn == +
+Isar == +
+Save|Sava|Sava|Save|Sava|Sava == +
+Drau|Drava|Drava|Drave|Drava|Drava == +
+Theiß|Tisza|Tisza|Tisza|Tibisco|Tisza == +
+Enns == +
+Main|Main|Meno|Main|Meno|Meno == - ## Rhine
+Mosel|Moselle|Mosela|Moselle|Mosella|Mosela == - ## Rhine
+Moldau|Vltava|Moldava|Vltava|Moldava|Moldava == - ## Elbe
+Neckar == - ## Rhine
+Etsch|Adige|Adigio|Adige|Adige|Ádige == - ## Adria|Adriatic Sea
+
+F earth-facts | Unsere Erde: Stimmt das?|Our Earth: is it true?|Nuestra Tierra: ¿es verdad?|Notre Terre : vrai ou faux ?|La nostra Terra: è vero?|Nossa Terra: é verdade?
+Die Antarktis ist eine Wüste|Antarctica is a desert|La Antártida es un desierto|L’Antarctique est un désert|L’Antartide è un deserto|A Antártida é um deserto == + ## Es fällt kaum Niederschlag|there is hardly any precipitation|apenas hay precipitaciones|il n’y a presque pas de précipitations|quasi non ci sono precipitazioni|quase não há precipitação
+Russland hat mehr Fläche als der Pluto|Russia has a larger area than Pluto|Rusia tiene más superficie que Plutón|La Russie est plus étendue que Pluton|La Russia ha più superficie di Plutone|A Rússia tem mais área que Plutão == - ## Knapp nicht, 17,1 zu 17,8 Mio. km²|just under: 17.1 vs 17.8 million km²|por poco no: 17,1 frente a 17,8 millones de km²|presque : 17,1 contre 17,8 millions de km²|per poco: 17,1 contro 17,8 milioni di km²|por pouco: 17,1 contra 17,8 milhões de km²
+Der Himalaya wächst noch|The Himalayas are still growing|El Himalaya sigue creciendo|L’Himalaya grandit encore|L’Himalaya cresce ancora|O Himalaia ainda cresce == +
+Der Chimborazo-Gipfel ist am weitesten vom Erdmittelpunkt entfernt|Chimborazo’s peak is farthest from the Earth’s centre|La cima del Chimborazo es la más lejana del centro terrestre|Le sommet du Chimborazo est le plus éloigné du centre de la Terre|La cima del Chimborazo è la più lontana dal centro della Terra|O cume do Chimborazo é o mais distante do centro da Terra == +
+Grönland ist größtenteils von Eis bedeckt|Greenland is mostly covered in ice|Groenlandia está cubierta sobre todo de hielo|Le Groenland est surtout couvert de glace|La Groenlandia è coperta per lo più di ghiaccio|A Groenlândia é coberta sobretudo de gelo == + ## rund 80 %|about 80%|un 80 %|environ 80 %|circa l’80%|cerca de 80%
+Das Tote Meer liegt unter dem Meeresspiegel|The Dead Sea lies below sea level|El mar Muerto está bajo el nivel del mar|La mer Morte est sous le niveau de la mer|Il Mar Morto è sotto il livello del mare|O mar Morto fica abaixo do nível do mar == +
+Am Nordpol gibt es Festland unter dem Eis|There is land under the ice at the North Pole|En el Polo Norte hay tierra bajo el hielo|Il y a de la terre sous la glace au pôle Nord|Al Polo Nord c’è terraferma sotto il ghiaccio|No Polo Norte há terra sob o gelo == - ## Nur Meer|only ocean|solo mar|seulement l’océan|solo mare|só mar
+Die Sahara ist größer als Australien|The Sahara is bigger than Australia|El Sahara es más grande que Australia|Le Sahara est plus grand que l’Australie|Il Sahara è più grande dell’Australia|O Saara é maior que a Austrália == + ## rund 9 Mio. km²|about 9 million km²|unos 9 millones de km²|environ 9 millions de km²|circa 9 milioni di km²|cerca de 9 milhões de km²
+Der Panamakanal verläuft auf Meereshöhe|The Panama Canal is at sea level|El canal de Panamá está al nivel del mar|Le canal de Panama est au niveau de la mer|Il canale di Panama è a livello del mare|O canal do Panamá fica no nível do mar == - ## Schleusen heben die Schiffe 26 m|locks lift ships 26 m|las esclusas elevan los barcos 26 m|des écluses élèvent les navires de 26 m|le chiuse sollevano le navi di 26 m|eclusas elevam os navios em 26 m
+Europa und Afrika trennen an der engsten Stelle 140 km|Europe and Africa are 140 km apart at the closest point|Europa y África distan 140 km en el punto más cercano|L’Europe et l’Afrique sont à 140 km au plus près|Europa e Africa distano 140 km nel punto più vicino|Europa e África distam 140 km no ponto mais próximo == - ## 14 km
+Die Erde ist eine perfekte Kugel|The Earth is a perfect sphere|La Tierra es una esfera perfecta|La Terre est une sphère parfaite|La Terra è una sfera perfetta|A Terra é uma esfera perfeita == - ## An den Polen abgeplattet|flattened at the poles|achatada en los polos|aplatie aux pôles|schiacciata ai poli|achatada nos polos
+
+R europe-peaks | Ordne die Berge Europas nach Höhe.|Order the European mountains by height.|Ordena las montañas de Europa por altura.|Classe les montagnes d’Europe par altitude.|Ordina i monti d’Europa per altezza.|Ordene as montanhas da Europa pela altura.|@low
+Monte Solaro (Capri) # 589 m
+!Brocken # 1.141 m|1,141 m|1.141 m|1 141 m|1.141 m|1.141 m
+Vesuv|Vesuvius|Vesubio|Vésuve|Vesuvio|Vesúvio # 1.281 m|1,281 m|1.281 m|1 281 m|1.281 m|1.281 m
+Feldberg (Schwarzwald)|Feldberg (Black Forest)|Feldberg (Selva Negra)|Feldberg (Forêt-Noire)|Feldberg (Foresta Nera)|Feldberg (Floresta Negra) # 1.493 m|1,493 m|1.493 m|1 493 m|1.493 m|1.493 m
+Schneekoppe|Sněžka|Sněžka|Sněžka|Sněžka|Sněžka # 1.603 m|1,603 m|1.603 m|1 603 m|1.603 m|1.603 m
+Mount Olympus # 2.918 m|2,918 m|2.918 m|2 918 m|2.918 m|2.918 m
+Ätna|Etna|Etna|Etna|Etna|Etna # ca. 3.400 m|c. 3,400 m|aprox. 3.400 m|env. 3 400 m|circa 3.400 m|cerca de 3.400 m
+Mulhacén (Sierra Nevada) # 3.479 m|3,479 m|3.479 m|3 479 m|3.479 m|3.479 m
+Großglockner # 3.798 m|3,798 m|3.798 m|3 798 m|3.798 m|3.798 m
+Dufourspitze (Monte Rosa)|Dufourspitze (Monte Rosa)|Punta Dufour (Monte Rosa)|Pointe Dufour (mont Rose)|Punta Dufour (Monte Rosa)|Pico Dufour (Monte Rosa) # 4.634 m|4,634 m|4.634 m|4 634 m|4.634 m|4.634 m
+Mont Blanc # 4.806 m|4,806 m|4.806 m|4 806 m|4.806 m|4.806 m
+
+R lake-depth | Ordne die Seen nach Tiefe.|Order the lakes by depth.|Ordena los lagos por profundidad.|Classe les lacs par profondeur.|Ordina i laghi per profondità.|Ordene os lagos pela profundidade.|@low
+Neusiedler See|Lake Neusiedl|Lago Neusiedl|Lac de Neusiedl|Lago di Neusiedl|Lago de Neusiedl # 2 m
+Plattensee|Lake Balaton|Lago Balatón|Lac Balaton|Lago Balaton|Lago Balaton # 12 m
+Victoriasee|Lake Victoria|Lago Victoria|Lac Victoria|Lago Vittoria|Lago Vitória # 80 m
+Loch Ness # 230 m
+Bodensee|Lake Constance|Lago de Constanza|Lac de Constance|Lago di Costanza|Lago de Constança # 251 m
+Gardasee|Lake Garda|Lago de Garda|Lac de Garde|Lago di Garda|Lago de Garda # 346 m
+Comer See|Lake Como|Lago de Como|Lac de Côme|Lago di Como|Lago de Como # 425 m
+Crater Lake (USA) # 594 m
+Caspian Sea # 1.025 m|1,025 m|1.025 m|1 025 m|1.025 m|1.025 m
+Tanganjikasee|Lake Tanganyika|Lago Tanganica|Lac Tanganyika|Lago Tanganica|Lago Tanganica # 1.470 m|1,470 m|1.470 m|1 470 m|1.470 m|1.470 m
+Baikalsee|Lake Baikal|Lago Baikal|Lac Baïkal|Lago Bajkal|Lago Baikal # 1.642 m|1,642 m|1.642 m|1 642 m|1.642 m|1.642 m
+
+R land-and-sea | Ordne die Kontinente, Inseln und Ozeane nach Fläche.|Order the continents, islands and oceans by area.|Ordena continentes, islas y océanos por superficie.|Classe les continents, îles et océans par superficie.|Ordina continenti, isole e oceani per superficie.|Ordene continentes, ilhas e oceanos pela área.|@small
+Greenland # 2,2 Mio. km²|2.2 m km²|2,2 M km²|2,2 M km²|2,2 mln km²|2,2 mi km²
+Australia # 7,7 Mio. km²|7.7 m km²|7,7 M km²|7,7 M km²|7,7 mln km²|7,7 mi km²
+Europe # 10,5 Mio. km²|10.5 m km²|10,5 M km²|10,5 M km²|10,5 mln km²|10,5 mi km²
+Antarctica # 14 Mio. km²|14 m km²|14 M km²|14 M km²|14 mln km²|14 mi km²
+South America # 17,8 Mio. km²|17.8 m km²|17,8 M km²|17,8 M km²|17,8 mln km²|17,8 mi km²
+North America # 24,7 Mio. km²|24.7 m km²|24,7 M km²|24,7 M km²|24,7 mln km²|24,7 mi km²
+Afrika|Africa|África|Afrique|Africa|África # 30,4 Mio. km²|30.4 m km²|30,4 M km²|30,4 M km²|30,4 mln km²|30,4 mi km²
+Asia # 44,6 Mio. km²|44.6 m km²|44,6 M km²|44,6 M km²|44,6 mln km²|44,6 mi km²
+Indian Ocean # 71 Mio. km²|71 m km²|71 M km²|71 M km²|71 mln km²|71 mi km²
+Atlantik|Atlantic Ocean|Océano Atlántico|Océan Atlantique|Oceano Atlantico|Oceano Atlântico # 85 Mio. km²|85 m km²|85 M km²|85 M km²|85 mln km²|85 mi km²
+Pazifik|Pacific Ocean|Océano Pacífico|Océan Pacifique|Oceano Pacifico|Oceano Pacífico # 165 Mio. km²|165 m km²|165 M km²|165 M km²|165 mln km²|165 mi km²
+
+R eruptions | Ordne die Vulkanausbrüche chronologisch.|Order the volcanic eruptions by date.|Ordena las erupciones por fecha.|Classe les éruptions par date.|Ordina le eruzioni per data.|Ordene as erupções pela data.|@early
+Santorin (Minoische Eruption)|Santorini (Minoan eruption)|Santorini (erupción minoica)|Santorin (éruption minoenne)|Santorini (eruzione minoica)|Santorini (erupção minoica) # um 1600 v. Chr.|c. 1600 BC|hacia 1600 a. C.|vers 1600 av. J.-C.|circa 1600 a.C.|c. 1600 a.C.
+Vesuv (Pompeji)|Vesuvius (Pompeii)|Vesubio (Pompeya)|Vésuve (Pompéi)|Vesuvio (Pompei)|Vesúvio (Pompeia) # 79 n. Chr.|AD 79|79 d. C.|79 apr. J.-C.|79 d.C.|79 d.C.
+Laki, Island|Laki, Iceland|Laki, Islandia|Laki, Islande|Laki, Islanda|Laki, Islândia # 1783
+Tambora („Jahr ohne Sommer“ danach)|Tambora (before the “year without a summer”)|Tambora (antes del «año sin verano»)|Tambora (avant l’« année sans été »)|Tambora (prima dell’«anno senza estate»)|Tambora (antes do “ano sem verão”) # 1815
+Krakatau|Krakatoa|Krakatoa|Krakatoa|Krakatoa|Krakatoa # 1883
+Mont Pelée, Martinique|Mount Pelée, Martinique|Monte Pelée, Martinica|Montagne Pelée, Martinique|Monte Pelée, Martinica|Monte Pelée, Martinica # 1902
+Mount St. Helens, USA|Mount St. Helens, USA|Monte Santa Helena, EE. UU.|Mont Saint Helens, États-Unis|Monte Sant’Elena, USA|Monte Santa Helena, EUA # 1980
+Nevado del Ruiz, Kolumbien|Nevado del Ruiz, Colombia|Nevado del Ruiz, Colombia|Nevado del Ruiz, Colombie|Nevado del Ruiz, Colombia|Nevado del Ruiz, Colômbia # 1985
+Pinatubo, Philippinen|Pinatubo, Philippines|Pinatubo, Filipinas|Pinatubo, Philippines|Pinatubo, Filippine|Pinatubo, Filipinas # 1991
+Eyjafjallajökull # 2010
+Hunga Tonga # 2022
+
+R islands-north | Ordne die Inseln von Nord nach Süd.|Order the islands from north to south.|Ordena las islas de norte a sur.|Classe les îles du nord au sud.|Ordina le isole da nord a sud.|Ordene as ilhas de norte a sul.|@north
+Spitzbergen|Spitsbergen|Spitsbergen|Spitzberg|Spitsbergen|Spitsbergen # 78° N
+Iceland # 65° N
+Gotland # 57° N
+Ireland # 53° N
+Korsika|Corsica|Córcega|Corse|Corsica|Córsega # 42° N
+Crete # 35° N
+Teneriffa|Tenerife|Tenerife|Tenerife|Tenerife|Tenerife # 28° N
+Cuba # 22° N
+Sri Lanka # 7° N
+Madagaskar|Madagascar|=|=|=|Madagáscar # 19° S
+Tasmanien|Tasmania|Tasmania|Tasmanie|Tasmania|Tasmânia # 42° S
+
+N earth-numbers | Unsere Erde in Zahlen|Our Earth in numbers|Nuestra Tierra en cifras|Notre Terre en chiffres|La nostra Terra in numeri|Nossa Terra em números
+Höhe des Mount Everest in Metern|Height of Mount Everest in metres|Altura del Everest en metros|Altitude de l’Everest en mètres|Altezza dell’Everest in metri|Altura do Everest em metros == 8849
+Umfang am Äquator in Kilometern|Circumference at the Equator in km|Circunferencia en el ecuador en km|Circonférence à l’équateur en km|Circonferenza all’equatore in km|Circunferência no equador em km == 40075
+Breitengrad des Nordpols|Latitude of the North Pole|Latitud del Polo Norte|Latitude du pôle Nord|Latitudine del Polo Nord|Latitude do Polo Norte == 90
+Anteil der Erdoberfläche unter Wasser in Prozent|Share of the surface under water, in per cent|Superficie cubierta de agua, en porcentaje|Part de la surface sous l’eau, en %|Superficie coperta d’acqua, in percentuale|Superfície coberta de água, em porcentagem == 71
+Große Seen in Nordamerika|Great Lakes of North America|Grandes Lagos de Norteamérica|Grands Lacs d’Amérique du Nord|Grandi Laghi del Nordamerica|Grandes Lagos da América do Norte == 5
+Länder, durch die die Donau fließt|Countries the Danube flows through|Países que cruza el Danubio|Pays traversés par le Danube|Paesi attraversati dal Danubio|Países atravessados pelo Danúbio == 10
+Unabhängige Staaten in Südamerika|Independent countries in South America|Estados independientes de Sudamérica|États indépendants d’Amérique du Sud|Stati indipendenti del Sudamerica|Estados independentes da América do Sul == 12
+Staaten in Afrika (UN-Mitglieder)|Countries in Africa (UN members)|Países de África (miembros de la ONU)|Pays d’Afrique (membres de l’ONU)|Paesi dell’Africa (membri ONU)|Países da África (membros da ONU) == 54
+Hauptinseln von Hawaii|Main islands of Hawaii|Islas principales de Hawái|Îles principales d’Hawaï|Isole principali delle Hawaii|Ilhas principais do Havaí == 8
+Kontinente (Nord- und Südamerika getrennt)|Continents (North and South America apart)|Continentes (América del Norte y del Sur separadas)|Continents (Amériques du Nord et du Sud séparées)|Continenti (Nord e Sud America separati)|Continentes (Américas do Norte e do Sul separadas) == 7
+Grad, um die sich die Erde pro Stunde dreht|Degrees the Earth turns per hour|Grados que gira la Tierra por hora|Degrés dont la Terre tourne par heure|Gradi di rotazione della Terra all’ora|Graus que a Terra gira por hora == 15
+
+C ranges-continent | Auf welchem Kontinent liegt das Gebirge?|On which continent is the mountain range?|¿En qué continente está la cordillera?|Sur quel continent se trouve ce massif ?|In quale continente si trova la catena?|Em que continente fica a cordilheira?
+ch: eu | Europe
+ch: as | Asia
+ch: af | Afrika|Africa|África|Afrique|Africa|África
+ch: na | North America
+ch: sa | South America
+ch: au | Australia
+Karpaten|Carpathians|Cárpatos|Carpates|Carpazi|Cárpatos == eu
+Atlas|Atlas Mountains|Atlas|Atlas|Atlante|Atlas == af
+Appalachen|Appalachians|Apalaches|Appalaches|Appalachi|Apalaches == na
+Hindukusch|Hindu Kush|Hindú Kush|Hindou Kouch|Hindu Kush|Hindu Kush == as
+Andes == sa
+Drakensberge|Drakensberg|Drakensberg|Drakensberg|Monti dei Draghi|Drakensberg == af
+Great Dividing Range|Great Dividing Range|Gran Cordillera Divisoria|Cordillère australienne|Grande Catena Divisoria|Grande Cordilheira Divisória == au
+Altai|Altai|Altái|Altaï|Altaj|Altai == as
+Karakorum|Karakoram|Karakórum|Karakoram|Karakorum|Caracórum == as
+Sierra Nevada mit dem Yosemite|Sierra Nevada with Yosemite|Sierra Nevada con Yosemite|Sierra Nevada avec Yosemite|Sierra Nevada con Yosemite|Sierra Nevada com Yosemite == na
+Apennin|Apennines|Apeninos|Apennins|Appennini|Apeninos == eu
+
+C rocks h | Zu welcher Gesteinsart gehört es?|Which type of rock is it?|¿Qué tipo de roca es?|De quel type de roche s’agit-il ?|Di che tipo di roccia si tratta?|Que tipo de rocha é?
+ch: i | Magmatisch (aus Magma)|Igneous (from magma)|Ígnea (de magma)|Magmatique (du magma)|Magmatica (da magma)|Ígnea (de magma) ; Magmatisch ; Igneous ; Vulkanisch ; Volcanic
+ch: s | Sedimentgestein|Sedimentary|Sedimentaria|Sédimentaire|Sedimentaria|Sedimentar ; Sediment ; Ablagerung
+ch: m | Metamorph (umgewandelt)|Metamorphic (transformed)|Metamórfica (transformada)|Métamorphique (transformée)|Metamorfica (trasformata)|Metamórfica (transformada) ; Metamorph ; Metamorphic
+Granit|Granite|Granito|Granite|Granito|Granito == i
+Basalt|Basalt|Basalto|Basalte|Basalto|Basalto == i
+Obsidian|Obsidian|Obsidiana|Obsidienne|Ossidiana|Obsidiana == i
+Bimsstein|Pumice|Piedra pómez|Pierre ponce|Pomice|Pedra-pomes == i
+Marmor|Marble|Mármol|Marbre|Marmo|Mármore == m
+Schiefer (Dachschiefer)|Slate|Pizarra|Ardoise|Ardesia|Ardósia == m
+Gneis|Gneiss|Gneis|Gneiss|Gneiss|Gnaisse == m
+Kalkstein|Limestone|Caliza|Calcaire|Calcare|Calcário == s
+Sandstein|Sandstone|Arenisca|Grès|Arenaria|Arenito == s
+Kreide|Chalk|Creta (roca)|Craie|Gesso (craie)|Giz (rocha) == s
+Quarzit|Quartzite|Cuarcita|Quartzite|Quarzite|Quartzito == m
+
+T volcano-countries | In welchem Land liegt der Vulkan?|Which country is the volcano in?|¿En qué país está el volcán?|Dans quel pays se trouve le volcan ?|In quale paese si trova il vulcano?|Em que país fica o vulcão?
+Ätna|Etna|Etna|Etna|Etna|Etna == Italy
+Fuji == Japan
+Popocatépetl == Mexico
+Krakatau|Krakatoa|Krakatoa|Krakatoa|Krakatoa|Krakatoa == Indonesia
+Eyjafjallajökull == Iceland
+Mount St. Helens|Mount St. Helens|Monte Santa Helena|Mont Saint Helens|Monte Sant’Elena|Monte Santa Helena == USA
+Ruapehu == New Zealand
+Ararat == Turkey
+Kljutschewskaja Sopka|Klyuchevskaya Sopka|Kliuchevskoi|Klioutchevskoï|Ključevskaja Sopka|Kliutchevskoi == Russia
+Santorin|Santorini|Santorini|Santorin|Santorini|Santorini == Greece
+Teide == Spain
+
+T national-parks | In welchem Land liegt der Nationalpark?|Which country is the national park in?|¿En qué país está el parque nacional?|Dans quel pays se trouve le parc national ?|In quale paese si trova il parco nazionale?|Em que país fica o parque nacional?
+Yellowstone == USA
+Triglav == Slovenia
+Hohe Tauern == Austria
+Kilimanjaro == Tanzania
+Jasper == Canada
+Krka (Wasserfälle)|Krka (waterfalls)|Krka (cascadas)|Krka (cascades)|Krka (cascate)|Krka (cachoeiras) == Croatia
+Uluru-Kata Tjuta == Australia
+Berchtesgaden == Germany
+Þingvellir == Iceland
+Chitwan (Tiger, Nashörner)|Chitwan (tigers, rhinos)|Chitwan (tigres, rinocerontes)|Chitwan (tigres, rhinocéros)|Chitwan (tigri, rinoceronti)|Chitwan (tigres, rinocerontes) == Nepal
+Tortuguero (Meeresschildkröten)|Tortuguero (sea turtles)|Tortuguero (tortugas marinas)|Tortuguero (tortues marines)|Tortuguero (tartarughe marine)|Tortuguero (tartarugas marinhas) == Costa Rica

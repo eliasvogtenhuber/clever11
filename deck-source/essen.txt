@@ -1,0 +1,306 @@
+T dish-clue | Welches Gericht ist gemeint?|Which dish is it?|¿Qué plato es?|De quel plat s’agit-il ?|Di quale piatto si tratta?|Que prato é?
+Österreichs berühmtestes Gericht: paniertes Kalbfleisch|Austria’s best-known dish: breaded veal|El plato más famoso de Austria: ternera empanada|Le plat le plus connu d’Autriche : du veau pané|Il piatto più noto d’Austria: vitello impanato|O prato mais famoso da Áustria: vitela empanada == Wiener Schnitzel|Wiener schnitzel|Escalope vienés|Escalope viennoise|Cotoletta alla viennese|Schnitzel vienense ; Schnitzel ~ Schnitzel ; ~ Viennese schnitzel ; es:Schnitzel ; es:Escalopa vienesa ; fr:Wiener Schnitzel ; it:Wiener Schnitzel ; pt:Wiener Schnitzel ; it:Schnitzel ; fr:Schnitzel ; pt:Schnitzel
+Roher Fisch auf gesäuertem Reis|Raw fish on vinegared rice|Pescado crudo sobre arroz avinagrado|Poisson cru sur riz vinaigré|Pesce crudo su riso all’aceto|Peixe cru sobre arroz temperado == !Sushi ; Nigiri
+Kalte Tomatensuppe aus Andalusien|Cold tomato soup from Andalusia|Sopa fría de tomate de Andalucía|Soupe froide de tomate d’Andalousie|Zuppa fredda di pomodoro dell’Andalusia|Sopa fria de tomate da Andaluzia == Gazpacho|Gazpacho|Gazpacho|Gaspacho|Gazpacho|Gaspacho ; Salmorejo ; fr:Gazpacho ; pt:Gazpacho
+Wer sein Brot im Topf verliert, zahlt eine Runde (Schweiz)|Lose your bread in the pot and you buy a round (Swiss)|Quien pierde el pan en la olla paga una ronda (Suiza)|Qui perd son pain dans le caquelon paie sa tournée|Chi perde il pane nel tegame paga da bere (Svizzera)|Quem perde o pão na panela paga a rodada (Suíça) == Käsefondue|Cheese fondue|Fondue de queso|Fondue au fromage|Fonduta di formaggio|Fondue de queijo ; Fondue ~ Fondue ; it:Fonduta ; it:Fondue ; fr:Fondue savoyarde
+Reisgericht mit Safran aus Valencia|Saffron rice dish from Valencia|Arroz con azafrán de Valencia|Riz au safran de Valence|Riso allo zafferano di Valencia|Arroz com açafrão de Valência == Paella|Paella|Paella|Paella|Paella|Paella ; pt:Paelha
+Rote-Bete-Suppe aus Osteuropa|Beetroot soup from Eastern Europe|Sopa de remolacha de Europa del Este|Soupe de betterave d’Europe de l’Est|Zuppa di barbabietola dell’Europa dell’Est|Sopa de beterraba do Leste Europeu == Borschtsch|Borscht|Borsch|Bortsch|Boršč|Borsch ; Borsch ; Borscht ; ~ Borshch ; it:Borsch ; pt:Borscht ; es:Borscht ; fr:Borchtch
+Frittierte Bällchen aus Kichererbsen|Deep-fried chickpea balls|Bolitas fritas de garbanzo|Boulettes frites de pois chiches|Polpettine fritte di ceci|Bolinhos fritos de grão-de-bico == Falafel|Falafel|Falafel|Falafel|Falafel|Falafel ; es:Faláfel
+Fleisch vom Drehspieß im Fladenbrot|Meat from a vertical spit in flatbread|Carne de asador vertical en pan plano|Viande à la broche dans un pain plat|Carne allo spiedo verticale nella piadina|Carne do espeto giratório no pão == Döner Kebab|Doner kebab|Kebab|Kebab|Kebab|Kebab ; Döner ~ Doner ; Kebap ; Kebab ; Gyros ; Schawarma ~ Shawarma ; Dürüm ~ Durum ; es:Döner ; es:Döner kebab ; es:Shawarma ; fr:Döner ; fr:Döner kebab ; fr:Chawarma ; it:Döner ; it:Döner kebab ; it:Shawarma ; pt:Döner ; pt:Döner kebab ; pt:Shawarma ; fr:Gyros ; es:Gyros ; it:Gyros ; pt:Gyros
+Gefüllte Teigtaschen aus Schwaben, „Herrgottsbscheißerle“|Swabian stuffed pasta squares|Pasta rellena de Suabia|Raviolis farcis de Souabe|Ravioli ripieni della Svevia|Massa recheada da Suábia == Maultaschen|Maultaschen|Maultaschen|Maultaschen|Maultaschen|Maultaschen ; Maultasche
+Koreanischer scharf eingelegter Kohl|Spicy fermented cabbage from Korea|Col fermentada picante de Corea|Chou fermenté épicé de Corée|Cavolo fermentato piccante della Corea|Repolho fermentado picante da Coreia == !Kimchi ; Kimtschi
+Gemüsetopf aus Nizza, auch ein Pixar-Film|Vegetable stew from Nice, also a Pixar film|Guiso de verduras de Niza y película de Pixar|Plat de légumes niçois et film de Pixar|Stufato di verdure di Nizza e film Pixar|Ensopado de legumes de Nice e filme da Pixar == !Ratatouille
+
+T dish-origin-3 | Aus welchem Land stammt das Gericht?|Which country does the dish come from?|¿De qué país es el plato?|De quel pays vient ce plat ?|Da quale paese viene il piatto?|De que país é o prato?
+Gulasch|Goulash|Gulash|Goulasch|Gulasch|Goulash == Hungary
+Paella == Spain
+Kimchi == South Korea ; Korea ~ Korea ; es:Corea ; fr:Corée ; it:Corea ; pt:Coreia ; Nordkorea ~ North Korea ; es:Corea del Norte ; fr:Corée du Nord ; it:Corea del Nord ; pt:Coreia do Norte
+Chili con Carne (Tex-Mex)|Chili con carne (Tex-Mex)|Chili con carne (tex-mex)|Chili con carne (tex-mex)|Chili con carne (tex-mex)|Chili com carne (tex-mex) == USA
+Fish and Chips|Fish and chips|Fish and chips|Fish and chips|Fish and chips|Fish and chips == Vereinigtes Königreich|United Kingdom|Reino Unido|Royaume-Uni|Regno Unito|Reino Unido ; England ; Großbritannien ~ Great Britain ; ~ UK ; es:Inglaterra ; es:Gran Bretaña ; fr:Angleterre ; fr:Grande-Bretagne ; it:Inghilterra ; it:Gran Bretagna ; pt:Inglaterra ; pt:Grã-Bretanha ; ~ Britain
+Ćevapi == Bosnien und Herzegowina|Bosnia and Herzegovina|Bosnia y Herzegovina|Bosnie-Herzégovine|Bosnia ed Erzegovina|Bósnia e Herzegovina ; Bosnien ~ Bosnia ; Serbien ~ Serbia ; Kroatien ~ Croatia ; es:Bosnia ; es:Serbia ; es:Croacia ; fr:Bosnie ; fr:Serbie ; fr:Croatie ; it:Bosnia ; it:Serbia ; it:Croazia ; pt:Bósnia ; pt:Sérvia ; pt:Croácia ; Montenegro ; Nordmazedonien ~ North Macedonia ; Slowenien ~ Slovenia
+Nasi Goreng|Nasi goreng|Nasi goreng|Nasi goreng|Nasi goreng|Nasi goreng == Indonesia ; Malaysia ~ Malaysia ; es:Malasia ; fr:Malaisie ; it:Malesia ; pt:Malásia ; Singapur ~ Singapore ; es:Singapur ; fr:Singapour ; it:Singapore ; pt:Singapura
+Zaziki|Tzatziki|Tzatziki|Tzatziki|Tzatziki|Tzatziki == Greece ; Türkei ~ Turkey ; es:Turquía ; fr:Turquie ; it:Turchia ; pt:Turquia ; Zypern ~ Cyprus ; es:Chipre ; fr:Chypre ; it:Cipro ; pt:Chipre
+Boeuf Stroganoff|Beef Stroganoff|Ternera Stroganoff|Bœuf Stroganoff|Manzo alla Stroganoff|Estrogonofe == Russia
+Ramen == Japan ; China ~ China ; fr:Chine ; it:Cina
+Shakshuka (Nordafrika)|Shakshuka (North Africa)|Shakshuka (norte de África)|Chakchouka (Afrique du Nord)|Shakshuka (Nordafrica)|Shakshuka (norte da África) == Tunisia ; Israel ; Algerien ~ Algeria ; Libyen ~ Libya ; Marokko ~ Morocco ; es:Argelia ; es:Libia ; es:Marruecos ; fr:Algérie ; fr:Libye ; fr:Maroc ; fr:Israël ; it:Algeria ; it:Libia ; it:Marocco ; it:Israele ; pt:Argélia ; pt:Líbia ; pt:Marrocos ; Ägypten ~ Egypt ; es:Egipto ; fr:Égypte ; it:Egitto ; pt:Egito
+
+T made-from-2 | Woraus wird es vor allem gemacht?|What is it mainly made from?|¿De qué se hace sobre todo?|À partir de quoi le fait-on surtout ?|Di che cosa è fatto soprattutto?|De que é feito principalmente?
+Sake == Rice
+Polenta == Mais|Maize|Maíz|Maïs|Mais|Milho ; ~ Corn ; ~ Sweetcorn ; it:Granturco ; Maiskörner
+Mozzarella (Original)|Mozzarella (the original)|Mozzarella (la original)|Mozzarella (l’original)|Mozzarella (l’originale)|Muçarela (a original) == Büffelmilch|Buffalo milk|Leche de búfala|Lait de bufflonne|Latte di bufala|Leite de búfala ; Milch ~ Milk ; Wasserbüffelmilch ; Büffel ~ Buffalo ; es:Leche ; es:Búfala ; fr:Lait ; fr:Bufflonne ; it:Latte ; it:Bufala ; pt:Leite ; pt:Búfala
+Cidre|Cider|Sidra|Cidre|Sidro|Sidra == Äpfel|Apples|Manzanas|Pommes|Mele|Maçãs ; Apfel ~ Apple ; Apfelsaft ~ Apple juice ; es:Manzana ; fr:Pomme ; it:Mela ; pt:Maçã
+Tapioka|Tapioca|Tapioca|Tapioca|Tapioca|Tapioca == Maniok|Cassava|Yuca|Manioc|Manioca|Mandioca ; Cassava ~ Manioc ; Maniokwurzel ~ Yuca ; es:Mandioca ; it:Cassava ; pt:Aipim ; pt:Macaxeira ; Yuca
+Mayonnaise (wichtigste Zutat)|Mayonnaise (main ingredient)|Mayonesa (ingrediente principal)|Mayonnaise (ingrédient principal)|Maionese (ingrediente principale)|Maionese (ingrediente principal) == Öl|Oil|Aceite|Huile|Olio|Óleo ; Pflanzenöl ~ Vegetable oil ; Sonnenblumenöl ~ Sunflower oil ; Eigelb ~ Egg yolk ; Ei ~ Egg ; Eier ~ Eggs ; es:Huevo ; es:Yema ; fr:Œuf ; fr:Jaune d’œuf ; it:Uova ; it:Tuorlo ; it:Uovo ; pt:Ovo ; pt:Gema ; pt:Azeite ; es:Huevos ; fr:Œufs ; pt:Ovos ; Rapsöl
+Bourbon == Mais|Maize|Maíz|Maïs|Mais|Milho ; ~ Corn ; it:Granturco
+Kaviar (echter)|Caviar (real)|Caviar (auténtico)|Caviar (véritable)|Caviale (vero)|Caviar (verdadeiro) == Stör|Sturgeon|Esturión|Esturgeon|Storione|Esturjão ; Störeier ~ Sturgeon eggs ; Fischeier ~ Fish eggs ; Rogen ~ Roe ; Fischrogen ~ Fish roe ; Beluga ; es:Huevas ; es:Huevas de esturión ; es:Huevas de pescado ; fr:Œufs d’esturgeon ; fr:Œufs de poisson ; it:Uova di storione ; it:Uova di pesce ; pt:Ovas ; pt:Ovas de esturjão ; pt:Ovas de peixe ; Eier vom Stör
+Schokolade|Chocolate|Chocolate|Chocolat|Cioccolato|Chocolate == Kakaobohnen|Cocoa beans|Cacao|Cacao|Cacao|Cacau ; Kakao ~ Cocoa ; ~ Cacao ; Kakaobohne ; es:Granos de cacao ; fr:Fèves de cacao ; it:Fave di cacao ; pt:Grãos de cacau ; ~ Cacao beans ; Kakaomasse
+Pumpernickel == Roggen|Rye|Centeno|Seigle|Segale|Centeio ; Roggenschrot ; Roggenmehl ~ Rye flour
+Schottischer Single Malt|Scottish single malt|Single malt escocés|Single malt écossais|Single malt scozzese|Single malt escocês == Gerste|Barley|Cebada|Orge|Orzo|Cevada ; Malz ~ Malted barley ; Gerstenmalz ~ Malt ; es:Malta ; fr:Malt ; it:Malto ; pt:Malte ; es:Cebada malteada ; fr:Orge maltée ; it:Orzo maltato ; pt:Cevada maltada
+
+T kitchen-words | Küche: Welcher Begriff ist gemeint?|Kitchen: which term is it?|Cocina: ¿qué término es?|Cuisine : de quel terme s’agit-il ?|Cucina: di quale termine si tratta?|Cozinha: que termo é?
+Garen in heißem Wasserdampf|Cooking over boiling water, not in it|Cocinar sobre agua hirviendo, no dentro|Cuire au-dessus de l’eau bouillante|Cuocere sopra l’acqua bollente|Cozinhar sobre água fervente == Dämpfen|Steaming|Cocer al vapor|Cuisson à la vapeur|Cottura a vapore|Cozinhar no vapor ; Dampfgaren ~ Steam ; Dünsten ; es:Al vapor ; es:Vapor ; fr:Vapeur ; fr:À la vapeur ; fr:Cuire à la vapeur ; it:Vapore ; it:A vapore ; it:Cuocere a vapore ; pt:Vapor ; pt:Ao vapor ; pt:No vapor
+Pasta mit etwas Biss|Pasta with a slight bite|Pasta en su punto, algo firme|Pâtes encore un peu fermes à la cuisson|Pasta ancora un po’ soda|Massa cozida, mas ainda firme == !Al dente
+Fleisch im Vakuumbeutel im Wasserbad|Meat vacuum-sealed in a warm water bath|Carne en bolsa en un baño de agua|Viande sous poche dans un bain d’eau|Carne in busta in un bagno d’acqua|Carne em saco num banho de água == Sous-vide|Sous vide|Sous vide|Sous-vide|Sous vide|Sous vide ; es:Al vacío ; fr:Cuisson sous vide ; it:Sottovuoto ; pt:A vácuo ; Vakuumgaren ; es:Cocción al vacío ; it:Cottura sottovuoto
+Gemüse in feinste Streifen schneiden|Cutting vegetables into thin matchsticks|Cortar verdura en tiras muy finas|Tailler les légumes en fins bâtonnets|Tagliare la verdura a bastoncini sottili|Cortar legumes em tirinhas finas == Julienne|Julienne|Juliana|Julienne|Julienne|Julienne ; es:Julienne ; pt:Juliana
+Mit Alkohol übergießen und anzünden|Pouring on alcohol and setting it alight|Rociar con alcohol y prender fuego|Arroser d’alcool et enflammer|Bagnare con alcol e dare fuoco|Regar com álcool e pôr fogo == Flambieren|Flambé|Flambear|Flamber|Flambé|Flambar ; Flambé ~ Flaming ; es:Flambeado ; fr:Flambage ; it:Flambare ; it:Fiammeggiare ; pt:Flambado ; fr:Flambé
+Zutat, die Teig aufgehen lässt|Ingredient that makes dough rise|Ingrediente que hace subir la masa|Ingrédient qui fait lever la pâte|Ingrediente che fa crescere l’impasto|Ingrediente que faz a massa crescer == Hefe|Yeast|Levadura|Levure|Lievito|Fermento ; Backpulver ~ Baking powder ; Germ ; Sauerteig ~ Sourdough ; Natron ~ Baking soda ; es:Polvo de hornear ; es:Masa madre ; es:Bicarbonato ; fr:Levure chimique ; fr:Levain ; fr:Bicarbonate ; it:Lievito madre ; it:Bicarbonato ; pt:Levedura ; pt:Bicarbonato ; ~ Leaven
+Fleisch über Nacht in Öl und Kräuter legen|Leaving meat overnight in oil and herbs|Dejar la carne en aceite y hierbas|Laisser la viande dans l’huile et les herbes|Lasciare la carne in olio ed erbe|Deixar a carne em óleo e ervas == Marinieren|Marinating|Marinar|Mariner|Marinare|Marinar ; Marinade ~ Marinade ; Einlegen ~ Marinate ; Beizen ; es:Marinado ; es:Adobar ; es:Macerar ; fr:Marinade ; it:Marinatura ; pt:Marinada ; es:Adobo
+Kurz und heiß im Wok garen|Quick, hot and always moving, in a wok|Freír rápido en el wok removiendo|Faire revenir vite au wok en remuant|Friggere in fretta nel wok mescolando|Fritar rápido na wok, mexendo == Pfannenrühren|Stir-frying|Saltear|Sauter|Saltare in padella|Saltear ; Anbraten ~ Stir-fry ; Braten ~ Frying ; Rührbraten ; Sautieren ~ Sautéing ; es:Sofreír ; es:Salteado ; fr:Faire sauter ; fr:Poêler ; it:Saltare ; it:Rosolare ; pt:Refogar ; ~ Sauté ; es:Freír ; it:Soffriggere ; pt:Fritar
+Gast bringt eigenen Wein mit, zahlt eine Gebühr|Fee for bringing your own wine|Pagar por llevar tu propio vino|Payer pour apporter son propre vin|Pagare per portare il proprio vino|Quanto se paga por levar o próprio vinho == Korkgeld|Corkage|Descorche|Droit de bouchon|Diritto di tappo|Taxa de rolha ; Entkorkungsgebühr ~ Corkage fee ; Stoppelgeld ; pt:Rolha
+Weinfachmann im Restaurant|Wine expert in a restaurant|Experto en vinos de un restaurante|Spécialiste du vin au restaurant|Esperto di vini al ristorante|Especialista em vinhos no restaurante == Sommelier|Sommelier|Sumiller|Sommelier|Sommelier|Sommelier ; es:Sommelier ; pt:Escanção ; fr:Sommelière ; Sommelière
+Fünfte Geschmacksrichtung, herzhaft|The fifth taste, savoury|Quinto sabor, sabroso|Cinquième saveur, savoureuse|Quinto gusto, sapido|Quinto sabor, saboroso == !Umami
+
+T pasta-sauces | Pasta und Pizza: Was ist gemeint?|Pasta and pizza: what is it?|Pasta y pizza: ¿qué es?|Pâtes et pizzas : de quoi s’agit-il ?|Pasta e pizza: che cos’è?|Massas e pizzas: o que é?
+Pizza in den Farben Italiens, nach einer Königin|Pizza in Italy’s colours, named after a queen|Pizza con los colores de Italia y nombre de reina|Pizza aux couleurs de l’Italie, nom d’une reine|Pizza tricolore col nome di una regina|Pizza nas cores da Itália, nome de rainha == Margherita|Margherita|Margarita|Margherita|Margherita|Marguerita ; Margarita ; Pizza Margherita ; es:Margherita ; pt:Margherita ; pt:Margarita ; fr:Margarita
+Sauce mit Ei, Speck und Pecorino|Sauce of egg, cured pork and pecorino|Salsa de huevo, panceta y pecorino|Sauce à l’œuf, au lard et au pecorino|Condimento con uovo, guanciale e pecorino|Molho de ovo, bacon e pecorino == Carbonara|Carbonara|Carbonara|Carbonara|Carbonara|Carbonara ; Spaghetti Carbonara
+Scharfe Tomatensauce, übersetzt „wütend“|Spicy tomato sauce, literally “angry”|Salsa de tomate picante, «enfadada»|Sauce tomate piquante, « en colère »|Sugo piccante dal nome di uno stato d’animo|Molho de tomate picante, “zangado” == !Arrabbiata ; Arrabiata ; All’arrabbiata
+Zusammengeklappte Pizza|Folded-over pizza|Pizza doblada|Pizza pliée|Pizza ripiegata|Pizza dobrada == !Calzone
+Käse und schwarzer Pfeffer, sonst nichts|Just cheese and black pepper|Solo queso y pimienta negra|Juste du fromage et du poivre noir|Cremosa, romana, con due soli ingredienti|Só queijo e pimenta-do-reino == Cacio e Pepe|Cacio e pepe|Cacio e pepe|Cacio e pepe|Cacio e pepe|Cacio e pepe
+Teigplatten geschichtet mit Hackfleisch|Layered sheets with minced meat|Láminas con carne picada en capas|Feuilles de pâte en couches avec de la viande|Sfoglie a strati con il ragù|Camadas de massa com carne moída == Lasagne|Lasagne|Lasaña|Lasagnes|Lasagne|Lasanha ; Lasagna
+Grünes Pesto aus dieser Hafenstadt|Port city where green pesto comes from|Ciudad portuaria del pesto verde|Ville portuaire du pesto vert|Città portuale del pesto verde|Cidade portuária do pesto verde == Genoa ; Ligurien ~ Liguria
+Pizza mit Mozzarella, Gorgonzola und zwei weiteren|Pizza with mozzarella, gorgonzola and two more|Pizza con mozzarella, gorgonzola y dos más|Pizza avec mozzarella, gorgonzola et deux autres|Pizza con mozzarella, gorgonzola e altri due|Pizza com muçarela, gorgonzola e mais dois == Quattro Formaggi|Quattro formaggi|Quattro formaggi|Quattro formaggi|Quattro formaggi|Quattro formaggi ; 4 Formaggi ; Vier Käse ~ Four cheeses ; es:Cuatro quesos ; fr:Quatre fromages ; pt:Quatro queijos
+Kleine Kartoffelklößchen|Small potato dumplings|Bolitas de patata|Petites quenelles de pomme de terre|Piccoli bocconcini di patate|Bolinhas de batata == Gnocchi|Gnocchi|Ñoquis|Gnocchis|Gnocchi|Nhoque ; es:Gnocchi ; fr:Gnocchi ; pt:Gnocchi ; pt:Inhoque
+Sauce mit Kapern, Oliven und Sardellen|Sauce with capers, olives and anchovies|Salsa con alcaparras, aceitunas y anchoas|Sauce aux câpres, olives et anchois|Sugo con capperi, olive e acciughe|Molho com alcaparras, azeitonas e anchovas == !Puttanesca ; Alla puttanesca
+Hackfleischsauce, benannt nach einer Stadt|Meat sauce named after a city|Salsa de carne con nombre de ciudad|Sauce à la viande au nom d’une ville|Ragù con il nome di una città|Molho de carne com nome de cidade == Bolognese|Bolognese|Boloñesa|Bolognaise|Bolognese|Bolonhesa ; Ragù ~ Ragu ; Ragù alla bolognese ; Spaghetti Bolognese ; Ragout alla bolognese ; es:Bolognese ; fr:Bolognese ; pt:À bolonhesa ; es:A la boloñesa ; it:Ragù bolognese ; it:Alla bolognese
+
+T drinks-clue | Welches Getränk ist gemeint?|Which drink is it?|¿Qué bebida es?|De quelle boisson s’agit-il ?|Di quale bevanda si tratta?|Que bebida é?
+Destillat aus blauer Agave|Spirit made from blue agave|Destilado de agave azul|Eau-de-vie d’agave bleu|Distillato di agave blu|Destilado de agave-azul == !Tequila ; Mezcal
+Schaumwein, nur aus einer französischen Region|Sparkling wine from just one French region|Espumoso de una sola región francesa|Vin pétillant d’une seule région française|Vino frizzante di una sola regione francese|Espumante de uma só região francesa == Champagner|Champagne|Champán|Champagne|Champagne|Champanhe ; es:Champaña ; es:Champagne ; pt:Champagne
+Orange Aperitif mit Prosecco und Soda|Orange aperitif with prosecco and soda|Aperitivo naranja con prosecco y soda|Apéritif orange au prosecco et à l’eau gazeuse|Aperitivo arancione con prosecco e soda|Aperitivo laranja com prosecco e soda == Aperol Spritz|Aperol spritz|Aperol spritz|Spritz|Spritz|Aperol spritz ; Spritz ; Aperol ; Aperol Spritz
+Grünes Pulver, in Japan schaumig geschlagen|Green powder whisked to a foam in Japan|Polvo verde batido en Japón|Poudre verte fouettée au Japon|Polvere verde sbattuta in Giappone|Pó verde batido no Japão == !Matcha ; Matcha-Tee ~ Matcha tea ; es:Té matcha ; fr:Thé matcha ; it:Tè matcha ; pt:Chá matcha
+Tee mit Bergamotte|Black tea with bergamot|Té negro con bergamota|Thé noir à la bergamote|Tè nero al bergamotto|Chá preto com bergamota == !Earl Grey
+Weihnachtsmarkt-Klassiker mit Zimt und Nelken|Hot Christmas market drink with cinnamon and cloves|Bebida navideña caliente con canela y clavo|Boisson de marché de Noël, cannelle et girofle|Bevanda calda natalizia con cannella e garofano|Bebida de Natal fumegante com canela e cravo == Glühwein|Mulled wine|Vino especiado|Vin chaud|Vin brulé|Vinho quente ; Punsch ; Gewürzwein ~ Glühwein ; es:Glühwein ; es:Vino caliente ; it:Vino brulé ; it:Vino caldo ; pt:Quentão ; pt:Glühwein ; fr:Glühwein ; ~ Punch
+Grün, 70 %, „die grüne Fee“|Strong and green, “the green fairy”|Verde y fuerte, «el hada verde»|Verte et forte, « la fée verte »|Verde e forte, «la fata verde»|Verde e forte, “a fada verde” == Absinth|Absinthe|Absenta|Absinthe|Assenzio|Absinto ; es:Ajenjo
+Espresso mit Vanilleeis|Espresso over vanilla ice cream|Espresso con helado de vainilla|Expresso sur glace vanille|Espresso con gelato alla vaniglia|Espresso com sorvete de baunilha == Affogato|Affogato|Affogato|Affogato|Affogato|Affogato ; it:Affogato al caffè
+Perlen aus Tapioka, mit dickem Strohhalm|With tapioca pearls and a wide straw|Con perlas de tapioca y pajita ancha|Avec des perles de tapioca et une grosse paille|Con perle di tapioca e cannuccia larga|Com pérolas de tapioca e canudo largo == Bubble Tea|Bubble tea|Té de burbujas|Bubble tea|Bubble tea|Bubble tea ; Boba ~ Boba tea ; es:Bubble tea ; Perlentee ~ Pearl milk tea ; pt:Chá de bolhas ; Boba Tea ; es:Té boba
+Bier und Zitronenlimonade gemischt|Beer mixed with lemonade|Cerveza con limón|Bière avec de la limonade|Birra con limonata|Cerveja com limonada == Radler|Shandy|Clara|Panaché|Radler|Radler ; Alster ~ Radler ; Alsterwasser ; Panaché ; Panasch ; es:Radler ; es:Clara con limón ; fr:Radler ; it:Panaché ; pt:Panaché ; it:Bicicletta ; es:Shandy ; pt:Shandy
+Weißwein mit Cassis aus Dijon|White wine with blackcurrant liqueur|Vino blanco con licor de casis|Vin blanc et crème de cassis|Vino bianco e crème de cassis|Vinho branco com licor de cassis == !Kir ; Kir Royal
+
+T sweets-clue | Süßes: Was ist gemeint?|Sweet things: what is it?|Dulces: ¿qué es?|Douceurs : de quoi s’agit-il ?|Dolci: che cos’è?|Doces: o que é?
+Wiener Torte mit Marillenmarmelade und Schokolade|Viennese chocolate cake with apricot jam|Tarta vienesa de chocolate con albaricoque|Gâteau viennois au chocolat et à l’abricot|Torta viennese al cioccolato e albicocca|Bolo vienense de chocolate com damasco == !Sachertorte ; Sacher ; es:Tarta Sacher ; fr:Tarte Sacher ; fr:Gâteau Sacher ; it:Torta Sacher ; pt:Torta Sacher ; ~ Sacher cake
+Italienisch „zieh mich hoch“, mit Kaffee|Italian for “pick me up”, with coffee|En italiano «súbeme el ánimo», con café|« Remonte-moi » en italien, au café|Dolce al cucchiaio con caffè e savoiardi|“Me levanta” em italiano, com café == Tiramisu|Tiramisu|Tiramisú|Tiramisu|Tiramisù|Tiramisù ; pt:Tiramisu ; es:Tiramisu ; fr:Tiramisù ; it:Tiramisu
+Zuckerkruste wird mit dem Löffel geknackt|You crack its sugar crust with a spoon|Se rompe su costra de azúcar con la cuchara|On casse sa croûte de sucre à la cuillère|Si rompe la crosta di zucchero col cucchiaio|Quebra-se a casquinha de açúcar com a colher == Crème brûlée|Crème brûlée|Crème brûlée|Crème brûlée|Crème brûlée|Crème brûlée ; Creme brulee ; es:Crema catalana ; fr:Crème catalane ; it:Crema catalana ; Crema catalana ~ Crema catalana ; pt:Crema catalana ; es:Crema quemada
+Bunte französische Doppelkekse aus Mandeln|Colourful French almond sandwich biscuits|Galletitas francesas de almendra, de colores|Petits gâteaux ronds colorés aux amandes|Dolcetti francesi colorati alle mandorle|Biscoitinhos franceses coloridos de amêndoa == Macarons|Macarons|Macarons|Macarons|Macaron|Macarons ; Macaron ; it:Macarons ; es:Macarrones ; Makronen ~ Macaroons
+Österreichs zerrissener Pfannkuchen|Austrian pancake torn into pieces|Tortita austriaca hecha pedazos|Crêpe épaisse autrichienne en morceaux|Frittata dolce austriaca a pezzi|Panqueca austríaca em pedaços == Kaiserschmarrn|Kaiserschmarrn|Kaiserschmarrn|Kaiserschmarrn|Kaiserschmarrn|Kaiserschmarrn ; Schmarrn ; Kaiserschmarren
+Weihnachtsbrot aus Dresden mit Puderzucker|Dresden Christmas bread under icing sugar|Pan navideño de Dresde con azúcar glas|Pain de Noël de Dresde au sucre glace|Pane natalizio di Dresda con zucchero a velo|Pão natalino de Dresden com açúcar == Christstollen|Stollen|Stollen|Stollen|Stollen|Stollen ; Stollen ; Dresdner Stollen ~ Christmas stollen ; Weihnachtsstollen
+Hoher Weihnachtskuchen aus Mailand|Tall Christmas cake from Milan|Bizcocho navideño alto de Milán|Haut gâteau de Noël milanais|Dolce natalizio alto di Milano|Pão doce natalino de Milão == Panettone|Panettone|Panettone|Panettone|Panettone|Panetone ; pt:Panettone ; es:Panetón
+Baisertorte mit dem Namen einer Ballerina|Meringue cake named after a ballerina|Tarta de merengue con nombre de bailarina|Meringue au nom d’une ballerine|Torta di meringa col nome di una ballerina|Bolo de merengue com nome de bailarina == Pavlova|Pavlova|Pavlova|Pavlova|Pavlova|Pavlova ; Pawlowa
+Rosa Wolke am Stiel vom Jahrmarkt|Pink cloud on a stick at the fair|Nube rosa en un palo, en la feria|Nuage rose sur un bâton, à la fête foraine|Nuvola rosa su uno stecco, alla fiera|Nuvem rosa no palito, no parque == Zuckerwatte|Candyfloss|Algodón de azúcar|Barbe à papa|Zucchero filato|Algodão-doce ; ~ Cotton candy ; ~ Fairy floss ; es:Algodón dulce
+Ring aus Teig, Lieblingssnack von Homer Simpson|Fried ring with icing, Homer Simpson’s favourite|Rosca de masa, la favorita de Homer Simpson|Anneau de pâte, le préféré d’Homer Simpson|Anello di pasta, il preferito di Homer Simpson|Anel de massa, o preferido de Homer Simpson == Donut|Doughnut|Dónut|Donut|Ciambella|Donut ; Doughnut ~ Donut ; es:Donut ; es:Dona ; es:Rosquilla ; fr:Beignet ; it:Donut ; pt:Rosquinha ; pt:Rosca ; Doughnuts ~ Donuts
+Italienisches Halbgefrorenes, „halb kalt“|Italian frozen dessert, literally “half cold”|Postre italiano helado, «medio frío»|Dessert glacé italien, « à moitié froid »|Dolce dal nome che indica mezza temperatura|Sobremesa italiana gelada, “meio fria” == !Semifreddo ; Parfait
+
+T herbs-clue | Gemüse, Kräuter und Pilze: Was ist gemeint?|Vegetables, herbs and mushrooms: what is it?|Verduras, hierbas y setas: ¿qué es?|Légumes, herbes et champignons : de quoi s’agit-il ?|Verdure, erbe e funghi: che cos’è?|Legumes, ervas e cogumelos: o que é?
+Bringt beim Schneiden zum Weinen|Makes you cry when you cut it|Hace llorar al cortarla|Fait pleurer quand on la coupe|Fa piangere quando la tagli|Faz chorar quando é cortada == Zwiebel|Onion|Cebolla|Oignon|Cipolla|Cebola ; Zwiebeln ~ Onions
+Weiße oder grüne Stangen im Frühling|White or green spears in spring|Tallos blancos o verdes de primavera|Tiges blanches ou vertes au printemps|Germogli bianchi o verdi in primavera|Hastes brancas ou verdes na primavera == Spargel|Asparagus|Espárrago|Asperge|Asparago|Aspargo ; es:Espárragos ; fr:Asperges ; it:Asparagi ; pt:Aspargos ; pt:Espargos
+Macht Popeye stark|Makes Popeye strong|Da fuerza a Popeye|Rend Popeye fort|Rende forte Braccio di Ferro|Deixa o Popeye forte == Spinat|Spinach|Espinacas|Épinards|Spinaci|Espinafre ; es:Espinaca ; fr:Épinard
+Von Schweinen und Hunden im Wald gesucht|Sniffed out by pigs and dogs in the woods|La buscan cerdos y perros en el bosque|Cherchée par des cochons et des chiens|Cercato nei boschi da maiali e cani|Procurada por porcos e cães na mata == Trüffel|Truffle|Trufa|Truffe|Tartufo|Trufa ; ~ Truffles ; es:Trufas ; fr:Truffes ; it:Tartufi ; pt:Trufas
+Lila Eierfrucht, Hauptzutat von Moussaka|Purple fruit used in moussaka|Fruto morado de la musaca|Fruit violet de la moussaka|Frutto viola della moussaka|Fruto roxo da moussaka == Aubergine|Aubergine|Berenjena|Aubergine|Melanzana|Berinjela ; Melanzani ~ Eggplant ; Eierfrucht
+Grüne Röschen wie ein Bäumchen|Green florets like a little tree|Ramitos verdes como un arbolito|Bouquets verts comme un petit arbre|Cimette verdi come un alberello|Buquês verdes como uma arvorezinha == Brokkoli|Broccoli|Brócoli|Brocoli|Broccoli|Brócolis ; Broccoli ; es:Brécol ; pt:Brócolos
+Kraut im Mojito|Herb in a mojito|Hierba del mojito|Herbe du mojito|Erba del mojito|Erva do mojito == Minze|Mint|Menta|Menthe|Menta|Hortelã ; Pfefferminze ~ Peppermint ; es:Hierbabuena ; pt:Menta ; es:Yerbabuena
+Kraut auf Kartoffeln und Lamm, nadelförmig|Needle-like herb for lamb and potatoes|Hierba de agujas para cordero y patatas|Herbe à aiguilles pour l’agneau|Erba ad aghi per agnello e patate|Erva de agulhas para cordeiro e batatas == Rosmarin|Rosemary|Romero|Romarin|Rosmarino|Alecrim
+Kraut, das für manche nach Seife schmeckt|Herb that tastes of soap to some people|Hierba que a algunos les sabe a jabón|Herbe au goût de savon pour certains|Erba che per alcuni sa di sapone|Erva que para alguns tem gosto de sabão == Koriander|Coriander|Cilantro|Coriandre|Coriandolo|Coentro ; ~ Cilantro ; es:Culantro
+Oranges Wurzelgemüse, Nase des Schneemanns|Orange root, the snowman’s nose|Raíz naranja, nariz del muñeco de nieve|Racine orange, nez du bonhomme de neige|Radice arancione, naso del pupazzo di neve|Raiz laranja, nariz do boneco de neve == Karotte|Carrot|Zanahoria|Carotte|Carota|Cenoura ; Möhre ~ Carrots ; Mohrrübe ; Rübe ; Gelbe Rübe ; es:Zanahorias ; fr:Carottes ; it:Carote ; pt:Cenouras ; Karotten ; Möhren
+Bittere Familie von Radicchio und Endivie|The bitter family of radicchio and endive|Familia amarga del radicchio y la escarola|La famille amère du radicchio et de l’endive|La famiglia amara di radicchio e indivia|A família amarga do radicchio e da endívia == Chicorée|Chicory|Achicoria|Chicorée|Cicoria|Chicória ; Zichorie ; Wegwarte ; es:Endivia
+
+T fast-food | Welche Kette ist gemeint?|Which chain is it?|¿Qué cadena es?|De quelle chaîne s’agit-il ?|Di quale catena si tratta?|Que rede é?
+Big Mac|Big Mac|Big Mac|Big Mac|Big Mac|Big Mac == !McDonald’s ; McDonalds ; Mäci ; Mecces
+Whopper|Whopper|Whopper|Whopper|Whopper|Whopper == !Burger King
+Eimer voller Hähnchen, elf Kräuter und Gewürze|Buckets of chicken, eleven herbs and spices|Cubos de pollo, once hierbas y especias|Des seaux de poulet, onze herbes et épices|Secchi di pollo, undici erbe e spezie|Baldes de frango, onze ervas e temperos == !KFC ; Kentucky Fried Chicken
+„Venti“ und „Tall“ statt groß und klein|“Venti” and “Tall” cups|Vasos «Venti» y «Tall»|Gobelets « Venti » et « Tall »|Bicchieri «Venti» e «Tall»|Copos “Venti” e “Tall” == !Starbucks
+Sandwich wird vor dem Gast belegt, 30 cm|Footlong sandwiches made as you watch|Bocadillos de 30 cm hechos ante ti|Sandwichs de 30 cm préparés devant vous|Panini da 30 cm fatti davanti a te|Sanduíches de 30 cm montados na sua frente == !Subway
+Pizza-Kette aus Kansas mit rotem Dach im Logo|Pizza chain from Kansas with a red roof logo|Pizzerías de Kansas con un tejado rojo en el logo|Pizzas du Kansas, avec un toit rouge pour logo|Pizze del Kansas, con un tetto rosso nel logo|Pizzaria do Kansas com um telhado vermelho no logo == !Pizza Hut
+Pizza-Kette mit einem Spielstein im Logo|Pizza chain with a game tile in its logo|Pizzerías con una ficha de juego en el logo|Pizzas, avec une pièce de jeu pour logo|Pizze, con una tessera da gioco nel logo|Pizzaria com uma peça de jogo no logo == !Domino’s ; Dominos ; Domino’s Pizza
+Tex-Mex-Kette aus Kalifornien, lila Logo|Tex-Mex chain from California, purple logo|Cadena tex-mex de California, logo morado|Chaîne tex-mex de Californie, logo violet|Catena tex-mex della California, logo viola|Rede tex-mex da Califórnia, logo roxo == !Taco Bell
+Donuts mit „Runs on …“, rosa und orange|Doughnuts in pink and orange|Dónuts, en rosa y naranja|Donuts, en rose et orange|Ciambelle, in rosa e arancione|Donuts, em rosa e laranja == !Dunkin’ ; Dunkin’ Donuts ; Dunkin ; Dunkin Donuts
+Möbelhaus, berühmt für Fleischbällchen|Furniture store famous for meatballs|Tienda de muebles famosa por sus albóndigas|Magasin de meubles célèbre pour ses boulettes|Negozio di mobili famoso per le polpette|Loja de móveis famosa pelas almôndegas == IKEA
+Burger-Kette aus den USA, Erdnüsse gratis|US burger chain with free peanuts|Hamburguesas de EE. UU. con cacahuetes gratis|Burgers américains, cacahuètes offertes|Hamburger dagli USA, arachidi gratis|Hambúrgueres dos EUA, amendoim grátis == !Five Guys
+
+F spicy-true | Essen: Stimmt das?|Food: is it true?|Comida: ¿es verdad?|Cuisine : vrai ou faux ?|Cibo: è vero?|Comida: é verdade?
+Die Kartoffel stammt aus Südamerika|The potato comes from South America|La patata viene de Sudamérica|La pomme de terre vient d’Amérique du Sud|La patata viene dal Sudamerica|A batata vem da América do Sul == +
+Tomaten kamen erst nach Kolumbus nach Italien|Tomatoes reached Italy only after Columbus|El tomate llegó a Italia después de Colón|La tomate est arrivée en Italie après Colomb|Il pomodoro arrivò in Italia dopo Colombo|O tomate chegou à Itália depois de Colombo == +
+Weiße Schokolade enthält Kakaomasse|White chocolate contains cocoa solids|El chocolate blanco lleva pasta de cacao|Le chocolat blanc contient de la pâte de cacao|Il cioccolato bianco contiene massa di cacao|Chocolate branco contém massa de cacau == - ## nur Kakaobutter|only cocoa butter|solo manteca de cacao|seulement du beurre de cacao|solo burro di cacao|só manteiga de cacau
+Schwarzer Knoblauch ist eine eigene Knoblauchsorte|Black garlic is a variety of its own|El ajo negro es una variedad propia|L’ail noir est une variété à part|L’aglio nero è una varietà a sé|O alho negro é uma variedade própria == - ## gereift|aged|madurado|affiné|stagionato|maturado
+Grüne Paprika sind meist unreife rote|Green peppers are usually unripe red ones|El pimiento verde suele ser rojo sin madurar|Le poivron vert est souvent un rouge pas mûr|Il peperone verde è spesso un rosso acerbo|O pimentão verde costuma ser vermelho verde == +
+Milch hilft gegen Schärfe besser als Wasser|Milk soothes chilli burn better than water|La leche calma el picante mejor que el agua|Le lait calme le piquant mieux que l’eau|Il latte calma il piccante meglio dell’acqua|Leite alivia a ardência melhor que água == +
+Sushi bedeutet „roher Fisch“|“Sushi” means “raw fish”|«Sushi» significa «pescado crudo»|« Sushi » veut dire « poisson cru »|«Sushi» significa «pesce crudo»|“Sushi” significa “peixe cru” == - ## gesäuerter Reis|vinegared rice|arroz avinagrado|riz vinaigré|riso all’aceto|arroz temperado
+Wasabi aus der Tube ist oft gefärbter Meerrettich|Tube wasabi is often dyed horseradish|El wasabi de tubo suele ser rábano picante teñido|Le wasabi en tube est souvent du raifort coloré|Il wasabi in tubo è spesso rafano colorato|Wasabi de bisnaga costuma ser raiz-forte tingida == +
+Eine Avocado ist botanisch ein Gemüse|An avocado is botanically a vegetable|El aguacate es botánicamente una verdura|L’avocat est un légume en botanique|L’avocado è botanicamente una verdura|O abacate é botanicamente um legume == - ## Frucht|fruit|fruto|fruit|frutto|fruto
+Das Croissant hat Vorfahren in Wien|The croissant has its roots in Vienna|El cruasán tiene su origen en Viena|Le croissant a des origines viennoises|Il croissant ha origini viennesi|O croissant tem origem em Viena == + ## Kipferl
+Alle Rosinen waren einmal Pflaumen|All raisins used to be plums|Todas las pasas fueron ciruelas|Tous les raisins secs étaient des prunes|Tutte le uvette erano prugne|Todas as passas já foram ameixas == - ## Trauben|grapes|uvas|raisins|uva|uvas
+
+F fermented h | Wird es durch Gärung oder Fermentation hergestellt?|Is it made by fermentation?|¿Se elabora por fermentación?|Est-ce obtenu par fermentation ?|Si ottiene per fermentazione?|É feito por fermentação?
+Sauerkraut|Sauerkraut|Chucrut|Choucroute|Crauti|Chucrute == +
+Kimchi == +
+Joghurt|Yoghurt|Yogur|Yaourt|Yogurt|Iogurte == +
+Miso == +
+Tabasco == + ## bis zu 3 Jahre im Fass|up to 3 years in barrels|hasta 3 años en barrica|jusqu’à 3 ans en fût|fino a 3 anni in botte|até 3 anos em barris
+Sojasauce|Soy sauce|Salsa de soja|Sauce soja|Salsa di soia|Molho de soja == +
+Schokolade|Chocolate|Chocolate|Chocolat|Cioccolato|Chocolate == + ## die Bohnen|the beans|los granos|les fèves|le fave|os grãos
+Tofu == -
+Ricotta == -
+Mayonnaise|Mayonnaise|Mayonesa|Mayonnaise|Maionese|Maionese == -
+Senf|Mustard|Mostaza|Moutarde|Senape|Mostarda == -
+
+F gluten | Enthält es von Natur aus Gluten?|Does it naturally contain gluten?|¿Contiene gluten por naturaleza?|Contient-il naturellement du gluten ?|Contiene glutine per natura?|Contém glúten naturalmente?
+Dinkel|Spelt|Espelta|Épeautre|Farro spelta|Espelta == +
+Couscous|Couscous|Cuscús|Couscous|Cuscus|Cuscuz marroquino == + ## Hartweizen|durum wheat|trigo duro|blé dur|grano duro|trigo duro
+Bulgur == + ## Weizen|wheat|trigo|blé|grano|trigo
+Roggen|Rye|Centeno|Seigle|Segale|Centeio == +
+Seitan == + ## fast reines Gluten|almost pure gluten|gluten casi puro|gluten presque pur|quasi solo glutine|quase só glúten
+Buchweizen|Buckwheat|Trigo sarraceno|Sarrasin|Grano saraceno|Trigo-sarraceno == -
+Quinoa|Quinoa|Quinoa|Quinoa|Quinoa|Quinoa == -
+Hirse|Millet|Mijo|Millet|Miglio|Painço == -
+Mais|Maize|Maíz|Maïs|Mais|Milho == -
+Polenta == - ## Mais|maize|maíz|maïs|mais|milho
+Reis|Rice|Arroz|Riz|Riso|Arroz == -
+
+F vegan | Ist es immer vegan?|Is it always vegan?|¿Es siempre vegano?|Est-ce toujours végane ?|È sempre vegano?|É sempre vegano?
+Klassische Gummibärchen|Classic gummy bears|Ositos de goma clásicos|Oursons gélifiés classiques|Orsetti gommosi classici|Ursinhos de goma clássicos == - ## Gelatine|gelatine|gelatina|gélatine|gelatina|gelatina
+Honig|Honey|Miel|Miel|Miele|Mel == - ## Bienen|bees|abejas|abeilles|api|abelhas
+Parmesan|Parmesan|Parmesano|Parmesan|Parmigiano|Parmesão == - ## Milch und Lab|milk and rennet|leche y cuajo|lait et présure|latte e caglio|leite e coalho
+Worcestersauce|Worcestershire sauce|Salsa Worcestershire|Sauce Worcestershire|Salsa Worcestershire|Molho inglês == - ## Sardellen|anchovies|anchoas|anchois|acciughe|anchovas
+Panna Cotta|Panna cotta|Panna cotta|Panna cotta|Panna cotta|Panna cotta == - ## Sahne|cream|nata|crème|panna|creme de leite
+Tahini|Tahini|Tahini|Tahini|Tahina|Tahine == +
+Tempeh|Tempeh|Tempeh|Tempeh|Tempeh|Tempeh == +
+Agar-Agar|Agar-agar|Agar-agar|Agar-agar|Agar-agar|Ágar-ágar == + ## Algen|algae|algas|algues|alghe|algas
+Seitan == +
+Kokosmilch|Coconut milk|Leche de coco|Lait de coco|Latte di cocco|Leite de coco == +
+Ahornsirup|Maple syrup|Sirope de arce|Sirop d’érable|Sciroppo d’acero|Xarope de bordo == +
+
+R scoville h | Ordne nach Schärfe.|Order by spiciness.|Ordena por picante.|Classe par force du piquant.|Ordina per piccantezza.|Ordene pela ardência.|@low
+Gemüsepaprika|Bell pepper|Pimiento morrón|Poivron|Peperone|Pimentão # 0 Scoville
+Eingelegte milde Peperoni|Pickled pepperoncini|Pepperoncini en vinagre|Pepperoncini au vinaigre|Friggitello|Pepperoncini em conserva # ca. 300|c. 300|unos 300|env. 300|circa 300|cerca de 300
+Klassischer Tabasco|Classic Tabasco|Tabasco clásico|Tabasco classique|Tabasco classico|Tabasco clássico # 2.500–5.000|2,500–5,000|2500–5000|2 500–5 000|2.500–5.000|2.500–5.000
+Serrano-Chili|Serrano chilli|Chile serrano|Piment serrano|Peperoncino serrano|Pimenta serrano # 10.000–23.000|10,000–23,000|10 000–23 000|10 000–23 000|10.000–23.000|10.000–23.000
+Cayennepfeffer|Cayenne pepper|Pimienta de cayena|Piment de Cayenne|Pepe di Cayenna|Pimenta-caiena # 30.000–50.000|30,000–50,000|30 000–50 000|30 000–50 000|30.000–50.000|30.000–50.000
+Habanero # 100.000–350.000|100,000–350,000|100 000–350 000|100 000–350 000|100.000–350.000|100.000–350.000
+Bhut Jolokia („Geisterchili“)|Ghost pepper (bhut jolokia)|Bhut jolokia («chile fantasma»)|Bhut jolokia (« piment fantôme »)|Bhut jolokia («peperoncino fantasma»)|Bhut jolokia (“pimenta fantasma”) # ca. 1 Mio.|c. 1 million|1 millón|env. 1 million|circa 1 milione|cerca de 1 milhão
+Carolina Reaper # ca. 1,6 Mio.|c. 1.6 million|1,6 millones|env. 1,6 million|circa 1,6 milioni|cerca de 1,6 milhão
+Pepper X # ca. 2,7 Mio.|c. 2.7 million|2,7 millones|env. 2,7 millions|circa 2,7 milioni|cerca de 2,7 milhões
+Polizei-Pfefferspray (stark)|Strong police pepper spray|Espray de pimienta policial|Spray au poivre de la police|Spray al peperoncino della polizia|Spray de pimenta da polícia # ca. 5 Mio.|c. 5 million|5 millones|env. 5 millions|circa 5 milioni|cerca de 5 milhões
+Reines Capsaicin|Pure capsaicin|Capsaicina pura|Capsaïcine pure|Capsaicina pura|Capsaicina pura # 16 Mio.|16 million|16 millones|16 millions|16 milioni|16 milhões
+
+T coffee-clue | Kaffee: Was ist gemeint?|Coffee: which one is it?|Café: ¿cuál es?|Café : lequel est-ce ?|Caffè: quale si intende?|Café: qual é?
+Klein, stark, mit Crema|Small, strong, with crema|Pequeño, fuerte y con crema|Petit, fort, avec de la crema|Piccolo, forte, con la crema|Pequeno, forte, com crema == !Espresso ; fr:Expresso ; es:Expreso ; es:Café solo ; pt:Expresso ; it:Caffè ; pt:Cafezinho ; Kleiner Schwarzer ; Mokka
+Espresso, Milch und viel Milchschaum, nach Mönchen benannt|Frothy milk coffee named after monks|Café con espuma, con nombre de monjes|Café mousseux au nom de moines|Caffè schiumoso col nome di frati|Café espumoso com nome de monges == Cappuccino|Cappuccino|Capuchino|Cappuccino|Cappuccino|Cappuccino ; es:Cappuccino ; Melange ~ Melange ; pt:Capuccino
+Dreischichtig im hohen Glas|Three layers in a tall glass|Tres capas en un vaso alto|Trois couches dans un grand verre|Tre strati in un bicchiere alto|Três camadas num copo alto == Latte Macchiato|Latte macchiato|Latte macchiato|Latte macchiato|Latte macchiato|Latte macchiato ; Latte ~ Latte ; es:Café con leche
+Espresso mit viel heißem Wasser|Espresso topped up with hot water|Espresso alargado con agua caliente|Expresso allongé à l’eau chaude|Espresso allungato con acqua calda|Espresso alongado com água quente == Americano|Americano|Americano|Americano|Americano|Americano ; Café Americano ; Verlängerter ~ Long black ; fr:Café allongé ; fr:Allongé ; it:Caffè americano ; es:Café americano ; it:Caffè lungo ; Lungo
+Espresso mit einem Schuss Alkohol|Espresso with a shot of spirits|Espresso con un chorrito de licor|Expresso arrosé d’alcool|Espresso con un goccio di grappa|Espresso com um pouco de bebida alcoólica == Corretto|Corretto|Carajillo|Corretto|Corretto|Corretto ; Caffè Corretto ; es:Corretto ; it:Caffè corretto ; Carajillo ; Espresso corretto
+Kaffee mit Whiskey und Sahnehaube|Coffee with whiskey and cream|Café con whisky y nata|Café au whiskey et à la crème|Caffè con whiskey e panna|Café com uísque e creme == Irish Coffee|Irish coffee|Café irlandés|Irish coffee|Irish coffee|Irish coffee ; es:Irish coffee ; fr:Café irlandais ; it:Caffè irlandese ; pt:Café irlandês
+Espresso mit Milch und Schokolade|Espresso with milk and chocolate|Espresso con leche y chocolate|Expresso, lait et chocolat|Espresso con latte e cioccolato|Espresso com leite e chocolate == Mokka|Mocha|Moca|Moka|Moka|Mocha ; Mocha ; Caffè Mocha ; es:Mocha ; es:Mocca ; fr:Mocha ; fr:Moca ; it:Mocha ; it:Mocaccino ; pt:Moca ; Mocca ~ Mochaccino ; es:Moka
+Zieht viele Stunden ganz ohne Hitze|Steeps for many hours without any heat|Se prepara durante horas, sin calor|Infuse des heures, sans chaleur|In infusione per ore, senza calore|Fica horas em infusão, sem calor == Cold Brew|Cold brew|Cold brew|Cold brew|Cold brew|Cold brew
+Aus Bohnen, die eine Schleichkatze ausschied|From beans passed by a civet|De granos expulsados por una civeta|Issu de grains rejetés par une civette|Da chicchi espulsi da uno zibetto|De grãos expelidos por um civeta == Kopi Luwak|Kopi luwak|Kopi luwak|Kopi luwak|Kopi luwak|Kopi luwak ; Katzenkaffee ~ Civet coffee ; es:Café de civeta ; Luwak
+Macht auch spätabends nicht wach|Won’t keep you awake at night|No quita el sueño por la noche|N’empêche pas de dormir le soir|Non toglie il sonno la sera|Não tira o sono à noite == Entkoffeiniert|Decaf|Descafeinado|Déca|Decaffeinato|Descafeinado ; Koffeinfrei ~ Decaffeinated ; Decaf ; fr:Décaféiné ; it:Deca ; it:Dek ; es:Descafé ; pt:Descaf
+Kanne mit Siebstempel|Coffee pot with a plunger|Cafetera de émbolo|Cafetière dont on presse le filtre|Caffettiera con uno stantuffo|Cafeteira de êmbolo == French Press|French press|Prensa francesa|Cafetière à piston|French press|Prensa francesa ; Pressstempelkanne ~ Cafetière ; Stempelkanne ; Bodum ; French Press ; fr:Piston ; it:Pressofiltro ; it:Caffettiera a stantuffo ; pt:French press ; es:French press
+
+T kitchen-tools e | Welches Küchengerät ist gemeint?|Which kitchen tool is it?|¿Qué utensilio de cocina es?|De quel ustensile s’agit-il ?|Quale utensile da cucina è?|Que utensílio de cozinha é?
+Macht Teig flach, in Comics auch eine Waffe|Flattens dough, and a weapon in comics|Aplana la masa, y en los cómics es un arma|Aplatit la pâte, et sert d’arme dans les BD|Stende l’impasto, nei fumetti è un’arma|Achata a massa e vira arma nos quadrinhos == Nudelholz|Rolling pin|Rodillo|Rouleau à pâtisserie|Mattarello|Rolo de massa ; Teigrolle ; Nudelwalker ; Wellholz ; Teigroller ; es:Palo de amasar ; es:Uslero ; fr:Rouleau ; it:Matterello ; pt:Rolo
+Hält Spaghetti zurück und lässt Wasser durch|Keeps the spaghetti and lets the water through|Retiene los espaguetis y deja pasar el agua|Retient les spaghettis et laisse passer l’eau|Trattiene gli spaghetti e lascia passare l’acqua|Segura o espaguete e deixa passar a água == Sieb|Colander|Colador|Passoire|Colapasta|Escorredor ; Nudelsieb ~ Strainer ; Seiher ; Abtropfsieb ~ Sieve ; es:Escurridor ; it:Scolapasta ; it:Colino ; pt:Escorredor de macarrão ; Durchschlag ; pt:Peneira
+Eiweiß steif schlagen, ohne Strom|Beats egg whites, no electricity|Monta claras sin electricidad|Monte les blancs en neige à la main|Monta gli albumi senza corrente|Faz claras em neve sem eletricidade == Schneebesen|Whisk|Batidor|Fouet|Frusta|Batedor de arame ; Schneerute ; es:Batidor de varillas ; es:Varillas ; pt:Fouet ; pt:Batedor ; it:Frusta a mano ; Schaumbesen ; es:Batidora
+Ohne ihn bleibt die Weinflasche zu|Without it the wine stays in the bottle|Sin él, el vino se queda en la botella|Sans lui, le vin reste dans la bouteille|Senza, il vino resta nella bottiglia|Sem ele, o vinho fica na garrafa == Korkenzieher|Corkscrew|Sacacorchos|Tire-bouchon|Cavatappi|Saca-rolhas ; Stoppelzieher ; es:Descorchador ; it:Levatappi ; it:Cavaturaccioli
+Macht Kartoffeln und Karotten nackt|Leaves potatoes and carrots naked|Deja desnudas patatas y zanahorias|Met à nu pommes de terre et carottes|Mette a nudo carote e zucchine|Deixa cenouras e batatas nuas == Sparschäler|Peeler|Pelador|Économe|Pelapatate|Descascador ; Kartoffelschäler ~ Potato peeler ; Schäler ~ Vegetable peeler ; es:Pelapatatas ; es:Pelapapas ; fr:Épluche-légumes ; fr:Éplucheur ; it:Pelaverdure ; it:Sbucciatore ; pt:Descascador de legumes ; Erdäpfelschäler
+Schüssel und Keule zum Zerstoßen|Bowl and club for crushing spices|Cuenco y maza para machacar|Bol et pilon pour broyer|Ciotola e pestello per schiacciare|Tigela e bastão para moer == Mörser|Mortar|Mortero|Mortier|Mortaio|Pilão ; ~ Mortar and pestle ; ~ Pestle and mortar ; Mörser und Stößel ; pt:Almofariz ; es:Molcajete ; es:Almirez ; pt:Morteiro
+Macht aus Käse feine Flocken|Shreds cheese|Convierte el queso en hebras|Met le fromage en filaments|Riduce il formaggio in scaglie|Deixa o queijo em fios == Reibe|Grater|Rallador|Râpe|Grattugia|Ralador ; Käsereibe ~ Cheese grater ; Raspel ; Raffel ; Reibeisen ; es:Rayador ; fr:Râpe à fromage
+Klingelt nach genau fünf Minuten fürs Frühstück|Rings after exactly five minutes at breakfast|Suena a los cinco minutos exactos en el desayuno|Sonne au bout de cinq minutes au petit-déjeuner|Suona dopo cinque minuti esatti a colazione|Toca depois de cinco minutos exatos no café da manhã == Eieruhr|Egg timer|Temporizador|Minuteur|Timer|Timer ; Timer ~ Timer ; Kurzzeitwecker ; Küchenwecker ; Sanduhr ~ Hourglass ; Küchenuhr ~ Kitchen timer ; es:Reloj de arena ; es:Minutero ; fr:Sablier ; it:Contaminuti ; it:Clessidra ; pt:Temporizador ; pt:Ampulheta ; it:Timer da cucina ; Wecker ~ Alarm clock ; es:Despertador ; fr:Réveil ; it:Sveglia ; pt:Despertador
+Marokkanischer Topf mit spitzem Deckel|Moroccan pot with a cone-shaped lid|Olla marroquí con tapa en forma de cono|Plat marocain à couvercle conique|Pentola marocchina col coperchio a cono|Panela marroquina com tampa em cone == Tajine|Tagine|Tajín|Tajine|Tajine|Tagine ; Tagine ~ Tajine ; es:Tajine ; pt:Tajine ; it:Tagine ; fr:Tagine
+Dicht verschlossen, zischt und spart viel Zeit|Sealed tight, hisses and saves a lot of time|Cierra hermético, silba y ahorra mucho tiempo|Bien fermée, elle siffle et fait gagner du temps|Chiusa ermetica, fischia e fa risparmiare tempo|Fecha bem, apita e economiza muito tempo == Schnellkochtopf|Pressure cooker|Olla a presión|Cocotte-minute|Pentola a pressione|Panela de pressão ; Druckkochtopf ; Dampfkochtopf ; Kelomat ; es:Olla exprés ; fr:Autocuiseur
+Holt den letzten Rest aus der Rührschüssel|Gets the last bit out of the mixing bowl|Saca lo último que queda en el bol|Récupère ce qui reste au fond du saladier|Raccoglie l’ultimo resto dalla ciotola|Tira o restinho da tigela == Teigschaber|Spatula|Espátula|Maryse|Spatola|Espátula ; Spatel ~ Rubber spatula ; Gummischaber ~ Scraper ; Schaber ; Teigspachtel ; Schlesinger ; es:Lengua de gato ; fr:Spatule ; it:Leccapentole ; it:Marisa ; pt:Pão-duro ; Gummihund ; Teigkarte
+
+C food-kind | Käse, Apfel, Traube oder Kartoffel?|Cheese, apple, grape or potato?|¿Queso, manzana, uva o patata?|Fromage, pomme, raisin ou pomme de terre ?|Formaggio, mela, uva o patata?|Queijo, maçã, uva ou batata?
+ch: k | Käse|Cheese|Queso|Fromage|Formaggio|Queijo
+ch: a | Apfel|Apple|Manzana|Pomme|Mela|Maçã
+ch: t | Traube|Grape|Uva|Raisin|Uva|Uva
+ch: p | Kartoffel|Potato|Patata|Pomme de terre|Patata|Batata
+Taleggio == k
+Pink Lady == a
+Zweigelt == t
+Linda == p
+Boskoop == a
+Manchego == k
+Tempranillo == t
+Bintje == p
+Pecorino == k
+Granny Smith == a
+Sauvignon blanc == t
+
+T bread-country | Aus welchem Land stammt das Gebäck?|Which country does this baked good come from?|¿De qué país es este pan o bollo?|De quel pays vient ce pain ou gâteau ?|Da quale paese viene questo pane o dolce?|De que país é este pão ou doce?
+Baguette|Baguette|Baguette|Baguette|Baguette|Baguete == France
+Focaccia == Italy
+Naan == India ; Pakistan ; Iran ; Afghanistan ; pt:Paquistão ; es:Pakistán ; it:Pakistan
+Tortilla (Fladen)|Tortilla (flatbread)|Tortilla (de maíz)|Tortilla (galette)|Tortilla (piadina)|Tortilha (de milho) == Mexico
+Scones == Vereinigtes Königreich|United Kingdom|Reino Unido|Royaume-Uni|Regno Unito|Reino Unido ; England ; Großbritannien ~ Great Britain ; Schottland ~ Scotland ; ~ UK ; es:Inglaterra ; es:Gran Bretaña ; es:Escocia ; fr:Angleterre ; fr:Grande-Bretagne ; fr:Écosse ; it:Inghilterra ; it:Gran Bretagna ; it:Scozia ; pt:Inglaterra ; pt:Grã-Bretanha ; pt:Escócia ; Irland ~ Ireland ; ~ Britain
+Stroopwafel == Netherlands
+Zimtschnecke (Kanelbulle)|Cinnamon bun (kanelbulle)|Rollo de canela (kanelbulle)|Roulé à la cannelle (kanelbulle)|Girella alla cannella (kanelbulle)|Rolinho de canela (kanelbulle) == Sweden
+Pão de Queijo|Pão de queijo|Pan de queso (pão de queijo)|Pão de queijo|Pão de queijo|Pão de queijo == Brazil
+Bagel (jüdische Gemeinden, 17. Jh.)|Bagel (Jewish communities, 17th c.)|Bagel (comunidades judías, s. XVII)|Bagel (communautés juives, XVIIe s.)|Bagel (comunità ebraiche, XVII sec.)|Bagel (comunidades judaicas, séc. XVII) == Poland
+Simit (Sesamring)|Simit (sesame ring)|Simit (rosca de sésamo)|Simit (anneau au sésame)|Simit (anello al sesamo)|Simit (rosca de gergelim) == Turkey
+Laugenbrezel|Soft pretzel (Laugenbrezel)|Laugenbrezel (pretzel)|Laugenbrezel (bretzel)|Laugenbrezel (brezel)|Laugenbrezel (pretzel) == Germany
+
+R calories-100g | Ordne nach Kalorien pro 100 Gramm.|Order by calories per 100 grams.|Ordena por calorías por 100 gramos.|Classe par calories pour 100 grammes.|Ordina per calorie su 100 grammi.|Ordene pelas calorias em 100 gramas.|@low
+Gurke|Cucumber|Pepino|Concombre|Cetriolo|Pepino # ca. 12 kcal|c. 12 kcal|unas 12 kcal|env. 12 kcal|circa 12 kcal|cerca de 12 kcal
+Apfel|Apple|Manzana|Pomme|Mela|Maçã # ca. 52 kcal|c. 52 kcal|unas 52 kcal|env. 52 kcal|circa 52 kcal|cerca de 52 kcal
+Banane|Banana|Plátano|Banane|Banana|Banana # ca. 90 kcal|c. 90 kcal|unas 90 kcal|env. 90 kcal|circa 90 kcal|cerca de 90 kcal
+Hühnerei|Hen’s egg|Huevo de gallina|Œuf de poule|Uovo di gallina|Ovo de galinha # ca. 140 kcal|c. 140 kcal|unas 140 kcal|env. 140 kcal|circa 140 kcal|cerca de 140 kcal
+Avocado|Avocado|Aguacate|Avocat|Avocado|Abacate # ca. 160 kcal|c. 160 kcal|unas 160 kcal|env. 160 kcal|circa 160 kcal|cerca de 160 kcal
+Weißbrot|White bread|Pan blanco|Pain blanc|Pane bianco|Pão branco # ca. 260 kcal|c. 260 kcal|unas 260 kcal|env. 260 kcal|circa 260 kcal|cerca de 260 kcal
+Gouda|Gouda cheese|Queso gouda|Gouda|Gouda|Queijo gouda # ca. 360 kcal|c. 360 kcal|unas 360 kcal|env. 360 kcal|circa 360 kcal|cerca de 360 kcal
+Vollmilchschokolade|Milk chocolate|Chocolate con leche|Chocolat au lait|Cioccolato al latte|Chocolate ao leite # ca. 540 kcal|c. 540 kcal|unas 540 kcal|env. 540 kcal|circa 540 kcal|cerca de 540 kcal
+Walnüsse|Walnuts|Nueces|Noix|Noci|Nozes # ca. 655 kcal|c. 655 kcal|unas 655 kcal|env. 655 kcal|circa 655 kcal|cerca de 655 kcal
+Butter|Butter|Mantequilla|Beurre|Burro|Manteiga # ca. 740 kcal|c. 740 kcal|unas 740 kcal|env. 740 kcal|circa 740 kcal|cerca de 740 kcal
+Olivenöl|Olive oil|Aceite de oliva|Huile d’olive|Olio d’oliva|Azeite de oliva # ca. 880 kcal|c. 880 kcal|unas 880 kcal|env. 880 kcal|circa 880 kcal|cerca de 880 kcal
+
+N food-numbers | Essen und Trinken: Wie viele?|Food and drink: how many?|Comida y bebida: ¿cuántos?|Boire et manger : combien ?|Cibo e bevande: quanti?|Comida e bebida: quantos?
+Höchstzahl an Michelin-Sternen pro Restaurant|Maximum Michelin stars for one restaurant|Máximo de estrellas Michelin por restaurante|Maximum d’étoiles Michelin par restaurant|Massimo di stelle Michelin per ristorante|Máximo de estrelas Michelin por restaurante == 3
+Normale Weinflaschen in einer Magnum|Standard wine bottles in a magnum|Botellas de vino normales en una magnum|Bouteilles de vin normales dans un magnum|Bottiglie normali in una magnum|Garrafas de vinho normais numa magnum == 2
+Milliliter in einer normalen Weinflasche|Millilitres in a standard wine bottle|Mililitros de una botella de vino normal|Millilitres dans une bouteille de vin normale|Millilitri di una bottiglia di vino normale|Mililitros numa garrafa de vinho normal == 750
+Zahl auf der Heinz-Ketchup-Flasche|Number on a Heinz ketchup bottle|Número de la botella de kétchup Heinz|Nombre sur la bouteille de ketchup Heinz|Numero sulla bottiglia di ketchup Heinz|Número na garrafa de ketchup Heinz == 57
+Grundgeschmacksrichtungen des Menschen|Basic tastes humans can sense|Sabores básicos del ser humano|Saveurs de base de l’être humain|Gusti fondamentali dell’uomo|Gostos básicos do ser humano == 5
+Jahre, die Scotch mindestens reifen muss|Minimum years a Scotch must mature|Años mínimos de maduración del whisky escocés|Années minimales de maturation du scotch|Anni minimi di maturazione dello scotch|Anos mínimos de maturação do uísque escocês == 3
+Eier in einem Dutzend|Eggs in a dozen|Huevos en una docena|Œufs dans une douzaine|Uova in una dozzina|Ovos numa dúzia == 12
+Zutaten eines Negroni (ohne Eis und Orange)|Ingredients of a Negroni (without ice and orange)|Ingredientes del Negroni (sin hielo ni naranja)|Ingrédients du Negroni (sans glace ni orange)|Ingredienti del Negroni (senza ghiaccio e arancia)|Ingredientes do Negroni (sem gelo e laranja) == 3
+Teelöffel in einem Esslöffel|Teaspoons in a tablespoon|Cucharaditas en una cucharada|Cuillères à café dans une cuillère à soupe|Cucchiaini in un cucchiaio|Colheres de chá numa colher de sopa == 3
+Geheime Kräuter und Gewürze bei KFC|Secret herbs and spices at KFC|Hierbas y especias secretas de KFC|Herbes et épices secrètes de KFC|Erbe e spezie segrete di KFC|Ervas e temperos secretos do KFC == 11
+Gramm Zucker in einer 330-ml-Dose Cola|Grams of sugar in a 330 ml can of cola|Gramos de azúcar en una lata de cola de 330 ml|Grammes de sucre dans une canette de cola de 33 cl|Grammi di zucchero in una lattina di cola da 330 ml|Gramas de açúcar numa lata de cola de 330 ml == 35
+
+T cheese-countries | Aus welchem Land stammt der Käse?|Which country is the cheese from?|¿De qué país es el queso?|De quel pays vient le fromage ?|Di quale paese è il formaggio?|De que país é o queijo?
+Gouda|Gouda|Gouda|Gouda|Gouda|Gouda == Netherlands
+Emmentaler|Emmental|Emmental|Emmental|Emmental|Emmental == Switzerland
+Feta|Feta|Feta|Feta|Feta|Feta == Greece
+Cheddar|Cheddar|Cheddar|Cheddar|Cheddar|Cheddar == Vereinigtes Königreich|United Kingdom|Reino Unido|Royaume-Uni|Regno Unito|Reino Unido ; England ; Großbritannien ~ Great Britain ; ~ UK ; es:Inglaterra ; es:Gran Bretaña ; fr:Angleterre ; fr:Grande-Bretagne ; it:Inghilterra ; it:Gran Bretagna ; pt:Inglaterra ; pt:Grã-Bretanha ; ~ Britain
+Gorgonzola|Gorgonzola|Gorgonzola|Gorgonzola|Gorgonzola|Gorgonzola == Italy
+Manchego|Manchego|Manchego|Manchego|Manchego|Manchego == Spain
+!Monterey Jack == USA
+Camembert|Camembert|Camembert|Camembert|Camembert|Camembert == France
+Brunost (brauner Käse)|Brunost (brown cheese)|Brunost (queso marrón)|Brunost (fromage brun)|Brunost (formaggio marrone)|Brunost (queijo marrom) == Norway
+Oaxaca-Käse (zieht Fäden)|Oaxaca cheese (stringy)|Queso Oaxaca (en hebras)|Fromage d’Oaxaca (en filaments)|Formaggio di Oaxaca (a fili)|Queijo Oaxaca (em fios) == Mexico
+!Danablu == Denmark
+
+C food-groups e | Was ist es im Supermarkt?|What is it at the supermarket?|¿Qué es en el supermercado?|Qu’est-ce que c’est, au supermarché ?|Che cos’è, al supermercato?|O que é, no supermercado?
+ch: o | Obst|Fruit|Fruta|Fruit|Frutta|Fruta
+ch: g | Gemüse|Vegetable|Verdura|Légume|Verdura|Verdura
+ch: k | Getreide|Cereal grain|Cereal|Céréale|Cereale|Cereal
+ch: w | Gewürz|Spice|Especia|Épice|Spezia|Tempero
+Hirse|Millet|Mijo|Millet|Miglio|Painço == k
+Zimt|Cinnamon|Canela|Cannelle|Cannella|Canela == w
+Aubergine|Aubergine|Berenjena|Aubergine|Melanzana|Berinjela == g
+Papaya|Papaya|Papaya|Papaye|Papaia|Mamão == o
+Dinkel|Spelt|Espelta|Épeautre|Farro spelta|Espelta == k
+Kurkuma|Turmeric|Cúrcuma|Curcuma|Curcuma|Cúrcuma == w
+Mangold|Chard|Acelga|Blette|Bietola|Acelga == g
+Quitte|Quince|Membrillo|Coing|Mela cotogna|Marmelo == o
+Roggen|Rye|Centeno|Seigle|Segale|Centeio == k
+Muskatnuss|Nutmeg|Nuez moscada|Noix de muscade|Noce moscata|Noz-moscada == w
+Lauch|Leek|Puerro|Poireau|Porro|Alho-poró == g
+
+T cocktails | Welcher Cocktail ist das?|Which cocktail is it?|¿Qué cóctel es?|Quel est ce cocktail ?|Quale cocktail è?|Que coquetel é?
+Cachaça, Limette, Zucker|Cachaça, lime, sugar|Cachaza, lima, azúcar|Cachaça, citron vert, sucre|Cachaça, lime, zucchero|Cachaça, limão, açúcar == !Caipirinha
+Weißer Rum, Minze, Limette, Soda|White rum, mint, lime, soda|Ron blanco, menta, lima, soda|Rhum blanc, menthe, citron vert, soda|Rum bianco, menta, lime, soda|Rum branco, hortelã, limão, soda == !Mojito
+Tequila, Orangenlikör, Limette, Salzrand|Tequila, orange liqueur, lime, salted rim|Tequila, licor de naranja, lima, borde de sal|Tequila, liqueur d’orange, citron vert, bord salé|Tequila, liquore all’arancia, lime, bordo salato|Tequila, licor de laranja, limão, borda de sal == !Margarita ; it:Margherita
+Wodka, Tomatensaft, Tabasco|Vodka, tomato juice, Tabasco|Vodka, zumo de tomate, tabasco|Vodka, jus de tomate, Tabasco|Vodka, succo di pomodoro, tabasco|Vodca, suco de tomate, tabasco == !Bloody Mary
+Rum, Kokos, Ananas|Rum, coconut, pineapple|Ron, coco, piña|Rhum, noix de coco, ananas|Rum, cocco, ananas|Rum, coco, abacaxi == !Piña Colada
+Gin, Campari, roter Wermut|Gin, Campari, red vermouth|Ginebra, Campari, vermut rojo|Gin, Campari, vermouth rouge|Gin, Campari, vermut rosso|Gim, Campari, vermute tinto == !Negroni
+Wodka, Ingwerbier, Limette im Kupferbecher|Vodka, ginger beer, lime in a copper mug|Vodka, cerveza de jengibre, lima, taza de cobre|Vodka, bière au gingembre, citron vert, tasse en cuivre|Vodka, ginger beer, lime, tazza di rame|Vodca, cerveja de gengibre, limão, caneca de cobre == !Moscow Mule
+Gin, trockener Wermut, Olive|Gin, dry vermouth, olive|Ginebra, vermut seco, aceituna|Gin, vermouth sec, olive|Gin, vermut secco, oliva|Gim, vermute seco, azeitona == !Martini ; Dry Martini ; Martini Dry
+Rum und Cola mit Limette|Rum and cola with lime|Ron, cola y lima|Rhum, cola et citron vert|Rum, cola e lime|Rum, cola e limão == !Cuba Libre ; ~ Rum and Coke ; es:Cubata
+Wodka und Orangensaft, heißt wie ein Werkzeug|Vodka and orange juice, named after a tool|Vodka y zumo de naranja, con nombre de herramienta|Vodka et jus d’orange, au nom d’outil|Vodka e succo d’arancia, col nome di un attrezzo|Vodca e suco de laranja, com nome de ferramenta == Screwdriver|Screwdriver|Destornillador|Screwdriver|Screwdriver|Hi-fi ; Schraubenzieher ; Wodka Orange ~ Vodka orange ; es:Screwdriver ; fr:Tournevis ; fr:Vodka orange ; it:Cacciavite ; it:Vodka orange ; pt:Screwdriver ; Wodka-Orange
+Wodka, Pfirsichlikör, Orange, Cranberry|Vodka, peach schnapps, orange, cranberry|Vodka, licor de melocotón, naranja, arándano rojo|Vodka, liqueur de pêche, orange, cranberry|Vodka, liquore alla pesca, arancia, cranberry|Vodca, licor de pêssego, laranja, cranberry == !Sex on the Beach

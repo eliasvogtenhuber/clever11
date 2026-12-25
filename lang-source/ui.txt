@@ -389,3 +389,12 @@ rkNote|Más aciertos siempre van primero. Con los mismos, gana el tiempo más r�
 rkPlay|Jugar hoy|Jouer aujourd’hui|Gioca oggi|Jogar hoje
 allSol|Todas las respuestas válidas|Toutes les réponses acceptées|Tutte le risposte valide|Todas as respostas aceitas
 typosToo|Vale cualquiera de estas formas, y además se perdonan pequeñas erratas.|Chacune de ces formes compte, et les petites fautes de frappe sont pardonnées en plus.|Vale ognuna di queste forme, e in più si perdonano piccoli errori di battitura.|Vale qualquer uma destas formas, e pequenos erros de digitação são perdoados.
+lvL|Dificultad|Difficulté|Difficoltà|Dificuldade
+lvE|Muy fácil|Très facile|Molto facile|Muito fácil
+lvM|Media|Moyen|Media|Média
+lvH|Muy difícil|Très difficile|Molto difficile|Muito difícil
+lvNone|Elige al menos una dificultad.|Choisis au moins une difficulté.|Scegli almeno una difficoltà.|Escolha pelo menos uma dificuldade.
+pcNote|El color y el porcentaje muestran cuántos de los {n} jugadores acertaron cada casilla.|La couleur et le pourcentage montrent combien des {n} joueurs ont trouvé chaque case.|Il colore e la percentuale mostrano quanti dei {n} giocatori hanno indovinato ogni spicchio.|A cor e a porcentagem mostram quantos dos {n} jogadores acertaram cada fatia.
+pcRow|{x} acertó|{x} ont trouvé|{x} ha indovinato|{x} acertaram
+pcWait|Cuando haya jugado más gente, verás aquí qué porcentaje acertó cada casilla.|Quand plus de monde aura joué, tu verras ici quel pourcentage a trouvé chaque case.|Quando avranno giocato più persone, qui vedrai che percentuale ha indovinato ogni spicchio.|Quando mais gente tiver jogado, você verá aqui a porcentagem de acertos de cada fatia.
+qN1|pregunta|question|domanda|pergunta

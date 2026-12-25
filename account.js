@@ -26,6 +26,8 @@
   const points = (score, ms) => score * 1000000 - msOf(ms); // more right answers first, then the faster time
   const userRef = uid => F.doc(db, 'users', uid), lineRef = (day, uid, base = db) => F.doc(base, 'days', day, 'results', uid), lines = day => F.collection(db, 'days', day, 'results');
 
+  const ALL = 11; // on every line that says which answers were right: counting these gives the 100 %
+
   let gP = null, gAu = null, gDb = null; // the guest side: its own app, so a login never replaces it
   const loadGuest = () => gP || (gP = Promise.all([import(SDK + 'app.js'), import(SDK + 'auth.js'), loadDb()]).then(async ([a, m]) => {
     const g = a.initializeApp(CFG, 'guest');
@@ -35,10 +37,10 @@
     gAu.enter = () => m.signInAnonymously(gAu);
   }).catch(e => { gP = null; throw e; }));
   /* true: in the ranking (now or already before), false: not accepted any more */
-  async function enter(base, uid, day, name, score, ms) {
+  async function enter(base, uid, day, name, score, ms, right) { // right: numbers (0 to 10) of the answers that were right
     const ref = lineRef(day, uid, base), there = async () => (await F.getDoc(ref)).exists();
     if (await there()) return true; // entered from another device
-    try { await F.setDoc(ref, { name, score, ms: msOf(ms), p: points(score, ms), at: F.serverTimestamp() }); return true; } catch (e) {
+    try { await F.setDoc(ref, { name, score, ms: msOf(ms), p: points(score, ms), at: F.serverTimestamp(), ...(right && right.length === score ? { r: [...right, ALL] } : {}) }); return true; } catch (e) {
       if (e.code !== 'permission-denied') throw e;
       return there();
     }
@@ -83,11 +85,17 @@
       await F.updateDoc(userRef(uid), { name, at: F.serverTimestamp() });
       if (day) await F.updateDoc(lineRef(day, uid), { name });
     },
-    async submit(uid, day, name, score, ms) { await loadAuth(); return enter(db, uid, day, name, score, ms); },
+    async submit(uid, day, name, score, ms, right) { await loadAuth(); return enter(db, uid, day, name, score, ms, right); },
     guest: {
-      async submit(day, name, score, ms) { await loadGuest(); if (!gAu.currentUser) await gAu.enter(); const uid = gAu.currentUser.uid; return { uid, ok: await enter(gDb, uid, day, name, score, ms) }; },
+      async submit(day, name, score, ms, right) { await loadGuest(); if (!gAu.currentUser) await gAu.enter(); const uid = gAu.currentUser.uid; return { uid, ok: await enter(gDb, uid, day, name, score, ms, right) }; },
       async rename(day, name) { await loadGuest(); if (gAu.currentUser) await F.updateDoc(lineRef(day, gAu.currentUser.uid, gDb), { name }); },
       async drop(day) { await loadGuest(); if (gAu.currentUser) await F.deleteDoc(lineRef(day, gAu.currentUser.uid, gDb)); }
+    },
+    /* how many people had answer 0 to 10 of that day's card right, and out of how many */
+    async shares(day) {
+      await loadDb();
+      const c = await Promise.all([...Array(ALL + 1).keys()].map(i => F.getCount(F.query(lines(day), F.where('r', 'array-contains', i))).then(x => x.data().count)));
+      return { n: c.pop(), c };
     },
     /* first places of a day, how many took part, and the place of a result with p points */
     async board(day, n, p) {

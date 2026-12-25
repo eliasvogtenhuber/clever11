@@ -44,7 +44,7 @@
       typoNote: 'Groß-/Kleinschreibung egal, kleine Tippfehler werden verziehen.', photo: 'Foto', flagsSrc: 'Flaggen: flagcdn.com (gemeinfrei)',
       photosSrc: 'Fotos: Wikimedia Commons. Lizenzen siehe Links.', leader: 'Spitze', cardsLeft: 'neu', resetDeck: 'Alle Fragen neu mischen',
       deckReset: 'Alle Fragen sind wieder dabei.', tapHint: 'Antippen, um zu antworten',
-      questions: 'Fragen', qN: 'Fragen', point1: 'Punkt', mixAll: 'Normal', mixPick: 'Kategorien wählen', mixNote: 'Bunt gemischt aus allen {n} Kategorien', cat1: 'Kategorie', catN: 'Kategorien', catNone: 'Wähle mindestens eine Kategorie.', gAvg: 'Ø Antwortzeit', gQuick: 'Schnellste richtige', gRun: 'Richtige in Folge', gTop: 'Beste Kategorie', gFlop: 'Angstkategorie', facts: 'Zahlen und Kurioses', fAll: 'Antworten insgesamt', fAvg: 'Durchschnittliche Antwortzeit', fSum: 'zusammen', fOf: 'davon', fQuick: 'Schnellste richtige Antwort', fSlow: 'Längste Denkpause', fDear: 'Teuerster Fehler', fHard: 'Schwerste Frage', fEasy: 'Leichteste Frage', fCat: 'Eure beste Kategorie', once: 'einmal', nTimes: '-mal', perAnswer: 'pro Antwort', aRight: 'richtig', aLost: '{n} Punkte verzockt', aPassed: '{n} gepasst', aWrong: '{n} danebengelegt', aFlipped: '{n} doch noch recht bekommen', aTypo: '{n} trotz Tippfehler richtig', aStreak: '{n} richtige Antworten in Folge', aBest: '{n} Punkte in einer einzigen Runde', aHasty: 'falsch nach nur {n}', aCool: '{n} richtig, als fast nichts mehr frei war', aLate: '{n} % der Punkte erst in der zweiten Hälfte', aEarly: '{n} % der Punkte schon in der ersten Hälfte', aNerd: '{n} richtig bei „{c}“', aSafe: 'keinen einzigen Punkt verloren', aSlip: '{n} gleich mit der ersten Antwort raus', aTf: '{n} richtig bei Wahr oder Falsch', aSpare1: 'was drin steckt, weiß niemand', aSpare2: 'hat sich nichts anmerken lassen', aSpare3: 'angenehm unauffällig', aSpare4: 'das Glück kommt nächstes Mal', aSpare5: 'ganz ohne Stress', aSpare6: 'einfach einzigartig', aSpare7: 'passt in keine Schublade', aSpare8: 'mit eigener Logik', mode: 'Spielart', quiz: 'Quiz', party: 'Party', quizNote: 'Fragen mit festen Antworten.', partyNote: 'Keine festen Antworten: Lass dir etwas einfallen, die anderen entscheiden, ob es zählt.', limitL: 'Zeitlimit pro Antwort', limOff: 'aus', chSet: 'Einstellungen ändern', setNext: 'Gilt ab der nächsten Runde. Die Punkte bleiben.', setDone: 'Die neuen Einstellungen gelten ab der nächsten Runde.', apply: 'Übernehmen', endRound: 'Runde beenden', endRoundQ: 'Die Runde jetzt beenden? Wer noch im Spiel ist, behält die Punkte dieser Runde.', endGame: 'Spiel beenden', endGameQ: 'Das Spiel jetzt beenden? Alle Punkte bis hierhin zählen.', tie: 'Unentschieden!', toMenu: 'Zum Startmenü', liveL: 'Live mitlesen', liveOn: 'an', liveOff: 'aus', liveNote: 'Alle sehen sofort, was die Person am Zug eintippt.', liveYou: 'Die anderen sehen live, was du tippst.', moreAns: 'Weitere Antworten danach: {n}', toWheel: 'Direkt zum Rad', limNote: 'Läuft die Zeit ab, wird automatisch gepasst. Die Punkte der Runde bleiben.', passes: 'passt', autoPass: 'Automatisch gepasst', timeUp: 'Zeit abgelaufen', partyT: 'Die anderen entscheiden', topics: 'Themen', prompts: 'Aufgaben', topicNone: 'Wähle mindestens ein Thema.', said: 'Antwort steht', sayPh: 'Laut sagen oder eintippen', judgeNet: 'Abstimmen lassen', judgeQ: 'Zählt das?', judgeNote: 'Die anderen entscheiden gemeinsam.', counts: 'Zählt', countsNot: 'Zählt nicht', judgeTie: 'Bei Gleichstand zählt die Antwort.', judgeWait: 'Die anderen stimmen ab …', jRes: '{y} dafür, {n} dagegen', loud: '(laut gesagt)', hall: 'Eure besten Antworten', aCrowd: '{n} % der Antworten kamen durch', aBooed: '{n} abgelehnt', aLong: 'eine Antwort mit {n} Zeichen', aSleep: '{n} die Zeit verschlafen', sWrongP: 'Abgelehnt', allMistakesP: 'Abgelehnte Antworten', noMistakesP: 'Alles kam durch!', aRightP: 'angenommen', sAccP: 'Erfolgsquote', gQuickP: 'Schnellste, die zählte', gRunP: 'Angenommen in Folge', gTopP: 'Bestes Thema', gFlopP: 'Angstthema', fQuickP: 'Schnellste angenommene Antwort', fDearP: 'Teuerster Reinfall', fCatP: 'Euer bestes Thema', aStreakP: '{n} angenommen in Folge', aCoolP: '{n} angenommen, als fast nichts mehr frei war', aNerdP: '{n} angenommen bei „{c}“', aSlipP: '{n} gleich mit der ersten Antwort raus', gameSum: 'Spielzusammenfassung', roundsPlayed: 'Runden gespielt', roundPlayed: 'Runde gespielt', historyGap: 'Runden aus der Zeit vor diesem Update fehlen.',
+      questions: 'Fragen', qN: 'Fragen', qN1: 'Frage', point1: 'Punkt', mixAll: 'Normal', mixPick: 'Kategorien wählen', mixNote: 'Bunt gemischt aus allen {n} Kategorien', lvL: 'Schwierigkeit', lvE: 'Sehr leicht', lvM: 'Mittel', lvH: 'Sehr schwer', lvNone: 'Wähle mindestens eine Schwierigkeit.', pcNote: 'Farbe und Prozent zeigen, wie viele der {n} Mitspielenden das Feld richtig hatten.', pcRow: '{x} hatten das richtig', pcWait: 'Sobald mehr Leute gespielt haben, siehst du hier, wie viel Prozent jedes Feld richtig hatten.', cat1: 'Kategorie', catN: 'Kategorien', catNone: 'Wähle mindestens eine Kategorie.', gAvg: 'Ø Antwortzeit', gQuick: 'Schnellste richtige', gRun: 'Richtige in Folge', gTop: 'Beste Kategorie', gFlop: 'Angstkategorie', facts: 'Zahlen und Kurioses', fAll: 'Antworten insgesamt', fAvg: 'Durchschnittliche Antwortzeit', fSum: 'zusammen', fOf: 'davon', fQuick: 'Schnellste richtige Antwort', fSlow: 'Längste Denkpause', fDear: 'Teuerster Fehler', fHard: 'Schwerste Frage', fEasy: 'Leichteste Frage', fCat: 'Eure beste Kategorie', once: 'einmal', nTimes: '-mal', perAnswer: 'pro Antwort', aRight: 'richtig', aLost: '{n} Punkte verzockt', aPassed: '{n} gepasst', aWrong: '{n} danebengelegt', aFlipped: '{n} doch noch recht bekommen', aTypo: '{n} trotz Tippfehler richtig', aStreak: '{n} richtige Antworten in Folge', aBest: '{n} Punkte in einer einzigen Runde', aHasty: 'falsch nach nur {n}', aCool: '{n} richtig, als fast nichts mehr frei war', aLate: '{n} % der Punkte erst in der zweiten Hälfte', aEarly: '{n} % der Punkte schon in der ersten Hälfte', aNerd: '{n} richtig bei „{c}“', aSafe: 'keinen einzigen Punkt verloren', aSlip: '{n} gleich mit der ersten Antwort raus', aTf: '{n} richtig bei Wahr oder Falsch', aSpare1: 'was drin steckt, weiß niemand', aSpare2: 'hat sich nichts anmerken lassen', aSpare3: 'angenehm unauffällig', aSpare4: 'das Glück kommt nächstes Mal', aSpare5: 'ganz ohne Stress', aSpare6: 'einfach einzigartig', aSpare7: 'passt in keine Schublade', aSpare8: 'mit eigener Logik', mode: 'Spielart', quiz: 'Quiz', party: 'Party', quizNote: 'Fragen mit festen Antworten.', partyNote: 'Keine festen Antworten: Lass dir etwas einfallen, die anderen entscheiden, ob es zählt.', limitL: 'Zeitlimit pro Antwort', limOff: 'aus', chSet: 'Einstellungen ändern', setNext: 'Gilt ab der nächsten Runde. Die Punkte bleiben.', setDone: 'Die neuen Einstellungen gelten ab der nächsten Runde.', apply: 'Übernehmen', endRound: 'Runde beenden', endRoundQ: 'Die Runde jetzt beenden? Wer noch im Spiel ist, behält die Punkte dieser Runde.', endGame: 'Spiel beenden', endGameQ: 'Das Spiel jetzt beenden? Alle Punkte bis hierhin zählen.', tie: 'Unentschieden!', toMenu: 'Zum Startmenü', liveL: 'Live mitlesen', liveOn: 'an', liveOff: 'aus', liveNote: 'Alle sehen sofort, was die Person am Zug eintippt.', liveYou: 'Die anderen sehen live, was du tippst.', moreAns: 'Weitere Antworten danach: {n}', toWheel: 'Direkt zum Rad', limNote: 'Läuft die Zeit ab, wird automatisch gepasst. Die Punkte der Runde bleiben.', passes: 'passt', autoPass: 'Automatisch gepasst', timeUp: 'Zeit abgelaufen', partyT: 'Die anderen entscheiden', topics: 'Themen', prompts: 'Aufgaben', topicNone: 'Wähle mindestens ein Thema.', said: 'Antwort steht', sayPh: 'Laut sagen oder eintippen', judgeNet: 'Abstimmen lassen', judgeQ: 'Zählt das?', judgeNote: 'Die anderen entscheiden gemeinsam.', counts: 'Zählt', countsNot: 'Zählt nicht', judgeTie: 'Bei Gleichstand zählt die Antwort.', judgeWait: 'Die anderen stimmen ab …', jRes: '{y} dafür, {n} dagegen', loud: '(laut gesagt)', hall: 'Eure besten Antworten', aCrowd: '{n} % der Antworten kamen durch', aBooed: '{n} abgelehnt', aLong: 'eine Antwort mit {n} Zeichen', aSleep: '{n} die Zeit verschlafen', sWrongP: 'Abgelehnt', allMistakesP: 'Abgelehnte Antworten', noMistakesP: 'Alles kam durch!', aRightP: 'angenommen', sAccP: 'Erfolgsquote', gQuickP: 'Schnellste, die zählte', gRunP: 'Angenommen in Folge', gTopP: 'Bestes Thema', gFlopP: 'Angstthema', fQuickP: 'Schnellste angenommene Antwort', fDearP: 'Teuerster Reinfall', fCatP: 'Euer bestes Thema', aStreakP: '{n} angenommen in Folge', aCoolP: '{n} angenommen, als fast nichts mehr frei war', aNerdP: '{n} angenommen bei „{c}“', aSlipP: '{n} gleich mit der ersten Antwort raus', gameSum: 'Spielzusammenfassung', roundsPlayed: 'Runden gespielt', roundPlayed: 'Runde gespielt', historyGap: 'Runden aus der Zeit vor diesem Update fehlen.',
       sEarned: 'erspielt', sLost: 'verloren', sEarnedL: 'Erspielt (inkl. verlorener)', sLostL: 'Verlorene Punkte', sWrong: 'Fehler',
       sPass: 'Gepasst', sAcc: 'Trefferquote', sBest: 'Beste Runde', allMistakes: 'Alle Fehler', noMistakes: 'Keine Fehler – stark!',
       recap: 'Rückblick: alle Runden', passesAct: 'passt', history: 'Spielverlauf',
@@ -88,7 +88,7 @@
       typoNote: 'Case doesn’t matter, small typos are forgiven.', photo: 'Photo', flagsSrc: 'Flags: flagcdn.com (public domain)',
       photosSrc: 'Photos: Wikimedia Commons. See links for licences.', leader: 'Leader', cardsLeft: 'new', resetDeck: 'Reshuffle all questions',
       deckReset: 'All questions are back in.', tapHint: 'Tap to answer',
-      questions: 'Questions', qN: 'questions', point1: 'point', mixAll: 'Normal', mixPick: 'Pick categories', mixNote: 'A mix of all {n} categories', cat1: 'category', catN: 'categories', catNone: 'Pick at least one category.', gAvg: 'Avg. answer time', gQuick: 'Fastest correct', gRun: 'Best streak', gTop: 'Best category', gFlop: 'Dreaded category', facts: 'Fun facts', fAll: 'Answers in total', fAvg: 'Average answer time', fSum: 'together', fOf: 'of which', fQuick: 'Fastest correct answer', fSlow: 'Longest think', fDear: 'Most expensive mistake', fHard: 'Hardest question', fEasy: 'Easiest question', fCat: 'Your best category as a group', once: 'once', nTimes: ' times', perAnswer: 'per answer', aRight: 'correct', aLost: 'gambled away {n} points', aPassed: 'passed {n}', aWrong: 'wrong {n}', aFlipped: 'talked a wrong answer right {n}', aTypo: 'right {n} despite a typo', aStreak: '{n} correct answers in a row', aBest: '{n} points in a single round', aHasty: 'wrong after just {n}', aCool: 'right {n} with almost nothing left', aLate: '{n}% of the points came in the second half', aEarly: '{n}% of the points came in the first half', aNerd: 'right {n} in “{c}”', aSafe: 'didn’t lose a single point', aSlip: 'out on the very first answer {n}', aTf: 'right {n} at true or false', aSpare1: 'nobody knows what’s inside', aSpare2: 'gave nothing away', aSpare3: 'pleasantly low-key', aSpare4: 'luck comes next time', aSpare5: 'no stress at all', aSpare6: 'simply one of a kind', aSpare7: 'doesn’t fit any drawer', aSpare8: 'with a logic of their own', mode: 'Game type', quiz: 'Quiz', party: 'Party', quizNote: 'Questions with fixed answers.', partyNote: 'No fixed answers: come up with something and the others decide whether it counts.', limitL: 'Time limit per answer', limOff: 'off', chSet: 'Change settings', setNext: 'Applies from the next round. Points stay.', setDone: 'The new settings apply from the next round.', apply: 'Apply', endRound: 'End round', endRoundQ: 'End the round now? Everyone still in keeps their points of this round.', endGame: 'End game', endGameQ: 'End the game now? All points so far count.', tie: 'It’s a tie!', toMenu: 'To the start menu', liveL: 'Live typing', liveOn: 'on', liveOff: 'off', liveNote: 'Everyone sees what the person whose turn it is types, letter by letter.', liveYou: 'The others can see what you type.', moreAns: 'More answers after this one: {n}', toWheel: 'Straight to the wheel', limNote: 'When the time runs out, you pass automatically. You keep the points of the round.', passes: 'passes', autoPass: 'Passed automatically', timeUp: 'Time’s up', partyT: 'The others decide', topics: 'Topics', prompts: 'prompts', topicNone: 'Pick at least one topic.', said: 'That’s my answer', sayPh: 'Say it out loud or type it', judgeNet: 'Put it to the vote', judgeQ: 'Does it count?', judgeNote: 'The others decide together.', counts: 'Counts', countsNot: 'Doesn’t count', judgeTie: 'If the vote is tied, the answer counts.', judgeWait: 'The others are voting …', jRes: '{y} for, {n} against', loud: '(said out loud)', hall: 'Your best answers', aCrowd: '{n}% of the answers were accepted', aBooed: 'turned down {n}', aLong: 'an answer with {n} characters', aSleep: 'ran out of time {n}', sWrongP: 'Turned down', allMistakesP: 'Answers turned down', noMistakesP: 'Everything got through!', aRightP: 'accepted', sAccP: 'Success rate', gQuickP: 'Fastest that counted', gRunP: 'Accepted in a row', gTopP: 'Best topic', gFlopP: 'Nightmare topic', fQuickP: 'Fastest accepted answer', fDearP: 'Most expensive flop', fCatP: 'Your best topic', aStreakP: '{n} accepted in a row', aCoolP: 'accepted {n} when hardly anything was left', aNerdP: 'accepted {n} in “{c}”', aSlipP: 'out with the very first answer {n}', gameSum: 'Game summary', roundsPlayed: 'rounds played', roundPlayed: 'round played', historyGap: 'Rounds from before this update are missing.',
+      questions: 'Questions', qN: 'questions', qN1: 'question', point1: 'point', mixAll: 'Normal', mixPick: 'Pick categories', mixNote: 'A mix of all {n} categories', lvL: 'Difficulty', lvE: 'Very easy', lvM: 'Medium', lvH: 'Very hard', lvNone: 'Pick at least one difficulty.', pcNote: 'Colour and percentage show how many of the {n} players got that slice right.', pcRow: '{x} got this right', pcWait: 'Once more people have played, you’ll see here what percentage got each slice right.', cat1: 'category', catN: 'categories', catNone: 'Pick at least one category.', gAvg: 'Avg. answer time', gQuick: 'Fastest correct', gRun: 'Best streak', gTop: 'Best category', gFlop: 'Dreaded category', facts: 'Fun facts', fAll: 'Answers in total', fAvg: 'Average answer time', fSum: 'together', fOf: 'of which', fQuick: 'Fastest correct answer', fSlow: 'Longest think', fDear: 'Most expensive mistake', fHard: 'Hardest question', fEasy: 'Easiest question', fCat: 'Your best category as a group', once: 'once', nTimes: ' times', perAnswer: 'per answer', aRight: 'correct', aLost: 'gambled away {n} points', aPassed: 'passed {n}', aWrong: 'wrong {n}', aFlipped: 'talked a wrong answer right {n}', aTypo: 'right {n} despite a typo', aStreak: '{n} correct answers in a row', aBest: '{n} points in a single round', aHasty: 'wrong after just {n}', aCool: 'right {n} with almost nothing left', aLate: '{n}% of the points came in the second half', aEarly: '{n}% of the points came in the first half', aNerd: 'right {n} in “{c}”', aSafe: 'didn’t lose a single point', aSlip: 'out on the very first answer {n}', aTf: 'right {n} at true or false', aSpare1: 'nobody knows what’s inside', aSpare2: 'gave nothing away', aSpare3: 'pleasantly low-key', aSpare4: 'luck comes next time', aSpare5: 'no stress at all', aSpare6: 'simply one of a kind', aSpare7: 'doesn’t fit any drawer', aSpare8: 'with a logic of their own', mode: 'Game type', quiz: 'Quiz', party: 'Party', quizNote: 'Questions with fixed answers.', partyNote: 'No fixed answers: come up with something and the others decide whether it counts.', limitL: 'Time limit per answer', limOff: 'off', chSet: 'Change settings', setNext: 'Applies from the next round. Points stay.', setDone: 'The new settings apply from the next round.', apply: 'Apply', endRound: 'End round', endRoundQ: 'End the round now? Everyone still in keeps their points of this round.', endGame: 'End game', endGameQ: 'End the game now? All points so far count.', tie: 'It’s a tie!', toMenu: 'To the start menu', liveL: 'Live typing', liveOn: 'on', liveOff: 'off', liveNote: 'Everyone sees what the person whose turn it is types, letter by letter.', liveYou: 'The others can see what you type.', moreAns: 'More answers after this one: {n}', toWheel: 'Straight to the wheel', limNote: 'When the time runs out, you pass automatically. You keep the points of the round.', passes: 'passes', autoPass: 'Passed automatically', timeUp: 'Time’s up', partyT: 'The others decide', topics: 'Topics', prompts: 'prompts', topicNone: 'Pick at least one topic.', said: 'That’s my answer', sayPh: 'Say it out loud or type it', judgeNet: 'Put it to the vote', judgeQ: 'Does it count?', judgeNote: 'The others decide together.', counts: 'Counts', countsNot: 'Doesn’t count', judgeTie: 'If the vote is tied, the answer counts.', judgeWait: 'The others are voting …', jRes: '{y} for, {n} against', loud: '(said out loud)', hall: 'Your best answers', aCrowd: '{n}% of the answers were accepted', aBooed: 'turned down {n}', aLong: 'an answer with {n} characters', aSleep: 'ran out of time {n}', sWrongP: 'Turned down', allMistakesP: 'Answers turned down', noMistakesP: 'Everything got through!', aRightP: 'accepted', sAccP: 'Success rate', gQuickP: 'Fastest that counted', gRunP: 'Accepted in a row', gTopP: 'Best topic', gFlopP: 'Nightmare topic', fQuickP: 'Fastest accepted answer', fDearP: 'Most expensive flop', fCatP: 'Your best topic', aStreakP: '{n} accepted in a row', aCoolP: 'accepted {n} when hardly anything was left', aNerdP: 'accepted {n} in “{c}”', aSlipP: 'out with the very first answer {n}', gameSum: 'Game summary', roundsPlayed: 'rounds played', roundPlayed: 'round played', historyGap: 'Rounds from before this update are missing.',
       sEarned: 'earned', sLost: 'lost', sEarnedL: 'Earned (incl. lost)', sLostL: 'Points lost', sWrong: 'Mistakes',
       sPass: 'Passes', sAcc: 'Accuracy', sBest: 'Best round', allMistakes: 'All mistakes', noMistakes: 'No mistakes – impressive!',
       recap: 'Recap: every round', passesAct: 'passes', history: 'Game so far',
@@ -178,7 +178,7 @@
    *   C11Lang('es', { ui: {…}, rules: '…', w: { 'English text': 'texto' | ['texto', 'other accepted name', '~accepted but not listed'] } })
    * A key "card-id|English text" is for that card only. */
   const LANGS = { de: ['Deutsch', 'de-DE'], en: ['English', 'en-GB'], es: ['Español', 'es-ES'], fr: ['Français', 'fr-FR'], it: ['Italiano', 'it-IT'], pt: ['Português', 'pt-BR'] };
-  const CODES = Object.keys(LANGS), LANGV = 3;
+  const CODES = Object.keys(LANGS), LANGV = 4;
   function localize(card, code) {
     const { w } = PACK[code], own = (card.l || {})[code] || {}, n = CODES.indexOf(code), get = v => { const e = Array.isArray(v) ? v[1] ?? v[0] : v, k = card.id + '|' + e, x = own[k] ?? own[e] ?? w[k] ?? w[e]; return x == null ? null : [].concat(x); };
     const put = v => { const x = v == null ? null : get(v); if (!x) return v; const a = Array.isArray(v) ? v : [v, v]; a[n] = x[0]; return a; };
@@ -303,19 +303,27 @@
   Object.assign(CATS, PARTY.packs);
   for (const c of PARTY.cards) CAT[c.id] = c.pack;
   const catName = k => tx([CATS[k][0], CATS[k][1]]), catTag = id => (CAT[id] ? `${CATS[CAT[id]][2]} ${catName(CAT[id])}` : '');
+  /* difficulty (C11Level): e = very easy, h = very hard, everything else m = medium; an empty list = all levels (games from before) */
+  const LEVELS = ['e', 'm', 'h'], LEVEL = {};
+  for (const l of ['e', 'h']) for (const id of String((window.C11Level || {})[l] || '').split(/\s+/)) if (id) LEVEL[id] = l;
+  const lvOf = id => LEVEL[id] || 'm', lvName = l => t({ e: 'lvE', m: 'lvM', h: 'lvH' }[l]), cleanLv = v => (Array.isArray(v) ? LEVELS.filter(l => v.includes(l)) : []);
+  const myLv = () => (Array.isArray(S.setup.lv) ? cleanLv(S.setup.lv) : ['m']); // only medium unless somebody wants it otherwise
   const cleanCats = v => (Array.isArray(v) ? [...CKEYS, ...PKEYS].filter(k => v.includes(k)) : []);
   const homey = () => [S.lang, ...(net ? net.room.members.map(m => m.lang) : [])].every(l => !l || l === 'de' || l === 'en');
-  const deckFor = (cats, mode) => (mode === 'party' ? PARTY.cards.filter(c => !cats || !cats.length || cats.includes(c.pack)) : CARDS).filter(c => (homey() || !HOME.has(c.id)) && (!cats || !cats.length || cats.includes(CAT[c.id])));
+  const deckFor = (cats, mode, lv) => (mode === 'party' ? PARTY.cards.filter(c => !cats || !cats.length || cats.includes(c.pack)) : CARDS).filter(c => (homey() || !HOME.has(c.id)) && (!cats || !cats.length || cats.includes(CAT[c.id])) && (mode === 'party' || !lv || !lv.length || lv.includes(lvOf(c.id))));
   const liveCats = () => CKEYS.filter(k => deckFor([k]).length); // some categories have no cards in some languages
   /* what the setup form or the lobby says: game type, categories or topics, seconds per answer (0 = no limit) */
   const cleanMode = v => (v === 'party' && PKEYS.length ? 'party' : 'quiz'), cleanLimit = v => Math.max(0, Math.min(600, Math.trunc(Number(v)) || 0));
   const packKeys = online => PKEYS.filter(k => !(online && CATS[k][5])); // acting things out needs everybody in one room
   const myPacks = online => cleanCats(S.setup.packs || PKEYS.filter(k => !CATS[k][4])).filter(k => packKeys(online).includes(k)); // adult topics only when chosen
   const chosen = (online = !!net) => (cleanMode(S.setup.mode) === 'party' ? myPacks(online) : S.setup.pick ? cleanCats(S.setup.cats).filter(k => liveCats().includes(k)) : []);
-  const opts = (online = !!net) => ({ mode: cleanMode(S.setup.mode), cats: chosen(online), limit: cleanLimit(S.setup.limit), ...(online ? { live: !!S.setup.live } : {}) });
+  const opts = (online = !!net) => ({ mode: cleanMode(S.setup.mode), cats: chosen(online), lv: cleanMode(S.setup.mode) === 'party' ? [] : myLv(), limit: cleanLimit(S.setup.limit), ...(online ? { live: !!S.setup.live } : {}) });
   function drawCard(avoid) {
     let seen = seenList().filter(id => BY[id]);
-    const fits = deckFor(S.game && S.game.cats, S.game && S.game.mode).filter(c => c.id !== avoid);
+    const { cats, mode, lv } = S.game || {}, other = l => l.filter(c => c.id !== avoid);
+    let fits = other(deckFor(cats, mode, lv));
+    if (!fits.length) fits = other(deckFor(cats, mode)); // too few cards of that level, e.g. after changing the language
+    if (!fits.length) fits = other(deckFor(null, mode));
     let pool = fits.filter(c => !seen.includes(c.id));
     if (!pool.length) { seen = seen.filter(id => !fits.some(c => c.id === id)); pool = fits; }
     const c = pool[Math.floor(Math.random() * pool.length)];
@@ -526,7 +534,7 @@
   function renderSetup(online) {
     const s = S.setup;
     while (s.names.length < s.n) s.names.push('');
-    const deck = online ? deckFor() : deckFor(chosen(), cleanMode(S.setup.mode)), seen = new Set(seenList()), left = deck.filter(c => !seen.has(c.id)).length;
+    const deck = online ? deckFor() : deckFor(chosen(), cleanMode(S.setup.mode), myLv()), seen = new Set(seenList()), left = deck.filter(c => !seen.has(c.id)).length;
     app.innerHTML = `
       <section>
         <form class="panel lobby" id="setupForm">
@@ -568,9 +576,10 @@
   const LIMITS = [0, 10, 15, 20, 30, 45, 60, 90, 120, 180, 300];
   function optsHtml(edit, R) {
     const mode = cleanMode(R.mode), lim = cleanLimit(R.limit), name = v => (!v ? t('limOff') : v < 120 || v % 60 ? `${v} s` : `${v / 60} min`);
-    if (!edit) return `<div class="row"><span class="lbl">${t('mode')}</span><b>${t(mode)}</b></div>${catsHtml(false, cleanCats(R.cats), mode)}<div class="row"><span class="lbl">${t('limitL')}</span><b>${name(lim)}</b></div>${net ? `<div class="row"><span class="lbl">${t('liveL')}</span><b>${t(R.live ? 'liveOn' : 'liveOff')}</b></div>` : ''}`;
+    if (!edit) return `<div class="row"><span class="lbl">${t('mode')}</span><b>${t(mode)}</b></div>${mode === 'party' ? '' : `<div class="row"><span class="lbl">${t('lvL')}</span><b>${(cleanLv(R.lv).length ? cleanLv(R.lv) : LEVELS).map(lvName).join(' · ')}</b></div>`}${catsHtml(false, cleanCats(R.cats), mode)}<div class="row"><span class="lbl">${t('limitL')}</span><b>${name(lim)}</b></div>${net ? `<div class="row"><span class="lbl">${t('liveL')}</span><b>${t(R.live ? 'liveOn' : 'liveOff')}</b></div>` : ''}`;
     return `${PKEYS.length ? `<div class="row"><span class="lbl">${t('mode')}</span><div class="seg mix" role="group" aria-label="${t('mode')}">${['quiz', 'party'].map(m => `<button type="button" data-mode="${m}" aria-pressed="${m === mode}">${t(m)}</button>`).join('')}</div></div>
       <p class="note catsum">${t(mode + 'Note')}</p>` : ''}
+      ${mode === 'party' ? '' : `<div class="row"><span class="lbl" id="lvl">${t('lvL')}</span><div class="chips lvs" role="group" aria-labelledby="lvl">${LEVELS.map(l => `<button type="button" class="chip" data-lv="${l}" aria-pressed="${myLv().includes(l)}">${lvName(l)} <small>${deckFor(chosen(), mode, [l]).length}</small></button>`).join('')}</div></div>`}
       ${catsHtml(true, null, mode)}
       <div class="row"><span class="lbl">${t('limitL')}</span><div class="chips">${LIMITS.map(v => `<button type="button" class="chip" data-lim="${v}" aria-pressed="${v === lim}">${name(v)}</button>`).join('')}</div></div>
       ${lim ? `<p class="note catsum">${t('limNote')}</p>` : ''}
@@ -578,29 +587,30 @@
       <p class="note catsum">${t('liveNote')}</p>` : ''}`;
   }
   function catsHtml(edit, now, mode) {
-    const chips = (keys, mine) => `<div class="cats">${keys.map(k => `<button type="button" class="cat" data-cat="${k}" aria-pressed="${mine.includes(k)}"><span aria-hidden="true">${CATS[k][2]}</span><b>${esc(catName(k))}</b><small>${deckFor([k], mode).length}</small></button>`).join('')}</div>`;
+    const chips = (keys, mine) => `<div class="cats">${keys.map(k => `<button type="button" class="cat" data-cat="${k}" aria-pressed="${mine.includes(k)}"><span aria-hidden="true">${CATS[k][2]}</span><b>${esc(catName(k))}</b><small>${myLv().length || mode === 'party' ? deckFor([k], mode, myLv()).length : 0}</small></button>`).join('')}</div>`;
     if (mode === 'party') {
       if (!edit) return `<div class="row"><span class="lbl">${t('topics')}</span><b>${now.map(k => `<span class="cattag">${CATS[k][2]} ${esc(catName(k))}</span>`).join(' ')}</b></div>`;
       const mine = myPacks(!!net);
       return `<span class="lbl">${t('topics')}</span>${chips(packKeys(!!net), mine)}<p class="note catsum" role="status">${mine.length ? `${deckFor(mine, mode).length} ${t('prompts')}` : t('topicNone')}</p>`;
     }
-    const n = l => deckFor(l).length, q = l => `${n(l)} ${t('qN')}`;
+    const n = l => deckFor(l, mode, myLv()).length, q = l => `${n(l)} ${t(n(l) === 1 ? 'qN1' : 'qN')}`;
     if (!edit) return `<div class="row"><span class="lbl">${t('questions')}</span><b>${now.length ? now.map(k => `<span class="cattag">${CATS[k][2]} ${esc(catName(k))}</span>`).join(' ') : t('mixAll')}</b></div>`;
     const pick = !!S.setup.pick, mine = cleanCats(S.setup.cats);
     return `<div class="row"><span class="lbl">${t('questions')}</span>
         <div class="seg mix" role="group" aria-label="${t('questions')}"><button type="button" data-mix="" aria-pressed="${!pick}">${t('mixAll')}</button><button type="button" data-mix="1" aria-pressed="${pick}">${t('mixPick')}</button></div></div>
       ${pick ? chips(liveCats(), mine) : ''}
-      <p class="note catsum" role="status">${pick ? (mine.length ? `${mine.length} ${t(mine.length === 1 ? 'cat1' : 'catN')} · ${q(mine)}` : t('catNone')) : `${t('mixNote').replace('{n}', liveCats().length)} · ${q()}`}</p>`;
+      <p class="note catsum" role="status">${!myLv().length ? t('lvNone') : pick ? (mine.length ? `${mine.length} ${t(mine.length === 1 ? 'cat1' : 'catN')} · ${q(mine)}` : t('catNone')) : `${t('mixNote').replace('{n}', liveCats().length)} · ${q()}`}</p>`;
   }
   function wireCats(done, root = app) {
     const set = (sel, change) => { change(); if (done) done(); save(); render(); root.querySelector(sel)?.focus({ preventScroll: true }); };
     root.querySelectorAll('[data-mix]').forEach(b => b.onclick = () => set(`[data-mix="${b.dataset.mix}"]`, () => { S.setup.pick = !!b.dataset.mix; }));
+    root.querySelectorAll('[data-lv]').forEach(b => b.onclick = () => set(`[data-lv="${b.dataset.lv}"]`, () => { const l = b.dataset.lv, m = myLv(); S.setup.lv = m.includes(l) ? m.filter(x => x !== l) : cleanLv([...m, l]); }));
     root.querySelectorAll('[data-cat]').forEach(b => b.onclick = () => set(`[data-cat="${b.dataset.cat}"]`, () => { const k = b.dataset.cat, party = PKEYS.includes(k), l = party ? myPacks() : cleanCats(S.setup.cats); S.setup[party ? 'packs' : 'cats'] = l.includes(k) ? l.filter(x => x !== k) : [...l, k]; }));
     root.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => set(`[data-mode="${b.dataset.mode}"]`, () => { S.setup.mode = b.dataset.mode; }));
     root.querySelectorAll('[data-lim]').forEach(b => b.onclick = () => set(`[data-lim="${b.dataset.lim}"]`, () => { S.setup.limit = +b.dataset.lim; }));
     root.querySelectorAll('[data-live]').forEach(b => b.onclick = () => set(`[data-live="${b.dataset.live}"]`, () => { S.setup.live = !!b.dataset.live; }));
   }
-  const noneChosen = () => (cleanMode(S.setup.mode) === 'party' || !!S.setup.pick) && !chosen().length;
+  const noneChosen = () => { const party = cleanMode(S.setup.mode) === 'party'; return (party || !!S.setup.pick) && !chosen().length || !party && !(myLv().length && deckFor(chosen(), 'quiz', myLv()).length); };
 
   const clampTarget = v => Math.max(3, Math.min(500, parseInt(v, 10) || 30));
   function heroWheel() {
@@ -671,7 +681,7 @@
         <ul class="players">${chips}</ul>
         <div class="qcard">
           ${going ? `<p class="turnbar${me ? ' me' : ''}${pop ? ' pop' : ''}" style="--pc:${col(r.turn)}"><span aria-hidden="true">${me ? '👉' : '▶'}</span> ${me ? esc(t('yours')) : `<b>${esc(pname(r.turn))}</b> ${esc(r.held ? t('answered') : t('turn'))}`}</p>` : ''}
-          <p class="qtype">${CAT[card.id] ? `<span class="qcat">${esc(catTag(card.id))}</span>` : ''}${esc(typeLabel)}</p>
+          <p class="qtype">${CAT[card.id] ? `<span class="qcat">${esc(catTag(card.id))}${LEVEL[card.id] ? ` · ${esc(lvName(LEVEL[card.id]))}` : ''}</span>` : ''}${esc(typeLabel)}</p>
           <h2 class="q">${esc(tx(card.q))}</h2>
           ${card.hint ? `<p class="hint">${esc(tx(card.hint))}</p>` : ''}
           ${r.done ? '' : tlHtml()}
@@ -696,18 +706,21 @@
     app.querySelectorAll('[data-flip]').forEach(b => b.onclick = () => act({ k: 'propose', v: 'flip', x: +b.dataset.flip }));
   }
   /* the wheel itself; look(i) says how slice i is shown: {cls, click, e: {ok, void, who}, sol} */
-  function wheelHtml(card, pos, look, extra) {
-    const at = pos.map(look);
+  function wheelHtml(card, pos, look, extra) { // look: how slice i is drawn; pc (0 to 1) = filled from the middle up to there, with the number at the rim
+    const at = pos.map(look), edge = p => 33 + 66 * p;
+    const fills = pos.map((oi, k) => (at[k].pc > 0 ? `<path d="${slicePath(k, +edge(at[k].pc).toFixed(2), 33)}" fill="${SLICE[k]}" class="fill" style="--s:${(33 / edge(at[k].pc)).toFixed(3)};--k:${k}" aria-hidden="true"/>` : '')).join('');
+    const rim = pos.map((oi, k) => { const a = (-90 + (k + 0.5) * 360 / N) * Math.PI / 180; return at[k].pc == null ? '' : `<span class="pcn" style="left:${(50 + 44.6 * Math.cos(a)).toFixed(2)}%;top:${(50 + 44.6 * Math.sin(a)).toFixed(2)}%">${percent(at[k].pc)}</span>`; }).join('');
+    const lines = rim && `<path d="${pos.map((oi, k) => slicePath(k, 99, 33)).join(' ')}" class="edges"/>`;
     const slices = pos.map((oi, k) => `<path d="${slicePath(k, 99, 33)}" fill="${SLICE[k]}" class="sl ${at[k].cls}" data-o="${oi}" ${at[k].click ? `tabindex="0" role="button" aria-label="${esc(labelImg(card.o[oi]) && card.type === 'text' ? t('option') + ' ' + (k + 1) : labelText(card.o[oi]))}"` : 'aria-hidden="true"'}/>`).join('');
     const labels = pos.map((oi, k) => {
       const o = card.o[oi], { e, sol, cls } = at[k], img = labelImg(o), txt = soft(labelText(o));
-      const a = (-90 + (k + 0.5) * 360 / N) * Math.PI / 180, x = 50 + 33.2 * Math.cos(a), y = 50 + 33.2 * Math.sin(a);
+      const a = (-90 + (k + 0.5) * 360 / N) * Math.PI / 180, far = at[k].pc == null ? 33.2 : 30.5, x = 50 + far * Math.cos(a), y = 50 + far * Math.sin(a);
       const mark = !e || e.void ? '' : e.ok ? '<b class="mk ok">✓</b>' : '<b class="mk bad">✗</b>';
       const who = e && e.who != null ? `<i class="who" style="background:${col(e.who)}" title="${esc(pname(e.who))}"></i>` : '';
       const body = img ? `<img src="${ROOT}${esc(img.img)}" alt="" class="${img.img.includes('flag-') ? 'flag' : 'photo'}" draggable="false">` : `<span class="lt" style="font-size:${fit(txt)}em">${esc(txt)}</span>`;
       return `<div class="lab ${sol ? 'has' : ''}${/just/.test(cls) ? ' just' : ''}" style="left:${x}%;top:${y}%;--k:${k}">${who}${mark}${body}${sol ? `<span class="sol">${card.type === 'party' ? esc(at[k].say.length > 26 ? at[k].say.slice(0, 25) + '…' : at[k].say) : solHtml(card, oi)}</span>` : ''}</div>`;
     }).join('');
-    return `<svg viewBox="-100 -100 200 200" class="wsvg">${slices}<circle r="33" class="hubbg"/>${extra || ''}</svg>${labels}`;
+    return `<svg viewBox="-100 -100 200 200" class="wsvg">${slices}${fills}${lines}<circle r="33" class="hubbg"/>${extra || ''}</svg>${labels}${rim}`;
   }
   function wireSlices(open) {
     app.querySelectorAll('.sl.open').forEach(p => {
@@ -1144,7 +1157,7 @@
     const g = S.game;
     if (type === 'settings') {
       const x = g.next || g, s = S.setup = { ...(setKeep = S.setup) }, party = cleanMode(x.mode) === 'party';
-      Object.assign(s, { mode: cleanMode(x.mode), limit: x.limit || 0, target: x.target }, net ? { live: !!x.live } : {}, party ? { packs: x.cats } : { pick: !!(x.cats || []).length, ...((x.cats || []).length ? { cats: x.cats } : {}) });
+      Object.assign(s, { mode: cleanMode(x.mode), limit: x.limit || 0, target: x.target }, net ? { live: !!x.live } : {}, party ? { packs: x.cats } : { lv: cleanLv(x.lv).length ? cleanLv(x.lv) : [...LEVELS], pick: !!(x.cats || []).length, ...((x.cats || []).length ? { cats: x.cats } : {}) });
     }
     modal = { type }; renderModal();
   }
@@ -1208,7 +1221,7 @@
   /* ================================================================ online rooms
    * The host's browser runs the game: the others send wishes ("act"), the host checks them, applies
    * them and sends the whole state back. net.js carries the encrypted messages. */
-  const NKEY = 'clever11.online.v1', NETV = 3, VOTE_SECS = 30, SKIP_MS = 5000, MAXP = 8,
+  const NKEY = 'clever11.online.v1', NETV = 4, VOTE_SECS = 30, SKIP_MS = 5000, MAXP = 8,
     VIEW_MS = 3000; // the next person's time starts this long after an answer is shown
   const rid = () => [...crypto.getRandomValues(new Uint8Array(9))].map(b => b.toString(36).padStart(2, '0')).join('');
   const isHost = () => !net || net.role === 'host';
@@ -1407,7 +1420,7 @@
   function startOnline() {
     const ms = net.room.members;
     if (ms.length < 2) return;
-    S.game = { gid: rid(), players: ms.map(m => ({ id: m.id, name: m.name, score: 0 })), target: net.room.target, mode: cleanMode(net.room.mode), cats: cleanCats(net.room.cats), limit: cleanLimit(net.room.limit), live: !!net.room.live, roundNo: 0, starter: Math.floor(Math.random() * ms.length), round: null, over: false };
+    S.game = { gid: rid(), players: ms.map(m => ({ id: m.id, name: m.name, score: 0 })), target: net.room.target, mode: cleanMode(net.room.mode), cats: cleanCats(net.room.cats), lv: cleanLv(net.room.lv), limit: cleanLimit(net.room.limit), live: !!net.room.live, roundNo: 0, starter: Math.floor(Math.random() * ms.length), round: null, over: false };
     modal = null; newRound(); save(); render();
     window.scrollTo({ top: 0 });
   }
@@ -1523,7 +1536,7 @@
       const s = (v, n) => String(v ?? '').slice(0, n), arr = (v, n) => { if (!Array.isArray(v)) throw 0; return v.slice(0, n); };
       const ints = (v, n) => arr(v || [], n).map(int), opt = v => (v == null ? null : int(v));
       const members = arr(o.room.members, MAXP).map(m => ({ id: s(m.id, 40), name: s(m.name, 24), on: !!m.on }));
-      const room = { max: int(o.room.max), target: int(o.room.target), mode: cleanMode(o.room.mode), cats: cleanCats(o.room.cats), limit: cleanLimit(o.room.limit), live: !!o.room.live, members };
+      const room = { max: int(o.room.max), target: int(o.room.target), mode: cleanMode(o.room.mode), cats: cleanCats(o.room.cats), lv: cleanLv(o.room.lv), limit: cleanLimit(o.room.limit), live: !!o.room.live, members };
       if (!o.game) return { room, game: null };
       const G = o.game, players = arr(G.players, 60).map(p => ({ id: s(p.id, 40), name: s(p.name, 24), score: int(p.score) })), n = players.length;
       const who = v => { v = int(v); if (v < 0 || v >= n) throw 0; return v; };
@@ -1538,7 +1551,7 @@
       if (pos.length !== N || new Set(pos).size !== N || pos.some(i => !card.o[i])) throw 0;
       const round = { cardId: card.id, pos, log: rlog, done: !!R.done, turn: R.done ? -1 : who(R.turn), base: ints(R.base, 60), absent: ints(R.absent, 60), pending: opt(R.pending), look: opt(R.look), held: R.held ? { p: who(R.held.p) } : null, noSkip: !!R.noSkip, noUndo: opt(R.noUndo) };
       if (round.pending != null && rlog[round.pending]?.t !== 'a') throw 0;
-      const game = { gid: s(G.gid, 40), players, target: int(G.target), mode: cleanMode(G.mode), cats: cleanCats(G.cats), limit: cleanLimit(G.limit), live: !!G.live, tie: !!G.tie, roundNo: int(G.roundNo), over: !!G.over, winner: G.over ? who(G.winner) : null, tieNote: !!G.tieNote, round,
+      const game = { gid: s(G.gid, 40), players, target: int(G.target), mode: cleanMode(G.mode), cats: cleanCats(G.cats), lv: cleanLv(G.lv), limit: cleanLimit(G.limit), live: !!G.live, tie: !!G.tie, roundNo: int(G.roundNo), over: !!G.over, winner: G.over ? who(G.winner) : null, tieNote: !!G.tieNote, round,
         history: arr(G.history || [], 500).filter(h => BY[h.cardId]).map(h => ({ no: int(h.no), cardId: s(h.cardId, 60), log: log(h.log, BY[h.cardId]), n: int(h.n), absent: ints(h.absent, 60) })) };
       if (G.vote) {
         const v = G.vote, x = opt(v.x); if (v.v === 'flip' && rlog[x]?.t !== 'a') throw 0;
@@ -1808,7 +1821,7 @@
   const dayText = (d, o) => new Intl.DateTimeFormat(locale(), { timeZone: 'UTC', ...(o || { weekday: 'long', day: 'numeric', month: 'long' }) }).format(dayMs(d));
   const hash = s => { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.codePointAt(0), 16777619); h = Math.imul(h ^ h >>> 15, 2246822507); return (h ^ h >>> 13) >>> 0; };
   /* The first days have cards of their own (daily/001.js …), loaded only when their day has come; after that the deck is used. */
-  const PLANNED = 100, DAYV = 3, planned = d => dayNo(d) >= 1 && dayNo(d) <= PLANNED, DC = {}, asked = {};
+  const PLANNED = 100, DAYV = 4, planned = d => dayNo(d) >= 1 && dayNo(d) <= PLANNED, DC = {}, asked = {};
   window.C11Day = (n, code) => {
     const b = Uint8Array.from(atob(code), (c, i) => c.charCodeAt(0) ^ 'Clever11'.charCodeAt(i % 8) ^ (i & 63));
     const c = JSON.parse(new TextDecoder().decode(b));
@@ -1923,21 +1936,24 @@
     if (navigator.share && matchMedia('(pointer: coarse)').matches) { try { await navigator.share({ text }); } catch (e) { /* closed */ } return; }
     try { await navigator.clipboard.writeText(text); toast(t('resultCopied')); } catch (e) { modal = { type: 'shareText', text }; renderModal(); }
   }
+  let grown = {};
   function renderDailyResult(d, r) {
-    const card = BY[r.card], st = dStats();
+    const card = BY[r.card], st = dStats(), sh = shares(d, r), pc = sh && sh.n > 1 ? i => sh.c[i] / sh.n : () => null, grew = () => Date.now() - grown.at;
+    if (pc(0) != null && grown.d !== d) grown = { d, at: Date.now() }; // the slices fill up once; a redraw meanwhile goes on where it was
+    const grow = pc(0) != null && grew() < 1800;
     const rows = r.pos.map(i => {
       const a = r.a[i], o = card.o[i], img = labelImg(o), txt = labelText(o), inf = info(card, i), good = a && a.ok;
       const thumb = img ? `<img src="${ROOT}${esc(img.img)}" alt="" class="${img.img.includes('flag-') ? 'flag' : 'photo'}">` : '';
       const mine = !a ? t('noAnswer') : a.g === null ? t('dontKnow') : givenText(card, a.g), same = good && mine.toLowerCase() === acceptedList(card, i)[0].toLowerCase();
       return `<li class="${good ? 'ok' : 'bad'}"><span class="so"><b class="mk2 ${good ? 'ok' : 'bad'}">${good ? '✓' : '✗'}</b>${thumb}${txt ? `<b>${esc(txt)}</b>` : ''}</span>
-        <span class="sa">${same ? '' : `<small>${a ? t('yourAnswer') + ': ' : ''}${esc(mine)}</small>`}${acceptedList(card, i).map(x => `<span class="acc">${esc(x)}</span>`).join('')}${inf ? `<small>${esc(inf)}</small>` : ''}</span></li>`;
+        <span class="sa">${same ? '' : `<small>${a ? t('yourAnswer') + ': ' : ''}${esc(mine)}</small>`}${acceptedList(card, i).map(x => `<span class="acc">${esc(x)}</span>`).join('')}${inf ? `<small>${esc(inf)}</small>` : ''}${pc(i) == null ? '' : `<small class="pcr"><i style="--p:${Math.round(100 * pc(i))}%"></i>${t('pcRow').replace('{x}', percent(pc(i)))}</small>`}</span></li>`;
     }).join('');
     app.innerHTML = `
       <section class="dres">
-        <div class="wheelwrap"><div class="wheel" id="wheel">
-          ${wheelHtml(card, r.pos, i => ({ cls: r.a[i] && r.a[i].ok ? 'ok' : 'bad', click: false, e: r.a[i] || { ok: false }, sol: true }))}
+        <div class="wheelwrap"><div class="wheel${pc(0) == null ? '' : ' pct'}${grow ? ' grow' : ''}" id="wheel"${grow ? ` style="--el:${grew()}ms"` : ''}>
+          ${wheelHtml(card, r.pos, i => ({ cls: r.a[i] && r.a[i].ok ? 'ok' : 'bad', click: false, e: r.a[i] || { ok: false }, sol: true, pc: pc(i) }))}
           <div class="hub"><span class="hp big11">${r.score}<small>/${N}</small></span></div>
-        </div></div>
+        </div>${pc(0) != null ? `<p class="pcnote">${t('pcNote').replace('{n}', sh.n.toLocaleString(locale()))}</p>` : sh && d === today() ? `<p class="pcnote">${t('pcWait')}</p>` : ''}</div>
         <div class="dside">
           <p class="hdate">${esc(t('dailyNo'))} ${dayNo(d)} · ${esc(dayText(d))}</p>
           <h2>${esc(praise(r.score))}</h2>
@@ -2111,10 +2127,10 @@
     for (const d of [shiftDay(today(), -1), today()]) {
       const r = D.days[d];
       if (acc || !r || !r.end || r.gk != null) continue;
-      const x = await CLOUD.guest.submit(d, gName(), r.score, r.ms);
+      const x = await CLOUD.guest.submit(d, gName(), r.score, r.ms, rightOnes(r));
       G.uid = x.uid; gKeep();
       if (acc || !D.days[d]) return;
-      D.days[d].gk = x.ok ? 1 : 0; delete RK[d]; dSave();
+      D.days[d].gk = x.ok ? 1 : 0; delete RK[d]; delete PC[d]; dSave();
     }
   }
 
@@ -2148,9 +2164,9 @@
     for (const d of [shiftDay(today(), -1), today()]) {
       const r = D.days[d];
       if (!mine() || !r || !r.end || r.rk != null) continue;
-      const ok = await CLOUD.submit(uid, d, acc.name, r.score, r.ms);
+      const ok = await CLOUD.submit(uid, d, acc.name, r.score, r.ms, rightOnes(r));
       if (!mine() || !D.days[d]) return;
-      D.days[d].rk = ok ? 1 : 0; delete RK[d]; dSave();
+      D.days[d].rk = ok ? 1 : 0; delete RK[d]; delete PC[d]; dSave();
     }
   }
   function aBoot() {
@@ -2325,6 +2341,20 @@
     const all = Math.max(k.all + (inIt ? 0 : 1), k.place), others = all - 1, x = others ? Math.floor(100 * (all - k.place) / others) : 0;
     return { text: t(inIt ? 'rkPlace' : 'rkGuest').replace('{p}', k.place).replace('{n}', all), sub: !others ? (inIt ? t('rkOnly') : '') : k.place === 1 ? t('rkTop') : x ? t('rkBetter').replace('{x}', x) : '' };
   }
+  /* how many percent of all players had each answer right: only shown once the own round is over */
+  let PC = {};               // day → {at, n, c: right answers per option, busy}
+  const rightOnes = r => Object.keys(r.a || {}).filter(i => r.a[i].ok).map(Number).sort((a, b) => a - b);
+  function shares(d, r) { // null until there is something to show
+    if (!CLOUD || entered(r) == null && (acc || !G.hide)) return null; // the own result goes in first
+    const k = PC[d];
+    if (!k || (!k.busy && Date.now() - k.at > 60000)) {
+      const n = PC[d] = { ...(k || {}), busy: true };
+      CLOUD.shares(d).then(x => Object.assign(n, x, { at: Date.now(), busy: false }), () => Object.assign(n, { at: Date.now() - 30000, busy: false }))
+        .then(() => { if (PC[d] === n && view === 'daily') aDraw(); });
+    }
+    return PC[d].c ? PC[d] : null;
+  }
+  const percent = x => x.toLocaleString(locale(), { style: 'percent', maximumFractionDigits: 0 });
   function rankBox(d, r) { // below a finished wheel
     if (!CLOUD) return '';
     const link = `<button class="ghost" id="rAll">${t('rkAll')}</button>`, hidden = !acc && G.hide && r.gk !== 1;

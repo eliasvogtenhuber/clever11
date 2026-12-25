@@ -1,0 +1,392 @@
+T songs-1 | Wer singt oder spielt den Song (Original)?|Who sings or plays the song (original)?|¿Quién canta o toca la canción (original)?|Qui chante ou joue la chanson (original) ?|Chi canta o suona la canzone (originale)?|Quem canta ou toca a música (original)?
+Wannabe == !Spice Girls
+Toxic == Britney Spears
+Take On Me == !a-ha ; aha
+Viva la Vida == !Coldplay
+Umbrella == !Rihanna
+Dancing Queen == !ABBA
+Under the Bridge == !Red Hot Chili Peppers ; RHCP
+Believe (1998) == !Cher
+Sweet Child o’ Mine == !Guns N’ Roses ; Guns and Roses
+Tubular Bells == !Mike Oldfield ; Oldfield
+No Woman, No Cry == Bob Marley ; Bob Marley and the Wailers ; The Wailers
+
+T songs-2 | Wer singt oder spielt den Song (Original)?|Who sings or plays the song (original)?|¿Quién canta o toca la canción (original)?|Qui chante ou joue la chanson (original) ?|Chi canta o suona la canzone (originale)?|Quem canta ou toca a música (original)?
+Enter Sandman == !Metallica
+Hips Don’t Lie == !Shakira
+Livin’ on a Prayer == !Bon Jovi
+Lose Yourself == !Eminem
+Firework == !Katy Perry
+Losing My Religion == !R.E.M. ; REM
+Stairway to Heaven == !Led Zeppelin
+Someone Like You == !Adele
+Highway to Hell == !AC/DC ; ACDC
+Zombie == !The Cranberries ; Cranberries
+Born in the U.S.A. == Bruce Springsteen
+
+T songs-3 | Wer singt oder spielt den Song (Original)?|Who sings or plays the song (original)?|¿Quién canta o toca la canción (original)?|Qui chante ou joue la chanson (original) ?|Chi canta o suona la canzone (originale)?|Quem canta ou toca a música (original)?
+Paint It Black == !The Rolling Stones ; Rolling Stones ; Stones
+Creep == !Radiohead
+Mr. Brightside == !The Killers ; Killers
+Get Lucky == !Daft Punk
+Seven Nation Army == !The White Stripes ; White Stripes
+Every Breath You Take == !The Police ; Police
+Come as You Are == !Nirvana
+Clocks == !Coldplay
+What’s Up? (1992) == !4 Non Blondes ; Four Non Blondes
+Sweet Dreams (Are Made of This) == !Eurythmics ; Annie Lennox
+The Final Countdown == !Europe
+
+T songs-new | Hits seit 2015: Wer singt den Song?|Hits since 2015: who sings the song?|Éxitos desde 2015: ¿quién canta la canción?|Tubes depuis 2015 : qui chante la chanson ?|Successi dal 2015: chi canta la canzone?|Sucessos desde 2015: quem canta a música?
+drivers license == !Olivia Rodrigo
+As It Was == !Harry Styles
+Levitating == !Dua Lipa
+Anti-Hero == !Taylor Swift
+Espresso == !Sabrina Carpenter
+Flowers == !Miley Cyrus
+Dance Monkey == !Tones and I ; Tones & I
+Perfect (2017) == !Ed Sheeran
+Birds of a Feather == !Billie Eilish
+Someone You Loved == !Lewis Capaldi
+7 rings == !Ariana Grande
+
+T singer-countries-1 | Aus welchem Land kommt der Musikstar?|Which country is the music star from?|¿De qué país es la estrella de la música?|De quel pays vient cette star de la musique ?|Da quale paese viene la star della musica?|De que país é o astro da música?
+Rosalía == Spain
+Stromae == Belgium
+The Weeknd == Canada
+Kaleo (Band)|Kaleo (band)|Kaleo (banda)|Kaleo (groupe)|Kaleo (gruppo)|Kaleo (banda) == Iceland
+Enya == Ireland
+Sia == Australia
+Karol G == Colombia
+Eros Ramazzotti == Italy
+Nana Mouskouri == Greece
+Sean Paul == Jamaica
+Lorde == New Zealand
+
+T singer-countries-2 | Aus welchem Land kommt der Musikstar?|Which country is the music star from?|¿De qué país es la estrella de la música?|De quel pays vient cette star de la musique ?|Da quale paese viene la star della musica?|De que país é o astro da música?
+Bad Bunny == Puerto Rico|Puerto Rico|Puerto Rico|Porto Rico|Porto Rico|Porto Rico
+Avicii == Sweden
+Burna Boy == Nigeria
+Tiësto == Netherlands
+Falco == Austria
+Zaz == France
+Drake == Canada
+Cesária Évora == Cape Verde
+Miriam Makeba == South Africa
+Ricky Martin == Puerto Rico|Puerto Rico|Puerto Rico|Porto Rico|Porto Rico|Porto Rico
+Hans Zimmer == Germany
+
+T composer-countries | In welchem heutigen Land wurde der Komponist geboren?|In which present-day country was the composer born?|¿En qué país actual nació el compositor?|Dans quel pays actuel est né ce compositeur ?|In quale paese attuale nacque il compositore?|Em que país atual nasceu o compositor?
+Ludwig van Beethoven == Germany
+Wolfgang Amadeus Mozart == Austria
+Frédéric Chopin == Poland
+Antonio Vivaldi == Italy
+Edvard Grieg == Norway
+Jean Sibelius == Finland
+Georges Bizet == France
+Antonín Dvořák == Tschechien|Czechia|Chequia|Tchéquie|Cechia|Tchéquia ; Tschechische Republik ~ Czech Republic ; es:República Checa ; fr:République tchèque ; it:Repubblica Ceca ; pt:República Tcheca
+Pjotr Tschaikowski|Pyotr Tchaikovsky|Piotr Chaikovski|Piotr Tchaïkovski|Pëtr Čajkovskij|Piotr Tchaikovsky == Russia
+Manuel de Falla == Spain
+Béla Bartók == Romania ; Ungarn ~ Hungary ; es:Hungría ; fr:Hongrie ; it:Ungheria ; pt:Hungria
+
+T frontmen | Wer ist die Stimme der Band (bekannteste Besetzung)?|Who sings lead in the band (best-known line-up)?|¿Quién es la voz del grupo (formación más conocida)?|Qui est la voix du groupe (formation la plus connue) ?|Chi è la voce del gruppo (formazione più nota)?|Quem é a voz da banda (formação mais conhecida)?
+Coldplay == !Chris Martin
+The Doors == !Jim Morrison
+Red Hot Chili Peppers == !Anthony Kiedis ; Kiedis
+Green Day == !Billie Joe Armstrong
+No Doubt == !Gwen Stefani
+Radiohead == !Thom Yorke
+Blondie == !Debbie Harry ; Blondie
+Oasis == !Liam Gallagher ; Gallagher ; Noel Gallagher
+Linkin Park (2000–2017) == !Chester Bennington ; Bennington ; Mike Shinoda
+The Cure == !Robert Smith
+Foo Fighters == !Dave Grohl ; Grohl
+
+T song-gap-1 | Welches Wort fehlt im Songtitel?|Which word is missing from the song title?|¿Qué palabra falta en el título de la canción?|Quel mot manque dans le titre de la chanson ?|Quale parola manca nel titolo della canzone?|Que palavra falta no título da música?
+Smells Like Teen … (Nirvana) == !Spirit
+Another Brick in the … (Pink Floyd) == !Wall
+Livin’ la Vida … (Ricky Martin) == !Loca
+I Want to Hold Your … (The Beatles) == !Hand
+Girls Just Want to Have … (Cyndi Lauper) == !Fun
+Don’t Stop … (Journey) == !Believin’ ; Believing ; Believin
+Sympathy for the … (The Rolling Stones) == !Devil
+Knockin’ on Heaven’s … (Bob Dylan) == !Door
+(I Can’t Get No) … (The Rolling Stones) == !Satisfaction
+We Didn’t Start the … (Billy Joel) == !Fire
+Total Eclipse of the … (Bonnie Tyler) == !Heart
+
+T song-gap-2 | Welches Wort fehlt im Songtitel?|Which word is missing from the song title?|¿Qué palabra falta en el título de la canción?|Quel mot manque dans le titre de la chanson ?|Quale parola manca nel titolo della canzone?|Que palavra falta no título da música?
+Yellow … (The Beatles) == !Submarine
+Dancing in the … (Bruce Springsteen) == !Dark
+I Will Always … You (Whitney Houston) == !Love
+Black Hole … (Soundgarden) == !Sun
+Killing Me Softly with His … (Roberta Flack) == !Song
+Radio … (Queen, 1984) == !Ga Ga ; Gaga
+Mamma … (ABBA) == !Mia
+Boulevard of Broken … (Green Day) == !Dreams ; Dream
+Red Red … (UB40) == !Wine
+Where Is My … ? (Pixies) == !Mind
+Walk This … (Aerosmith) == !Way
+
+N band-numbers | Welche Zahl fehlt im Namen oder Titel?|Which number is missing from the name or title?|¿Qué número falta en el nombre o el título?|Quel nombre manque dans le nom ou le titre ?|Quale numero manca nel nome o nel titolo?|Que número falta no nome ou no título?
+Maroon … == 5
+Blink-… == 182
+… Cent (In da Club) == 50
+Sum … == 41
+… Seconds to Mars == 30
+Jackson … == 5
+… Pilots == 21
+Summer of ’… (Bryan Adams) == 69
+… Problems (Jay-Z) == 99
+Level … (Lessons in Love) == 42
+… Doors Down (Kryptonite) == 3
+
+T music-people-1 | Musik: Wer ist gemeint?|Music: who is it?|Música: ¿quién es?|Musique : de qui s’agit-il ?|Musica: di chi si tratta?|Música: quem é?
+„King of Pop“ mit Moonwalk|“King of Pop” with the moonwalk|El «rey del pop» y su moonwalk|Le « roi de la pop » et son moonwalk|Il «re del pop» e il suo moonwalk|O “rei do pop” e seu moonwalk == Michael Jackson
+Schrieb im Alter fast taub die 9. Sinfonie|Wrote his Ninth Symphony almost deaf|Compuso su Novena casi sordo|Composa sa Neuvième presque sourd|Compose la Nona quasi sordo|Compôs a Nona quase surdo == Ludwig van Beethoven
+Wunderkind aus Salzburg|Child prodigy from Salzburg|Niño prodigio de Salzburgo|Enfant prodige de Salzbourg|Bambino prodigio di Salisburgo|Menino-prodígio de Salzburgo == Wolfgang Amadeus Mozart
+Musiker mit Literaturnobelpreis|Songwriter who won the Nobel Prize in Literature|Cantautor premiado con el Nobel de Literatura|Chanteur récompensé par le Nobel de littérature|Cantautore premio Nobel per la letteratura|Compositor premiado com o Nobel de Literatura == Bob Dylan
+Zündete 1967 in Monterey seine Gitarre an|Set his guitar on fire at Monterey in 1967|Quemó su guitarra en Monterrey en 1967|Brûla sa guitare à Monterey en 1967|Diede fuoco alla chitarra a Monterey nel 1967|Queimou a guitarra em Monterey em 1967 == !Jimi Hendrix ; Hendrix
+Reggae-Star mit Rastalocken|Reggae star with dreadlocks|Estrella del reggae con rastas|Star du reggae à dreadlocks|Star del reggae coi dreadlock|Astro do reggae de dreadlocks == Bob Marley
+Leipziger Thomaskantor mit 20 Kindern|Baroque composer in Leipzig with 20 children|Compositor barroco de Leipzig con 20 hijos|Compositeur baroque de Leipzig, 20 enfants|Compositore barocco a Lipsia, 20 figli|Compositor barroco de Leipzig, 20 filhos == Johann Sebastian Bach
+„Ziggy Stardust“ mit Blitz im Gesicht|“Ziggy Stardust” with a lightning bolt on the face|«Ziggy Stardust», con un rayo en la cara|« Ziggy Stardust », un éclair sur le visage|«Ziggy Stardust» col fulmine sul viso|“Ziggy Stardust” com um raio no rosto == David Bowie
+Walzerkönig aus Wien|Waltz king of Vienna|Rey del vals de Viena|Roi de la valse à Vienne|Re del valzer di Vienna|Rei da valsa de Viena == Johann Strauss|Johann Strauss|Johann Strauss|Johann Strauss|Johann Strauss|Johann Strauss ; Johann Strauß ; Strauss ; Strauß ; Johann Strauss Sohn ~ Johann Strauss II
+Startenor aus Modena, „Nessun dorma“|Star tenor from Modena, “Nessun dorma”|Tenor de Módena, «Nessun dorma»|Ténor vedette de Modène, « Nessun dorma »|Tenore di Modena, «Nessun dorma»|Tenor de Módena, “Nessun dorma” == !Luciano Pavarotti ; Pavarotti
+Rock ’n’ Roll aus Tupelo, Haartolle und Hüftschwung|Rock ’n’ roll singer from Tupelo with swinging hips|Cantante de Tupelo con tupé y caderas|Rockeur de Tupelo à la banane et au déhanché|Rocker di Tupelo con ciuffo e colpo d’anca|Roqueiro de Tupelo com topete e gingado == Elvis Presley
+
+T music-people-2 | Musik: Wer ist gemeint?|Music: who is it?|Música: ¿quién es?|Musique : de qui s’agit-il ?|Musica: di chi si tratta?|Música: quem é?
+„The Eras Tour“ und Freundschaftsarmbänder|“The Eras Tour” and friendship bracelets|«The Eras Tour» y pulseras de la amistad|« The Eras Tour » et bracelets d’amitié|«The Eras Tour» e braccialetti dell’amicizia|“The Eras Tour” e pulseiras da amizade == !Taylor Swift ; Swift
+Rothaariger Brite mit Gitarre und Loop-Pedal|Red-haired Brit with a guitar and loop pedal|Británico pelirrojo con guitarra y pedal de loop|Britannique roux, guitare et pédale de loop|Britannico rosso con chitarra e loop station|Britânico ruivo com violão e pedal de loop == Ed Sheeran
+Früher bei Genesis, trommelt „In the Air Tonight“|Ex-Genesis drummer of “In the Air Tonight”|Batería de Genesis, «In the Air Tonight»|Batteur de Genesis, « In the Air Tonight »|Batterista dei Genesis, «In the Air Tonight»|Baterista do Genesis, “In the Air Tonight” == !Phil Collins ; Collins
+Blinder Soulstar, „Superstition“|Blind soul star, “Superstition”|Estrella del soul ciega, «Superstition»|Star aveugle de la soul, « Superstition »|Star cieca del soul, «Superstition»|Astro cego do soul, “Superstition” == !Stevie Wonder
+Wien, „Rock Me Amadeus“, starb 1998|Vienna, “Rock Me Amadeus”, died in 1998|Viena, «Rock Me Amadeus», murió en 1998|Vienne, « Rock Me Amadeus », mort en 1998|Vienna, «Rock Me Amadeus», morto nel 1998|Viena, “Rock Me Amadeus”, morreu em 1998 == !Falco
+Früher bei den Beatles, „Yesterday“, Linkshänder|Left-handed Beatle who wrote “Yesterday”|El Beatle zurdo de «Yesterday»|Le Beatle gaucher de « Yesterday »|Il Beatle mancino di «Yesterday»|O Beatle canhoto de “Yesterday” == !Paul McCartney ; McCartney
+Kam als Farrokh Bulsara auf Sansibar zur Welt|Born Farrokh Bulsara in Zanzibar|Nació en Zanzíbar como Farrokh Bulsara|Né Farrokh Bulsara à Zanzibar|Nato Farrokh Bulsara a Zanzibar|Nasceu Farrokh Bulsara em Zanzibar == Freddie Mercury
+Rapper aus Detroit, „8 Mile“|Rapper from Detroit, “8 Mile”|Rapero de Detroit, «8 Mile»|Rappeur de Detroit, « 8 Mile »|Rapper di Detroit, «8 Mile»|Rapper de Detroit, “8 Mile” == !Eminem ; Marshall Mathers ; Slim Shady
+Musik zu „Star Wars“, „Harry Potter“, „Der weiße Hai“|Music for “Star Wars”, “Harry Potter” and “Jaws”|Música de «Star Wars», «Harry Potter» y «Tiburón»|Musique de « Star Wars » et « Harry Potter »|Musiche di «Star Wars» e «Harry Potter»|Música de “Star Wars” e “Harry Potter” == !John Williams ; Williams
+Schwedischer DJ, „Wake Me Up“|Swedish DJ, “Wake Me Up”|DJ sueco, «Wake Me Up»|DJ suédois, « Wake Me Up »|DJ svedese, «Wake Me Up»|DJ sueco, “Wake Me Up” == !Avicii ; Tim Bergling
+Sang „Back to Black“ mit hochgetürmten Haaren|Sang “Back to Black” with a beehive hairdo|Cantó «Back to Black» con su moño colmena|Chanta « Back to Black », coiffure en choucroute|Cantava «Back to Black» coi capelli cotonati|Cantou “Back to Black” com cabelo colmeia == !Amy Winehouse ; Winehouse
+
+T bands-clue | Welche Band ist gemeint?|Which band is it?|¿Qué grupo es?|De quel groupe s’agit-il ?|Di quale gruppo si tratta?|Que banda é?
+Zunge als Logo, seit 1962 auf der Bühne|Tongue logo, on stage since 1962|Logotipo de la lengua, desde 1962|Une langue pour logo, sur scène depuis 1962|Logo con la lingua, sul palco dal 1962|Logo da língua, no palco desde 1962 == !The Rolling Stones ; Rolling Stones ; Stones
+Vier Pilzköpfe aus Liverpool|Four mop-tops from Liverpool|Cuatro melenudos de Liverpool|Quatre garçons de Liverpool|Quattro ragazzi di Liverpool|Quatro cabeludos de Liverpool == !The Beatles ; Beatles
+Gewann 1974 den Song Contest mit „Waterloo“|Won Eurovision 1974 with “Waterloo”|Ganó Eurovisión en 1974 con «Waterloo»|Gagna l’Eurovision 1974 avec « Waterloo »|Vinse l’Eurovision 1974 con «Waterloo»|Venceu o Eurovision 1974 com “Waterloo” == !ABBA
+Schwarz-weiß geschminkte Rocker|Rockers in black-and-white make-up|Roqueros maquillados de blanco y negro|Rockeurs maquillés en noir et blanc|Rocker truccati in bianco e nero|Roqueiros maquiados de preto e branco == !Kiss
+Deutsche Band mit viel Feuer, „Du hast“|German band with lots of fire, “Du hast”|Grupo alemán con mucho fuego, «Du hast»|Groupe allemand plein de feu, « Du hast »|Gruppo tedesco con tanto fuoco, «Du hast»|Banda alemã com muito fogo, “Du hast” == !Rammstein
+Prisma auf dem Album von 1973|A prism on their 1973 album|Un prisma en su disco de 1973|Un prisme sur l’album de 1973|Un prisma sul disco del 1973|Um prisma no disco de 1973 == !Pink Floyd
+Gitarrist in Schuluniform|Guitarist in a school uniform|Guitarrista con uniforme escolar|Guitariste en uniforme d’écolier|Chitarrista in divisa scolastica|Guitarrista de uniforme escolar == !AC/DC ; ACDC
+Zeichentrickband um Damon Albarn|Cartoon band created by Damon Albarn|Grupo de dibujos animados de Damon Albarn|Groupe de dessin animé de Damon Albarn|Gruppo a cartoni di Damon Albarn|Banda de desenho animado de Damon Albarn == !Gorillaz
+Fünf Freundinnen: Posh, Scary, Sporty, Baby, Ginger|Posh, Scary, Sporty, Baby and Ginger|Posh, Scary, Sporty, Baby y Ginger|Posh, Scary, Sporty, Baby et Ginger|Posh, Scary, Sporty, Baby e Ginger|Posh, Scary, Sporty, Baby e Ginger == !Spice Girls
+Zwei Franzosen mit Roboterhelmen|Two Frenchmen in robot helmets|Dos franceses con cascos de robot|Deux Français casqués en robots|Due francesi col casco da robot|Dois franceses com capacetes de robô == !Daft Punk
+„Wind of Change“, Rockband aus Hannover|“Wind of Change”, rock band from Hanover|«Wind of Change», grupo de Hannover|« Wind of Change », groupe de Hanovre|«Wind of Change», gruppo di Hannover|“Wind of Change”, banda de Hannover == !Scorpions ; The Scorpions
+
+T operas-clue | Oper: Welches Werk ist gemeint?|Opera: which work is it?|Ópera: ¿qué obra es?|Opéra : de quelle œuvre s’agit-il ?|Opera: quale opera è?|Ópera: que obra é?
+Königin der Nacht, Papageno, Tamino|Queen of the Night, Papageno, Tamino|La Reina de la Noche, Papageno, Tamino|La Reine de la Nuit, Papageno, Tamino|La Regina della Notte, Papageno, Tamino|Rainha da Noite, Papageno, Tamino == Die Zauberflöte|The Magic Flute|La flauta mágica|La Flûte enchantée|Il flauto magico|A Flauta Mágica ; Zauberflöte ~ Magic Flute
+Verführerin in Sevilla und ein Torero|A temptress in Seville and a bullfighter|Una seductora en Sevilla y un torero|Une séductrice à Séville et un torero|Una seduttrice a Siviglia e un torero|Uma sedutora em Sevilha e um toureiro == Carmen
+Haarschneider in Spanien, von Rossini|A Spanish hairdresser, by Rossini|Un peluquero andaluz, de Rossini|Un coiffeur andalou, de Rossini|Un parrucchiere andaluso, di Rossini|Um cabeleireiro andaluz, de Rossini == Der Barbier von Sevilla|The Barber of Seville|El barbero de Sevilla|Le Barbier de Séville|Il barbiere di Siviglia|O Barbeiro de Sevilha ; Barbier von Sevilla ~ Barber of Seville
+„Nessun dorma“, chinesische Prinzessin mit Rätseln|“Nessun dorma”, Chinese princess with riddles|«Nessun dorma», princesa china con enigmas|« Nessun dorma », princesse chinoise aux énigmes|«Nessun dorma», principessa cinese con enigmi|“Nessun dorma”, princesa chinesa com enigmas == Turandot
+Sklavin am Nil, mit Triumphmarsch|Slave by the Nile, with a triumphal march|Esclava junto al Nilo, con marcha triunfal|Esclave au bord du Nil, avec marche triomphale|Schiava sul Nilo, con marcia trionfale|Escrava à beira do Nilo, com marcha triunfal == Aida
+Hofnarr und seine Tochter Gilda, „La donna è mobile“|Court jester and his daughter Gilda|Bufón de la corte y su hija Gilda|Bouffon de la cour et sa fille Gilda|Buffone di corte e sua figlia Gilda|Bobo da corte e sua filha Gilda == Rigoletto
+Frauenheld wird vom steinernen Gast geholt|A womaniser is dragged off by a stone guest|Un mujeriego y un convidado de piedra|Un séducteur emporté par un convive de pierre|Un seduttore e un convitato di pietra|Um mulherengo e um convidado de pedra == Don Giovanni ; Don Juan ; pt:Don Juan
+Geisha wartet auf Leutnant Pinkerton|A geisha waits for Lieutenant Pinkerton|Una geisha espera al teniente Pinkerton|Une geisha attend le lieutenant Pinkerton|Una geisha aspetta il tenente Pinkerton|Uma gueixa espera o tenente Pinkerton == Madama Butterfly ; Madame Butterfly
+Pariser Künstler in kalter Dachkammer, Mimì|Poor artists in a cold Paris attic, Mimì|Artistas pobres en una buhardilla de París, Mimì|Artistes pauvres sous les toits de Paris, Mimì|Artisti poveri in una soffitta di Parigi, Mimì|Artistas pobres num sótão de Paris, Mimì == La Bohème ; Bohème ; Boheme
+Freikugeln und die Wolfsschlucht|Magic bullets and the Wolf’s Glen|Balas mágicas y el barranco del lobo|Des balles magiques et la Gorge-aux-Loups|Pallottole magiche e la gola del lupo|Balas mágicas e o vale do lobo == Der Freischütz ; Freischütz ; ~ The Freeshooter ; es:El cazador furtivo ; it:Il franco cacciatore ; pt:O Franco-Atirador ; ~ The Marksman ; fr:Le Freischütz
+Frau verkleidet sich als Mann, um Florestan zu retten|A woman disguised as a man saves Florestan|Una mujer disfrazada de hombre salva a Florestán|Une femme déguisée en homme sauve Florestan|Una donna travestita da uomo salva Florestano|Uma mulher disfarçada de homem salva Florestan == Fidelio
+
+T musicals | Welches Musical ist gemeint?|Which musical is it?|¿Qué musical es?|De quelle comédie musicale s’agit-il ?|Di quale musical si tratta?|Que musical é?
+Maskierter Mann, Sängerin Christine, Kronleuchter stürzt|Masked man, the singer Christine, a falling chandelier|Enmascarado, la cantante Christine, una lámpara que cae|Homme masqué, la chanteuse Christine, un lustre qui tombe|Uomo mascherato, la cantante Christine, un lampadario|Homem mascarado, a cantora Christine, um lustre que cai == Das Phantom der Oper|The Phantom of the Opera|El fantasma de la ópera|Le Fantôme de l’Opéra|Il fantasma dell’Opera|O Fantasma da Ópera ; Phantom der Oper ~ Phantom of the Opera
+ABBA-Lieder auf einer griechischen Insel|ABBA songs on a Greek island|Canciones de ABBA en una isla griega|Des chansons d’ABBA sur une île grecque|Canzoni degli ABBA su un’isola greca|Músicas do ABBA numa ilha grega == Mamma Mia! ; Mamma Mia
+Danny und Sandy an der Rydell High|Danny and Sandy at Rydell High|Danny y Sandy en el instituto Rydell|Danny et Sandy au lycée Rydell|Danny e Sandy alla Rydell High|Danny e Sandy na escola Rydell == Grease|Grease|Grease|Grease|Grease|Grease ; pt:Nos Tempos da Brilhantina ; es:Vaselina
+Jets gegen Sharks in New York|Jets versus Sharks in New York|Los Jets contra los Sharks en Nueva York|Les Jets contre les Sharks à New York|Jets contro Sharks a New York|Jets contra Sharks em Nova York == West Side Story|West Side Story|West Side Story|West Side Story|West Side Story|West Side Story ; pt:Amor, Sublime Amor ; es:Amor sin barreras
+„Memory“ und tanzende Straßentiere|“Memory” and dancing strays|«Memory» y callejeros que bailan|« Memory » et une bande de félins|«Memory» e randagi che ballano|“Memory” e felinos dançantes == !Cats
+Hexen von Oz: Elphaba und Glinda|The witches of Oz: Elphaba and Glinda|Las brujas de Oz: Elphaba y Glinda|Les sorcières d’Oz : Elphaba et Glinda|Le streghe di Oz: Elphaba e Glinda|As bruxas de Oz: Elphaba e Glinda == !Wicked
+Gründervater der USA als Rap|A US founding father, told in rap|Un padre fundador de EE. UU., a ritmo de rap|Un père fondateur américain, en rap|Un padre fondatore degli USA, in rap|Um pai fundador dos EUA, em rap == !Hamilton
+Rollschuhe und Lokomotiven|Roller skates and locomotives|Patines y locomotoras|Des patins à roulettes et des locomotives|Pattini a rotelle e locomotive|Patins e locomotivas == !Starlight Express
+Berliner Nachtclub, Sally Bowles|Berlin nightclub, Sally Bowles|Club nocturno de Berlín, Sally Bowles|Boîte de nuit berlinoise, Sally Bowles|Locale notturno di Berlino, Sally Bowles|Boate de Berlim, Sally Bowles == !Cabaret
+Hippies: „Aquarius“ und „Let the Sunshine In“|Hippies: “Aquarius” and “Let the Sunshine In”|Hippies: «Aquarius» y «Let the Sunshine In»|Hippies : « Aquarius » et « Let the Sunshine In »|Hippy: «Aquarius» e «Let the Sunshine In»|Hippies: “Aquarius” e “Let the Sunshine In” == !Hair
+Jean Valjean und der Aufstand in Paris|Jean Valjean and the Paris uprising|Jean Valjean y la revuelta de París|Jean Valjean et les barricades de Paris|Jean Valjean e la rivolta di Parigi|Jean Valjean e a revolta de Paris == Les Misérables|Les Misérables|Los miserables|Les Misérables|I miserabili|Os Miseráveis ; Les Miserables ; Les Mis ; Die Elenden ; es:Les Misérables ; it:Les Misérables ; pt:Les Misérables
+
+T film-songs | Aus welchem Film ist der Song bekannt?|Which film is the song known from?|¿De qué película es la canción?|De quel film vient cette chanson ?|Di quale film è la canzone?|De que filme é a música?
+My Heart Will Go On == Titanic
+Eye of the Tiger == !Rocky III ; Rocky ; Rocky 3 ; pt:Rocky III: O Desafio Supremo
+Let It Go == Die Eiskönigin|Frozen|Frozen|La Reine des neiges|Frozen|Frozen ; Frozen ; Die Eiskönigin – Völlig unverfroren ; pt:Uma Aventura Congelante ; it:Il regno di ghiaccio ; es:El reino del hielo ; es:Una aventura congelada
+I Will Always Love You (1992) == Bodyguard|The Bodyguard|El guardaespaldas|Bodyguard|Guardia del corpo|O Guarda-Costas ; ~ Bodyguard
+Stayin’ Alive == Saturday Night Fever|Saturday Night Fever|Fiebre del sábado noche|La Fièvre du samedi soir|La febbre del sabato sera|Os Embalos de Sábado à Noite ; Nur Samstag Nacht ; es:Fiebre de sábado por la noche
+Shallow == A Star Is Born|A Star Is Born|Ha nacido una estrella|A Star Is Born|A Star Is Born|Nasce uma Estrela ; es:Nace una estrella ; it:È nata una stella
+(I’ve Had) The Time of My Life == Dirty Dancing ; pt:Ritmo Quente
+Can You Feel the Love Tonight == Der König der Löwen|The Lion King|El rey león|Le Roi lion|Il re leone|O Rei Leão ; König der Löwen ~ Lion King
+Moon River == Frühstück bei Tiffany|Breakfast at Tiffany’s|Desayuno con diamantes|Diamants sur canapé|Colazione da Tiffany|Bonequinha de Luxo
+Don’t You (Forget About Me) == The Breakfast Club|The Breakfast Club|El club de los cinco|The Breakfast Club|Breakfast Club|Clube dos Cinco ; Breakfast Club ; Der Frühstücksclub
+Lose Yourself == !8 Mile ; pt:8 Mile: Rua das Ilusões ; Eight Mile
+
+T christmas-songs | Wer singt den Weihnachtssong (bekannteste Version)?|Who sings the Christmas song (best-known version)?|¿Quién canta la canción navideña (versión más conocida)?|Qui chante la chanson de Noël (version la plus connue) ?|Chi canta la canzone di Natale (versione più nota)?|Quem canta a música de Natal (versão mais conhecida)?
+All I Want for Christmas Is You == !Mariah Carey
+Last Christmas == !Wham! ; Wham ; George Michael
+Driving Home for Christmas == !Chris Rea
+White Christmas == !Bing Crosby
+Santa Tell Me == !Ariana Grande
+Feliz Navidad == !José Feliciano ; Jose Feliciano
+Blue Christmas == Elvis Presley
+Rockin’ Around the Christmas Tree == !Brenda Lee
+Happy Xmas (War Is Over) == John Lennon ; Yoko Ono
+Wonderful Christmastime == !Paul McCartney
+It’s Beginning to Look a Lot Like Christmas == !Michael Bublé ; Perry Como ; Bing Crosby ; Michael Buble
+
+T eurovision-winners | Welches Land gewann damit den Song Contest?|Which country won Eurovision with this song?|¿Qué país ganó Eurovisión con esta canción?|Quel pays a gagné l’Eurovision avec cette chanson ?|Quale paese vinse l’Eurovision con questa canzone?|Que país venceu o Eurovision com esta música?
+Waterloo (1974) == Sweden
+Rise Like a Phoenix (2014) == Austria
+Satellite (2010) == Germany
+Hard Rock Hallelujah (2006) == Finland
+Stefania (2022) == Ukraine
+Zitti e buoni (2021) == Italy
+The Code (2024) == Switzerland
+Amar pelos dois (2017) == Portugal
+Fairytale (2009) == Norway
+Toy (2018) == Israel
+Arcade (2019) == Netherlands
+
+T german-hits g | Wer singt den Song?|Who sings the song?
+Dickes B == !Seeed
+Mensch (2002) == !Herbert Grönemeyer ; Grönemeyer
+Verdammt, ich lieb’ dich == !Matthias Reim
+Durch den Monsun == !Tokio Hotel
+Tage wie diese == !Die Toten Hosen ; Tote Hosen ; Toten Hosen
+Griechischer Wein == !Udo Jürgens
+Sonderzug nach Pankow == !Udo Lindenberg ; Lindenberg
+Sie ist weg == !Die Fantastischen Vier ; Fanta 4 ; Fanta Vier ; Fantastische Vier
+Lila Wolken == !Marteria ; Yasha ; Miss Platnum
+Schrei nach Liebe == !Die Ärzte ; Ärzte
+Applaus, Applaus == !Sportfreunde Stiller ; Sportis
+
+C tempo-terms h | Musikbegriffe: Was regelt das Wort?|Musical terms: what does the word tell you?|Términos musicales: ¿qué indica la palabra?|Termes musicaux : qu’indique ce mot ?|Termini musicali: che cosa indica la parola?|Termos musicais: o que indica a palavra?
+ch: t | Tempo|Tempo|Tempo|Tempo|Tempo|Andamento ; Geschwindigkeit ; Speed
+ch: l | Lautstärke|Volume|Intensidad|Volume sonore|Volume|Intensidade ; Dynamik ; Dynamics
+ch: s | Spielweise|Way of playing|Modo de tocar|Manière de jouer|Modo di suonare|Modo de tocar ; Artikulation ; Technik
+Adagio == t
+Fortissimo == l
+Pizzicato == s
+Allegro == t
+Crescendo == l
+Staccato == s
+Presto == t
+Piano (Vortragsangabe)|Piano (as an instruction)|Piano (indicación)|Piano (indication)|Piano (indicazione)|Piano (indicação) == l
+Legato == s
+Andante == t
+Mezzoforte == l
+
+F michael-jackson | Ist es ein Hit von Michael Jackson?|Is it a Michael Jackson hit?|¿Es un éxito de Michael Jackson?|Est-ce un tube de Michael Jackson ?|È un successo di Michael Jackson?|É um sucesso de Michael Jackson?
+Billie Jean == +
+Beat It == +
+Smooth Criminal == +
+Bad == +
+Black or White == +
+Earth Song == +
+They Don’t Care About Us == +
+Kiss == - ## Prince
+Careless Whisper == - ## George Michael
+Billie Jean King == - ## Tennisspielerin|tennis player|tenista|joueuse de tennis|tennista|tenista
+Hello == - ## Lionel Richie, Adele
+
+F taylor-swift | Ist es ein Album von Taylor Swift?|Is it a Taylor Swift album?|¿Es un disco de Taylor Swift?|Est-ce un album de Taylor Swift ?|È un album di Taylor Swift?|É um álbum de Taylor Swift?
+Folklore == +
+Midnights == +
+Reputation == +
+1989 == +
+Fearless == +
+Lover == +
+Red == +
+Lemonade == - ## Beyoncé
+Future Nostalgia == - ## Dua Lipa
+Teenage Dream == - ## Katy Perry
+21 == - ## Adele
+
+F woodwind | Ist es ein Holzblasinstrument?|Is it a woodwind instrument?|¿Es un instrumento de viento madera?|Est-ce un instrument de la famille des bois ?|È uno strumento a fiato dei legni?|É um instrumento de sopro de madeira?
+Klarinette|Clarinet|Clarinete|Clarinette|Clarinetto|Clarinete == +
+Oboe|Oboe|Oboe|Hautbois|Oboe|Oboé == +
+Fagott|Bassoon|Fagot|Basson|Fagotto|Fagote == +
+Saxofon|Saxophone|Saxofón|Saxophone|Sassofono|Saxofone == + ## trotz Metall|despite the metal|a pesar del metal|malgré le métal|nonostante il metallo|apesar do metal
+Querflöte|Flute|Flauta travesera|Flûte traversière|Flauto traverso|Flauta transversal == + ## trotz Metall|despite the metal|a pesar del metal|malgré le métal|nonostante il metallo|apesar do metal
+Panflöte|Pan flute|Flauta de Pan|Flûte de Pan|Flauto di Pan|Flauta de Pã == +
+Blockflöte|Recorder|Flauta dulce|Flûte à bec|Flauto dolce|Flauta doce == +
+Waldhorn|French horn|Trompa|Cor d’harmonie|Corno francese|Trompa == -
+Posaune|Trombone|Trombón|Trombone|Trombone|Trombone == -
+Alphorn|Alphorn|Trompa de los Alpes|Cor des Alpes|Corno delle Alpi|Trompa alpina == - ## Blech, obwohl aus Holz|brass, though made of wood|viento metal, aunque de madera|cuivre, bien qu’en bois|ottone, benché di legno|metal, embora de madeira
+Xylofon|Xylophone|Xilófono|Xylophone|Xilofono|Xilofone == -
+
+F music-facts | Musik: Stimmt das?|Music: is it true?|Música: ¿es verdad?|Musique : vrai ou faux ?|Musica: è vero?|Música: é verdade?
+Beethoven konnte im Alter kaum noch hören|Beethoven was almost deaf late in life|Beethoven acabó casi sordo|Beethoven finit presque sourd|Beethoven finì quasi sordo|Beethoven acabou quase surdo == +
+Eine Geige hat vier Saiten|A violin has four strings|Un violín tiene cuatro cuerdas|Un violon a quatre cordes|Un violino ha quattro corde|Um violino tem quatro cordas == +
+Freddie Mercury schrieb „Bohemian Rhapsody“|Freddie Mercury wrote “Bohemian Rhapsody”|Freddie Mercury compuso «Bohemian Rhapsody»|Freddie Mercury a écrit « Bohemian Rhapsody »|Freddie Mercury scrisse «Bohemian Rhapsody»|Freddie Mercury compôs “Bohemian Rhapsody” == +
+John Cage schrieb ein Stück aus 4:33 Minuten Stille|John Cage wrote a piece of 4:33 minutes of silence|John Cage escribió una obra de 4:33 de silencio|John Cage a écrit une œuvre de 4 min 33 de silence|John Cage scrisse un brano di 4:33 di silenzio|John Cage escreveu uma peça de 4min33 de silêncio == +
+Die Triangel sitzt im Orchester ganz vorn|The triangle player sits at the front of the orchestra|El triángulo se toca delante de la orquesta|Le triangle se joue tout devant dans l’orchestre|Il triangolo si suona davanti a tutta l’orchestra|O triângulo fica bem na frente da orquestra == -
+Elvis gab nie ein Konzert in Europa|Elvis never gave a concert in Europe|Elvis nunca dio un concierto en Europa|Elvis n’a jamais donné de concert en Europe|Elvis non tenne mai un concerto in Europa|Elvis nunca fez um show na Europa == +
+Mozart wurde in Wien geboren|Mozart was born in Vienna|Mozart nació en Viena|Mozart est né à Vienne|Mozart nacque a Vienna|Mozart nasceu em Viena == - ## Salzburg|Salzburg|Salzburgo|Salzbourg|Salisburgo|Salzburgo
+Das Klavier ist älter als das Cembalo|The piano is older than the harpsichord|El piano es más antiguo que el clavecín|Le piano est plus ancien que le clavecin|Il pianoforte è più antico del clavicembalo|O piano é mais antigo que o cravo == -
+„Happy Birthday“ war lange urheberrechtlich geschützt|“Happy Birthday” was long under copyright|«Cumpleaños feliz» tuvo derechos de autor|« Happy Birthday » a longtemps été protégé|«Tanti auguri» fu a lungo protetta da copyright|“Parabéns” (melodia) já teve direitos autorais == + ## in den USA bis 2016|in the US until 2016|en EE. UU. hasta 2016|aux États-Unis jusqu’en 2016|negli USA fino al 2016|nos EUA até 2016
+Alle Mitglieder von ZZ Top hatten lange Bärte|All three members of ZZ Top had long beards|Los tres de ZZ Top llevaban barba larga|Les trois ZZ Top portaient une longue barbe|I tre ZZ Top avevano la barba lunga|Os três do ZZ Top tinham barba longa == - ## Frank Beard nicht|not Frank Beard|Frank Beard no|pas Frank Beard|Frank Beard no|Frank Beard não
+Die Band Europe kommt aus Deutschland|The band Europe is from Germany|El grupo Europe es alemán|Le groupe Europe est allemand|Il gruppo Europe è tedesco|A banda Europe é alemã == - ## Schweden|Sweden|Suecia|Suède|Svezia|Suécia
+
+F eurovision-countries | Hat das Land den Song Contest schon gewonnen?|Has the country ever won Eurovision?|¿Ha ganado Eurovisión alguna vez?|Ce pays a-t-il déjà gagné l’Eurovision ?|Il paese ha mai vinto l’Eurovision?|O país já venceu o Eurovision?
+Ireland == + ## siebenmal|seven times|siete veces|sept fois|sette volte|sete vezes
+Luxembourg == + ## fünfmal|five times|cinco veces|cinq fois|cinque volte|cinco vezes
+Azerbaijan == + ## 2011
+Monaco == + ## 1971
+Turkey == + ## 2003
+Estonia == + ## 2001
+Iceland == -
+Poland == -
+Malta == -
+Australia == - ## macht seit 2015 mit|taking part since 2015|participa desde 2015|participe depuis 2015|partecipa dal 2015|participa desde 2015
+Croatia == -
+
+R tempo-order h | Ordne die Tempoangaben von langsam nach schnell.|Order the tempo markings from slow to fast.|Ordena los tempos de lento a rápido.|Classe les tempos du plus lent au plus rapide.|Ordina i tempi dal più lento al più veloce.|Ordene os andamentos do lento ao rápido.|@slow
+Larghissimo # 20 bpm
+Grave # 35 bpm
+Largo # 50 bpm
+Larghetto # 63 bpm
+Adagio # 70 bpm
+Andante # 90 bpm
+Moderato # 110 bpm
+Allegretto # 116 bpm
+Allegro # 140 bpm
+Presto # 180 bpm
+Prestissimo # 210 bpm
+
+R bands-founded | Ordne die Bands nach Gründung.|Order the bands by year formed.|Ordena los grupos por año de formación.|Classe les groupes par année de création.|Ordina i gruppi per anno di nascita.|Ordene as bandas por ano de formação.|@early
+The Beatles # 1960
+The Rolling Stones # 1962
+Queen # 1970
+ABBA # 1972
+AC/DC # 1973
+U2 # 1976
+Depeche Mode # 1980
+Nirvana # 1987
+Spice Girls # 1994
+Coldplay # 1997
+One Direction # 2010
+
+R instrument-size | Ordne die Instrumente nach Größe.|Order the instruments by size.|Ordena los instrumentos por tamaño.|Classe les instruments par taille.|Ordina gli strumenti per grandezza.|Ordene os instrumentos pelo tamanho.|@small
+Maultrommel|Jew’s harp|Arpa de boca|Guimbarde|Scacciapensieri|Berimbau de boca # ca. 6 cm|c. 6 cm|unos 6 cm|env. 6 cm|circa 6 cm|cerca de 6 cm
+Mundharmonika|Harmonica|Armónica|Harmonica|Armonica a bocca|Gaita # ca. 10 cm|c. 10 cm|unos 10 cm|env. 10 cm|circa 10 cm|cerca de 10 cm
+Triangel|Triangle|Triángulo|Triangle|Triangolo|Triângulo # ca. 20 cm|c. 20 cm|unos 20 cm|env. 20 cm|circa 20 cm|cerca de 20 cm
+Piccoloflöte|Piccolo|Flautín|Piccolo|Ottavino|Flautim # ca. 32 cm|c. 32 cm|unos 32 cm|env. 32 cm|circa 32 cm|cerca de 32 cm
+Trompete|Trumpet|Trompeta|Trompette|Tromba|Trompete # ca. 48 cm|c. 48 cm|unos 48 cm|env. 48 cm|circa 48 cm|cerca de 48 cm
+Geige|Violin|Violín|Violon|Violino|Violino # ca. 60 cm|c. 60 cm|unos 60 cm|env. 60 cm|circa 60 cm|cerca de 60 cm
+Gitarre|Guitar|Guitarra|Guitare|Chitarra|Violão # ca. 1 m|c. 1 m|1 m aprox.|env. 1 m|circa 1 m|cerca de 1 m
+Cello|Cello|Violonchelo|Violoncelle|Violoncello|Violoncelo # ca. 1,2 m|c. 1.2 m|1,2 m aprox.|env. 1,2 m|circa 1,2 m|cerca de 1,2 m
+Kontrabass|Double bass|Contrabajo|Contrebasse|Contrabbasso|Contrabaixo # ca. 1,8 m|c. 1.8 m|1,8 m aprox.|env. 1,8 m|circa 1,8 m|cerca de 1,8 m
+Konzertflügel|Concert grand piano|Piano de cola|Piano à queue de concert|Pianoforte a coda|Piano de cauda # ca. 2,7 m|c. 2.7 m|2,7 m aprox.|env. 2,7 m|circa 2,7 m|cerca de 2,7 m
+Alphorn|Alphorn|Trompa de los Alpes|Cor des Alpes|Corno delle Alpi|Trompa alpina # ca. 3,5 m|c. 3.5 m|3,5 m aprox.|env. 3,5 m|circa 3,5 m|cerca de 3,5 m
+
+R voices-hits h | Ordne die Hits nach Erscheinen.|Order the hits by release.|Ordena los éxitos por año.|Classe les tubes par année.|Ordina i successi per anno.|Ordene os sucessos por ano.|@early
+Rock Around the Clock # 1954
+(I Can’t Get No) Satisfaction # 1965
+Dancing Queen # 1976
+Billie Jean # 1983
+Wind of Change # 1991
+Baby One More Time # 1998
+Umbrella # 2007
+Gangnam Style # 2012
+Despacito # 2017
+Blinding Lights # 2019
+Flowers # 2023

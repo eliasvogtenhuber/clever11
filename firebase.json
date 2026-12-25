@@ -13,7 +13,8 @@
       "tests/**",
       "*.log",
       "*.vorlage.html",
-      "lang-source/**"
+      "lang-source/**",
+      "deck-source/**"
     ],
     "headers": [
       {

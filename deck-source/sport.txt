@@ -1,0 +1,367 @@
+T athletes-sport | In welcher Sportart wurde die Person berühmt?|In which sport did the person become famous?|¿En qué deporte se hizo famosa esta persona?|Dans quel sport cette personne est-elle devenue célèbre ?|In quale sport è diventata famosa la persona?|Em que esporte a pessoa ficou famosa?
+Tony Hawk == Skateboarden|Skateboarding|Skateboard|Skateboard|Skateboard|Skate ; Skateboard ; Skaten ~ Skating ; es:Monopatín ; es:Skate ; fr:Skate ; pt:Skateboard ; pt:Skateboarding
+Muhammad Ali == Boxen|Boxing|Boxeo|Boxe|Pugilato|Boxe ; Boxsport ; it:Boxe
+Kelly Slater == Surfen|Surfing|Surf|Surf|Surf|Surfe ; Wellenreiten ~ Surf ; pt:Surf
+Tom Brady == American Football|American football|Fútbol americano|Football américain|Football americano|Futebol americano ; Football ~ Football ; NFL ; es:Football
+LeBron James == Basketball|Basketball|Baloncesto|Basket|Basket|Basquete ; es:Básquet ; fr:Basket-ball ; it:Pallacanestro ; pt:Basquetebol ; es:Basketball
+Lewis Hamilton == Formel 1|Formula One|Fórmula 1|Formule 1|Formula 1|Fórmula 1 ; Motorsport ~ Formula 1 ; Autorennen ~ Motor racing ; Rennsport ~ Motorsport ; F1 ; es:Automovilismo ; fr:Automobile ; fr:Course automobile ; it:Automobilismo ; pt:Automobilismo ; Autorennsport ~ Car racing
+Serena Williams == Tennis|Tennis|Tenis|Tennis|Tennis|Tênis
+Babe Ruth == Baseball|Baseball|Béisbol|Baseball|Baseball|Beisebol
+Eddy Merckx == Radsport|Cycling|Ciclismo|Cyclisme|Ciclismo|Ciclismo ; Radfahren ; Radrennen ~ Road cycling ; Rennrad ; Straßenradsport ; fr:Vélo
+Marcel Hirscher == Ski alpin|Alpine skiing|Esquí alpino|Ski alpin|Sci alpino|Esqui alpino ; Skifahren ~ Skiing ; Ski ~ Ski racing ; Skirennen ; Skisport ; es:Esquí ; fr:Ski ; it:Sci ; pt:Esqui ; Slalom
+Jonah Lomu == Rugby|Rugby|Rugby|Rugby|Rugby|Rúgbi ; Rugby Union ; pt:Rugby
+
+T sport-who-1 | Sport: Wer ist gemeint?|Sport: who is it?|Deporte: ¿quién es?|Sport : de qui s’agit-il ?|Sport: di chi si tratta?|Esporte: quem é?
+Lief 100 Meter in 9,58 Sekunden|Ran 100 metres in 9.58 seconds|Corrió los 100 metros en 9,58 segundos|Courut le 100 mètres en 9,58 secondes|Corse i 100 metri in 9,58 secondi|Correu 100 metros em 9,58 segundos == !Usain Bolt ; Bolt
+Gewann 23-mal olympisches Gold im Schwimmen|Won 23 Olympic golds in swimming|Ganó 23 oros olímpicos en natación|Gagna 23 médailles d’or olympiques en natation|Vinse 23 ori olimpici nel nuoto|Ganhou 23 ouros olímpicos na natação == !Michael Phelps ; Phelps
+„Schweben wie ein Schmetterling, stechen wie eine Biene“|“Float like a butterfly, sting like a bee”|«Vuela como una mariposa, pica como una abeja»|« Vole comme le papillon, pique comme l’abeille »|«Vola come una farfalla, pungi come un’ape»|“Voe como borboleta, ferroe como abelha” == !Muhammad Ali ; Ali ; Cassius Clay
+14-mal Sieger in Roland Garros|14-time champion at Roland Garros|Catorce veces campeón de Roland Garros|Quatorze fois vainqueur à Roland-Garros|Quattordici volte vincitore al Roland Garros|Catorze vezes campeão de Roland Garros == !Rafael Nadal ; Nadal ; Rafa Nadal
+Turnerin mit eigenen Sprüngen und Salti|Gymnast with moves named after her|Gimnasta con saltos que llevan su nombre|Gymnaste dont des figures portent le nom|Ginnasta con salti che portano il suo nome|Ginasta com saltos que levam seu nome == !Simone Biles ; Biles
+Nr. 23 der Chicago Bulls|No. 23 of the Chicago Bulls|El 23 de los Chicago Bulls|Le n° 23 des Chicago Bulls|Il numero 23 dei Chicago Bulls|O 23 do Chicago Bulls == !Michael Jordan ; Jordan
+Verlor alle sieben Tour-Siege wegen Dopings|Stripped of seven Tour wins for doping|Perdió sus siete Tours por dopaje|Perdit ses sept Tours pour dopage|Perse i suoi sette Tour per doping|Perdeu seus sete Tours por doping == !Lance Armstrong ; Armstrong
+Golfstar im roten Shirt|Golf star in the red shirt on Sundays|Estrella del golf de camiseta roja|Star du golf au polo rouge|Star del golf in maglia rossa|Astro do golfe de camisa vermelha == !Tiger Woods ; Woods
+Biss 1997 Holyfield ins Ohr|Bit Holyfield’s ear in 1997|Mordió la oreja a Holyfield en 1997|Mordit l’oreille de Holyfield en 1997|Morse l’orecchio a Holyfield nel 1997|Mordeu a orelha de Holyfield em 1997 == !Mike Tyson ; Tyson
+Österreichs Formel-1-Champion mit roter Kappe|Austrian F1 champion in a red cap|Campeón austriaco de F1 con gorra roja|Champion autrichien de F1 à casquette rouge|Campione austriaco di F1 col berretto rosso|Campeão austríaco de F1 de boné vermelho == !Niki Lauda ; Lauda
+Schweizer mit 20 Grand-Slam-Titeln|Swiss player with 20 Grand Slam titles|Suizo con 20 títulos de Grand Slam|Suisse aux 20 titres du Grand Chelem|Svizzero con 20 titoli del Grande Slam|Suíço com 20 títulos de Grand Slam == Roger Federer
+
+T footballers-clue | Fußball: Wer ist gemeint?|Football: who is it?|Fútbol: ¿quién es?|Football : de qui s’agit-il ?|Calcio: di chi si tratta?|Futebol: quem é?
+„Hand Gottes“, 1986|“Hand of God”, 1986|«Mano de Dios», 1986|« Main de Dieu », 1986|«Mano de Dios», 1986|“Mão de Deus”, 1986 == !Diego Maradona ; Maradona ; Diego Armando Maradona
+Kopfstoß im WM-Finale 2006|Headbutt in the 2006 World Cup final|Cabezazo en la final del Mundial 2006|Coup de tête en finale du Mondial 2006|Testata nella finale mondiale 2006|Cabeçada na final da Copa de 2006 == !Zinédine Zidane ; Zidane ; Zinedine Zidane
+Dreimal Weltmeister mit Brasilien|Three World Cups with Brazil|Tres Mundiales con Brasil|Trois Coupes du monde avec le Brésil|Tre Mondiali col Brasile|Três Copas pelo Brasil == !Pelé
+„Siuuu!“|“Siuuu!”|«¡Siuuu!»|« Siuuu ! »|«Siuuu!»|“Siuuu!” == Cristiano Ronaldo ; Ronaldo ; CR7
+Rekord mit acht Goldenen Bällen|Record eight Ballons d’Or|Récord de ocho Balones de Oro|Record de huit Ballons d’or|Record di otto Palloni d’oro|Recorde de oito Bolas de Ouro == !Lionel Messi ; Messi ; Leo Messi
+Der „Kaiser“ als Libero|The “Kaiser” of German football|El «Káiser» alemán|Le « Kaiser » allemand|Il «Kaiser» tedesco|O “Kaiser” alemão == !Franz Beckenbauer ; Beckenbauer
+Norweger, trifft für Manchester City|Norwegian scorer for Manchester City|Goleador noruego del Manchester City|Buteur norvégien de Manchester City|Bomber norvegese del Manchester City|Artilheiro norueguês do Manchester City == !Erling Haaland ; Haaland
+Schwede, vergleicht sich gern mit einem Löwen|Tall Swede who compares himself to a lion|Sueco altísimo que se compara con un león|Grand Suédois qui se compare à un lion|Svedese altissimo che si paragona a un leone|Sueco altíssimo que se compara a um leão == !Zlatan Ibrahimović ; Ibrahimović ; Zlatan ; Ibrahimovic
+Niederländer mit der Nr. 14, Ajax und Barcelona|Dutchman with No. 14, Ajax and Barcelona|Neerlandés con el 14, Ajax y Barcelona|Néerlandais au n° 14, Ajax et Barcelone|Olandese col 14, Ajax e Barcellona|Holandês da camisa 14, Ajax e Barcelona == !Johan Cruyff ; Cruyff ; Cruijff ; Johan Cruijff
+Biss 2014 Chiellini in die Schulter|Bit Chiellini’s shoulder in 2014|Mordió a Chiellini en 2014|Mordit Chiellini en 2014|Morse Chiellini nel 2014|Mordeu Chiellini em 2014 == !Luis Suárez ; Suárez ; Suarez
+Wurde mit 19 in Russland Weltmeister|World champion in Russia at 19|Campeón del mundo en Rusia con 19 años|Champion du monde en Russie à 19 ans|Campione del mondo in Russia a 19 anni|Campeão do mundo na Rússia aos 19 == !Kylian Mbappé ; Mbappé ; Mbappe
+
+T sport-clue-1 | Welche Sportart ist gemeint?|Which sport is it?|¿Qué deporte es?|De quel sport s’agit-il ?|Di quale sport si tratta?|Que esporte é?
+Schwere Steine gleiten über Eis, Kollegen wischen|Heavy stones slide on ice while others sweep|Piedras que se deslizan mientras otros barren|Des pierres glissent, des équipiers balaient|Pietre che scivolano mentre altri spazzano|Pedras deslizam enquanto outros varrem == !Curling
+Langlauf und Schießen|Cross-country skiing and shooting|Esquí de fondo y tiro|Ski de fond et tir|Sci di fondo e tiro|Esqui cross-country e tiro == Biathlon|Biathlon|Biatlón|Biathlon|Biathlon|Biatlo
+Schwimmen, Radfahren, Laufen|Swimming, cycling, running|Nadar, pedalear, correr|Nager, pédaler, courir|Nuotare, pedalare, correre|Nadar, pedalar, correr == Triathlon|Triathlon|Triatlón|Triathlon|Triathlon|Triatlo ; Ironman
+Zwei Riesen im Lehmring in Japan|Two giants in a clay ring in Japan|Dos gigantes en un círculo de arcilla, Japón|Deux géants dans un cercle d’argile, au Japon|Due giganti in un cerchio d’argilla, Giappone|Dois gigantes num círculo de argila, no Japão == Sumo|Sumo|Sumo|Sumo|Sumo|Sumô ; Sumoringen ~ Sumo wrestling
+Kopfüber im Eiskanal auf dem Bauch|Head first down an ice track, lying face down|De cabeza por un canal de hielo, boca abajo|Tête la première sur une piste de glace|A testa in giù su una pista di ghiaccio|De cabeça numa pista de gelo, de bruços == Skeleton|Skeleton|Skeleton|Skeleton|Skeleton|Skeleton
+Volleyball mit den Füßen, aus Südostasien|Volleyball with the feet, from South-East Asia|Voleibol con los pies, del sudeste asiático|Du volley avec les pieds, d’Asie du Sud-Est|Pallavolo coi piedi, dal Sud-est asiatico|Vôlei com os pés, do Sudeste Asiático == Sepak Takraw|Sepak takraw|Sepak takraw|Sepak takraw|Sepak takraw|Sepaktakraw ; Fußballtennis ~ Footvolley ; Sepak ; ~ Kick volleyball ; Takraw
+Mit Pferd und Schläger auf den Ball|Hitting a ball with a mallet on horseback|Golpear una bola con mazo a caballo|Frapper une balle au maillet à cheval|Colpire una palla con la mazza a cavallo|Bater na bola com taco, a cavalo == Polo|Polo|Polo|Polo|Polo|Polo
+Balken, Barren und Boden|Beam, bars and floor|Barra, paralelas y suelo|Poutre, barres et sol|Trave, parallele e corpo libero|Trave, barras e solo == Turnen|Gymnastics|Gimnasia artística|Gymnastique|Ginnastica artistica|Ginástica artística ; Geräteturnen ~ Artistic gymnastics ; Kunstturnen ; es:Gimnasia ; fr:Gymnastique artistique ; it:Ginnastica ; pt:Ginástica
+Bully, Bande und Powerplay|Face-off, boards and power play|Saque neutral, disco y power play|Mise au jeu, palet et supériorité numérique|Ingaggio, disco e power play|Face-off, disco e power play == Eishockey|Ice hockey|Hockey sobre hielo|Hockey sur glace|Hockey su ghiaccio|Hóquei no gelo ; Hockey ; pt:Hóquei
+Fechten, Schwimmen, Schießen, Laufen, bis 2024 Reiten|Five events with an épée and a pistol|Cinco pruebas con espada y pistola|Cinq épreuves avec épée et pistolet|Cinque prove con spada e pistola|Cinco provas com espada e pistola == Moderner Fünfkampf|Modern pentathlon|Pentatlón moderno|Pentathlon moderne|Pentathlon moderno|Pentatlo moderno ; Fünfkampf ~ Pentathlon ; es:Pentatlón ; fr:Pentathlon ; it:Pentathlon ; pt:Pentatlo
+Springen von Dach zu Dach|Leaping across city rooftops|Saltar de tejado en tejado|Sauter de toit en toit|Saltare da un tetto all’altro|Saltar de telhado em telhado == Parkour|Parkour|Parkour|Parkour|Parkour|Parkour ; Freerunning ~ Free running ; Le Parkour
+
+T sports-terms-2 | Zu welcher Sportart gehört der Begriff?|Which sport does the term belong to?|¿A qué deporte pertenece el término?|À quel sport appartient ce terme ?|A quale sport appartiene il termine?|A que esporte pertence o termo?
+Peloton == Radsport|Cycling|Ciclismo|Cyclisme|Ciclismo|Ciclismo ; Radfahren ; Radrennen ~ Road cycling ; fr:Vélo
+Scrum == Rugby|Rugby|Rugby|Rugby|Rugby|Rúgbi ; pt:Rugby ; Rugby Union
+Dreifacher Axel|Triple Axel|Triple Axel|Triple Axel|Triplo Axel|Triplo Axel == Eiskunstlauf|Figure skating|Patinaje artístico|Patinage artistique|Pattinaggio artistico|Patinação artística ; Eislaufen ~ Ice skating ; Eislauf ~ Skating ; es:Patinaje sobre hielo ; es:Patinaje ; fr:Patinage ; it:Pattinaggio ; it:Pattinaggio di figura ; pt:Patinação
+Wicket == Cricket|Cricket|Críquet|Cricket|Cricket|Críquete ; Kricket ; es:Cricket ; pt:Cricket
+Telemark (Landung)|Telemark (landing)|Telemark (aterrizaje)|Télémark (réception)|Telemark (atterraggio)|Telemark (pouso) == Skispringen|Ski jumping|Saltos de esquí|Saut à ski|Salto con gli sci|Salto de esqui ; Skisprung ; es:Salto de esquí ; Skifliegen ~ Ski flying
+Rochade|Castling|Enroque|Roque|Arrocco|Roque == Schach|Chess|Ajedrez|Échecs|Scacchi|Xadrez
+Schmetterling|Butterfly|Mariposa|Papillon|Farfalla|Borboleta == Schwimmen|Swimming|Natación|Natation|Nuoto|Natação
+Uppercut == Boxen|Boxing|Boxeo|Boxe|Pugilato|Boxe ; Boxsport ; Kickboxen ~ Kickboxing ; it:Boxe
+Kempa-Trick|In-flight (shot in the goal area)|Fly (gol en el aire)|Kung-fu (tir en l’air)|Kempa (tiro al volo)|Ponte aérea (gol no ar) == Handball|Handball|Balonmano|Handball|Pallamano|Handebol ; es:Handball ; pt:Andebol
+Alley-oop == Basketball|Basketball|Baloncesto|Basket|Basket|Basquete ; es:Básquet ; fr:Basket-ball ; it:Pallacanestro ; pt:Basquetebol
+Parade-Riposte|Parry-riposte|Parada y respuesta|Parade-riposte|Parata e risposta|Parada-resposta == Fechten|Fencing|Esgrima|Escrime|Scherma|Esgrima
+
+T football-terms-clue | Fußball: Welcher Begriff ist gemeint?|Football: which term is it?|Fútbol: ¿qué término es?|Football : de quel terme s’agit-il ?|Calcio: di quale termine si tratta?|Futebol: que termo é?
+Drei Tore eines Spielers in einem Spiel|Three goals by one player in a match|Tres goles de un jugador en un partido|Trois buts d’un joueur dans un match|Tre gol di un giocatore in una partita|Três gols de um jogador numa partida == Hattrick|Hat-trick|Triplete|Coup du chapeau|Tripletta|Hat-trick ; es:Hat-trick ; fr:Triplé ; fr:Hat-trick ; it:Hat-trick ; pt:Tripleta ; Dreierpack
+Ball ins falsche Netz|Ball in your own net|Balón en la propia portería|Ballon dans son propre filet|Palla nella propria porta|Bola na própria rede == Eigentor|Own goal|Autogol|But contre son camp|Autogol|Gol contra ; Selbsttor ; es:Gol en propia puerta ; es:Gol en contra ; fr:Autogoal ; fr:CSC ; it:Autorete ; pt:Autogol
+Näher am Tor als Ball und vorletzter Gegner|Nearer the goal than ball and second-last opponent|Más cerca de la meta que el penúltimo rival|Plus près du but que l’avant-dernier adversaire|Più vicino alla porta del penultimo avversario|Mais perto do gol que o penúltimo rival == Abseits|Offside|Fuera de juego|Hors-jeu|Fuorigioco|Impedimento ; es:Offside ; it:Offside ; pt:Fora de jogo ; es:Fuera de lugar
+Vorgetäuschtes Foul|Pretending to be fouled|Fingir una falta|Tomber exprès pour tromper l’arbitre|Finto fallo subito|Falta fingida == Schwalbe|Dive|Piscinazo|Simulation|Simulazione|Simulação ; Simulation ~ Diving ; ~ Simulation ; es:Simulación ; es:Clavado ; fr:Plongeon ; it:Tuffo ; pt:Mergulho ; pt:Piscina
+Schuss vom Punkt, nur Torwart und Schütze|A kick from the spot, just taker and keeper|Lanzamiento a once metros|Tir au but à onze mètres|Tiro da undici metri|Cobrança a onze metros == Elfmeter|Penalty|Penalti|Penalty|Calcio di rigore|Pênalti ; Strafstoß ~ Penalty kick ; Elfer ; es:Pena máxima ; es:Penal ; fr:Coup de pied de réparation ; it:Rigore ; it:Penalty ; pt:Penalidade máxima
+Schuss in der Luft liegend über den eigenen Kopf|Shot in mid-air over one’s own head|Disparo en el aire por encima de la cabeza|Tir en l’air au-dessus de sa tête|Tiro in aria sopra la propria testa|Chute no ar por cima da cabeça == Fallrückzieher|Bicycle kick|Chilena|Retourné acrobatique|Rovesciata|Bicicleta ; ~ Overhead kick ; ~ Scissor kick ; es:Tijera ; fr:Bicyclette ; fr:Retourné ; fr:Ciseau retourné ; it:Sforbiciata
+Nach dem Seitenaus: Ball mit den Händen ins Spiel|Restart with the hands from the touchline|Con las manos, cuando el balón sale por el lateral|Remise en jeu à la main, sur le côté|Con le mani, quando la palla esce di lato|Cobrança com as mãos quando a bola sai == Einwurf|Throw-in|Saque de banda|Touche|Rimessa laterale|Arremesso lateral ; fr:Rentrée de touche ; it:Fallo laterale ; pt:Lateral ; pt:Cobrança de lateral ; es:Lateral ; fr:Remise en touche
+Videobeweis, drei Buchstaben|Replay referee, three letters|Árbitro por vídeo, tres letras|Arbitrage vidéo, trois lettres|Arbitro al video, tre lettere|Árbitro de vídeo, três letras == !VAR ; Videoassistent ~ Video assistant referee ; Video Assistant Referee ; Videobeweis
+Ball durch die Beine des Gegners|Ball through an opponent’s legs|Balón entre las piernas del rival|Ballon entre les jambes de l’adversaire|Palla tra le gambe dell’avversario|Bola entre as pernas do rival == Tunnel|Nutmeg|Caño|Petit pont|Tunnel|Caneta ; Beinschuss ~ Panna ; Panna ; Gurkerl ; es:Túnel ; pt:Rolinho ; pt:Janelinha ; pt:Túnel ; ~ Megs
+Farbe der Karte beim Platzverweis|Colour of the card for a sending-off|Color de la tarjeta de expulsión|Couleur du carton d’expulsion|Colore del cartellino d’espulsione|Cor do cartão de expulsão == Red
+Gewinn von Liga, Pokal und Champions League|Winning league, cup and Champions League|Ganar liga, copa y Champions|Gagner championnat, coupe et Ligue des champions|Vincere campionato, coppa e Champions|Ganhar liga, copa e Champions == Triple|Treble|Triplete|Triplé|Triplete|Tríplice coroa ; Tripel ; ~ Triple ; pt:Triplete ; fr:Triplete
+
+T team-nicknames | Welche Fußball-Nationalmannschaft hat den Spitznamen?|Which national football team has this nickname?|¿Qué selección de fútbol tiene este apodo?|Quelle équipe nationale de football a ce surnom ?|Quale nazionale di calcio ha questo soprannome?|Que seleção de futebol tem este apelido?
+Squadra Azzurra == Italy
+Les Bleus == France
+Three Lions == England
+Oranje == Netherlands
+Socceroos == Australia
+La Albiceleste == Argentina
+Seleção Canarinho == Brazil
+Samurai Blue == Japan
+Super Eagles == Nigeria
+Red Devils (Europa)|Red Devils (Europe)|Diablos Rojos (Europa)|Diables rouges|Diavoli Rossi (Europa)|Diabos Vermelhos (Europa) == Belgium
+Atlaslöwen|Atlas Lions|Leones del Atlas|Lions de l’Atlas|Leoni dell’Atlante|Leões do Atlas == Morocco
+
+T footballer-countries-2 | Für welches Land spielt oder spielte der Fußballer?|Which country does or did the footballer play for?|¿Con qué selección juega o jugó el futbolista?|Pour quel pays ce footballeur joue-t-il ou a-t-il joué ?|Per quale paese gioca o giocava il calciatore?|Por que país o jogador joga ou jogou?
+Erling Haaland == Norway
+Kevin De Bruyne == Belgium
+Son Heung-min == South Korea
+Neymar == Brazil
+Sadio Mané == Senegal
+Peter Schmeichel == Denmark
+Samuel Eto’o == Cameroon
+Andrij Schewtschenko|Andriy Shevchenko|Andrí Shevchenko|Andriy Chevtchenko|Andrij Ševčenko|Andriy Shevchenko == Ukraine
+Luis Suárez == Uruguay
+Petr Čech == Tschechien|Czechia|Chequia|Tchéquie|Cechia|Tchéquia ; Tschechische Republik ~ Czech Republic ; es:República Checa ; fr:République tchèque ; it:Repubblica Ceca ; pt:República Tcheca
+George Weah == Liberia
+
+T racing-drivers | Aus welchem Land stammt der Formel-1-Fahrer?|Which country is the Formula One driver from?|¿De qué país es el piloto de Fórmula 1?|De quel pays vient ce pilote de Formule 1 ?|Da quale paese viene il pilota di Formula 1?|De que país é o piloto de Fórmula 1?
+Max Verstappen == Netherlands
+Fernando Alonso == Spain
+Sebastian Vettel == Germany
+Kimi Räikkönen == Finland
+Ayrton Senna == Brazil
+Niki Lauda == Austria
+Alain Prost == France
+Jacques Villeneuve == Canada
+Sergio Pérez == Mexico
+Charles Leclerc == Monaco
+Daniel Ricciardo == Australia
+
+T clubs-cities-2 | In welcher Stadt ist der Fußballverein zu Hause?|Which city is the football club from?|¿De qué ciudad es el club de fútbol?|De quelle ville est ce club de football ?|In quale città gioca la squadra di calcio?|De que cidade é o clube de futebol?
+FC St. Pauli == Hamburg
+Everton == Liverpool
+Fenerbahçe == Istanbul
+Atalanta == Bergamo|Bergamo|Bérgamo|Bergame|Bergamo|Bérgamo
+Sporting CP == Lisbon
+Feyenoord == Rotterdam
+Espanyol == Barcelona
+Aston Villa == Birmingham
+Young Boys == Bern
+Flamengo == Rio de Janeiro
+Sampdoria == Genoa
+
+T us-teams | In welcher Stadt ist das Profiteam zu Hause?|Which city is the professional team from?|¿De qué ciudad es el equipo profesional?|De quelle ville est cette équipe professionnelle ?|In quale città gioca la squadra professionistica?|De que cidade é o time profissional?
+Lakers == Los Angeles ; LA
+Bulls == Chicago
+Celtics == Boston
+Cowboys == !Dallas
+Heat == !Miami
+49ers == San Francisco
+Eagles == Philadelphia|Philadelphia|Philadelphia|Philadelphia|Philadelphia|Filadélfia ; es:Filadelfia ; it:Filadelfia ; fr:Philadelphie
+Raptors == !Toronto
+Packers == !Green Bay
+Pistons == !Detroit
+Penguins == !Pittsburgh
+
+T worldcup-year | Wer wurde Fußball-Weltmeister (Männer)?|Who won the men’s football World Cup?|¿Quién ganó el Mundial de fútbol masculino?|Qui a gagné la Coupe du monde masculine ?|Chi vinse il Mondiale di calcio maschile?|Quem venceu a Copa do Mundo masculina?
+1930 == Uruguay
+1954 == Germany ; Westdeutschland ~ West Germany ; BRD ; es:Alemania Occidental ; fr:Allemagne de l’Ouest ; it:Germania Ovest ; pt:Alemanha Ocidental
+1966 == England
+1970 == Brazil
+1978 == Argentina
+1982 == Italy
+1998 == France
+2002 == Brazil
+2006 == Italy
+2010 == Spain
+2022 == Argentina
+
+T euro-year h | Wer wurde Fußball-Europameister (Männer)?|Who won the men’s football European Championship?|¿Quién ganó la Eurocopa masculina?|Qui a gagné l’Euro masculin de football ?|Chi vinse gli Europei di calcio maschili?|Quem venceu a Eurocopa masculina?
+1960 == Sowjetunion|Soviet Union|Unión Soviética|Union soviétique|Unione Sovietica|União Soviética ; UdSSR ~ USSR ; Russland ~ Russia ; es:URSS ; es:Rusia ; fr:URSS ; fr:Russie ; it:URSS ; it:Russia ; pt:URSS ; pt:Rússia
+1968 == Italy
+1976 == Tschechoslowakei|Czechoslovakia|Checoslovaquia|Tchécoslovaquie|Cecoslovacchia|Tchecoslováquia ; Tschechien ~ Czechia ; ~ Czech Republic ; Slowakei ~ Slovakia ; pt:Checoslováquia ; es:Chequia ; es:República Checa ; es:Eslovaquia ; fr:Tchéquie ; fr:République tchèque ; fr:Slovaquie ; it:Repubblica Ceca ; it:Cechia ; it:Slovacchia ; pt:Tchéquia ; pt:República Tcheca ; pt:Eslováquia
+1984 == France
+1988 == Netherlands
+1992 == Denmark
+1996 == Germany
+2004 == Greece
+2012 == Spain
+2016 == Portugal
+2021 == Italy
+
+T olympics-summer-2 | Wo fanden diese Olympischen Sommerspiele statt?|Where were these Summer Olympics held?|¿Dónde se celebraron estos Juegos Olímpicos de verano?|Où ont eu lieu ces Jeux olympiques d’été ?|Dove si tennero queste Olimpiadi estive?|Onde foram estas Olimpíadas de Verão?
+1936 == Berlin
+1968 == Mexico City
+1972 == Munich
+1976 == Montreal
+1980 == Moscow
+1988 == Seoul
+1992 == Barcelona
+1996 == !Atlanta
+2000 == Sydney
+2008 == Beijing
+2016 == Rio de Janeiro
+
+T olympics-winter-2 h | Wo fanden diese Olympischen Winterspiele statt?|Where were these Winter Olympics held?|¿Dónde se celebraron estos Juegos Olímpicos de invierno?|Où ont eu lieu ces Jeux olympiques d’hiver ?|Dove si tennero queste Olimpiadi invernali?|Onde foram estas Olimpíadas de Inverno?
+1924 == !Chamonix
+1928 == St. Moritz|St Moritz|St. Moritz|Saint-Moritz|Sankt Moritz|St. Moritz ; Sankt Moritz ~ St. Moritz ; it:St. Moritz
+1936 == !Garmisch-Partenkirchen ; Garmisch
+1964 == Innsbruck
+1980 == !Lake Placid
+1984 == Sarajevo
+1988 == !Calgary
+1992 == !Albertville
+1998 == !Nagano
+2002 == !Salt Lake City
+2022 == Beijing
+
+T club-first-names g | Fußballvereine: Welche Stadt fehlt?|Football clubs: which town is missing?
+Werder … == !Bremen
+Arminia … == !Bielefeld
+Fortuna … == !Düsseldorf ; Köln
+Hansa … == !Rostock
+Dynamo … == !Dresden
+Sturm … == !Graz
+Alemannia … == !Aachen
+Rot-Weiss … == !Essen ; Erfurt ; Oberhausen ; Ahlen
+Holstein … == !Kiel
+Austria … (Lila-Weiß)|Austria … (violet) == Vienna ; Klagenfurt ; Salzburg ; Lustenau
+Grasshoppers … == Zurich
+
+F ballon-dor | Gewann er den Ballon d’Or?|Did he win the Ballon d’Or?|¿Ganó el Balón de Oro?|A-t-il gagné le Ballon d’or ?|Ha vinto il Pallone d’oro?|Ele ganhou a Bola de Ouro?
+Luka Modrić == + ## 2018
+Karim Benzema == + ## 2022
+Kaká == + ## 2007
+Matthias Sammer == + ## 1996
+Andrij Schewtschenko|Andriy Shevchenko|Andrí Shevchenko|Andriy Chevtchenko|Andrij Ševčenko|Andriy Shevchenko == + ## 2004
+Rodri == + ## 2024
+Ronaldinho == + ## 2005
+Neymar == -
+Andrés Iniesta == - ## Zweiter 2010|second in 2010|segundo en 2010|deuxième en 2010|secondo nel 2010|segundo em 2010
+Robert Lewandowski == - ## Zweiter 2021|second in 2021|segundo en 2021|deuxième en 2021|secondo nel 2021|segundo em 2021
+Thierry Henry == - ## Zweiter 2003|second in 2003|segundo en 2003|deuxième en 2003|secondo nel 2003|segundo em 2003
+
+F once-olympic | War das schon einmal olympisch?|Has this ever been an Olympic event?|¿Ha sido alguna vez deporte olímpico?|Cela a-t-il déjà été une épreuve olympique ?|È mai stata una gara olimpica?|Isto já foi prova olímpica?
+Tauziehen|Tug of war|Tira y afloja con cuerda|Tir à la corde|Tiro alla fune|Cabo de guerra == + ## 1900–1920
+Seilklettern|Rope climbing|Trepa de cuerda|Grimper à la corde|Arrampicata sulla fune|Subida na corda == + ## 1896–1932
+Breakdance|Breaking|Breakdance|Breakdance|Breaking|Breaking == + ## 2024
+Skateboarden|Skateboarding|Skateboard|Skateboard|Skateboard|Skate == + ## 2020
+Siebener-Rugby|Rugby sevens|Rugby a siete|Rugby à sept|Rugby a sette|Rúgbi de sete == + ## 2016
+Weitsprung aus dem Stand|Standing long jump|Salto de longitud sin carrera|Saut en longueur sans élan|Salto in lungo da fermo|Salto em distância sem corrida == + ## 1900–1912
+Sportklettern|Sport climbing|Escalada deportiva|Escalade sportive|Arrampicata sportiva|Escalada esportiva == + ## 2020
+Schach|Chess|Ajedrez|Échecs|Scacchi|Xadrez == -
+Darts|Darts|Dardos|Fléchettes|Freccette|Dardos == -
+Sumo|Sumo|Sumo|Sumo|Sumo|Sumô == -
+Quidditch|Quidditch|Quidditch|Quidditch|Quidditch|Quadribol == -
+
+F football-rules | Fußballregeln: Stimmt das?|Football rules: is it true?|Reglas del fútbol: ¿es verdad?|Règles du football : vrai ou faux ?|Regole del calcio: è vero?|Regras do futebol: é verdade?
+Beim Einwurf gibt es kein Abseits|You can’t be offside from a throw-in|En un saque de banda no hay fuera de juego|Pas de hors-jeu sur une touche|Sulla rimessa laterale non c’è fuorigioco|Não há impedimento em arremesso lateral == +
+In der eigenen Hälfte gibt es kein Abseits|You can’t be offside in your own half|En campo propio no hay fuera de juego|Pas de hors-jeu dans son propre camp|Nella propria metà campo non c’è fuorigioco|No próprio campo não há impedimento == +
+Direkt nach dem Anstoß darf man aufs Tor schießen|You can score straight from kick-off|Se puede marcar directamente desde el saque inicial|On peut marquer directement sur l’engagement|Si può segnare direttamente dal calcio d’inizio|Pode-se marcar direto do pontapé inicial == +
+Zweimal Gelb ergibt Rot|Two yellow cards make a red|Dos amarillas son una roja|Deux jaunes font un rouge|Due gialli fanno un rosso|Dois amarelos dão um vermelho == +
+Ein Eckball darf direkt verwandelt werden|You can score directly from a corner|Se puede marcar directamente de córner|On peut marquer directement sur corner|Si può segnare direttamente da corner|Pode-se marcar direto de escanteio == +
+Ein direkter Einwurf ins Tor zählt|A goal scored directly from a throw-in counts|Vale marcar directamente de saque de banda|Un but directement sur touche compte|Un gol diretto da rimessa laterale vale|Gol direto de arremesso lateral vale == -
+Der Torwart darf den Ball überall fangen|The goalkeeper may catch the ball anywhere|El portero puede coger el balón en todo el campo|Le gardien peut prendre le ballon partout|Il portiere può prendere la palla ovunque|O goleiro pode pegar a bola em qualquer lugar == -
+Unter sieben Spielern wird abgebrochen|A team with fewer than seven players can’t go on|Con menos de siete jugadores no se sigue|À moins de sept joueurs, le match s’arrête|Con meno di sette giocatori ci si ferma|Com menos de sete jogadores o jogo para == +
+Eine Halbzeit dauert 40 Minuten|A half lasts 40 minutes|Una parte dura 40 minutos|Une mi-temps dure 40 minutes|Un tempo dura 40 minuti|Um tempo dura 40 minutos == - ## 45
+Das Tor ist 5 Meter breit|The goal is 5 metres wide|La portería mide 5 metros de ancho|Le but fait 5 mètres de large|La porta è larga 5 metri|O gol tem 5 metros de largura == - ## 7,32 m|7.32 m|7,32 m|7,32 m|7,32 m|7,32 m
+Der Trainer kann keine Karte sehen|A coach cannot be shown a card|Un entrenador no puede ver tarjeta|Un entraîneur ne peut pas recevoir de carton|Un allenatore non può essere ammonito|Um técnico não pode levar cartão == -
+
+F sport-facts | Sport: Stimmt das?|Sport: is it true?|Deporte: ¿es verdad?|Sport : vrai ou faux ?|Sport: è vero?|Esporte: é verdade?
+Der Golfball fliegt dank seiner Dellen weiter|Dimples make a golf ball fly further|Los hoyuelos hacen volar más lejos la bola de golf|Les alvéoles font voler plus loin la balle de golf|Le fossette fanno volare più lontano la pallina da golf|As covinhas fazem a bola de golfe voar mais longe == +
+In der Antike trat man bei Olympia nackt an|Ancient Olympic athletes competed naked|Los atletas olímpicos antiguos competían desnudos|Les athlètes olympiques antiques concouraient nus|Gli atleti olimpici antichi gareggiavano nudi|Atletas olímpicos antigos competiam nus == +
+Olympisches Gold besteht vor allem aus Silber|Olympic gold medals are mostly silver|El oro olímpico es sobre todo plata|L’or olympique est surtout de l’argent|L’oro olimpico è soprattutto argento|O ouro olímpico é quase todo prata == +
+Auf dem Mond wurde Golf gespielt|Golf has been played on the Moon|Se ha jugado al golf en la Luna|On a joué au golf sur la Lune|Si è giocato a golf sulla Luna|Já se jogou golfe na Lua == + ## Alan Shepard, 1971
+Der Führende der Tour de France trägt Grün|The leader of the Tour de France wears green|El líder del Tour de Francia va de verde|Le leader du Tour de France est en vert|Il leader del Tour de France veste di verde|O líder da Volta da França veste verde == - ## Gelb|yellow|amarillo|jaune|giallo|amarelo
+Bei Wimbledon müssen Spieler Weiß tragen|Players must wear white at Wimbledon|En Wimbledon hay que vestir de blanco|À Wimbledon, on doit jouer en blanc|A Wimbledon si deve giocare in bianco|Em Wimbledon é preciso jogar de branco == +
+Basketball wurde in Kanada erfunden|Basketball was invented in Canada|El baloncesto se inventó en Canadá|Le basket a été inventé au Canada|Il basket fu inventato in Canada|O basquete foi inventado no Canadá == - ## USA, von einem Kanadier|USA, by a Canadian|EE. UU., por un canadiense|États-Unis, par un Canadien|USA, da un canadese|EUA, por um canadense
+Beim Marathon läuft man genau 40 Kilometer|A marathon is exactly 40 kilometres|Un maratón mide exactamente 40 kilómetros|Un marathon fait exactement 40 kilomètres|Una maratona è di 40 chilometri esatti|Uma maratona tem exatamente 40 quilômetros == - ## 42,195 km|42.195 km|42,195 km|42,195 km|42,195 km|42,195 km
+Ein Boxkampf dauerte einmal über 7 Stunden|A boxing match once lasted over 7 hours|Un combate de boxeo duró más de 7 horas|Un combat de boxe a duré plus de 7 heures|Un match di boxe durò oltre 7 ore|Uma luta de boxe durou mais de 7 horas == + ## 1893, 110 Runden|1893, 110 rounds|1893, 110 asaltos|1893, 110 rounds|1893, 110 riprese|1893, 110 rounds
+Österreich war schon Fußball-Weltmeister|Austria has won the football World Cup|Austria ganó un Mundial de fútbol|L’Autriche a gagné la Coupe du monde|L’Austria ha vinto un Mondiale di calcio|A Áustria já ganhou a Copa do Mundo == -
+Ein Tennismatch dauerte einmal über 11 Stunden|A tennis match once lasted over 11 hours|Un partido de tenis duró más de 11 horas|Un match de tennis a duré plus de 11 heures|Una partita di tennis durò oltre 11 ore|Uma partida de tênis durou mais de 11 horas == + ## Isner – Mahut, 2010
+
+R ball-weights | Ordne nach Gewicht.|Order by weight.|Ordena por peso.|Classe par poids.|Ordina per peso.|Ordene pelo peso.|@light
+Tischtennisball|Table tennis ball|Pelota de ping-pong|Balle de ping-pong|Pallina da ping pong|Bola de pingue-pongue # 2,7 g|2.7 g|2,7 g|2,7 g|2,7 g|2,7 g
+Federball|Shuttlecock|Volante de bádminton|Volant de badminton|Volano|Peteca de badminton # 5 g
+Golfball|Golf ball|Bola de golf|Balle de golf|Pallina da golf|Bola de golfe # 46 g
+Tennisball|Tennis ball|Pelota de tenis|Balle de tennis|Pallina da tennis|Bola de tênis # 58 g
+Baseball|Baseball ball|Pelota de béisbol|Balle de baseball|Palla da baseball|Bola de beisebol # 145 g
+Volleyball|Volleyball ball|Balón de voleibol|Ballon de volley|Pallone da pallavolo|Bola de vôlei # 270 g
+Fußball|Football (ball)|Balón de fútbol|Ballon de football|Pallone da calcio|Bola de futebol # 430 g
+Basketball|Basketball ball|Balón de baloncesto|Ballon de basket|Pallone da basket|Bola de basquete # 600 g
+Speer der Männer|Men’s javelin|Jabalina masculina|Javelot hommes|Giavellotto maschile|Dardo masculino # 800 g
+Kugel der Männer (Kugelstoßen)|Men’s shot|Bola masculina de lanzamiento de peso|Poids hommes (lancer)|Peso maschile (getto)|Peso masculino (arremesso) # 7,26 kg|7.26 kg|7,26 kg|7,26 kg|7,26 kg|7,26 kg
+Curlingstein|Curling stone|Piedra de curling|Pierre de curling|Pietra da curling|Pedra de curling # 19 kg
+
+R match-lengths | Ordne nach regulärer Dauer.|Order by regular length.|Ordena por duración reglamentaria.|Classe par durée réglementaire.|Ordina per durata regolamentare.|Ordene pela duração regulamentar.|@short
+100-Meter-Lauf|100-metre sprint|Carrera de 100 metros|Course de 100 mètres|Corsa dei 100 metri|Corrida de 100 metros # ca. 10 s|c. 10 s|unos 10 s|env. 10 s|circa 10 s|cerca de 10 s
+Runde im Profiboxen|Round of pro boxing|Asalto de boxeo profesional|Round de boxe professionnelle|Ripresa di boxe professionistica|Round de boxe profissional # 3 min
+Kampf im Judo|Judo bout|Combate de judo|Combat de judo|Incontro di judo|Luta de judô # 4 min
+Drittel im Eishockey|Period of ice hockey|Periodo de hockey sobre hielo|Tiers-temps de hockey sur glace|Tempo di hockey su ghiaccio|Período de hóquei no gelo # 20 min
+Wasserball|Water polo match|Partido de waterpolo|Match de water-polo|Partita di pallanuoto|Partida de polo aquático # 32 min
+Basketball in Europa|Basketball in Europe|Baloncesto en Europa|Basket en Europe|Basket in Europa|Basquete na Europa # 40 min
+Basketball in der NBA|Basketball in the NBA|Baloncesto en la NBA|Basket en NBA|Basket in NBA|Basquete na NBA # 48 min
+Handballspiel|Handball match|Partido de balonmano|Match de handball|Partita di pallamano|Partida de handebol # 60 min
+Rugbyspiel|Rugby match|Partido de rugby|Match de rugby|Partita di rugby|Partida de rúgbi # 80 min
+Fußballspiel|Football match|Partido de fútbol|Match de football|Partita di calcio|Partida de futebol # 90 min
+Test-Match im Cricket|Test match in cricket|Test match de críquet|Test-match de cricket|Test match di cricket|Test match de críquete # 5 Tage|5 days|5 días|5 jours|5 giorni|5 dias
+
+R sport-speeds h | Ordne nach Rekordgeschwindigkeit.|Order by record speed.|Ordena por velocidad récord.|Classe par vitesse record.|Ordina per velocità record.|Ordene pela velocidade recorde.|@slow
+Usain Bolt im Sprint|Usain Bolt sprinting|Usain Bolt corriendo|Usain Bolt en sprint|Usain Bolt in volata|Usain Bolt correndo # 45 km/h
+Schmetterball im Tischtennis|Table tennis smash|Mate de ping-pong|Smash au ping-pong|Schiacciata a ping pong|Cortada no pingue-pongue # 116 km/h
+Schmetterball im Volleyball|Volleyball spike|Remate de voleibol|Smash au volley|Schiacciata a pallavolo|Cortada no vôlei # 138 km/h
+Wurf im Cricket|Cricket delivery|Lanzamiento de críquet|Lancer au cricket|Lancio nel cricket|Arremesso no críquete # 161 km/h
+Wurf im Baseball|Baseball pitch|Lanzamiento de béisbol|Lancer au baseball|Lancio nel baseball|Arremesso no beisebol # 170 km/h
+Schuss im Eishockey|Ice hockey shot|Disparo de hockey sobre hielo|Tir au hockey sur glace|Tiro nell’hockey su ghiaccio|Tacada no hóquei no gelo # 178 km/h
+Speedski (Mensch auf Ski)|Speed skiing|Esquí de velocidad|Ski de vitesse|Sci di velocità|Esqui de velocidade # 255 km/h
+Aufschlag im Tennis|Tennis serve|Saque de tenis|Service au tennis|Servizio nel tennis|Saque no tênis # 263 km/h
+Abschlag auf der Golf-Profitour|Golf drive on the pro tour|Drive de un profesional del golf|Drive d’un golfeur professionnel|Drive di un golfista professionista|Tacada de um golfista profissional # ca. 310 km/h|c. 310 km/h|unos 310 km/h|env. 310 km/h|circa 310 km/h|cerca de 310 km/h
+Formel-1-Auto (Rennen)|Formula One car (race)|Coche de Fórmula 1 (carrera)|Formule 1 (en course)|Auto di Formula 1 (gara)|Carro de Fórmula 1 (corrida) # 372 km/h
+Schmetterball im Badminton|Badminton smash|Remate de bádminton|Smash au badminton|Smash nel badminton|Smash no badminton # 565 km/h
+
+N sport-points | Sport und Spiel: Wie viele?|Sport and scoring: how many?|Deporte y puntos: ¿cuántos?|Sport et points : combien ?|Sport e punti: quanti?|Esporte e pontos: quantos?
+Punkte für das Bullseye beim Darts|Points for a bullseye in darts|Puntos de la diana central en dardos|Points du centre aux fléchettes|Punti del centro alle freccette|Pontos do centro nos dardos == 50
+Höchste Punktzahl mit drei Dartpfeilen|Highest score with three darts|Máximo con tres dardos|Maximum avec trois fléchettes|Punteggio massimo con tre freccette|Máximo com três dardos == 180
+Punkte beim perfekten Bowlingspiel|Points in a perfect bowling game|Puntos de una partida perfecta de bolos|Points d’une partie de bowling parfaite|Punti di una partita perfetta di bowling|Pontos de um jogo perfeito de boliche == 300
+Punkte für einen Touchdown (ohne Extrapunkt)|Points for a touchdown (before the extra)|Puntos de un touchdown (sin extra)|Points d’un touchdown (sans la transformation)|Punti di un touchdown (senza extra)|Pontos de um touchdown (sem extra) == 6
+Rote Kugeln beim Snooker|Red balls in snooker|Bolas rojas en el snooker|Billes rouges au snooker|Biglie rosse nello snooker|Bolas vermelhas na sinuca inglesa == 15
+Punkte bis zum Satzgewinn im Volleyball|Points to win a volleyball set|Puntos para ganar un set de voleibol|Points pour gagner un set de volley|Punti per vincere un set di pallavolo|Pontos para ganhar um set de vôlei == 25
+Punkte bis zum Satzgewinn im Tischtennis|Points to win a table tennis game|Puntos para ganar un juego de ping-pong|Points pour gagner une manche de ping-pong|Punti per vincere un set di ping pong|Pontos para ganhar um set de tênis de mesa == 11
+Disziplinen im Siebenkampf|Events in the heptathlon|Pruebas del heptatlón|Épreuves de l’heptathlon|Prove dell’eptathlon|Provas do heptatlo == 7
+Hürden auf 110 Metern|Hurdles in the 110 metres hurdles|Vallas en los 110 metros vallas|Haies sur 110 mètres haies|Ostacoli nei 110 metri ostacoli|Barreiras nos 110 metros com barreiras == 10
+Ringe im Olympia-Logo|Rings in the Olympic logo|Aros del logo olímpico|Anneaux du logo olympique|Anelli del logo olimpico|Anéis do logo olímpico == 5
+Punkte für einen Korb von weit draußen|Points for a long-range basket|Puntos de una canasta lejana|Points d’un panier de loin|Punti di un canestro da lontano|Pontos de uma cesta de longe == 3
+
+C sport-surface | Worauf findet die Sportart statt?|What does the sport take place on?|¿Sobre qué se practica el deporte?|Sur quoi pratique-t-on ce sport ?|Su che cosa si pratica lo sport?|Sobre o que se pratica o esporte?
+ch: i | Eis|Ice|Hielo|Glace|Ghiaccio|Gelo
+ch: s | Schnee|Snow|Nieve|Neige|Neve|Neve
+ch: w | Wasser|Water|Agua|Eau|Acqua|Água
+ch: m | Matte|Mat|Tatami|Tapis|Tappeto|Tatame ; Tatami
+Shorttrack|Short track|Short track|Short-track|Short track|Short track == i
+Biathlon|Biathlon|Biatlón|Biathlon|Biathlon|Biatlo == s
+Judo|Judo|Judo|Judo|Judo|Judô == m
+Kanuslalom|Canoe slalom|Eslalon en piragua|Slalom en canoë|Canoa slalom|Canoagem slalom == w
+Skeleton == i
+Freestyle-Ringen|Freestyle wrestling|Lucha libre|Lutte libre|Lotta libera|Luta livre == m
+Slopestyle == s
+Kitesurfen|Kitesurfing|Kitesurf|Kitesurf|Kitesurf|Kitesurf == w
+Curling == i
+Nordische Kombination|Nordic combined|Combinada nórdica|Combiné nordique|Combinata nordica|Combinado nórdico == s
+Rudern|Rowing|Remo|Aviron|Canottaggio|Remo == w
+
+T winter-stars g | Wintersport: Wer ist gemeint?|Winter sports: who is it?
+Abfahrts-Olympiasieger 1976 in Innsbruck|Olympic downhill champion, Innsbruck 1976 == !Franz Klammer ; Klammer
+Biathletin, 2010 zweimal Gold, trat mit 25 zurück|Biathlete who retired at 25, two golds in 2010 == !Magdalena Neuner ; Neuner
+Achtmal in Folge Sieger im Gesamtweltcup (Ski)|Eight overall World Cup titles in a row (skiing) == !Marcel Hirscher ; Hirscher
+Schweizer Skispringer mit vier Olympiasiegen, „Harry Potter“|Swiss ski jumper, four golds, “Harry Potter” == !Simon Ammann ; Ammann
+Rodlerin mit den meisten Olympiasiegen|Luger with the most Olympic golds == !Natalie Geisenberger ; Geisenberger
+Eiskunstläuferin, Gold 1984 und 1988|Figure skater, gold in 1984 and 1988 == !Katarina Witt ; Witt
+Rodler aus Berchtesgaden, dreimal Gold in Folge bis 1998|German luge star, three golds in a row to 1998 == !Georg Hackl ; Hackl
+Bobpilot, 2018 und 2022 je zweimal Gold|Bobsleigh pilot, two golds in both 2018 and 2022 == !Francesco Friedrich ; Friedrich
+Schweizer Ski-Star, Nidwaldner, „Odi“|Swiss ski star nicknamed “Odi” == !Marco Odermatt ; Odermatt
+Österreicher, zweimal Olympiagold im Skispringen 2006|Austrian ski jumper, two golds in 2006 == !Thomas Morgenstern ; Morgenstern
+Zweimal Gold in Innsbruck 1976, Sohn Felix Neureuther|Two golds in Innsbruck 1976, her son is Felix Neureuther == !Rosi Mittermaier ; Mittermaier
+
+T martial-arts | Welche Kampfsportart ist gemeint?|Which martial art is it?|¿Qué arte marcial es?|Quel sport de combat ?|Quale arte marziale è?|Que arte marcial é?
+Brasilianischer Kampf, der wie ein Tanz aussieht|Brazilian fight that looks like a dance|Lucha brasileña que parece un baile|Combat brésilien qui ressemble à une danse|Lotta brasiliana che sembra una danza|Luta brasileira que parece dança == !Capoeira
+Olympischer Sport aus Korea mit hohen Tritten|Olympic sport from Korea with high kicks|Deporte olímpico coreano de patadas altas|Sport olympique coréen aux coups de pied hauts|Sport olimpico coreano con calci alti|Esporte olímpico coreano com chutes altos == Taekwondo|Taekwondo|Taekwondo|Taekwondo|Taekwondo|Taekwondo ; Tae Kwon Do
+„Leere Hand“ aus Okinawa, Holzbretter zerschlagen|“Empty hand” from Okinawa, breaks boards|«Mano vacía» de Okinawa, rompe tablas|« Main vide » d’Okinawa, brise des planches|«Mano vuota» di Okinawa, spezza tavolette|“Mão vazia” de Okinawa, quebra tábuas == Karate|Karate|Kárate|Karaté|Karate|Caratê ; es:Karate ; pt:Karatê
+Werfen und Festhalten auf der Matte, Gürtel in Farben|Throws and holds, with coloured belts, by Jigoro Kano|Llaves y proyecciones, creado por Jigoro Kano|Projections au sol, créé par Jigoro Kano|Proiezioni e prese, creato da Jigoro Kano|Quedas e imobilizações, criado por Jigoro Kano == Judo|Judo|Judo|Judo|Judo|Judô ; es:Yudo ; Jiu-Jitsu
+Zwölf Runden, dicke Handschuhe, K. o.|Twelve rounds, thick gloves, knockout|Doce asaltos, guantes gruesos, K. O.|Douze rounds, gros gants, K.-O.|Dodici riprese, guantoni, K.O.|Doze assaltos, luvas grossas, nocaute == Boxen|Boxing|Boxeo|Boxe|Pugilato|Boxe ; es:Box ; it:Boxe ; pt:Pugilismo
+Säbel, Degen, Florett|Sabre, épée, foil|Sable, espada, florete|Sabre, épée, fleuret|Sciabola, spada, fioretto|Sabre, espada, florete == Fechten|Fencing|Esgrima|Escrime|Scherma|Esgrima
+Kunst der acht Glieder aus Bangkok, auch mit Ellbogen|The art of eight limbs, from Bangkok|El arte de las ocho extremidades, de Bangkok|L’art des huit membres, venu de Bangkok|L’arte delle otto armi, da Bangkok|A arte das oito armas, de Bangcoc == Thaiboxen|Muay Thai|Muay thai|Boxe thaïlandaise|Muay thai|Muay thai ; Muay Thai ~ Thai boxing ; es:Boxeo tailandés ; fr:Muay-thaï ; fr:Muay thaï ; it:Boxe thailandese ; pt:Boxe tailandês ; Kickboxen ~ Kickboxing
+Selbstverteidigung des israelischen Militärs|Self-defence of the Israeli military|Defensa personal del ejército israelí|Autodéfense de l’armée israélienne|Autodifesa dell’esercito israeliano|Defesa pessoal do exército israelense == Krav Maga|Krav Maga|Krav magá|Krav-maga|Krav maga|Krav magá ; es:Krav maga ; fr:Krav maga ; pt:Krav maga
+Mönche im Kloster Shaolin, Filme mit Bruce Lee|Shaolin monks and Bruce Lee films|Monjes Shaolin y películas de Bruce Lee|Moines de Shaolin et films de Bruce Lee|Monaci Shaolin e film di Bruce Lee|Monges Shaolin e filmes de Bruce Lee == Kung-Fu|Kung fu|Kung-fu|Kung-fu|Kung fu|Kung fu ; Kung Fu ; Wushu ; es:Kung fu ; fr:Kung fu
+Japanischer Schwertkampf mit Bambusstock|Japanese sword fighting with bamboo sticks|Esgrima japonesa con espadas de bambú|Escrime japonaise au sabre de bambou|Scherma giapponese con spade di bambù|Esgrima japonesa com espadas de bambu == Kendo|Kendo|Kendo|Kendo|Kendo|Kendô ; pt:Kendo
+Käfig im Achteck, fast alles erlaubt (Abkürzung)|Eight-sided cage, almost anything goes (short form)|Jaula octogonal, casi todo vale (sigla)|Cage octogonale, presque tout est permis (sigle)|Gabbia ottagonale, vale quasi tutto (sigla)|Octógono, vale quase tudo (sigla) == !MMA ; Mixed Martial Arts ~ Mixed martial arts ; UFC ; es:Artes marciales mixtas ; fr:Arts martiaux mixtes ; it:Arti marziali miste ; pt:Artes marciais mistas ; Ultimate Fighting ~ Cage fighting ; pt:Vale-tudo
+
+R sport-fields | Ordne die Spielflächen nach Größe.|Order the playing areas by size.|Ordena las superficies de juego por tamaño.|Classe les surfaces de jeu par taille.|Ordina i campi da gioco per grandezza.|Ordene as áreas de jogo por tamanho.|@small
+Dartscheibe|Dartboard|Diana de dardos|Cible de fléchettes|Bersaglio delle freccette|Alvo de dardos # ca. 0,16 m²|c. 0.16 m²|0,16 m²|env. 0,16 m²|circa 0,16 m²|0,16 m²
+Tischtennisplatte|Table tennis table|Mesa de ping-pong|Table de ping-pong|Tavolo da ping pong|Mesa de pingue-pongue # 4,2 m²|4.2 m²|4,2 m²|4,2 m²|4,2 m²|4,2 m²
+Snookertisch|Snooker table|Mesa de snooker|Table de snooker|Tavolo da snooker|Mesa de sinuca inglesa # ca. 6,5 m²|c. 6.5 m²|6,5 m²|env. 6,5 m²|circa 6,5 m²|6,5 m²
+Boxring|Boxing ring|Ring de boxeo|Ring de boxe|Ring di pugilato|Ringue de boxe # ca. 37 m²|c. 37 m²|37 m²|env. 37 m²|circa 37 m²|37 m²
+Badminton (Doppel)|Badminton (doubles)|Bádminton (dobles)|Badminton (double)|Badminton (doppio)|Badminton (duplas) # 82 m²
+Volleyball|Volleyball|Voleibol|Volley-ball|Pallavolo|Vôlei # 162 m²
+Tennis (Doppel)|Tennis (doubles)|Tenis (dobles)|Tennis (double)|Tennis (doppio)|Tênis (duplas) # 261 m²
+Basketball|Basketball|Baloncesto|Basket|Basket|Basquete # 420 m²
+Handball|Handball|Balonmano|Handball|Pallamano|Handebol # 800 m²
+Fußball|Football|Fútbol|Football|Calcio|Futebol # 7.140 m²|7,140 m²|7140 m²|7 140 m²|7140 m²|7140 m²
+Polo (mit Pferden)|Polo (on horses)|Polo (a caballo)|Polo (à cheval)|Polo (a cavallo)|Polo (a cavalo) # ca. 40.000 m²|c. 40,000 m²|40 000 m²|env. 40 000 m²|circa 40.000 m²|40.000 m²

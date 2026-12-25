@@ -1,0 +1,410 @@
+T history-who-1 | Geschichte: Wer ist gemeint?|History: who is it?|Historia: ¿quién es?|Histoire : de qui s’agit-il ?|Storia: di chi si tratta?|História: quem é?
+Letzte Pharaonin, geliebt von Cäsar und Mark Anton|Last pharaoh, loved by Caesar and Mark Antony|Última reina de Egipto, amada por César y Marco Antonio|Dernière reine d’Égypte, aimée de César et de Marc Antoine|Ultima regina d’Egitto, amata da Cesare e Antonio|Última rainha do Egito, amada por César e Marco Antônio == Kleopatra|Cleopatra|Cleopatra|Cléopâtre|Cleopatra|Cleópatra
+Hatte sechs Ehefrauen und gründete eine eigene Kirche|Had six wives and founded his own church|Tuvo seis esposas y fundó su propia iglesia|Eut six épouses et fonda sa propre Église|Ebbe sei mogli e fondò una propria Chiesa|Teve seis esposas e fundou a própria igreja == Heinrich VIII.|Henry VIII|Enrique VIII|Henri VIII|Enrico VIII|Henrique VIII ; Heinrich der Achte ~ Henry the Eighth
+Ging 1934 auf den „Langen Marsch“|Led the “Long March” in 1934|Dirigió la «Larga Marcha» en 1934|Mena la « Longue Marche » en 1934|Guidò la «Lunga marcia» nel 1934|Liderou a “Longa Marcha” em 1934 == !Mao Zedong ; Mao ; Mao Tse-tung ; Mao Tsetung ; es:Mao Tse-Tung ; pt:Mao Tsé-Tung
+Verlor 1815 bei Waterloo|Lost at Waterloo in 1815|Perdió en Waterloo en 1815|Perdit à Waterloo en 1815|Perse a Waterloo nel 1815|Perdeu em Waterloo em 1815 == Napoleon Bonaparte|Napoleon Bonaparte|Napoleón Bonaparte|Napoléon Bonaparte|Napoleone Bonaparte|Napoleão Bonaparte ; Napoleon ; es:Napoleón ; fr:Napoléon ; it:Napoleone ; pt:Napoleão ; Napoleon I.
+Revolutionär mit Baskenmütze auf vielen T-Shirts|Revolutionary in a beret on countless T-shirts|Revolucionario con boina en muchas camisetas|Révolutionnaire au béret sur bien des T-shirts|Rivoluzionario col basco su tante magliette|Revolucionário de boina em muitas camisetas == !Che Guevara ; Che ; Ernesto Che Guevara ; Ernesto Guevara
+Eroberte bis 323 v. Chr. ein Reich bis nach Indien|Built an empire as far as India by 323 BC|Creó un imperio hasta la India antes del 323 a. C.|Bâtit un empire jusqu’en Inde avant 323 av. J.-C.|Creò un impero fino all’India entro il 323 a.C.|Criou um império até a Índia antes de 323 a.C. == Alexander der Große|Alexander the Great|Alejandro Magno|Alexandre le Grand|Alessandro Magno|Alexandre, o Grande ; Alexander ; es:Alejandro ; fr:Alexandre ; it:Alessandro ; pt:Alexandre Magno ; pt:Alexandre ; ~ Alexander
+Führte Tagebuch im Amsterdamer Hinterhaus|Kept a diary in hiding in Amsterdam|Escribió un diario escondida en Ámsterdam|Tint un journal cachée à Amsterdam|Tenne un diario nascosta ad Amsterdam|Escreveu um diário escondida em Amsterdã == Anne Frank|Anne Frank|Ana Frank|Anne Frank|Anna Frank|Anne Frank ; Anna Frank ; es:Anne Frank ; it:Anne Frank
+Wollte 1605 das englische Parlament sprengen|Tried to blow up England’s parliament in 1605|Quiso volar el Parlamento inglés en 1605|Voulut faire sauter le Parlement anglais en 1605|Voleva far saltare il Parlamento inglese nel 1605|Quis explodir o Parlamento inglês em 1605 == !Guy Fawkes ; Fawkes
+Mönch und Vertrauter der letzten Zarenfamilie|Mystic trusted by the last tsar’s family|Místico de confianza del último zar|Mystique proche de la famille du dernier tsar|Mistico fidato dell’ultima famiglia dello zar|Místico de confiança do último czar == Grigori Rasputin|Grigori Rasputin|Grigori Rasputín|Grigori Raspoutine|Grigorij Rasputin|Grigori Rasputin ; Rasputin ; es:Rasputín ; fr:Raspoutine
+Letzter Staatschef der Sowjetunion, Glasnost|Last leader of the Soviet Union, glasnost|Último líder de la URSS, glásnost|Dernier dirigeant de l’URSS, glasnost|Ultimo leader dell’URSS, glasnost|Último líder da URSS, glasnost == Michail Gorbatschow|Mikhail Gorbachev|Mijaíl Gorbachov|Mikhaïl Gorbatchev|Michail Gorbačëv|Mikhail Gorbachev ; Gorbatschow ~ Gorbachev ; es:Gorbachov ; fr:Gorbatchev ; it:Gorbaciov ; it:Gorbačëv ; pt:Gorbachev ; it:Gorbachev
+Venezianer am Hof des Kublai Khan|Venetian at the court of Kublai Khan|Veneciano en la corte de Kublai Kan|Vénitien à la cour de Kubilai Khan|Veneziano alla corte di Kublai Khan|Veneziano na corte de Kublai Khan == !Marco Polo ; Polo
+
+T history-who-2 | Geschichte: Wer ist gemeint?|History: who is it?|Historia: ¿quién es?|Histoire : de qui s’agit-il ?|Storia: di chi si tratta?|História: quem é?
+Wurde 1793 mit der Guillotine enthauptet, aus Wien|Vienna-born queen, guillotined in 1793|Reina nacida en Viena, guillotinada en 1793|Reine née à Vienne, guillotinée en 1793|Regina nata a Vienna, ghigliottinata nel 1793|Rainha nascida em Viena, guilhotinada em 1793 == Marie Antoinette|Marie Antoinette|María Antonieta|Marie-Antoinette|Maria Antonietta|Maria Antonieta
+Schaffte die Sklaverei ab und starb im Theater|Abolished slavery and was shot at the theatre|Abolió la esclavitud y murió tras ir al teatro|Abolit l’esclavage et fut abattu au théâtre|Abolì la schiavitù e fu ucciso a teatro|Aboliu a escravidão e foi baleado no teatro == !Abraham Lincoln ; Lincoln
+Segelte 1492 los, um Indien zu finden|Set sail in 1492 to find India|Zarpó en 1492 en busca de la India|Partit en 1492 pour trouver les Indes|Salpò nel 1492 per trovare le Indie|Partiu em 1492 para achar a Índia == Christoph Kolumbus|Christopher Columbus|Cristóbal Colón|Christophe Colomb|Cristoforo Colombo|Cristóvão Colombo ; Kolumbus ~ Columbus ; es:Colón ; fr:Colomb ; it:Colombo ; pt:Colombo
+Zarin aus Deutschland, 34 Jahre auf dem Thron|German-born empress of Russia for 34 years|Emperatriz de Rusia nacida en Prusia|Impératrice de Russie née en Prusse|Imperatrice di Russia nata in Prussia|Imperatriz da Rússia nascida na Prússia == Katharina die Große|Catherine the Great|Catalina la Grande|Catherine la Grande|Caterina la Grande|Catarina, a Grande ; Katharina II. ~ Catherine II ; Katharina ~ Catherine ; es:Catalina II ; fr:Catherine II ; it:Caterina II ; pt:Catarina II
+„Blut, Schweiß und Tränen“, Premier im Zweiten Weltkrieg|“Blood, toil, tears and sweat”, wartime prime minister|«Sangre, sudor y lágrimas», primer ministro en la guerra|« Du sang, de la sueur et des larmes »|«Lacrime e sangue», premier in guerra|“Sangue, suor e lágrimas”, premiê na guerra == !Winston Churchill ; Churchill
+Erster römischer Kaiser, ein Monat heißt nach ihm|First Roman emperor, with a month named after him|Primer emperador romano, da nombre a un mes|Premier empereur romain, un mois porte son nom|Primo imperatore romano, dà il nome a un mese|Primeiro imperador romano, dá nome a um mês == Augustus|Augustus|Augusto|Auguste|Augusto|Augusto ; Octavian ; Oktavian ; es:Octavio ; fr:Octave ; it:Ottaviano ; pt:Otaviano ; es:Octaviano
+Eroberte das Aztekenreich|Conquered the Aztec Empire|Conquistó el Imperio azteca|Conquit l’Empire aztèque|Conquistò l’Impero azteco|Conquistou o Império Asteca == Hernán Cortés|Hernán Cortés|Hernán Cortés|Hernán Cortés|Hernán Cortés|Hernán Cortés ; Cortés ; Cortez ; fr:Hernan Cortès
+Wollte Hitler am 20. Juli 1944 mit einer Bombe töten|Planted a bomb to kill Hitler on 20 July 1944|Puso una bomba contra Hitler el 20 de julio de 1944|Posa une bombe contre Hitler le 20 juillet 1944|Mise una bomba contro Hitler il 20 luglio 1944|Pôs uma bomba contra Hitler em 20 de julho de 1944 == !Claus von Stauffenberg ; Stauffenberg ; Claus Schenk Graf von Stauffenberg
+In Chile 1973 gestürzt, Präsident der Sozialisten|Socialist president of Chile, overthrown in 1973|Presidente socialista de Chile derrocado en 1973|Président socialiste du Chili, renversé en 1973|Presidente socialista del Cile, rovesciato nel 1973|Presidente socialista do Chile, derrubado em 1973 == !Salvador Allende ; Allende
+Rettete 1.200 Juden, Film von Spielberg|Saved 1,200 Jews, subject of a Spielberg film|Salvó a 1200 judíos, película de Spielberg|Sauva 1 200 Juifs, film de Spielberg|Salvò 1200 ebrei, film di Spielberg|Salvou 1200 judeus, filme de Spielberg == !Oskar Schindler ; Schindler
+Befreite halb Südamerika, ein Land heißt nach ihm|Freed much of South America, a country bears his name|Liberó parte de Sudamérica, un país lleva su nombre|Libéra une partie de l’Amérique du Sud, un pays porte son nom|Liberò parte del Sudamerica, un paese porta il suo nome|Libertou parte da América do Sul, um país leva seu nome == Simón Bolívar|Simón Bolívar|Simón Bolívar|Simón Bolívar|Simón Bolívar|Simón Bolívar ; Bolívar ; Simon Bolivar ; Bolivar
+
+T history-events | Welches Ereignis ist gemeint?|Which event is it?|¿Qué acontecimiento es?|De quel événement s’agit-il ?|Di quale evento si tratta?|Que acontecimento é?
+9. November 1989 in Berlin|9 November 1989 in Berlin|9 de noviembre de 1989 en Berlín|9 novembre 1989 à Berlin|9 novembre 1989 a Berlino|9 de novembro de 1989 em Berlim == Mauerfall|Fall of the Berlin Wall|Caída del Muro de Berlín|Chute du mur de Berlin|Caduta del Muro di Berlino|Queda do Muro de Berlim ; Fall der Berliner Mauer ~ Fall of the Wall ; Fall der Mauer ~ Berlin Wall ; es:Caída del Muro ; fr:Chute du Mur ; it:Caduta del Muro ; pt:Queda do Muro ; Öffnung der Mauer
+14. Juli 1789 in Paris|14 July 1789 in Paris|14 de julio de 1789 en París|14 juillet 1789 à Paris|14 luglio 1789 a Parigi|14 de julho de 1789 em Paris == Sturm auf die Bastille|Storming of the Bastille|Toma de la Bastilla|Prise de la Bastille|Presa della Bastiglia|Tomada da Bastilha ; Bastille ; Französische Revolution ~ French Revolution ; es:Revolución francesa ; fr:Révolution française ; it:Rivoluzione francese ; pt:Revolução Francesa ; es:Bastilla ; it:Bastiglia ; pt:Bastilha
+Kisten fliegen 1773 aus Protest ins Hafenwasser|Crates thrown into the harbour in protest, 1773|Cajas arrojadas al puerto como protesta, 1773|Des caisses jetées dans le port en protestation, 1773|Casse gettate nel porto per protesta, 1773|Caixas jogadas no porto em protesto, 1773 == Boston Tea Party|Boston Tea Party|Motín del té|Boston Tea Party|Boston Tea Party|Festa do Chá de Boston ; Tea Party ; es:Motín del té de Boston ; es:Boston Tea Party ; pt:Boston Tea Party
+26. April 1986 in der Ukraine|26 April 1986 in Ukraine|26 de abril de 1986 en Ucrania|26 avril 1986 en Ukraine|26 aprile 1986 in Ucraina|26 de abril de 1986 na Ucrânia == Tschernobyl|Chernobyl|Chernóbil|Tchernobyl|Černobyl’|Chernobyl ; Reaktorunglück von Tschernobyl ~ Chernobyl disaster ; Tschernobyl-Katastrophe ; it:Chernobyl ; it:Cernobyl ; es:Chernobyl ; pt:Tchernóbil
+11. September 2001 in New York|11 September 2001 in New York|11 de septiembre de 2001 en Nueva York|11 septembre 2001 à New York|11 settembre 2001 a New York|11 de setembro de 2001 em Nova York == Terroranschläge auf das World Trade Center|Terrorist attacks on the World Trade Center|Atentados contra las Torres Gemelas|Attentats contre le World Trade Center|Attentati alle Torri Gemelle|Atentados às Torres Gêmeas ; 9/11 ; Terroranschläge ~ Terrorist attacks ; World Trade Center ~ Twin Towers ; Anschlag auf das World Trade Center ~ Terrorist attack ; es:Torres Gemelas ; es:Atentados ; es:11-S ; fr:Attentats ; fr:World Trade Center ; it:Torri Gemelle ; it:Attentati ; pt:Torres Gêmeas ; pt:Atentados ; Terroranschlag ; Zwillingstürme ; Terror
+6. Juni 1944 in der Normandie|6 June 1944 in Normandy|6 de junio de 1944 en Normandía|6 juin 1944 en Normandie|6 giugno 1944 in Normandia|6 de junho de 1944 na Normandia == D-Day|D-Day|Día D|Jour J|D-Day|Dia D ; Landung der Alliierten ~ Allied landings ; Invasion ~ Normandy landings ; Landung in der Normandie ~ Landing ; es:Desembarco ; es:Desembarco de Normandía ; fr:Débarquement ; fr:D-Day ; it:Sbarco in Normandia ; it:Sbarco ; it:Giorno D ; pt:Desembarque da Normandia ; pt:Desembarque
+15. April 1912 im Nordatlantik|15 April 1912 in the North Atlantic|15 de abril de 1912 en el Atlántico Norte|15 avril 1912 dans l’Atlantique Nord|15 aprile 1912 nel Nord Atlantico|15 de abril de 1912 no Atlântico Norte == Untergang der Titanic|Sinking of the Titanic|Hundimiento del Titanic|Naufrage du Titanic|Affondamento del Titanic|Naufrágio do Titanic ; Titanic
+22. November 1963 in Dallas|22 November 1963 in Dallas|22 de noviembre de 1963 en Dallas|22 novembre 1963 à Dallas|22 novembre 1963 a Dallas|22 de novembro de 1963 em Dallas == Attentat auf John F. Kennedy|Assassination of John F. Kennedy|Asesinato de John F. Kennedy|Assassinat de John F. Kennedy|Assassinio di John F. Kennedy|Assassinato de John F. Kennedy ; Kennedy ; JFK ; Kennedy-Mord ~ Kennedy assassination ; Ermordung Kennedys ~ Assassination of Kennedy ; Kennedy-Attentat ; es:Asesinato de Kennedy ; fr:Assassinat de Kennedy ; it:Assassinio di Kennedy ; pt:Assassinato de Kennedy
+13 Tage im Oktober 1962: Kennedy gegen Chruschtschow|13 days in October 1962: Kennedy against Khrushchev|13 días de octubre de 1962: Kennedy contra Jrushchov|13 jours en octobre 1962 : Kennedy contre Khrouchtchev|13 giorni nell’ottobre 1962: Kennedy contro Chruščëv|13 dias em outubro de 1962: Kennedy contra Kruschev == Kubakrise|Cuban Missile Crisis|Crisis de los misiles|Crise des missiles de Cuba|Crisi dei missili di Cuba|Crise dos Mísseis ; Kuba-Krise ~ Cuban Crisis ; es:Crisis de Cuba ; es:Crisis de los misiles de Cuba ; fr:Crise de Cuba ; it:Crisi di Cuba ; it:Crisi dei missili ; pt:Crise dos Mísseis de Cuba ; pt:Crise de Cuba
+29. Oktober 1929 an der Wall Street|October 1929 on Wall Street|Octubre de 1929 en Wall Street|Octobre 1929 à Wall Street|Ottobre 1929 a Wall Street|Outubro de 1929 em Wall Street == Börsencrash|Stock market crash|Crac del 29|Krach boursier|Crollo della borsa|Quebra da Bolsa ; Börsenkrach ~ Crash ; Schwarzer Freitag ~ Black Tuesday ; Schwarzer Donnerstag ~ Black Thursday ; Crash ; Weltwirtschaftskrise ~ Great Depression ; ~ Wall Street Crash ; es:Crac ; es:Crash ; es:Gran Depresión ; es:Crack del 29 ; es:Caída de la Bolsa ; fr:Krach ; fr:Jeudi noir ; fr:Krach de 1929 ; it:Crollo di Wall Street ; it:Grande depressione ; pt:Crash ; pt:Grande Depressão ; pt:Crise de 1929 ; es:Crisis del 29 ; fr:Crise de 1929 ; it:Crisi del 1929 ; it:Giovedì nero
+31. Januar 2020 in London, nach dem Referendum von 2016|31 January 2020 in London, after a vote in 2016|31 de enero de 2020 en Londres, tras un referéndum|31 janvier 2020 à Londres, après un référendum|31 gennaio 2020 a Londra, dopo un referendum|31 de janeiro de 2020 em Londres, após um referendo == !Brexit ; EU-Austritt ~ Leaving the EU
+
+T treaties | In welcher Stadt wurde es unterzeichnet bzw. gegründet?|In which city was it signed or founded?|¿En qué ciudad se firmó o se fundó?|Dans quelle ville a-t-il été signé ou fondé ?|In quale città fu firmato o fondato?|Em que cidade foi assinado ou fundado?
+Allgemeine Erklärung der Menschenrechte, 1948|Universal Declaration of Human Rights, 1948|Declaración Universal de Derechos Humanos, 1948|Déclaration universelle des droits de l’homme, 1948|Dichiarazione universale dei diritti umani, 1948|Declaração Universal dos Direitos Humanos, 1948 == Paris
+Gründungsverträge der EWG, 1957|Founding treaties of the EEC, 1957|Tratados fundacionales de la CEE, 1957|Traités fondateurs de la CEE, 1957|Trattati istitutivi della CEE, 1957|Tratados de fundação da CEE, 1957 == Rome
+Vertrag über die Europäische Union, 1992|Treaty on European Union, 1992|Tratado de la Unión Europea, 1992|Traité sur l’Union européenne, 1992|Trattato sull’Unione europea, 1992|Tratado da União Europeia, 1992 == Maastricht|Maastricht|Maastricht|Maastricht|Maastricht|Maastricht
+Klimaschutzprotokoll, 1997|Climate protocol, 1997|Protocolo sobre el clima, 1997|Protocole sur le climat, 1997|Protocollo sul clima, 1997|Protocolo do clima, 1997 == Kyoto|Kyoto|Kioto|Kyoto|Kyoto|Kyoto ; Kioto
+Westfälischer Friede (eine der beiden Städte), 1648|Peace of Westphalia (one of two cities), 1648|Paz de Westfalia (una de dos ciudades), 1648|Traités de Westphalie (l’une des deux villes), 1648|Pace di Vestfalia (una delle due città), 1648|Paz de Vestfália (uma de duas cidades), 1648 == Münster|Münster|Münster|Münster|Münster|Münster ; Osnabrück ; fr:Munster
+Gründung der Vereinten Nationen, 1945|Founding of the United Nations, 1945|Fundación de las Naciones Unidas, 1945|Fondation des Nations unies, 1945|Fondazione delle Nazioni Unite, 1945|Fundação das Nações Unidas, 1945 == San Francisco ; pt:São Francisco
+Militärbündnis des Ostblocks, 1955|Military alliance of the Eastern Bloc, 1955|Alianza militar del bloque del Este, 1955|Alliance militaire du bloc de l’Est, 1955|Alleanza militare del blocco orientale, 1955|Aliança militar do bloco do Leste, 1955 == Warsaw
+Staatsvertrag, der Österreich frei machte, 1955|State Treaty freeing Austria, 1955|Tratado que liberó a Austria, 1955|Traité libérant l’Autriche, 1955|Trattato che liberò l’Austria, 1955|Tratado que libertou a Áustria, 1955 == Vienna
+Abkommen über das Sudetenland, 1938|Agreement on the Sudetenland, 1938|Acuerdo sobre los Sudetes, 1938|Accords sur les Sudètes, 1938|Accordo sui Sudeti, 1938|Acordo sobre os Sudetos, 1938 == Munich
+Hier ausgehandelt: Frieden für Bosnien, 1995 (Ohio)|Negotiated here: peace for Bosnia, 1995 (Ohio)|Aquí se negoció la paz para Bosnia, 1995 (Ohio)|Négociée ici : la paix pour la Bosnie, 1995 (Ohio)|Qui si negoziò la pace per la Bosnia, 1995 (Ohio)|Aqui se negociou a paz da Bósnia, 1995 (Ohio) == !Dayton
+Vertrag nach dem Ersten Weltkrieg im Spiegelsaal, 1919|Treaty in the Hall of Mirrors, 1919|Tratado en la Galería de los Espejos, 1919|Traité de la galerie des Glaces, 1919|Trattato nella Galleria degli Specchi, 1919|Tratado na Galeria dos Espelhos, 1919 == Versailles|Versailles|Versalles|Versailles|Versailles|Versalhes ; ~ Versaille
+
+T rulers-land-2 | Welches Land regierte die Person?|Which country did the person rule?|¿Qué país gobernó?|Quel pays cette personne a-t-elle dirigé ?|Quale paese governò?|Que país a pessoa governou?
+Fidel Castro == Cuba
+Mustafa Kemal Atatürk == Turkey
+Francisco Franco == Spain
+Josip Broz Tito == Jugoslawien|Yugoslavia|Yugoslavia|Yougoslavie|Jugoslavia|Iugoslávia ; fr:Yougoslavie ; pt:Jugoslávia
+Pol Pot == Cambodia
+Idi Amin == Uganda
+Nicolae Ceaușescu == Romania
+Saddam Hussein == Iraq
+Golda Meir == Israel
+Indira Gandhi == India
+Muammar al-Gaddafi|Muammar Gaddafi|Muamar el Gadafi|Mouammar Kadhafi|Muʿammar Gheddafi|Muammar Gaddafi == Libya
+
+T capitals-of-empires | Welche Stadt war Hauptstadt dieses Reiches?|Which city was the capital of this empire?|¿Qué ciudad fue la capital de este imperio?|Quelle ville fut la capitale de cet empire ?|Quale città fu la capitale di questo impero?|Que cidade foi a capital deste império?
+Inkareich|Inca Empire|Imperio inca|Empire inca|Impero inca|Império Inca == Cusco|Cusco|Cuzco|Cuzco|Cusco|Cusco ; Cuzco ; Cusco
+Osmanisches Reich (ab 1453)|Ottoman Empire (from 1453)|Imperio otomano (desde 1453)|Empire ottoman (dès 1453)|Impero ottomano (dal 1453)|Império Otomano (desde 1453) == Istanbul ; Konstantinopel ~ Constantinople ; es:Constantinopla ; fr:Constantinople ; it:Costantinopoli ; pt:Constantinopla
+Österreich-Ungarn|Austria-Hungary|Imperio austrohúngaro|Autriche-Hongrie|Impero austro-ungarico|Áustria-Hungria == Vienna ; Budapest
+Zarenreich (1712 bis 1918)|Russian Empire (1712 to 1918)|Imperio ruso (1712-1918)|Empire russe (1712-1918)|Impero russo (1712-1918)|Império Russo (1712-1918) == St. Petersburg|Saint Petersburg|San Petersburgo|Saint-Pétersbourg|San Pietroburgo|São Petersburgo ; Sankt Petersburg ~ St Petersburg ; Petrograd
+Königreich Preußen|Kingdom of Prussia|Reino de Prusia|Royaume de Prusse|Regno di Prussia|Reino da Prússia == Berlin
+Aztekenreich (Stadt im See)|Aztec Empire (city in a lake)|Imperio azteca (ciudad en un lago)|Empire aztèque (ville sur un lac)|Impero azteco (città sul lago)|Império Asteca (cidade no lago) == Tenochtitlan|Tenochtitlan|Tenochtitlán|Tenochtitlan|Tenochtitlán|Tenochtitlán ; Mexiko-Stadt ~ Mexico City ; es:Ciudad de México
+Reich von Karl dem Großen|Empire of Charlemagne|Imperio de Carlomagno|Empire de Charlemagne|Impero di Carlo Magno|Império de Carlos Magno == Aachen|Aachen|Aquisgrán|Aix-la-Chapelle|Aquisgrana|Aachen
+Kalifat der Umayyaden|Umayyad Caliphate|Califato omeya|Califat omeyyade|Califfato omayyade|Califado Omíada == Damaskus|Damascus|Damasco|Damas|Damasco|Damasco
+Kalifat der Abbasiden|Abbasid Caliphate|Califato abasí|Califat abbasside|Califfato abbaside|Califado Abássida == Baghdad
+Oströmisches Reich|Eastern Roman Empire|Imperio romano de Oriente|Empire romain d’Orient|Impero romano d’Oriente|Império Romano do Oriente == Konstantinopel|Constantinople|Constantinopla|Constantinople|Costantinopoli|Constantinopla ; Istanbul ; Byzanz ~ Byzantium ; es:Estambul ; es:Bizancio ; fr:Byzance ; it:Bisanzio ; pt:Istambul ; pt:Bizâncio
+Britisches Weltreich|British Empire|Imperio británico|Empire britannique|Impero britannico|Império Britânico == London
+
+T revolutions h | In welchem Land war diese Revolution?|In which country was this revolution?|¿En qué país fue esta revolución?|Dans quel pays a eu lieu cette révolution ?|In quale paese avvenne questa rivoluzione?|Em que país foi esta revolução?
+Nelkenrevolution (1974)|Carnation Revolution (1974)|Revolución de los Claveles (1974)|Révolution des Œillets (1974)|Rivoluzione dei garofani (1974)|Revolução dos Cravos (1974) == Portugal
+Samtene Revolution (1989)|Velvet Revolution (1989)|Revolución de Terciopelo (1989)|Révolution de velours (1989)|Rivoluzione di velluto (1989)|Revolução de Veludo (1989) == Tschechoslowakei|Czechoslovakia|Checoslovaquia|Tchécoslovaquie|Cecoslovacchia|Tchecoslováquia ; Tschechien ~ Czechia ; ~ Czech Republic ; Slowakei ~ Slovakia ; es:Chequia ; es:República Checa ; es:Eslovaquia ; fr:Tchéquie ; fr:République tchèque ; fr:Slovaquie ; it:Repubblica Ceca ; it:Cechia ; it:Slovacchia ; pt:Tchéquia ; pt:Checoslováquia ; pt:República Tcheca ; pt:Eslováquia
+Orangene Revolution (2004)|Orange Revolution (2004)|Revolución Naranja (2004)|Révolution orange (2004)|Rivoluzione arancione (2004)|Revolução Laranja (2004) == Ukraine
+Rosenrevolution (2003)|Rose Revolution (2003)|Revolución de las Rosas (2003)|Révolution des Roses (2003)|Rivoluzione delle rose (2003)|Revolução das Rosas (2003) == Georgia
+Oktoberrevolution (1917)|October Revolution (1917)|Revolución de Octubre (1917)|Révolution d’Octobre (1917)|Rivoluzione d’ottobre (1917)|Revolução de Outubro (1917) == Russia
+Jasminrevolution (2010/11)|Jasmine Revolution (2010–11)|Revolución de los Jazmines (2010-11)|Révolution de jasmin (2010-2011)|Rivoluzione dei gelsomini (2010-11)|Revolução de Jasmim (2010-11) == Tunisia
+Islamische Revolution (1979)|Islamic Revolution (1979)|Revolución islámica (1979)|Révolution islamique (1979)|Rivoluzione islamica (1979)|Revolução Islâmica (1979) == Iran
+Meiji-Restauration (1868)|Meiji Restoration (1868)|Restauración Meiji (1868)|Restauration de Meiji (1868)|Restaurazione Meiji (1868)|Restauração Meiji (1868) == Japan
+Kulturrevolution (1966)|Cultural Revolution (1966)|Revolución Cultural (1966)|Révolution culturelle (1966)|Rivoluzione culturale (1966)|Revolução Cultural (1966) == China
+Glorious Revolution (1688)|Glorious Revolution (1688)|Revolución Gloriosa (1688)|Glorieuse Révolution (1688)|Gloriosa Rivoluzione (1688)|Revolução Gloriosa (1688) == England ; Großbritannien ~ United Kingdom ; ~ Great Britain ; es:Reino Unido ; fr:Royaume-Uni ; it:Regno Unito ; pt:Reino Unido
+Sandinistische Revolution (1979)|Sandinista Revolution (1979)|Revolución sandinista (1979)|Révolution sandiniste (1979)|Rivoluzione sandinista (1979)|Revolução Sandinista (1979) == Nicaragua
+
+T battle-winner | Wer gewann die Schlacht bzw. den Krieg?|Who won the battle or war?|¿Quién ganó la batalla o la guerra?|Qui a gagné la bataille ou la guerre ?|Chi vinse la battaglia o la guerra?|Quem venceu a batalha ou a guerra?
+Schlacht bei Hastings, 1066|Battle of Hastings, 1066|Batalla de Hastings, 1066|Bataille d’Hastings, 1066|Battaglia di Hastings, 1066|Batalha de Hastings, 1066 == Normannen|Normans|Normandos|Normands|Normanni|Normandos ; Wilhelm der Eroberer ~ William the Conqueror ; Normandie ~ Normandy ; es:Guillermo el Conquistador ; fr:Guillaume le Conquérant ; it:Guglielmo il Conquistatore ; pt:Guilherme, o Conquistador
+Punische Kriege|Punic Wars|Guerras púnicas|Guerres puniques|Guerre puniche|Guerras Púnicas == Rom|Rome|Roma|Rome|Roma|Roma ; Römer ~ Romans ; Römisches Reich ~ Roman Empire ; es:Romanos ; fr:Romains ; it:Romani ; pt:Romanos ; Die Römer ~ The Romans
+Schlacht bei Marathon, 490 v. Chr.|Battle of Marathon, 490 BC|Batalla de Maratón, 490 a. C.|Bataille de Marathon, 490 av. J.-C.|Battaglia di Maratona, 490 a.C.|Batalha de Maratona, 490 a.C. == Athen|Athens|Atenas|Athènes|Atene|Atenas ; Griechen ~ Greeks ; Griechenland ~ Greece ; Athener ~ Athenians ; es:Griegos ; es:Grecia ; es:Atenienses ; fr:Grecs ; fr:Grèce ; fr:Athéniens ; it:Greci ; it:Grecia ; it:Ateniesi ; pt:Gregos ; pt:Grécia ; pt:Atenienses
+Peloponnesischer Krieg|Peloponnesian War|Guerra del Peloponeso|Guerre du Péloponnèse|Guerra del Peloponneso|Guerra do Peloponeso == Sparta|Sparta|Esparta|Sparte|Sparta|Esparta ; Spartaner ~ Spartans ; es:Espartanos ; fr:Spartiates ; it:Spartani ; pt:Espartanos
+Seeschlacht von Trafalgar, 1805|Battle of Trafalgar, 1805|Batalla de Trafalgar, 1805|Bataille de Trafalgar, 1805|Battaglia di Trafalgar, 1805|Batalha de Trafalgar, 1805 == United Kingdom ; England ; Admiral Nelson ~ Nelson ; Briten ~ British ; Engländer ~ Britain ; es:Inglaterra ; es:Nelson ; fr:Angleterre ; it:Inghilterra ; pt:Inglaterra ; es:Británicos ; fr:Britanniques ; it:Inglesi ; pt:Britânicos
+Königgrätz, 1866|Königgrätz (Sadowa), 1866|Sadowa (Königgrätz), 1866|Sadowa (Königgrätz), 1866|Sadowa (Königgrätz), 1866|Sadowa (Königgrätz), 1866 == Preußen|Prussia|Prusia|Prusse|Prussia|Prússia ; ~ Prussians ; es:Prusianos ; fr:Prussiens ; it:Prussiani ; pt:Prussianos
+Falklandkrieg, 1982|Falklands War, 1982|Guerra de las Malvinas, 1982|Guerre des Malouines, 1982|Guerra delle Falkland, 1982|Guerra das Malvinas, 1982 == United Kingdom ; England ; Briten ~ British ; Engländer ~ Britain ; es:Inglaterra ; fr:Angleterre ; it:Inghilterra ; pt:Inglaterra ; es:Británicos ; fr:Britanniques ; it:Britannici ; pt:Britânicos
+Trojanischer Krieg (Sage)|Trojan War (legend)|Guerra de Troya (leyenda)|Guerre de Troie (légende)|Guerra di Troia (leggenda)|Guerra de Troia (lenda) == Griechen|Greeks|Griegos|Grecs|Greci|Gregos ; Griechenland ~ Greece ; Die Griechen ~ The Greeks ; es:Grecia ; fr:Grèce ; it:Grecia ; pt:Grécia ; es:Aqueos ; fr:Achéens ; it:Achei ; pt:Aqueus
+Little Bighorn, 1876 == Sioux|Sioux|Siux|Sioux|Sioux|Sioux ; Lakota ; Indianer ~ Native Americans ; Indigene ~ American Indians ; Cheyenne ; Sitting Bull ; Crazy Horse ; es:Sioux ; es:Indios ; fr:Indiens ; it:Indiani ; pt:Índios ; ~ Indians ; es:Nativos americanos ; fr:Amérindiens ; it:Nativi americani ; pt:Indígenas
+Kampf um Saigon, 1975|Battle for Saigon, 1975|Batalla por Saigón, 1975|Bataille de Saïgon, 1975|Battaglia di Saigon, 1975|Batalha por Saigon, 1975 == Nordvietnam|North Vietnam|Vietnam del Norte|Nord-Vietnam|Vietnam del Nord|Vietnã do Norte ; Vietnam ; Vietcong ; Der Norden ~ The North ; Kommunisten ~ Communists ; es:Norte ; fr:Viêt Nam du Nord ; fr:Nord ; it:Nord ; pt:Norte ; pt:Vietnã ; fr:Viêt Nam ; es:Comunistas ; fr:Communistes ; it:Comunisti ; pt:Comunistas
+Varusschlacht im Teutoburger Wald, 9 n. Chr.|Teutoburg Forest, AD 9|Bosque de Teutoburgo, 9 d. C.|Forêt de Teutobourg, 9 apr. J.-C.|Foresta di Teutoburgo, 9 d.C.|Floresta de Teutoburgo, 9 d.C. == Germanen|Germanic tribes|Germanos|Germains|Germani|Germanos ; Arminius ; Cherusker ~ Cherusci ; Hermann der Cherusker ~ Germans ; ~ Germanic peoples ; es:Arminio ; it:Arminio ; pt:Armínio ; es:Tribus germánicas ; fr:Tribus germaniques ; it:Tribù germaniche ; pt:Tribos germânicas ; Hermann
+
+F us-president-party | War er Präsident der USA für die Demokraten?|Was he a US president for the Democrats?|¿Fue presidente de EE. UU. por el Partido Demócrata?|A-t-il été président des États-Unis pour les démocrates ?|È stato presidente USA per i Democratici?|Foi presidente dos EUA pelo Partido Democrata?
+John F. Kennedy == +
+Jimmy Carter == +
+Bill Clinton == +
+Franklin D. Roosevelt == +
+Barack Obama == +
+Joe Biden == +
+Harry S. Truman == +
+Abraham Lincoln == - ## Republikaner|Republican|republicano|républicain|repubblicano|republicano
+Richard Nixon == - ## Republikaner|Republican|republicano|républicain|repubblicano|republicano
+Dwight D. Eisenhower == - ## Republikaner|Republican|republicano|républicain|repubblicano|republicano
+Al Gore == - ## verlor 2000 gegen Bush|lost to Bush in 2000|perdió contra Bush en 2000|battu par Bush en 2000|perse contro Bush nel 2000|perdeu para Bush em 2000
+
+F popes | War er Papst?|Was he a pope?|¿Fue papa?|A-t-il été pape ?|È stato papa?|Foi papa?
+Karol Wojtyła == + ## Johannes Paul II.|John Paul II|Juan Pablo II|Jean-Paul II|Giovanni Paolo II|João Paulo II
+Joseph Ratzinger == + ## Benedikt XVI.|Benedict XVI|Benedicto XVI|Benoît XVI|Benedetto XVI|Bento XVI
+Jorge Mario Bergoglio == + ## Franziskus|Francis|Francisco|François|Francesco|Francisco
+Robert Francis Prevost == + ## Leo XIV.|Leo XIV|León XIV|Léon XIV|Leone XIV|Leão XIV
+Rodrigo Borgia == + ## Alexander VI.|Alexander VI|Alejandro VI|Alexandre VI|Alessandro VI|Alexandre VI
+Simon Petrus|Saint Peter|San Pedro|Saint Pierre|San Pietro|São Pedro == + ## gilt als erster Papst|regarded as the first|se le considera el primero|considéré comme le premier|considerato il primo|considerado o primeiro
+Martin Luther == -
+Thomas von Aquin|Thomas Aquinas|Tomás de Aquino|Thomas d’Aquin|Tommaso d’Aquino|Tomás de Aquino == -
+Óscar Romero == - ## Erzbischof|archbishop|arzobispo|archevêque|arcivescovo|arcebispo
+Desmond Tutu == - ## Erzbischof|archbishop|arzobispo|archevêque|arcivescovo|arcebispo
+Franz von Assisi|Francis of Assisi|Francisco de Asís|François d’Assise|Francesco d’Assisi|Francisco de Assis == -
+
+F assassinated | Wurde die Person durch ein Attentat getötet?|Was the person assassinated?|¿Murió en un atentado?|Cette personne est-elle morte assassinée ?|È morta in un attentato?|A pessoa foi assassinada em um atentado?
+Mahatma Gandhi == +
+Martin Luther King == +
+John Lennon == +
+Olof Palme == +
+Indira Gandhi == +
+Abraham Lincoln == +
+Julius Caesar|Julius Caesar|Julio César|Jules César|Giulio Cesare|Júlio César == +
+Nelson Mandela == -
+Winston Churchill == -
+Ronald Reagan == - ## überlebte 1981 einen Anschlag|survived a shooting in 1981|sobrevivió a un atentado en 1981|a survécu à un attentat en 1981|sopravvisse a un attentato nel 1981|sobreviveu a um atentado em 1981
+Johannes Paul II.|John Paul II|Juan Pablo II|Jean-Paul II|Giovanni Paolo II|João Paulo II == - ## überlebte 1981 einen Anschlag|survived a shooting in 1981|sobrevivió a un atentado en 1981|a survécu à un attentat en 1981|sopravvisse a un attentato nel 1981|sobreviveu a um atentado em 1981
+
+F nuclear-weapons | Besitzt das Land Atomwaffen?|Does the country have nuclear weapons?|¿Tiene armas nucleares el país?|Ce pays possède-t-il l’arme nucléaire ?|Il paese ha armi nucleari?|O país tem armas nucleares?
+Pakistan == +
+India == +
+Israel == + ## gilt als sicher, wird offiziell nicht bestätigt|widely accepted, never officially confirmed|se da por seguro, no se confirma oficialmente|considéré comme certain, jamais confirmé|dato per certo, mai confermato|dado como certo, nunca confirmado
+North Korea == +
+United Kingdom == +
+France == +
+Germany == - ## US-Bomben lagern dort|US bombs are stored there|allí hay bombas de EE. UU.|des bombes américaines y sont stockées|vi sono bombe USA|há bombas dos EUA lá
+Japan == -
+South Africa == - ## baute seine Bomben ab|dismantled its bombs|desmanteló sus bombas|a démantelé ses bombes|ha smantellato le sue bombe|desmontou suas bombas
+Ukraine == - ## gab sie in den 1990ern ab|gave them up in the 1990s|las entregó en los años 90|les a cédées dans les années 1990|le cedette negli anni ’90|entregou-as nos anos 1990
+Canada == -
+
+F roman-facts | Das alte Rom: Stimmt das?|Ancient Rome: is it true?|La antigua Roma: ¿es verdad?|La Rome antique : vrai ou faux ?|L’antica Roma: è vero?|Roma Antiga: é verdade?
+Julius Cäsar war Kaiser|Julius Caesar was emperor|Julio César fue emperador|Jules César fut empereur|Giulio Cesare fu imperatore|Júlio César foi imperador == - ## Diktator|dictator|dictador|dictateur|dittatore|ditador
+Im Kolosseum fanden Tierhetzen statt|Animal hunts were held in the Colosseum|En el Coliseo había cacerías de animales|Le Colisée accueillait des chasses aux fauves|Nel Colosseo si tenevano cacce agli animali|No Coliseu havia caçadas de animais == +
+Die Römer kannten Fußbodenheizung|The Romans had underfloor heating|Los romanos tenían suelo radiante|Les Romains avaient le chauffage au sol|I Romani avevano il riscaldamento a pavimento|Os romanos tinham piso aquecido == +
+Sie aßen gern Tomaten|They loved eating tomatoes|Les encantaban los tomates|Ils adoraient les tomates|Amavano i pomodori|Adoravam tomates == - ## Tomaten kamen erst nach 1492|tomatoes came after 1492|llegaron tras 1492|elles arrivent après 1492|arrivarono dopo il 1492|chegaram depois de 1492
+Rom soll 753 v. Chr. gegründet worden sein|Rome is said to have been founded in 753 BC|Roma se fundó, según la leyenda, en 753 a. C.|Rome aurait été fondée en 753 av. J.-C.|Roma sarebbe stata fondata nel 753 a.C.|Roma teria sido fundada em 753 a.C. == +
+Nero spielte beim Brand Roms Geige|Nero played the violin while Rome burned|Nerón tocó el violín mientras ardía Roma|Néron jouait du violon pendant l’incendie|Nerone suonò il violino durante l’incendio|Nero tocou violino durante o incêndio == - ## Es gab noch keine Geigen|violins did not exist yet|aún no existían los violines|le violon n’existait pas encore|il violino non esisteva ancora|ainda não existiam violinos
+Urin wurde zum Wäschewaschen benutzt|Urine was used to wash clothes|La orina se usaba para lavar la ropa|L’urine servait à laver le linge|L’urina si usava per lavare i panni|A urina era usada para lavar roupa == +
+Die Woche hatte lange acht Tage|For a long time the week had eight days|Durante mucho tiempo la semana tuvo ocho días|Longtemps, la semaine compta huit jours|Per molto tempo la settimana ebbe otto giorni|Por muito tempo a semana teve oito dias == +
+Frauen durften wählen|Women could vote|Las mujeres podían votar|Les femmes pouvaient voter|Le donne potevano votare|As mulheres podiam votar == -
+Schottland gehörte komplett zum Römischen Reich|All of Scotland was part of the empire|Toda Escocia perteneció al Imperio|Toute l’Écosse faisait partie de l’Empire|Tutta la Scozia faceva parte dell’Impero|Toda a Escócia fazia parte do Império == - ## Hadrianswall|Hadrian’s Wall|Muro de Adriano|mur d’Hadrien|Vallo di Adriano|Muralha de Adriano
+Romulus tötete der Sage nach seinen Bruder Remus|In legend, Romulus killed his brother Remus|Según la leyenda, Rómulo mató a su hermano Remo|Selon la légende, Romulus tua son frère Rémus|Secondo la leggenda Romolo uccise il fratello Remo|Segundo a lenda, Rômulo matou o irmão Remo == +
+
+F soviet-leaders h | Führte die Person die Sowjetunion?|Did the person lead the Soviet Union?|¿Dirigió la Unión Soviética?|Cette personne a-t-elle dirigé l’URSS ?|Ha guidato l’Unione Sovietica?|A pessoa liderou a União Soviética?
+Lenin|Lenin|Lenin|Lénine|Lenin|Lênin == +
+Josef Stalin|Joseph Stalin|Iósif Stalin|Joseph Staline|Iosif Stalin|Josef Stalin == +
+Nikita Chruschtschow|Nikita Khrushchev|Nikita Jrushchov|Nikita Khrouchtchev|Nikita Chruščëv|Nikita Khrushchov == +
+Leonid Breschnew|Leonid Brezhnev|Leonid Brézhnev|Léonid Brejnev|Leonid Brežnev|Leonid Brejnev == +
+Juri Andropow|Yuri Andropov|Yuri Andrópov|Iouri Andropov|Jurij Andropov|Yuri Andropov == +
+Konstantin Tschernenko|Konstantin Chernenko|Konstantín Chernenko|Konstantin Tchernenko|Konstantin Černenko|Konstantin Tchernenko == +
+Boris Jelzin|Boris Yeltsin|Borís Yeltsin|Boris Eltsine|Boris El’cin|Boris Iéltsin == - ## Russland|Russia|Rusia|Russie|Russia|Rússia
+Leo Trotzki|Leon Trotsky|León Trotski|Léon Trotski|Lev Trockij|Leon Trótski == - ## verlor den Machtkampf|lost the power struggle|perdió la lucha por el poder|perdit la lutte pour le pouvoir|perse la lotta per il potere|perdeu a luta pelo poder
+Karl Marx|Karl Marx|Karl Marx|Karl Marx|Karl Marx|Karl Marx == -
+Juri Gagarin|Yuri Gagarin|Yuri Gagarin|Iouri Gagarine|Jurij Gagarin|Yuri Gagarin == -
+Wladimir Putin|Vladimir Putin|Vladímir Putin|Vladimir Poutine|Vladimir Putin|Vladimir Putin == - ## Russland|Russia|Rusia|Russie|Russia|Rússia
+
+R womens-vote | Wann durften Frauen landesweit wählen?|When could women vote nationwide?|¿Cuándo pudieron votar las mujeres en todo el país?|Quand les femmes ont-elles pu voter dans tout le pays ?|Quando poterono votare le donne a livello nazionale?|Quando as mulheres puderam votar em todo o país?|@early
+New Zealand # 1893
+Australia # 1902
+Finland # 1906
+Norway # 1913
+Denmark # 1915
+Germany # 1918
+USA # 1920
+Spain # 1931
+France # 1944
+Italy # 1945
+Switzerland # 1971
+
+R world-war | Ordne die Ereignisse des Zweiten Weltkriegs.|Order the events of the Second World War.|Ordena los hechos de la Segunda Guerra Mundial.|Classe les événements de la Seconde Guerre mondiale.|Ordina gli eventi della Seconda guerra mondiale.|Ordene os eventos da Segunda Guerra Mundial.|@early
+Überfall auf Polen|Invasion of Poland|Invasión de Polonia|Invasion de la Pologne|Invasione della Polonia|Invasão da Polônia # 09/1939
+Einmarsch in Paris|Germans enter Paris|Los alemanes entran en París|Entrée des Allemands à Paris|I tedeschi entrano a Parigi|Alemães entram em Paris # 06/1940
+Angriff auf die Sowjetunion|Attack on the Soviet Union|Ataque a la Unión Soviética|Attaque contre l’Union soviétique|Attacco all’Unione Sovietica|Ataque à União Soviética # 06/1941
+Pearl Harbor # 12/1941
+Kapitulation in Stalingrad|Surrender at Stalingrad|Rendición en Stalingrado|Capitulation à Stalingrad|Resa a Stalingrado|Rendição em Stalingrado # 02/1943
+Mussolini wird gestürzt|Mussolini is overthrown|Cae Mussolini|Chute de Mussolini|Cade Mussolini|Queda de Mussolini # 07/1943
+Landung in der Normandie|Normandy landings|Desembarco de Normandía|Débarquement en Normandie|Sbarco in Normandia|Desembarque na Normandia # 06/1944
+Attentat von Stauffenberg|Stauffenberg’s bomb plot|Atentado de Stauffenberg|Attentat de Stauffenberg|Attentato di Stauffenberg|Atentado de Stauffenberg # 07/1944
+Befreiung von Auschwitz|Liberation of Auschwitz|Liberación de Auschwitz|Libération d’Auschwitz|Liberazione di Auschwitz|Libertação de Auschwitz # 01/1945
+Kapitulation Deutschlands|Germany surrenders|Rendición de Alemania|Capitulation de l’Allemagne|Resa della Germania|Rendição da Alemanha # 05/1945
+Atombombe auf Hiroshima|Atomic bomb on Hiroshima|Bomba atómica sobre Hiroshima|Bombe atomique sur Hiroshima|Bomba atomica su Hiroshima|Bomba atômica em Hiroshima # 08/1945
+
+R ancient | Ordne die Ereignisse der Antike und des Mittelalters.|Order the events of antiquity and the Middle Ages.|Ordena los hechos de la Antigüedad y la Edad Media.|Classe les événements de l’Antiquité et du Moyen Âge.|Ordina gli eventi dell’antichità e del Medioevo.|Ordene os eventos da Antiguidade e da Idade Média.|@early
+Cheops-Pyramide|Great Pyramid of Giza|Gran Pirámide de Guiza|Grande Pyramide de Gizeh|Piramide di Cheope|Grande Pirâmide de Gizé # um 2560 v. Chr.|c. 2560 BC|c. 2560 a. C.|vers 2560 av. J.-C.|c. 2560 a.C.|c. 2560 a.C.
+Erste bekannte Olympische Spiele|First recorded Olympic Games|Primeros Juegos Olímpicos conocidos|Premiers Jeux olympiques connus|Prime Olimpiadi note|Primeiros Jogos Olímpicos conhecidos # 776 v. Chr.|776 BC|776 a. C.|776 av. J.-C.|776 a.C.|776 a.C.
+Hannibal zieht über die Alpen|Hannibal crosses the Alps|Aníbal cruza los Alpes|Hannibal franchit les Alpes|Annibale valica le Alpi|Aníbal cruza os Alpes # 218 v. Chr.|218 BC|218 a. C.|218 av. J.-C.|218 a.C.|218 a.C.
+Ermordung Cäsars|Assassination of Caesar|Asesinato de César|Assassinat de César|Assassinio di Cesare|Assassinato de César # 44 v. Chr.|44 BC|44 a. C.|44 av. J.-C.|44 a.C.|44 a.C.
+Untergang von Pompeji|Destruction of Pompeii|Destrucción de Pompeya|Destruction de Pompéi|Distruzione di Pompei|Destruição de Pompeia # 79
+Ende des Weströmischen Reichs|End of the Western Roman Empire|Fin del Imperio romano de Occidente|Fin de l’Empire romain d’Occident|Fine dell’Impero romano d’Occidente|Fim do Império Romano do Ocidente # 476
+Karl der Große wird Kaiser|Charlemagne is crowned emperor|Carlomagno, emperador|Charlemagne devient empereur|Carlo Magno imperatore|Carlos Magno torna-se imperador # 800
+Schlacht bei Hastings|Battle of Hastings|Batalla de Hastings|Bataille d’Hastings|Battaglia di Hastings|Batalha de Hastings # 1066
+Magna Carta # 1215
+Die Pest erreicht Europa|The Black Death reaches Europe|La peste llega a Europa|La peste atteint l’Europe|La peste arriva in Europa|A peste chega à Europa # 1347
+Fall von Konstantinopel|Fall of Constantinople|Caída de Constantinopla|Chute de Constantinople|Caduta di Costantinopoli|Queda de Constantinopla # 1453
+
+R long-ruled h | Ordne nach Dauer der Herrschaft bzw. Amtszeit.|Order by length of reign or term in office.|Ordena por duración del reinado o mandato.|Classe par durée de règne ou de mandat.|Ordina per durata del regno o del mandato.|Ordene pela duração do reinado ou mandato.|@short
+Papst Johannes Paul I.|Pope John Paul I|Papa Juan Pablo I|Pape Jean-Paul Ier|Papa Giovanni Paolo I|Papa João Paulo I # 33 Tage|33 days|33 días|33 jours|33 giorni|33 dias
+Liz Truss (Premier)|Liz Truss (PM)|Liz Truss (primera ministra)|Liz Truss (Première ministre)|Liz Truss (premier)|Liz Truss (premiê) # 49 Tage|49 days|49 días|49 jours|49 giorni|49 dias
+John F. Kennedy # 2,8 Jahre|2.8 years|2,8 años|2,8 ans|2,8 anni|2,8 anos
+Barack Obama # 8 Jahre|8 years|8 años|8 ans|8 anni|8 anos
+Franklin D. Roosevelt # 12 Jahre|12 years|12 años|12 ans|12 anni|12 anos
+Angela Merkel # 16 Jahre|16 years|16 años|16 ans|16 anni|16 anos
+Johannes Paul II.|John Paul II|Juan Pablo II|Jean-Paul II|Giovanni Paolo II|João Paulo II # 26 Jahre|26 years|26 años|26 ans|26 anni|26 anos
+Fidel Castro # 49 Jahre|49 years|49 años|49 ans|49 anni|49 anos
+Queen Victoria|Queen Victoria|Reina Victoria|Reine Victoria|Regina Vittoria|Rainha Vitória # 63 Jahre|63 years|63 años|63 ans|63 anni|63 anos
+Franz Joseph I.|Franz Joseph I|Francisco José I|François-Joseph Ier|Francesco Giuseppe I|Francisco José I # 68 Jahre|68 years|68 años|68 ans|68 anni|68 anos
+Ludwig XIV.|Louis XIV|Luis XIV|Louis XIV|Luigi XIV|Luís XIV # 72 Jahre|72 years|72 años|72 ans|72 anni|72 anos
+
+R recent-history | Ordne die Ereignisse der letzten Jahrzehnte.|Order the events of recent decades.|Ordena los hechos de las últimas décadas.|Classe les événements des dernières décennies.|Ordina gli eventi degli ultimi decenni.|Ordene os eventos das últimas décadas.|@early
+Erste Mondlandung|First Moon landing|Primera llegada a la Luna|Premiers pas sur la Lune|Primo sbarco sulla Luna|Primeiro pouso na Lua # 1969
+Tod von Elvis Presley|Death of Elvis Presley|Muerte de Elvis Presley|Mort d’Elvis Presley|Morte di Elvis Presley|Morte de Elvis Presley # 1977
+Explosion der Challenger|Challenger explodes|Explosión del Challenger|Explosion de Challenger|Esplosione del Challenger|Explosão da Challenger # 1986
+Fall der Berliner Mauer|Fall of the Berlin Wall|Caída del Muro de Berlín|Chute du mur de Berlin|Caduta del Muro di Berlino|Queda do Muro de Berlim # 1989
+Nelson Mandela wird Präsident|Nelson Mandela becomes president|Nelson Mandela, presidente|Nelson Mandela devient président|Nelson Mandela diventa presidente|Nelson Mandela torna-se presidente # 1994
+Tod von Prinzessin Diana|Death of Princess Diana|Muerte de la princesa Diana|Mort de la princesse Diana|Morte della principessa Diana|Morte da princesa Diana # 1997
+Anschläge vom 11. September|September 11 attacks|Atentados del 11 de septiembre|Attentats du 11 septembre|Attentati dell’11 settembre|Atentados de 11 de setembro # 2001
+Pleite von Lehman Brothers|Lehman Brothers collapses|Quiebra de Lehman Brothers|Faillite de Lehman Brothers|Fallimento di Lehman Brothers|Falência do Lehman Brothers # 2008
+Fukushima # 2011
+Brexit-Referendum|Brexit referendum|Referéndum del Brexit|Référendum sur le Brexit|Referendum sulla Brexit|Referendo do Brexit # 2016
+Tod von Königin Elisabeth II.|Death of Queen Elizabeth II|Muerte de Isabel II|Mort d’Élisabeth II|Morte di Elisabetta II|Morte de Elizabeth II # 2022
+
+N history-years | In welchem Jahr war das?|In which year was it?|¿En qué año fue?|En quelle année était-ce ?|In che anno è successo?|Em que ano foi?
+Beginn des Ersten Weltkriegs|First World War begins|Empieza la Primera Guerra Mundial|Début de la Première Guerre mondiale|Inizio della Prima guerra mondiale|Início da Primeira Guerra Mundial == 1914
+Ende des Zweiten Weltkriegs|Second World War ends|Acaba la Segunda Guerra Mundial|Fin de la Seconde Guerre mondiale|Fine della Seconda guerra mondiale|Fim da Segunda Guerra Mundial == 1945
+Deutsche Wiedervereinigung|German reunification|Reunificación alemana|Réunification allemande|Riunificazione tedesca|Reunificação alemã == 1990
+Martin Luthers 95 Thesen|Martin Luther’s 95 theses|Las 95 tesis de Lutero|Les 95 thèses de Luther|Le 95 tesi di Lutero|As 95 teses de Lutero == 1517
+Beginn der Französischen Revolution|French Revolution begins|Empieza la Revolución francesa|Début de la Révolution française|Inizio della Rivoluzione francese|Início da Revolução Francesa == 1789
+Euro-Bargeld kommt|Euro cash is introduced|Llegan los billetes de euro|Arrivée des billets en euros|Arrivano le banconote in euro|Chegam as cédulas de euro == 2002
+Auflösung der Sowjetunion|The Soviet Union is dissolved|Disolución de la Unión Soviética|Dissolution de l’URSS|Scioglimento dell’URSS|Dissolução da União Soviética == 1991
+Bau der Berliner Mauer|The Berlin Wall is built|Se construye el Muro de Berlín|Construction du mur de Berlin|Costruzione del Muro di Berlino|Construção do Muro de Berlim == 1961
+Unabhängigkeitserklärung der USA|US Declaration of Independence|Declaración de Independencia de EE. UU.|Déclaration d’indépendance des États-Unis|Dichiarazione d’indipendenza USA|Declaração de Independência dos EUA == 1776
+Russlands Großangriff auf die Ukraine|Russia’s full-scale invasion of Ukraine|Invasión rusa a gran escala de Ucrania|Invasion à grande échelle de l’Ukraine par la Russie|Invasione russa su larga scala dell’Ucraina|Invasão russa em grande escala da Ucrânia == 2022
+Kolumbus erreicht Amerika|Columbus reaches America|Colón llega a América|Colomb atteint l’Amérique|Colombo raggiunge l’America|Colombo chega à América == 1492
+
+T politics-terms | Politik: Welcher Begriff ist gemeint?|Politics: which term is it?|Política: ¿qué término es?|Politique : de quel terme s’agit-il ?|Politica: di quale termine si tratta?|Política: que termo é?
+„Herrschaft des Volkes“|“Rule by the people”|«Gobierno del pueblo»|« Pouvoir du peuple »|«Governo del popolo»|“Governo do povo” == Demokratie|Democracy|Democracia|Démocratie|Democrazia|Democracia
+Ein Einzelner herrscht mit Gewalt und ohne Kontrolle|One person rules by force, without checks|Uno solo gobierna por la fuerza, sin control|Un seul gouverne par la force, sans contrôle|Uno solo governa con la forza, senza controlli|Um só governa pela força, sem controle == Diktatur|Dictatorship|Dictadura|Dictature|Dittatura|Ditadura ; Autokratie ~ Autocracy ; Diktator ~ Dictator ; Tyrannei ~ Tyranny ; es:Dictador ; fr:Dictateur ; it:Dittatore ; pt:Ditador ; es:Tiranía
+König oder Königin an der Spitze|A king or queen is head of state|Un rey o una reina a la cabeza|Un roi ou une reine à la tête|Un re o una regina a capo|Um rei ou rainha à frente == Monarchie|Monarchy|Monarquía|Monarchie|Monarchia|Monarquia ; Königreich ~ Kingdom
+Kirche und Priester regieren den Staat|Priests govern the state|Los sacerdotes gobiernan el Estado|Les prêtres gouvernent l’État|I sacerdoti governano lo Stato|Os sacerdotes governam o Estado == Theokratie|Theocracy|Teocracia|Théocratie|Teocrazia|Teocracia ; Gottesstaat
+Das Volk stimmt direkt über eine Frage ab|The people vote directly on a question|El pueblo vota directamente una cuestión|Le peuple vote directement sur une question|Il popolo vota direttamente su una questione|O povo vota diretamente uma questão == Referendum|Referendum|Referéndum|Référendum|Referendum|Referendo ; Volksabstimmung ~ Plebiscite ; Volksentscheid ; Volksbefragung ; es:Plebiscito ; it:Plebiscito ; pt:Plebiscito ; fr:Plébiscite
+Zusammenschluss von Parteien zur Regierung|Parties join forces to govern|Partidos que se unen para gobernar|Partis qui s’allient pour gouverner|Partiti che si uniscono per governare|Partidos que se unem para governar == Koalition|Coalition|Coalición|Coalition|Coalizione|Coalizão ; ~ Coalition government ; pt:Coligação
+Parteien im Parlament, die nicht regieren|Parties in parliament that do not govern|Partidos del Parlamento que no gobiernan|Partis au Parlement qui ne gouvernent pas|Partiti in Parlamento che non governano|Partidos no Parlamento que não governam == Opposition|Opposition|Oposición|Opposition|Opposizione|Oposição
+Grundgesetz eines Staates|The basic law of a state|Ley fundamental de un Estado|Loi fondamentale d’un État|Legge fondamentale di uno Stato|Lei fundamental de um Estado == Verfassung|Constitution|Constitución|Constitution|Costituzione|Constituição
+Einspruch, der einen Beschluss ganz verhindert|A “no” that blocks a decision|Un «no» que bloquea una decisión|Un « non » qui bloque une décision|Un «no» che blocca una decisione|Um “não” que bloqueia uma decisão == !Veto
+Ein Land verbietet den Handel mit einem anderen|A ban on trade with another country|Prohibición de comerciar con un país|Interdiction de commercer avec un pays|Divieto di commerciare con un paese|Proibição de comércio com um país == Embargo|Embargo|Embargo|Embargo|Embargo|Embargo ; Handelsembargo ~ Trade embargo ; Sanktionen ~ Sanctions ; Boykott ~ Boycott ; es:Sanciones ; fr:Sanctions ; it:Sanzioni ; pt:Sanções ; es:Bloqueo
+Völliges Fehlen von Herrschaft und Staat|No rule and no state at all|Ausencia total de gobierno y Estado|Absence totale de pouvoir et d’État|Assenza totale di governo e Stato|Ausência total de governo e Estado == Anarchie|Anarchy|Anarquía|Anarchie|Anarchia|Anarquia ; Anarchismus ~ Anarchism
+
+T peoples | Welches Volk bzw. welche Gruppe ist gemeint?|Which people or group is it?|¿Qué pueblo o grupo es?|De quel peuple ou groupe s’agit-il ?|Di quale popolo o gruppo si tratta?|Que povo ou grupo é?
+Fuhren mit Drachenbooten nach Island und Grönland|Sailed longships to Iceland and Greenland|Navegaron en drakares a Islandia y Groenlandia|Voguaient en drakkar vers l’Islande et le Groenland|Navigarono sui drakkar fino a Islanda e Groenlandia|Navegaram em drakkars até a Islândia e a Groenlândia == Wikinger|Vikings|Vikingos|Vikings|Vichinghi|Vikings ; ~ Viking ; Normannen ~ Norsemen ; pt:Viquingues ; es:Vikingo ; it:Vikinghi
+Reiter unter Attila|Horsemen led by Attila|Jinetes de Atila|Cavaliers d’Attila|Cavalieri di Attila|Cavaleiros de Átila == Hunnen|Huns|Hunos|Huns|Unni|Hunos ; ~ Hun
+Japanische Krieger mit Ehrenkodex und Schwert|Japanese warriors with a sword and a code of honour|Guerreros japoneses con espada y código de honor|Guerriers japonais, sabre et code d’honneur|Guerrieri giapponesi con spada e codice d’onore|Guerreiros japoneses com espada e código de honra == Samurai|Samurai|Samuráis|Samouraïs|Samurai|Samurais ; es:Samurái ; fr:Samouraï ; pt:Samurai
+Ritterorden mit weißem Mantel und rotem Kreuz|Order of knights in white cloaks with a red cross|Orden de caballeros con capa blanca y cruz roja|Ordre de chevaliers, manteau blanc et croix rouge|Ordine di cavalieri, mantello bianco e croce rossa|Ordem de cavaleiros, manto branco e cruz vermelha == Templer|Templars|Templarios|Templiers|Templari|Templários ; Tempelritter ~ Knights Templar ; Tempelorden ~ Templar ; es:Temple
+Kämpften in der Arena zur Unterhaltung|Fought in the arena to entertain|Luchaban en la arena para divertir|Combattaient dans l’arène pour divertir|Combattevano nell’arena per divertire|Lutavam na arena para divertir == Gladiatoren|Gladiators|Gladiadores|Gladiateurs|Gladiatori|Gladiadores ; Gladiator ~ Gladiator ; es:Gladiador ; fr:Gladiateur ; it:Gladiatore ; pt:Gladiador
+Asterix gehört zu ihnen|Asterix is one of them|Astérix es uno de ellos|Astérix en fait partie|Asterix è uno di loro|Asterix é um deles == Gallier|Gauls|Galos|Gaulois|Galli|Gauleses ; Kelten ~ Celts ; ~ Gaul ; es:Galo ; es:Celtas ; fr:Celtes ; it:Celti ; pt:Celtas
+Ureinwohner Neuseelands, Haka|Indigenous people of New Zealand, haka|Pueblo originario de Nueva Zelanda, haka|Peuple autochtone de Nouvelle-Zélande, haka|Popolo indigeno della Nuova Zelanda, haka|Povo originário da Nova Zelândia, haka == Maori|Māori|Maoríes|Maoris|Maori|Maoris ; ~ Maori ; es:Maorí ; fr:Maori ; pt:Maori ; ~ Maoris
+Frauen, die in der Sage ohne Männer kämpften|Warrior women of Greek legend|Guerreras de la leyenda griega|Guerrières de la légende grecque|Donne guerriere della leggenda greca|Guerreiras da lenda grega == Amazonen|Amazons|Amazonas|Amazones|Amazzoni|Amazonas ; Amazone ~ Amazon ; es:Amazona ; fr:Amazone ; it:Amazzone ; pt:Amazona
+Kämpferinnen für das Frauenwahlrecht in England|Fought for votes for women in Britain|Lucharon por el voto femenino en Gran Bretaña|Se battaient pour le vote des femmes en Grande-Bretagne|Lottarono per il voto alle donne in Gran Bretagna|Lutaram pelo voto feminino na Grã-Bretanha == Suffragetten|Suffragettes|Sufragistas|Suffragettes|Suffragette|Sufragistas ; Suffragette ; Sufragetten ; es:Sufragistas ; es:Sufragista ; pt:Sufragista ; pt:Sufragetes ; es:Sufragettes
+Seefahrer aus Tyros und Sidon, erfanden ein Alphabet|Seafarers from Tyre and Sidon who created an alphabet|Navegantes de Tiro y Sidón, crearon un alfabeto|Marins de Tyr et Sidon, créateurs d’un alphabet|Navigatori di Tiro e Sidone, crearono un alfabeto|Navegadores de Tiro e Sídon, criaram um alfabeto == Phönizier|Phoenicians|Fenicios|Phéniciens|Fenici|Fenícios ; ~ Phoenician
+Ohne eigenen Staat in Türkei, Syrien, Irak und Iran|Stateless people in Turkey, Syria, Iraq and Iran|Pueblo sin Estado en Turquía, Siria, Irak e Irán|Peuple sans État : Turquie, Syrie, Irak, Iran|Popolo senza Stato in Turchia, Siria, Iraq e Iran|Povo sem Estado na Turquia, Síria, Iraque e Irã == Kurden|Kurds|Kurdos|Kurdes|Curdi|Curdos ; ~ Kurdish ; es:Kurdo
+
+T first-names-kings g | Beinamen: Wie hieß der Herrscher?|Nicknames: which ruler was it?
+… der Schreckliche (Zar)|… the Terrible (tsar) == Iwan|Ivan ; Iwan IV. ~ Ivan IV
+… Löwenherz|… the Lionheart == Richard|Richard ; Richard I. ~ Richard I
+… Barbarossa|… Barbarossa == Friedrich|Frederick ; Friedrich I. ~ Frederick I
+… der Prächtige (Sultan)|… the Magnificent (sultan) == Süleyman|Suleiman ; Suleiman ; Soliman
+… der Eroberer (1066)|… the Conqueror (1066) == Wilhelm|William ; Wilhelm I. ~ William I
+… der Starke (Sachsen, Zwinger)|… the Strong (Saxony) == August|Augustus ; August II.
+… der Fromme (Sohn Karls des Großen)|… the Pious (son of Charlemagne) == Ludwig|Louis ; Ludwig I. ~ Louis I
+… die Blutige (England)|“Bloody …” (England) == Maria|Mary ; Maria I. ~ Mary I ; Maria Tudor ~ Mary Tudor
+… der Pfähler (Vorbild für Dracula)|… the Impaler (model for Dracula) == Vlad|Vlad ; Vlad III.
+… die Wahnsinnige (Kastilien)|… the Mad (Castile) == Johanna|Joanna ; Juana
+… Ohneland (England, Magna Carta)|… Lackland (England, Magna Carta) == Johann|John ; König Johann ~ King John
+
+C who-ruled | Wer regierte Deutschland bzw. die BRD, als das geschah?|Who governed (West) Germany when this happened?|¿Quién gobernaba Alemania (Occidental) entonces?|Qui gouvernait l’Allemagne (de l’Ouest) à ce moment-là ?|Chi governava la Germania (Ovest) allora?|Quem governava a Alemanha (Ocidental) na época?
+ch: a | Konrad Adenauer
+ch: b | Willy Brandt
+ch: k | Helmut Kohl
+ch: m | Angela Merkel
+Fall der Berliner Mauer|Fall of the Berlin Wall|Caída del Muro de Berlín|Chute du mur de Berlin|Caduta del Muro di Berlino|Queda do Muro de Berlim == k ## 1989
+Bau der Berliner Mauer|Building of the Berlin Wall|Construcción del Muro de Berlín|Construction du mur de Berlin|Costruzione del Muro di Berlino|Construção do Muro de Berlim == a ## 1961
+Fukushima == m ## 2011
+Olympische Spiele in München|Olympic Games in Munich|Juegos Olímpicos de Múnich|Jeux olympiques de Munich|Olimpiadi di Monaco|Olimpíadas de Munique == b ## 1972
+„Wunder von Bern“|“Miracle of Bern”|«Milagro de Berna»|« Miracle de Berne »|«Miracolo di Berna»|“Milagre de Berna” == a ## 1954
+Beginn der Covid-Pandemie|Covid pandemic begins|Empieza la pandemia de covid|Début de la pandémie de Covid|Inizio della pandemia di Covid|Início da pandemia de covid == m ## 2020
+Tschernobyl|Chernobyl|Chernóbil|Tchernobyl|Černobyl’|Chernobyl == k ## 1986
+Kniefall von Warschau|Kneeling in Warsaw|Genuflexión de Varsovia|Génuflexion de Varsovie|Genuflessione di Varsavia|Ajoelhar-se em Varsóvia == b ## 1970
+WM-Titel in Brasilien|World Cup win in Brazil|Título mundial en Brasil|Titre mondial au Brésil|Titolo mondiale in Brasile|Título mundial no Brasil == m ## 2014
+Beitritt zur NATO|Joining NATO|Ingreso en la OTAN|Adhésion à l’OTAN|Ingresso nella NATO|Entrada na OTAN == a ## 1955
+Währungsunion mit der DDR|Monetary union with East Germany|Unión monetaria con la RDA|Union monétaire avec la RDA|Unione monetaria con la DDR|União monetária com a RDA == k ## 1990
+
+T odd-history-clue | Wer oder was war das?|Who or what was it?|¿Quién o qué fue?|Qui ou quoi était-ce ?|Chi o che cosa fu?|Quem ou o que foi?
+Seuche, die im 14. Jahrhundert Europa entvölkerte|Disease that emptied Europe in the 14th century|Epidemia que vació Europa en el siglo XIV|Épidémie qui ravagea l’Europe au XIVe siècle|Epidemia che svuotò l’Europa nel Trecento|Epidemia que esvaziou a Europa no século XIV == Pest|Black Death|Peste negra|Peste noire|Peste nera|Peste negra ; Der Schwarze Tod ~ The Black Death ; Schwarzer Tod ~ Bubonic plague ; Die Pest ~ Plague ; es:Peste ; es:Peste bubónica ; fr:Peste ; it:Peste ; pt:Peste ; pt:Peste bubônica ; ~ The plague
+Zog 1849 Tausende nach Kalifornien|Drew thousands to California in 1849|Llevó a miles de personas a California en 1849|Attira des milliers de gens en Californie en 1849|Portò migliaia di persone in California nel 1849|Levou milhares de pessoas à Califórnia em 1849 == Goldrausch|Gold rush|Fiebre del oro|Ruée vers l’or|Corsa all’oro|Corrida do ouro ; Gold ~ Gold ; Goldfieber ~ Gold fever ; ~ The Gold Rush ; ~ California Gold Rush ; es:Oro ; fr:La ruée vers l’or ; fr:Or ; it:Oro ; it:Febbre dell’oro ; pt:Ouro ; pt:Febre do ouro
+Handelsweg von China bis ans Mittelmeer|Trade route from China to the Mediterranean|Camino comercial de China al Mediterráneo|Voie commerciale de la Chine à la Méditerranée|Percorso commerciale dalla Cina al Mediterraneo|Caminho comercial da China ao Mediterrâneo == Seidenstraße|Silk Road|Ruta de la Seda|Route de la soie|Via della seta|Rota da Seda ; ~ The Silk Road ; ~ Silk Route
+Durfte als Einziger dem König frech kommen|The only one allowed to mock the king|El único que podía burlarse del rey|Le seul à pouvoir se moquer du roi|L’unico che poteva prendere in giro il re|O único que podia zombar do rei == Hofnarr|Court jester|Bufón|Bouffon du roi|Buffone di corte|Bobo da corte ; Narr ~ Jester ; ~ Fool ; es:Bufón de la corte ; fr:Bouffon ; fr:Fou du roi ; it:Giullare ; it:Buffone ; pt:Bobo ; pt:Bufão ; Der Narr ; Kasper
+Geheimbund, 1776 in Ingolstadt gegründet|Secret society founded in Bavaria in 1776|Sociedad secreta fundada en Baviera en 1776|Société secrète fondée en Bavière en 1776|Società segreta fondata in Baviera nel 1776|Sociedade secreta fundada na Baviera em 1776 == Illuminaten|Illuminati|Illuminati|Illuminati|Illuminati|Illuminati ; Illuminati ~ The Illuminati ; es:Iluminados ; fr:Illuminés de Bavière ; fr:Illuminés ; it:Illuminati di Baviera ; pt:Iluminados ; es:Los Illuminati
+Gladiator, führte einen Sklavenaufstand an|Gladiator who led a slave revolt|Gladiador que lideró una revuelta de esclavos|Gladiateur, chef d’une révolte d’esclaves|Gladiatore a capo di una rivolta di schiavi|Gladiador que liderou uma revolta de escravos == Spartacus|Spartacus|Espartaco|Spartacus|Spartaco|Espártaco ; Spartakus ; es:Spartacus ; pt:Spartacus
+Er zog mit Elefanten über die Alpen|He crossed the Alps with elephants|Cruzó los Alpes con elefantes|Il franchit les Alpes avec des éléphants|Attraversò le Alpi con gli elefanti|Cruzou os Alpes com elefantes == Hannibal|Hannibal|Aníbal|Hannibal|Annibale|Aníbal
+Seeräuber mit Erlaubnis des Königs|Pirate with a licence from the king|Pirata con permiso del rey|Pirate avec l’autorisation du roi|Pirata con il permesso del re|Pirata com licença do rei == Freibeuter|Privateer|Corsario|Corsaire|Corsaro|Corsário ; Korsar ~ Buccaneer ; Kaperfahrer ~ Corsair ; es:Bucanero ; pt:Bucaneiro ; fr:Flibustier ; it:Bucaniere ; Kaper
+Pharao, dessen Grab 1922 fast unberührt war|Pharaoh whose tomb was found nearly intact in 1922|Faraón cuya tumba se halló casi intacta en 1922|Pharaon au tombeau presque intact, trouvé en 1922|Faraone dalla tomba quasi intatta, trovata nel 1922|Faraó cuja tumba foi achada quase intacta em 1922 == Tutanchamun|Tutankhamun|Tutankamón|Toutânkhamon|Tutankhamon|Tutancâmon ; Tut-ench-Amun ~ King Tut ; ~ Tutankhamen ; ~ Tut ; es:Tutankamon ; fr:Toutankhamon ; pt:Tutankhamon ; pt:Tutancamon
+Verbot von Alkohol in den USA, 1920–1933|US ban on alcohol, 1920–1933|Veto al alcohol en EE. UU., 1920–1933|L’alcool interdit aux États-Unis, 1920–1933|Divieto di alcol negli USA, 1920–1933|Veto ao álcool nos EUA, 1920–1933 == Prohibition|Prohibition|Ley seca|Prohibition|Proibizionismo|Lei seca ; es:Prohibición ; pt:Proibição ; ~ The Prohibition ; fr:La prohibition
+Attentat von Sarajevo 1914: Wer wurde ermordet?|Who was assassinated in Sarajevo in 1914?|¿Quién fue asesinado en Sarajevo en 1914?|Qui fut assassiné à Sarajevo en 1914 ?|Chi fu assassinato a Sarajevo nel 1914?|Quem foi assassinado em Sarajevo em 1914? == Franz Ferdinand|Franz Ferdinand|Francisco Fernando|François-Ferdinand|Francesco Ferdinando|Francisco Ferdinando ; Erzherzog Franz Ferdinand ~ Archduke Franz Ferdinand ; ~ Archduke Ferdinand ; es:Archiduque Francisco Fernando ; fr:Archiduc François-Ferdinand ; fr:François Ferdinand ; it:Arciduca Francesco Ferdinando ; pt:Arquiduque Francisco Ferdinando ; pt:Francisco Fernando
+
+F existed-together h | Haben diese beiden gleichzeitig gelebt?|Were these two alive at the same time?|¿Vivieron estas dos personas a la vez?|Ces deux personnes ont-elles vécu en même temps ?|Queste due persone sono vissute nello stesso periodo?|Estas duas pessoas viveram na mesma época?
+Mozart und Marie Antoinette|Mozart and Marie Antoinette|Mozart y María Antonieta|Mozart et Marie-Antoinette|Mozart e Maria Antonietta|Mozart e Maria Antonieta == +
+Charlie Chaplin und Adolf Hitler|Charlie Chaplin and Adolf Hitler|Charlie Chaplin y Adolf Hitler|Charlie Chaplin et Adolf Hitler|Charlie Chaplin e Adolf Hitler|Charlie Chaplin e Adolf Hitler == + ## 1889 im selben Monat geboren|born in the same month of 1889|nacidos el mismo mes de 1889|nés le même mois de 1889|nati nello stesso mese del 1889|nascidos no mesmo mês de 1889
+Pablo Picasso und Eminem|Pablo Picasso and Eminem|Pablo Picasso y Eminem|Pablo Picasso et Eminem|Pablo Picasso ed Eminem|Pablo Picasso e Eminem == + ## 1972–1973
+Abraham Lincoln und Charles Darwin|Abraham Lincoln and Charles Darwin|Abraham Lincoln y Charles Darwin|Abraham Lincoln et Charles Darwin|Abraham Lincoln e Charles Darwin|Abraham Lincoln e Charles Darwin == + ## Am selben Tag geboren|born on the same day|nacidos el mismo día|nés le même jour|nati lo stesso giorno|nascidos no mesmo dia
+Anne Frank und Audrey Hepburn|Anne Frank and Audrey Hepburn|Ana Frank y Audrey Hepburn|Anne Frank et Audrey Hepburn|Anna Frank e Audrey Hepburn|Anne Frank e Audrey Hepburn == + ## Beide 1929 geboren|both born in 1929|ambas nacidas en 1929|toutes deux nées en 1929|entrambe nate nel 1929|ambas nascidas em 1929
+Leonardo da Vinci und Christoph Kolumbus|Leonardo da Vinci and Christopher Columbus|Leonardo da Vinci y Cristóbal Colón|Léonard de Vinci et Christophe Colomb|Leonardo da Vinci e Cristoforo Colombo|Leonardo da Vinci e Cristóvão Colombo == +
+Karl Marx und Albert Einstein|Karl Marx and Albert Einstein|Karl Marx y Albert Einstein|Karl Marx et Albert Einstein|Karl Marx e Albert Einstein|Karl Marx e Albert Einstein == + ## 1879–1883
+Shakespeare und Mozart|Shakespeare and Mozart|Shakespeare y Mozart|Shakespeare et Mozart|Shakespeare e Mozart|Shakespeare e Mozart == -
+Julius Caesar und Jesus|Julius Caesar and Jesus|Julio César y Jesús|Jules César et Jésus|Giulio Cesare e Gesù|Júlio César e Jesus == -
+Napoleon und Königin Elisabeth I.|Napoleon and Queen Elizabeth I|Napoleón e Isabel I de Inglaterra|Napoléon et la reine Élisabeth Ire|Napoleone e la regina Elisabetta I|Napoleão e a rainha Elizabeth I == -
+Galileo Galilei und Isaac Newton|Galileo Galilei and Isaac Newton|Galileo Galilei e Isaac Newton|Galilée et Isaac Newton|Galileo Galilei e Isaac Newton|Galileu Galilei e Isaac Newton == - ## Galilei † 1642, Newton * 1643|Galileo d. 1642, Newton b. 1643|Galileo † 1642, Newton * 1643|Galilée † 1642, Newton * 1643|Galileo † 1642, Newton * 1643|Galileu † 1642, Newton * 1643
+
+C century-invention | In welchem Jahrhundert lebte die Person vor allem?|In which century did the person mainly live?|¿En qué siglo vivió sobre todo?|En quel siècle la personne a-t-elle surtout vécu ?|In quale secolo visse soprattutto?|Em que século a pessoa viveu principalmente?
+ch: 6 | 16. Jahrhundert|16th century|Siglo XVI|XVIe siècle|Cinquecento (XVI)|Século XVI
+ch: 7 | 17. Jahrhundert|17th century|Siglo XVII|XVIIe siècle|Seicento (XVII)|Século XVII
+ch: 8 | 18. Jahrhundert|18th century|Siglo XVIII|XVIIIe siècle|Settecento (XVIII)|Século XVIII
+ch: 9 | 19. Jahrhundert|19th century|Siglo XIX|XIXe siècle|Ottocento (XIX)|Século XIX
+Martin Luther|Martin Luther|Martín Lutero|Martin Luther|Martin Lutero|Martinho Lutero == 6
+Queen Victoria|Queen Victoria|Reina Victoria|Reine Victoria|Regina Vittoria|Rainha Vitória == 9
+Heinrich VIII.|Henry VIII|Enrique VIII|Henri VIII|Enrico VIII|Henrique VIII == 6
+Rembrandt == 7
+Maria Theresia|Maria Theresa|María Teresa de Austria|Marie-Thérèse d’Autriche|Maria Teresa d’Austria|Maria Teresa da Áustria == 8
+Charles Dickens == 9
+Molière|Molière|Molière|Molière|Molière|Molière == 7
+Vincent van Gogh|Vincent van Gogh|Vincent van Gogh|Vincent van Gogh|Vincent van Gogh|Vincent van Gogh == 9
+George Washington == 8
+Otto von Bismarck == 9
+Voltaire == 8
+
+T presidents-clue | Welcher US-Präsident ist gemeint?|Which US president is it?|¿Qué presidente de EE. UU. es?|De quel président américain s’agit-il ?|Quale presidente degli USA è?|Que presidente dos EUA é?
+„Ich bin ein Berliner“|“Ich bin ein Berliner”|«Ich bin ein Berliner»|« Ich bin ein Berliner »|«Ich bin ein Berliner»|“Ich bin ein Berliner” == John F. Kennedy
+Trat 1974 wegen der Watergate-Affäre zurück|Resigned over Watergate in 1974|Dimitió en 1974 por el Watergate|Démissionna en 1974 après le Watergate|Si dimise nel 1974 per il Watergate|Renunciou em 1974 por causa de Watergate == !Richard Nixon ; Nixon
+Schaffte im Bürgerkrieg die Sklaverei ab|Ended slavery during the Civil War|Abolió la esclavitud durante la guerra civil|Abolit l’esclavage pendant la guerre civile|Abolì la schiavitù durante la guerra civile|Aboliu a escravidão durante a guerra civil == Abraham Lincoln
+War vorher Schauspieler in Hollywood|Was a Hollywood actor first|Antes fue actor en Hollywood|D’abord acteur à Hollywood|Prima era attore a Hollywood|Antes foi ator em Hollywood == Ronald Reagan
+„Yes, we can“|“Yes, we can”|«Yes, we can»|« Yes, we can »|«Yes, we can»|“Yes, we can” == Barack Obama
+Affäre mit der Praktikantin Monica Lewinsky|Affair with the intern Monica Lewinsky|Aventura con la becaria Monica Lewinsky|Liaison avec la stagiaire Monica Lewinsky|Relazione con la stagista Monica Lewinsky|Caso com a estagiária Monica Lewinsky == Bill Clinton
+Als Einziger viermal gewählt, saß im Rollstuhl|The only one elected four times, used a wheelchair|El único elegido cuatro veces, en silla de ruedas|Le seul élu quatre fois, en fauteuil roulant|L’unico eletto quattro volte, in sedia a rotelle|O único eleito quatro vezes, em cadeira de rodas == Franklin D. Roosevelt
+Regierte am 11. September 2001|In office on 11 September 2001|Gobernaba el 11 de septiembre de 2001|Au pouvoir le 11 septembre 2001|In carica l’11 settembre 2001|Governava em 11 de setembro de 2001 == !George W. Bush ; Bush ; George Bush
+Immobilien, „The Apprentice“ und „You’re fired!“|Property, “The Apprentice” and “You’re fired!”|Inmuebles, «The Apprentice» y «You’re fired!»|Immobilier, « The Apprentice », « You’re fired! »|Immobili, «The Apprentice» e «You’re fired!»|Imóveis, “The Apprentice” e “You’re fired!” == Donald Trump
+Erdnussfarmer aus Georgia, wurde 100 Jahre alt|Peanut farmer from Georgia who lived to 100|Granjero de cacahuetes que vivió 100 años|Cultivateur de cacahuètes, mort à 100 ans|Coltivatore di arachidi, visse 100 anni|Fazendeiro de amendoim que viveu 100 anos == !Jimmy Carter ; Carter
+Hauptverfasser der Unabhängigkeitserklärung|Main author of the Declaration of Independence|Autor principal de la Declaración de Independencia|Principal auteur de la Déclaration d’indépendance|Autore principale della Dichiarazione d’indipendenza|Principal autor da Declaração de Independência == !Thomas Jefferson ; Jefferson
+
+F china-invented | Wurde es in China erfunden?|Was it invented in China?|¿Se inventó en China?|A-t-il été inventé en Chine ?|Fu inventato in Cina?|Foi inventado na China?
+Papier|Paper|Papel|Papier|Carta|Papel == +
+Schießpulver|Gunpowder|Pólvora|Poudre à canon|Polvere da sparo|Pólvora == +
+Kompass|Compass|Brújula|Boussole|Bussola|Bússola == +
+Porzellan|Porcelain|Porcelana|Porcelaine|Porcellana|Porcelana == +
+Papiergeld|Paper money|Papel moneda|Papier-monnaie|Cartamoneta|Papel-moeda == +
+Seidenherstellung|Silk making|Producción de seda|Fabrication de la soie|Lavorazione della seta|Produção de seda == +
+Schubkarre|Wheelbarrow|Carretilla|Brouette|Carriola|Carrinho de mão == +
+Fernrohr|Telescope|Telescopio|Télescope|Telescopio|Telescópio == - ## Niederlande|Netherlands|Países Bajos|Pays-Bas|Paesi Bassi|Países Baixos
+Dampfmaschine|Steam engine|Máquina de vapor|Machine à vapeur|Macchina a vapore|Máquina a vapor == - ## England|England|Inglaterra|Angleterre|Inghilterra|Inglaterra
+Brille|Glasses|Gafas|Lunettes|Occhiali|Óculos == - ## Italien|Italy|Italia|Italie|Italia|Itália
+Alphabet aus Buchstaben|Alphabet of letters|Alfabeto de letras|Alphabet de lettres|Alfabeto con le lettere|Alfabeto de letras == - ## Naher Osten|Middle East|Oriente Próximo|Proche-Orient|Vicino Oriente|Oriente Médio
+
+T economy-terms | Geld und Wirtschaft: Was ist gemeint?|Money and business: what is it?|Dinero y economía: ¿qué es?|Argent et économie : de quoi s’agit-il ?|Soldi ed economia: che cos’è?|Dinheiro e economia: o que é?
+Alles wird teurer, das Geld ist weniger wert|Everything costs more, money is worth less|Todo sube y el dinero vale menos|Tout augmente, l’argent vaut moins|Tutto rincara, il denaro vale meno|Tudo sobe e o dinheiro vale menos == Inflation|Inflation|Inflación|Inflation|Inflazione|Inflação ; Teuerung
+Kleiner Anteil an einem Unternehmen|Small slice of ownership in a company|Pequeña parte de una empresa|Petite part d’une entreprise|Piccola quota di un’azienda|Pequena parte de uma empresa == Aktie|Share|Acción|Action|Azione|Ação ; Aktien ~ Stock ; ~ Shares ; ~ Stocks ; es:Acciones ; fr:Actions ; it:Azioni ; pt:Ações
+Preis dafür, dass man sich Geld leiht|The price of borrowing money|Lo que cuesta pedir dinero prestado|Le prix de l’argent emprunté|Il prezzo del denaro in prestito|O preço do dinheiro emprestado == Zinsen|Interest|Intereses|Intérêts|Interessi|Juros ; Zins ~ Interest rate ; es:Interés ; fr:Intérêt ; it:Interesse ; pt:Juro ; ~ Interest rates
+Firma kann ihre Rechnungen nicht mehr zahlen|A company can no longer pay its bills|Una empresa ya no puede pagar sus deudas|Une entreprise ne peut plus payer ses dettes|Un’azienda non può più pagare i debiti|Uma empresa não consegue mais pagar as dívidas == Insolvenz|Bankruptcy|Quiebra|Faillite|Fallimento|Falência ; Konkurs ~ Insolvency ; Pleite ~ Bankrupt ; Bankrott ; es:Bancarrota ; es:Insolvencia ; fr:Banqueroute ; it:Bancarotta ; pt:Bancarrota ; pt:Insolvência ; fr:Dépôt de bilan ; es:Concurso de acreedores
+Nur ein einziger Anbieter auf dem Markt|Only one seller in the whole market|Un único vendedor en todo el mercado|Un seul vendeur sur le marché|Un solo venditore sul mercato|Um único vendedor no mercado == Monopol|Monopoly|Monopolio|Monopole|Monopolio|Monopólio ; Monopolist
+Firmen sprechen heimlich Preise ab|Companies secretly agree on prices|Empresas que pactan precios en secreto|Des entreprises s’entendent sur les prix|Aziende che si accordano sui prezzi|Empresas que combinam preços em segredo == Kartell|Cartel|Cártel|Cartel|Cartello|Cartel ; Preisabsprache ~ Price fixing ; es:Cartel ; fr:Entente
+Anteil am Gewinn, den Aktionäre bekommen|Share of profits paid to shareholders|Parte del beneficio para los accionistas|Part du bénéfice versée aux actionnaires|Parte dell’utile per gli azionisti|Parte do lucro paga aos acionistas == Dividende|Dividend|Dividendo|Dividende|Dividendo|Dividendo ; Dividenden ~ Dividends ; es:Dividendos ; fr:Dividendes ; it:Dividendi ; pt:Dividendos
+Wert aller Waren und Dienste eines Landes pro Jahr|Value of all a country makes in a year|Valor de los bienes y servicios de un país al año|Valeur des biens et services d’un pays en un an|Valore dei beni e servizi di un paese in un anno|Valor dos bens e serviços de um país num ano == Bruttoinlandsprodukt|Gross domestic product|Producto interior bruto|Produit intérieur brut|Prodotto interno lordo|Produto interno bruto ; BIP ~ GDP ; Bruttosozialprodukt ~ Gross national product ; es:PIB ; fr:PIB ; it:PIL ; pt:PIB ; es:Producto interno bruto ; Bruttonationaleinkommen
+Zuschuss vom Staat, etwa für Bauern|Money from the state, for farmers for example|Ayuda del Estado, por ejemplo a agricultores|Aide de l’État, par exemple aux agriculteurs|Aiuto dello Stato, per esempio agli agricoltori|Ajuda do Estado, por exemplo a agricultores == Subvention|Subsidy|Subvención|Subvention|Sovvenzione|Subsídio ; Förderung ~ Grant ; Subventionen ~ Subsidies ; es:Subsidio ; it:Sussidio ; pt:Subvenção ; it:Contributo ; es:Ayuda
+Digitales Geld ohne Bank, etwa Bitcoin|Digital money without banks, such as Bitcoin|Dinero digital sin bancos, como el bitcóin|Argent numérique sans banque, comme le bitcoin|Denaro digitale senza banche, come il bitcoin|Dinheiro digital sem bancos, como o bitcoin == Kryptowährung|Cryptocurrency|Criptomoneda|Cryptomonnaie|Criptovaluta|Criptomoeda ; Krypto ~ Crypto ; es:Criptomonedas ; fr:Crypto ; it:Criptovalute ; pt:Criptomoedas ; Kryptowährungen ; it:Criptomoneta ; pt:Cripto ; es:Cripto
+Firma geht zum ersten Mal an die Aktienmärkte|A company sells its shares to the public for the first time|Una empresa vende acciones por primera vez|Une entreprise vend ses actions pour la première fois|Un’azienda vende azioni al pubblico per la prima volta|Uma empresa vende ações ao público pela primeira vez == Börsengang|IPO|Salida a bolsa|Introduction en Bourse|Quotazione in Borsa|Abertura de capital ; IPO ~ Initial public offering ; ~ Flotation ; es:OPV ; es:OPI ; fr:Entrée en Bourse ; fr:IPO ; it:IPO ; pt:IPO ; pt:Entrada na bolsa ; ~ Going public
+
+T law-terms | Recht und Gericht: Was ist gemeint?|Law and court: what is it?|Ley y tribunales: ¿qué es?|Droit et justice : de quoi s’agit-il ?|Legge e tribunale: che cos’è?|Lei e tribunal: o que é?
+Beweis, dass man zur Tatzeit woanders war|Proof you were elsewhere at the time of the crime|Prueba de que estabas en otro lugar|Preuve qu’on était ailleurs au moment du crime|Prova che si era altrove al momento del delitto|Prova de que você estava em outro lugar == Alibi|Alibi|Coartada|Alibi|Alibi|Álibi
+Geld, damit man bis zum Prozess freikommt|Money paid to be free until the trial|Dinero para quedar libre hasta el juicio|Argent versé pour être libre jusqu’au procès|Denaro per restare liberi fino al processo|Dinheiro para ficar livre até o julgamento == Kaution|Bail|Fianza|Caution|Cauzione|Fiança
+Hat die Tat gesehen und sagt vor Gericht aus|Saw the crime and speaks in court|Vio el delito y declara en el juicio|A vu les faits et parle au procès|Ha visto il fatto e parla in tribunale|Viu o crime e fala no tribunal == Zeuge|Witness|Testigo|Témoin|Testimone|Testemunha ; Zeugin ~ Eyewitness ; Augenzeuge ; es:Testigo ocular ; fr:Témoin oculaire
+Zwölf Laien, die über Schuld entscheiden|Twelve ordinary people who decide guilt|Doce ciudadanos que deciden la culpa|Des citoyens qui jugent la culpabilité|Cittadini comuni che decidono la colpa|Cidadãos comuns que decidem a culpa == Geschworene|Jury|Jurado|Jury|Giuria|Júri ; Jury ~ Jurors ; Schöffen ~ The jury ; Geschworenengericht ; Laienrichter ; es:Jurado popular ; fr:Jurés ; it:Giuria popolare ; pt:Jurados
+Lüge vor Gericht unter Eid|Lying in court under oath|Mentir en un juicio bajo juramento|Mentir au tribunal sous serment|Mentire in tribunale sotto giuramento|Mentir no tribunal sob juramento == Meineid|Perjury|Perjurio|Parjure|Falsa testimonianza|Perjúrio ; Falschaussage ~ False testimony ; es:Falso testimonio ; fr:Faux témoignage ; fr:Faux serment ; it:Spergiuro ; pt:Falso testemunho
+Regelt schriftlich, wer nach dem Tod was bekommt|Your last wishes on paper|Última voluntad por escrito|Dernières volontés par écrit|Ultime volontà per iscritto|Última vontade por escrito == Testament|Will|Testamento|Testament|Testamento|Testamento ; ~ Last will ; ~ Testament ; Letzter Wille
+Darum darf man einen Angreifer schlagen, ohne Strafe|Lets you hit an attacker without being punished|Permite golpear a quien te ataca, sin castigo|Permet de frapper un agresseur sans être puni|Permette di colpire chi ti aggredisce, senza pena|Permite bater em quem te ataca, sem punição == Notwehr|Self-defence|Legítima defensa|Légitime défense|Legittima difesa|Legítima defesa ; ~ Self defence ; ~ Self-defense ; Selbstverteidigung ; es:Defensa propia ; it:Autodifesa ; pt:Autodefesa ; Nothilfe
+Die Tat ist zu lange her, um bestraft zu werden|Too long ago to be punished|Pasó demasiado tiempo para castigarlo|Trop ancien pour être puni|È passato troppo tempo per punirlo|Faz tempo demais para ser punido == Verjährung|Statute of limitations|Prescripción|Prescription|Prescrizione|Prescrição ; Verjährt ~ Limitation ; ~ Time-barred ; es:Prescrito ; fr:Prescrit ; it:Prescritto ; pt:Prescrito ; ~ Limitation period
+Regelt nach der Scheidung, bei wem das Kind lebt|Who a child lives with after a divorce|Con quién vive el hijo tras el divorcio|Chez qui vit l’enfant après un divorce|Con chi vive il figlio dopo il divorzio|Com quem o filho fica depois do divórcio == Sorgerecht|Custody|Custodia|Garde|Affidamento|Guarda ; Obsorge ~ Child custody ; Obhut ; es:Guarda y custodia ; es:Patria potestad ; fr:Garde d’enfant ; fr:Garde de l’enfant ; it:Custodia ; pt:Custódia ; pt:Guarda dos filhos
+Schützt Lieder, Bücher und Fotos vor dem Kopieren|Protects songs, books and photos from copying|Protege canciones, libros y fotos|Protège chansons, livres et photos|Protegge canzoni, libri e foto|Protege músicas, livros e fotos == Urheberrecht|Copyright|Derechos de autor|Droit d’auteur|Diritto d’autore|Direitos autorais ; Copyright ~ Copyright law ; es:Copyright ; fr:Copyright ; it:Copyright ; pt:Copyright ; pt:Direito autoral ; es:Derecho de autor ; fr:Droits d’auteur ; it:Diritti d’autore ; pt:Direitos de autor
+Strafe wird nur bei neuem Vergehen vollstreckt|You go to prison only if you offend again|Solo vas a la cárcel si reincides|On n’est puni que si l’on recommence|Si va in carcere solo se si ripete il reato|Só vai preso quem cometer outro crime == Bewährung|Probation|Libertad condicional|Sursis|Condizionale|Liberdade condicional ; Bewährungsstrafe ~ Suspended sentence ; Bedingte Strafe ~ Parole ; Bedingt ; es:Pena suspendida ; es:Suspensión de la pena ; fr:Prison avec sursis ; it:Libertà condizionale ; it:Pena sospesa ; it:Sospensione della pena ; it:Libertà vigilata ; pt:Sursis ; pt:Pena suspensa ; pt:Condicional ; es:Condicional

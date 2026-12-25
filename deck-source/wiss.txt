@@ -1,0 +1,318 @@
+T scientist-clue | Wissenschaft: Wer ist gemeint?|Science: who is it?|Ciencia: ¿quién es?|Sciences : de qui s’agit-il ?|Scienza: di chi si tratta?|Ciência: quem é?
+Katze in der Kiste, zugleich tot und lebendig|Cat in a box, both dead and alive|Un gato en una caja, vivo y muerto a la vez|Un chat dans une boîte, à la fois mort et vivant|Un gatto nella scatola, vivo e morto insieme|Um gato na caixa, vivo e morto ao mesmo tempo == !Erwin Schrödinger ; Schrödinger ; es:Schrodinger
+Knackte im Krieg die deutsche Enigma|Cracked the German Enigma in the war|Descifró la Enigma alemana en la guerra|Déchiffra l’Enigma allemande pendant la guerre|Decifrò la macchina tedesca Enigma in guerra|Decifrou a Enigma alemã na guerra == !Alan Turing ; Turing
+Hunde sabberten beim Klang einer Glocke|Made dogs drool at the sound of a bell|Hizo salivar a perros con una campana|Fit saliver des chiens au son d’une cloche|Fece salivare i cani al suono di una campana|Fez cães salivarem ao som de um sino == Iwan Pawlow|Ivan Pavlov|Iván Pávlov|Ivan Pavlov|Ivan Pavlov|Ivan Pavlov ; Pawlow ~ Pavlov ; es:Pávlov
+„Vater der Atombombe“, Kinofilm 2023|“Father of the atomic bomb”, 2023 film|«Padre de la bomba atómica», película de 2023|« Père de la bombe atomique », film de 2023|«Padre della bomba atomica», film del 2023|“Pai da bomba atômica”, filme de 2023 == !J. Robert Oppenheimer ; Oppenheimer ; Robert Oppenheimer
+Serbischer Erfinder, nach ihm heißt eine Automarke|Serbian inventor with a car brand named after him|Inventor serbio que da nombre a una marca de coches|Inventeur serbe qui a donné son nom à une voiture|Inventore serbo che dà il nome a un’auto|Inventor sérvio que dá nome a uma marca de carros == !Nikola Tesla ; Tesla
+Formulierte die Unschärferelation|Formulated the uncertainty principle|Formuló el principio de incertidumbre|Formula le principe d’incertitude|Formulò il principio di indeterminazione|Formulou o princípio da incerteza == !Werner Heisenberg ; Heisenberg
+Nobelpreise in Physik und in Chemie|Nobel Prizes in both physics and chemistry|Premios Nobel de Física y de Química|Prix Nobel de physique et de chimie|Premi Nobel per la fisica e per la chimica|Prêmios Nobel de Física e de Química == Marie Curie
+Forschte bis zu ihrem Tod bei Gorillas in Ruanda|Lived with gorillas in Rwanda until her death|Vivió con gorilas en Ruanda hasta su muerte|Vécut avec les gorilles au Rwanda jusqu’à sa mort|Visse con i gorilla in Ruanda fino alla morte|Viveu com gorilas em Ruanda até morrer == !Dian Fossey ; Fossey
+Drei Gesetze der Planetenbahnen|Three laws of planetary motion|Tres leyes del movimiento planetario|Trois lois du mouvement des planètes|Tre leggi del moto dei pianeti|Três leis do movimento planetário == Johannes Kepler
+Nach ihm heißen ein Pinguin und ein Meeresstrom|A penguin and an ocean current bear his name|Un pingüino y una corriente marina llevan su nombre|Un manchot et un courant marin portent son nom|Un pinguino e una corrente marina portano il suo nome|Um pinguim e uma corrente marinha têm seu nome == !Alexander von Humboldt ; Humboldt
+Ihr Röntgenbild zeigte den Weg zur DNA-Doppelhelix|Her X-ray image led to the DNA double helix|Su imagen de rayos X llevó a la doble hélice del ADN|Son cliché aux rayons X mena à la double hélice de l’ADN|La sua immagine ai raggi X portò alla doppia elica|Sua imagem de raios X levou à dupla hélice do DNA == !Rosalind Franklin ; Franklin
+
+T invention-clue | Welche Erfindung ist gemeint?|Which invention is it?|¿Qué invento es?|De quelle invention s’agit-il ?|Di quale invenzione si tratta?|Que invenção é?
+Damit rettete Otis die Fahrgäste, als das Seil riss|Otis made it safe even if the cable snapped|Otis lo hizo seguro aunque se rompiera el cable|Otis l’a rendu sûr même si le câble cède|Otis lo rese sicuro anche se il cavo si spezza|Otis o tornou seguro mesmo se o cabo se rompesse == Aufzug|Lift|Ascensor|Ascenseur|Ascensore|Elevador ; Fahrstuhl ~ Elevator ; Lift
+Zeigt nach Norden, kam aus China|Points north, came from China|Señala el norte, vino de China|Indique le nord, venue de Chine|Indica il nord, arrivò dalla Cina|Aponta para o norte, veio da China == Kompass|Compass|Brújula|Boussole|Bussola|Bússola
+Sechs Punkte, mit den Fingern gelesen|Six dots read with the fingertips|Seis puntos que se leen con los dedos|Six points lus du bout des doigts|Sei punti letti con le dita|Seis pontos lidos com os dedos == Blindenschrift|Braille|Braille|Braille|Braille|Braille ; Brailleschrift ; Braille
+Hält Getränke dank Vakuum stundenlang heiß|Keeps drinks hot for hours thanks to a vacuum|Mantiene bebidas calientes gracias al vacío|Garde les boissons chaudes grâce au vide|Tiene calde le bevande grazie al vuoto|Mantém bebidas quentes graças ao vácuo == Thermoskanne|Thermos flask|Termo|Thermos|Thermos|Garrafa térmica ; Thermosflasche ~ Thermos ; Isolierkanne ~ Vacuum flask
+Zwei Zahnreihen und ein Schieber an der Hose|Two rows of teeth and a slider on your trousers|Dos filas de dientes y un cursor en el pantalón|Deux rangées de dents et un curseur au pantalon|Due file di denti e un cursore sui pantaloni|Duas fileiras de dentes e um cursor na calça == Reißverschluss|Zip|Cremallera|Fermeture éclair|Cerniera lampo|Zíper ; ~ Zipper ; es:Cierre ; fr:Fermeture à glissière ; it:Zip ; it:Lampo ; it:Cerniera ; pt:Fecho-ecler
+Lässt sanft zur Erde schweben, schon Leonardo zeichnete einen|Lets you float to earth, already sketched by Leonardo|Baja suavemente, ya lo dibujó Leonardo|Fait descendre en douceur, déjà dessiné par Léonard|Fa scendere dolcemente, già disegnato da Leonardo|Faz descer suavemente, já desenhado por Leonardo == Fallschirm|Parachute|Paracaídas|Parachute|Paracadute|Paraquedas
+Beschichtung, an der kein Ei kleben bleibt|Coating that no egg sticks to|Recubrimiento al que no se pega el huevo|Revêtement auquel l’œuf n’attache pas|Rivestimento a cui l’uovo non si attacca|Revestimento em que o ovo não gruda == Teflon|Teflon|Teflón|Téflon|Teflon|Teflon ; PTFE ; Antihaftbeschichtung ~ Non-stick coating
+Schwarz-weiße Streifen an der Kasse|Black-and-white stripes at the checkout|Rayas negras y blancas en la caja|Rayures noires et blanches à la caisse|Strisce bianche e nere alla cassa|Listras pretas e brancas no caixa == Strichcode|Barcode|Código de barras|Code-barres|Codice a barre|Código de barras ; Barcode ; EAN-Code
+Zwei Linsen auf der Nase|Two lenses on your nose|Dos lentes sobre la nariz|Deux verres sur le nez|Due lenti sul naso|Duas lentes sobre o nariz == Brille|Glasses|Gafas|Lunettes|Occhiali|Óculos ; ~ Spectacles ; es:Anteojos
+Behälter aus Metall, der Öffner kam erst Jahrzehnte später|Metal container whose opener came decades later|Envase de metal cuyo abridor llegó décadas después|Récipient en métal, son ouvreur vint bien plus tard|Contenitore di metallo, l’apriscatole arrivò decenni dopo|Recipiente de metal cujo abridor veio décadas depois == Konservendose|Tin can|Lata de conservas|Boîte de conserve|Scatoletta|Lata de conserva ; Dose ~ Can ; Konserve ~ Tin ; es:Lata ; it:Lattina ; it:Barattolo ; pt:Lata ; fr:Conserve
+Zündet durch Reiben, in kleiner Schachtel|Lights when struck, sold in small boxes|Se enciende al frotarla, viene en cajitas|Prend feu en frottant, vendue en petites boîtes|Si accende sfregandolo, in scatoline|Acende ao ser riscado, vem em caixinhas == Streichholz|Match|Cerilla|Allumette|Fiammifero|Fósforo ; Zündholz ~ Matches ; Streichhölzer ; es:Fósforo ; fr:Allumettes ; it:Fiammiferi
+
+T physics-terms | Physik: Welcher Begriff ist gemeint?|Physics: which term is it?|Física: ¿qué término es?|Physique : de quel terme s’agit-il ?|Fisica: di quale termine si tratta?|Física: que termo é?
+Lässt den Apfel vom Baum fallen|Makes the apple fall from the tree|Hace caer la manzana del árbol|Fait tomber la pomme de l’arbre|Fa cadere la mela dall’albero|Faz a maçã cair da árvore == Schwerkraft|Gravity|Gravedad|Gravité|Gravità|Gravidade ; Gravitation ~ Gravitation ; Erdanziehung ; fr:Pesanteur ; fr:Gravitation ; es:Gravitación
+Bremst den Schlitten auf dem Asphalt|Stops a sledge sliding on asphalt|Frena el trineo sobre el asfalto|Freine la luge sur le bitume|Frena la slitta sull’asfalto|Freia o trenó no asfalto == Reibung|Friction|Rozamiento|Frottement|Attrito|Atrito ; es:Fricción ; fr:Friction ; pt:Fricção
+Der Schall kommt vom Berg zurück|Sound bouncing back from the mountain|El sonido vuelve de la montaña|Le son revient de la montagne|Il suono torna dalla montagna|O som volta da montanha == Echo|Echo|Eco|Écho|Eco|Eco ; Widerhall
+Gasförmiges wird flüssig, z. B. am Badspiegel|Gas turns liquid, as on a bathroom mirror|El gas se hace líquido, como en el espejo del baño|Un gaz devient liquide, comme sur le miroir|Il gas diventa liquido, come sullo specchio|O gás vira líquido, como no espelho do banheiro == Kondensation|Condensation|Condensación|Condensation|Condensazione|Condensação ; Kondensieren
+Fest wird direkt gasförmig|Solid turns straight into gas|De sólido a gas directamente|Du solide directement au gaz|Dal solido direttamente al gas|Do sólido direto para o gás == Sublimation|Sublimation|Sublimación|Sublimation|Sublimazione|Sublimação ; Sublimieren
+Die Sirene klingt beim Vorbeifahren plötzlich tiefer|A siren drops in pitch as it passes|La sirena suena más grave al pasar|La sirène devient plus grave en passant|La sirena si fa più grave quando passa|A sirene fica mais grave ao passar == Dopplereffekt|Doppler effect|Efecto Doppler|Effet Doppler|Effetto Doppler|Efeito Doppler ; Doppler
+Licht wird beim Eintritt ins Wasser abgelenkt|Light bends when it enters water|La luz se desvía al entrar en el agua|La lumière dévie en entrant dans l’eau|La luce devia entrando in acqua|A luz se desvia ao entrar na água == Brechung|Refraction|Refracción|Réfraction|Rifrazione|Refração ; Lichtbrechung ; Refraktion
+Widerstand gegen Bewegungsänderung|Resistance to a change of motion|Resistencia a cambiar el movimiento|Résistance au changement de mouvement|Resistenza al cambiamento di moto|Resistência à mudança de movimento == Trägheit|Inertia|Inercia|Inertie|Inerzia|Inércia ; Massenträgheit
+Masse geteilt durch Volumen|Mass divided by volume|Masa dividida entre volumen|Masse divisée par le volume|Massa diviso volume|Massa dividida pelo volume == Dichte|Density|Densidad|Densité|Densità|Densidade ; fr:Masse volumique
+Masse mal Beschleunigung|Mass times acceleration|Masa por aceleración|Masse fois accélération|Massa per accelerazione|Massa vezes aceleração == Kraft|Force|Fuerza|Force|Forza|Força
+Ort ohne jede Materie|Space without any matter|Espacio sin materia|Espace sans matière|Spazio senza materia|Espaço sem matéria == Vakuum|Vacuum|Vacío|Vide|Vuoto|Vácuo ; Leere
+
+T gases | Welches Gas ist gemeint?|Which gas is it?|¿Qué gas es?|De quel gaz s’agit-il ?|Di quale gas si tratta?|Que gás é?
+Lässt Ballons steigen und Stimmen piepsen|Makes balloons rise and voices squeak|Eleva globos y agudiza la voz|Fait monter les ballons et la voix|Fa salire i palloncini e la voce|Faz balões subirem e a voz afinar == Helium
+Sprudelt im Mineralwasser|Fizzes in mineral water|Burbujea en el agua mineral|Pétille dans l’eau minérale|Frizza nell’acqua minerale|Borbulha na água com gás == Kohlendioxid|Carbon dioxide|Dióxido de carbono|Dioxyde de carbone|Anidride carbonica|Dióxido de carbono ; CO2 ; Kohlenstoffdioxid ; Kohlensäure ; es:Anhídrido carbónico ; fr:Gaz carbonique ; it:Diossido di carbonio ; pt:Gás carbônico
+Zahnärzte betäuben damit, es macht heiter|Dentists use it and it makes you giggle|Lo usan los dentistas y pone de buen humor|Utilisé chez le dentiste, il fait rire|Lo usano i dentisti e fa ridere|Usado por dentistas, faz rir == Lachgas|Laughing gas|Gas de la risa|Gaz hilarant|Gas esilarante|Gás hilariante ; Distickstoffmonoxid ~ Nitrous oxide ; es:Óxido nitroso ; fr:Protoxyde d’azote ; it:Protossido di azoto ; pt:Óxido nitroso
+Schützt uns in 25 km Höhe vor UV-Strahlung|Shields us from UV rays 25 km up|Nos protege de los rayos UV a 25 km de altura|Nous protège des UV à 25 km d’altitude|Ci protegge dai raggi UV a 25 km di quota|Protege-nos dos raios UV a 25 km de altura == Ozon|Ozone|Ozono|Ozone|Ozono|Ozônio ; pt:Ozono
+Kühe rülpsen es, Klimagas|Cows burp it, harming the climate|Lo eructan las vacas y daña el clima|Les vaches le rotent, mauvais pour le climat|Lo ruttano le mucche, nuoce al clima|As vacas o arrotam e ele prejudica o clima == Methan|Methane|Metano|Méthane|Metano|Metano
+Macht 78 Prozent der Luft aus|Makes up 78 per cent of the air|Forma el 78 % del aire|Constitue 78 % de l’air|Costituisce il 78% dell’aria|Forma 78% do ar == Nitrogen
+Füllte das Luftschiff „Hindenburg“|Filled the airship “Hindenburg”|Llenaba el zepelín «Hindenburg»|Remplissait le dirigeable « Hindenburg »|Riempiva il dirigibile «Hindenburg»|Enchia o dirigível “Hindenburg” == Hydrogen
+Geruchlos und tödlich, entsteht bei schlechter Verbrennung|Odourless and deadly, from poor combustion|Inodoro y mortal, por mala combustión|Inodore et mortel, dû à une mauvaise combustion|Inodore e letale, da cattiva combustione|Inodoro e mortal, por má combustão == Kohlenmonoxid|Carbon monoxide|Monóxido de carbono|Monoxyde de carbone|Monossido di carbonio|Monóxido de carbono ; CO ; Kohlenstoffmonoxid
+Stechender Geruch, in Dünger und Haarfarbe|Pungent smell, in fertiliser and hair dye|Olor penetrante, en abonos y tintes|Odeur piquante, dans engrais et colorations|Odore pungente, in concimi e tinte per capelli|Cheiro forte, em adubos e tinturas == Ammoniak|Ammonia|Amoníaco|Ammoniac|Ammoniaca|Amônia ; fr:Ammoniaque ; pt:Amoníaco
+Riecht nach faulen Eiern|Smells of rotten eggs|Huele a huevos podridos|Sent l’œuf pourri|Puzza di uova marce|Cheira a ovo podre == Schwefelwasserstoff|Hydrogen sulphide|Sulfuro de hidrógeno|Sulfure d’hydrogène|Acido solfidrico|Sulfeto de hidrogênio ; H2S ; ~ Hydrogen sulfide ; es:Ácido sulfhídrico ; fr:Hydrogène sulfuré ; it:Solfuro di idrogeno ; pt:Gás sulfídrico
+Aus Gasflaschen beim Grillen und Campen|In bottles for barbecues and camping|En bombonas para barbacoa y camping|En bouteille pour le barbecue et le camping|In bombole per barbecue e campeggio|Em botijões para churrasco e camping == Propan|Propane|Propano|Propane|Propano|Propano ; Butan ~ Butane ; es:Butano ; it:Butano ; pt:Butano ; ~ LPG
+
+T lab-tools | Labor und Werkstatt: Welches Gerät ist gemeint?|Lab and workshop: which tool is it?|Laboratorio y taller: ¿qué aparato es?|Labo et atelier : de quel outil s’agit-il ?|Laboratorio e officina: quale strumento è?|Laboratório e oficina: que aparelho é?
+Macht Bakterien sichtbar|Makes bacteria visible|Permite ver las bacterias|Rend les bactéries visibles|Rende visibili i batteri|Torna as bactérias visíveis == Mikroskop|Microscope|Microscopio|Microscope|Microscopio|Microscópio
+Holt ferne Sterne näher heran|Brings distant stars closer|Acerca las estrellas lejanas|Rapproche les étoiles lointaines|Avvicina le stelle lontane|Aproxima estrelas distantes == Teleskop|Telescope|Telescopio|Télescope|Telescopio|Telescópio ; Fernrohr ; fr:Lunette
+Flache Glasschale zum Züchten von Keimen|Shallow glass dish for growing germs|Plato de vidrio para cultivar gérmenes|Coupelle en verre pour cultiver des germes|Piattino di vetro per coltivare germi|Pratinho de vidro para cultivar germes == Petrischale|Petri dish|Placa de Petri|Boîte de Petri|Piastra di Petri|Placa de Petri
+Gasflamme im Chemieunterricht|Gas flame in chemistry class|Llama de gas en clase de Química|Flamme à gaz en cours de chimie|Fiamma a gas nell’ora di chimica|Chama de gás na aula de química == Bunsenbrenner|Bunsen burner|Mechero Bunsen|Bec Bunsen|Becco Bunsen|Bico de Bunsen
+Schmales Röhrchen, unten rund, steht im Gestell|Slim glass with a round bottom, stands in a rack|Vidrio fino de fondo redondo, va en una gradilla|Verre étroit à fond rond, rangé sur un support|Vetro sottile dal fondo tondo, sta in un supporto|Vidro fino de fundo redondo, fica num suporte == Reagenzglas|Test tube|Tubo de ensayo|Tube à essai|Provetta|Tubo de ensaio ; fr:Éprouvette ; es:Probeta ; pt:Proveta
+Dreht Proben so schnell, dass sie sich trennen|Spins samples so fast that they separate|Gira las muestras hasta separarlas|Fait tourner les échantillons pour les séparer|Fa girare i campioni fino a separarli|Gira amostras até se separarem == Zentrifuge|Centrifuge|Centrifugadora|Centrifugeuse|Centrifuga|Centrífuga
+Zieht Tropfen auf und gibt sie genau ab|Sucks up drops and releases them precisely|Aspira gotas y las suelta con precisión|Aspire des gouttes et les libère avec précision|Aspira gocce e le rilascia con precisione|Aspira gotas e as solta com precisão == Pipette|Pipette|Pipeta|Pipette|Pipetta|Pipeta
+Prüft mit einer Luftblase, ob das Regal gerade hängt|An air bubble shows whether the shelf is straight|Una burbuja muestra si el estante está recto|Indique si l’étagère est bien droite|Una bolla mostra se la mensola è dritta|Uma bolha mostra se a prateleira está reta == Wasserwaage|Spirit level|Nivel|Niveau à bulle|Livella|Nível ; ~ Level ; es:Nivel de burbuja ; fr:Niveau ; pt:Nível de bolha ; it:Livella a bolla
+Verbindet Metallteile durch flüssiges Zinn|Joins metal parts with molten tin|Une piezas con estaño fundido|Assemble des pièces avec de l’étain fondu|Unisce i metalli con lo stagno fuso|Une peças com estanho derretido == Lötkolben|Soldering iron|Soldador|Fer à souder|Saldatore|Ferro de solda ; Lötgerät
+Führt Flüssigkeit durch einen engen Hals|Guides liquid through a narrow neck|Guía el líquido por un cuello estrecho|Guide un liquide dans un goulot étroit|Guida i liquidi in un collo stretto|Conduz líquidos por um gargalo estreito == Trichter|Funnel|Embudo|Entonnoir|Imbuto|Funil
+Bündelt Licht zu einem extrem geraden Strahl|Focuses light into a perfectly straight beam|Concentra la luz en un rayo recto|Concentre la lumière en un faisceau droit|Concentra la luce in un raggio diritto|Concentra a luz em um feixe reto == Laser|Laser|Láser|Laser|Laser|Laser ; Laserpointer ~ Laser pointer
+
+T scientist-country | Aus welchem Land stammt die Person der Wissenschaft?|Which country was the scientist from?|¿De qué país era la figura de la ciencia?|De quel pays venait ce ou cette scientifique ?|Da quale paese veniva lo scienziato?|De que país era a figura da ciência?
+Isaac Newton == England ; Großbritannien ~ United Kingdom ; ~ Great Britain ; es:Reino Unido ; fr:Royaume-Uni ; it:Regno Unito ; pt:Reino Unido
+Niels Bohr == Denmark
+Galileo Galilei == Italy
+Louis Pasteur == France
+Dmitri Mendelejew|Dmitri Mendeleev|Dmitri Mendeléyev|Dmitri Mendeleïev|Dmitrij Mendeleev|Dmitri Mendeleiev == Russia
+Carl von Linné|Carl Linnaeus|Carlos Linneo|Carl von Linné|Linneo|Lineu == Sweden
+Archimedes|Archimedes|Arquímedes|Archimède|Archimede|Arquimedes == Greece ; Sizilien ~ Sicily
+Nikolaus Kopernikus|Nicolaus Copernicus|Nicolás Copérnico|Nicolas Copernic|Niccolò Copernico|Nicolau Copérnico == Poland
+Christiaan Huygens == Netherlands
+Ernest Rutherford == New Zealand
+Thomas Edison == USA
+
+T inventions-country | In welchem heutigen Land wurde es erfunden?|In which present-day country was it invented?|¿En qué país actual se inventó?|Dans quel pays actuel a-t-il été inventé ?|In quale paese attuale fu inventato?|Em que país atual foi inventado?
+Papier|Paper|Papel|Papier|Carta|Papel == China
+Buchdruck mit beweglichen Metalllettern in Europa|Movable metal type printing in Europe|Imprenta de tipos móviles en Europa|Imprimerie à caractères mobiles en Europe|Stampa a caratteri mobili in Europa|Imprensa de tipos móveis na Europa == Germany
+Dreipunkt-Sicherheitsgurt (1959)|Three-point seat belt (1959)|Cinturón de seguridad de tres puntos (1959)|Ceinture de sécurité à trois points (1959)|Cintura di sicurezza a tre punti (1959)|Cinto de segurança de três pontos (1959) == Sweden
+Zauberwürfel|Rubik’s Cube|Cubo de Rubik|Rubik’s Cube|Cubo di Rubik|Cubo mágico == Hungary
+Blindenschrift|Braille|Braille|Braille|Braille|Braille == France
+Fernrohr (Patentantrag 1608)|Telescope (patent application, 1608)|Telescopio (patente de 1608)|Télescope (brevet de 1608)|Telescopio (brevetto del 1608)|Telescópio (patente de 1608) == Netherlands
+Karaoke-Maschine|Karaoke machine|Máquina de karaoke|Machine à karaoké|Macchina per il karaoke|Máquina de karaokê == Japan
+World Wide Web == Switzerland
+Insulin als Medikament (1921)|Insulin as a medicine (1921)|Insulina como fármaco (1921)|Insuline comme médicament (1921)|Insulina come farmaco (1921)|Insulina como remédio (1921) == Canada
+Volta-Batterie|Voltaic battery|Pila de Volta|Pile de Volta|Pila di Volta|Pilha de Volta == Italy
+Penicillin|Penicillin|Penicilina|Pénicilline|Penicillina|Penicilina == England ; Großbritannien ~ United Kingdom ; ~ Great Britain ; es:Reino Unido ; fr:Royaume-Uni ; it:Regno Unito ; pt:Reino Unido
+
+T ores h | Welches chemische Element gewinnt man daraus vor allem?|Which chemical element is mainly obtained from it?|¿Qué elemento químico se obtiene sobre todo de ahí?|Quel élément chimique en extrait-on surtout ?|Quale elemento chimico se ne ricava soprattutto?|Que elemento químico se obtém sobretudo disso?
+Bauxit|Bauxite|Bauxita|Bauxite|Bauxite|Bauxita == Aluminium
+Hämatit|Haematite|Hematita|Hématite|Ematite|Hematita == Iron
+Zinnober|Cinnabar|Cinabrio|Cinabre|Cinabro|Cinábrio == Quecksilber|Mercury|Mercurio|Mercure|Mercurio|Mercúrio
+Pechblende|Pitchblende|Pechblenda|Pechblende|Pechblenda|Pechblenda == Uranium
+Malachit|Malachite|Malaquita|Malachite|Malachite|Malaquita == Copper
+Galenit|Galena|Galena|Galène|Galena|Galena == Lead
+Kassiterit|Cassiterite|Casiterita|Cassitérite|Cassiterite|Cassiterita == Tin
+Quarzsand|Quartz sand|Arena de cuarzo|Sable de quartz|Sabbia di quarzo|Areia de quartzo == Silicon
+Rutil|Rutile|Rutilo|Rutile|Rutilo|Rutilo == Titanium
+Graphit|Graphite|Grafito|Graphite|Grafite|Grafite == Carbon
+Coltan|Coltan|Coltán|Coltan|Coltan|Coltan == Tantal|Tantalum|Tantalio|Tantale|Tantalio|Tântalo ; Niob ~ Niobium ; es:Niobio ; it:Niobio ; pt:Nióbio
+
+F conductors | Leitet es elektrischen Strom gut?|Does it conduct electricity well?|¿Conduce bien la electricidad?|Conduit-il bien l’électricité ?|Conduce bene l’elettricità?|Conduz bem a eletricidade?
+Copper == +
+Silver == +
+Aluminium == +
+Bleistiftmine (Graphit)|Pencil lead (graphite)|Mina de lápiz (grafito)|Mine de crayon (graphite)|Mina di matita (grafite)|Grafite de lápis == +
+Meerwasser|Seawater|Agua de mar|Eau de mer|Acqua di mare|Água do mar == +
+Gold == +
+Diamond == -
+Destilliertes Wasser|Distilled water|Agua destilada|Eau distillée|Acqua distillata|Água destilada == -
+Gummi|Rubber|Goma|Caoutchouc|Gomma|Borracha == -
+Glas|Glass|Vidrio|Verre|Vetro|Vidro == -
+Porzellan|Porcelain|Porcelana|Porcelaine|Porcellana|Porcelana == -
+
+F alloys | Ist es eine Legierung (Metallmischung)?|Is it an alloy (a mixture of metals)?|¿Es una aleación (mezcla de metales)?|Est-ce un alliage (mélange de métaux) ?|È una lega (miscela di metalli)?|É uma liga (mistura de metais)?
+Bronze == + ## Kupfer und Zinn|copper and tin|cobre y estaño|cuivre et étain|rame e stagno|cobre e estanho
+Messing|Brass|Latón|Laiton|Ottone|Latão == + ## Kupfer und Zink|copper and zinc|cobre y zinc|cuivre et zinc|rame e zinco|cobre e zinco
+Steel == + ## Eisen und Kohlenstoff|iron and carbon|hierro y carbono|fer et carbone|ferro e carbonio|ferro e carbono
+Amalgam|Amalgam|Amalgama|Amalgame|Amalgama|Amálgama == + ## mit Quecksilber|with mercury|con mercurio|avec du mercure|con mercurio|com mercúrio
+Weißgold|White gold|Oro blanco|Or blanc|Oro bianco|Ouro branco == +
+Nitinol == + ## Nickel und Titan|nickel and titanium|níquel y titanio|nickel et titane|nichel e titanio|níquel e titânio
+Copper == -
+Zinc == -
+Titanium == -
+Platinum == -
+Nickel == -
+
+F acids | Ist es sauer (pH-Wert unter 7)?|Is it acidic (pH below 7)?|¿Es ácido (pH inferior a 7)?|Est-ce acide (pH inférieur à 7) ?|È acido (pH inferiore a 7)?|É ácido (pH abaixo de 7)?
+Coffee == + ## pH 5
+!Cola == + ## pH 2,5
+Tomatensaft|Tomato juice|Zumo de tomate|Jus de tomate|Succo di pomodoro|Suco de tomate == + ## pH 4
+Wine == + ## pH 3,5
+Natürlicher Regen|Natural rain|Lluvia natural|Pluie naturelle|Pioggia naturale|Chuva natural == + ## pH 5,6
+Honey == + ## pH 4
+Seife|Soap|Jabón|Savon|Sapone|Sabão == - ## pH 9–10
+Blut|Blood|Sangre|Sang|Sangue|Sangue == - ## pH 7,4
+Meerwasser|Seawater|Agua de mar|Eau de mer|Acqua di mare|Água do mar == - ## pH 8
+Eiklar (roh)|Egg white (raw)|Clara de huevo (cruda)|Blanc d’œuf (cru)|Albume (crudo)|Clara de ovo (crua) == - ## pH 8–9
+Backnatron in Wasser|Baking soda in water|Bicarbonato en agua|Bicarbonate dans l’eau|Bicarbonato in acqua|Bicarbonato em água == - ## pH 8
+
+F si-base h | Ist es eine der sieben SI-Basiseinheiten?|Is it one of the seven SI base units?|¿Es una de las siete unidades básicas del SI?|Est-ce l’une des sept unités de base du SI ?|È una delle sette unità di base del SI?|É uma das sete unidades básicas do SI?
+Metre == +
+Kilogramm|Kilogram|Kilogramo|Kilogramme|Chilogrammo|Quilograma == +
+Sekunde|Second|Segundo|Seconde|Secondo|Segundo == +
+Ampere == +
+Candela == + ## Lichtstärke|luminous intensity|intensidad luminosa|intensité lumineuse|intensità luminosa|intensidade luminosa
+Mol|Mole|Mol|Mole|Mole|Mol == + ## Stoffmenge|amount of substance|cantidad de sustancia|quantité de matière|quantità di sostanza|quantidade de matéria
+Volt == -
+Newton == -
+Liter|Litre|Litro|Litre|Litro|Litro == -
+Watt == -
+Grad Celsius|Degree Celsius|Grado Celsius|Degré Celsius|Grado Celsius|Grau Celsius == - ## Basiseinheit ist Kelvin|the base unit is kelvin|la unidad básica es el kelvin|l’unité de base est le kelvin|l’unità di base è il kelvin|a unidade básica é o kelvin
+
+F science-facts | Naturwissenschaft: Stimmt das?|Science: is it true?|Ciencia: ¿es verdad?|Sciences : vrai ou faux ?|Scienza: è vero?|Ciência: é verdade?
+Schall ist im Wasser schneller als in der Luft|Sound travels faster in water than in air|El sonido va más rápido en el agua que en el aire|Le son va plus vite dans l’eau que dans l’air|Il suono è più veloce in acqua che in aria|O som é mais rápido na água do que no ar == +
+Im Vakuum fallen Feder und Hammer gleich schnell|In a vacuum, a feather and a hammer fall equally fast|En el vacío, pluma y martillo caen igual de rápido|Dans le vide, plume et marteau tombent à la même vitesse|Nel vuoto piuma e martello cadono alla stessa velocità|No vácuo, pena e martelo caem na mesma velocidade == +
+Gold hat eine höhere Dichte als Blei|Gold is denser than lead|El oro es más denso que el plomo|L’or est plus dense que le plomb|L’oro è più denso del piombo|O ouro é mais denso que o chumbo == + ## 19,3 zu 11,3 g/cm³|19.3 vs 11.3 g/cm³|19,3 frente a 11,3 g/cm³|19,3 contre 11,3 g/cm³|19,3 contro 11,3 g/cm³|19,3 contra 11,3 g/cm³
+Ein Blitz ist heißer als die Sonnenoberfläche|Lightning is hotter than the Sun’s surface|Un rayo es más caliente que la superficie del Sol|La foudre est plus chaude que la surface du Soleil|Un fulmine è più caldo della superficie del Sole|O raio é mais quente que a superfície do Sol == +
+Wasser siedet auf dem Mount Everest schon bei rund 70 °C|Water boils at about 70 °C on Mount Everest|En el Everest el agua hierve a unos 70 °C|Sur l’Everest, l’eau bout à environ 70 °C|Sull’Everest l’acqua bolle a circa 70 °C|No Everest a água ferve a cerca de 70 °C == +
+Der Blitz schlägt nie zweimal am selben Ort ein|Lightning never strikes the same place twice|Un rayo nunca cae dos veces en el mismo sitio|La foudre ne frappe jamais deux fois au même endroit|Un fulmine non cade mai due volte nello stesso punto|Um raio nunca cai duas vezes no mesmo lugar == -
+Eis hat eine höhere Dichte als flüssiges Wasser|Ice is denser than liquid water|El hielo es más denso que el agua líquida|La glace est plus dense que l’eau liquide|Il ghiaccio è più denso dell’acqua liquida|O gelo é mais denso que a água líquida == - ## Eis schwimmt|ice floats|el hielo flota|la glace flotte|il ghiaccio galleggia|o gelo flutua
+Rotes Licht hat mehr Energie als blaues|Red light carries more energy than blue|La luz roja tiene más energía que la azul|La lumière rouge a plus d’énergie que la bleue|La luce rossa ha più energia di quella blu|A luz vermelha tem mais energia que a azul == -
+Im Weltall hört man Explosionen|Explosions can be heard in space|En el espacio se oyen las explosiones|Dans l’espace, on entend les explosions|Nello spazio si sentono le esplosioni|No espaço ouvem-se explosões == - ## Schall braucht ein Medium|sound needs a medium|el sonido necesita un medio|le son a besoin d’un milieu|il suono ha bisogno di un mezzo|o som precisa de um meio
+Diamanten können nicht brennen|Diamonds cannot burn|Los diamantes no pueden arder|Les diamants ne peuvent pas brûler|I diamanti non possono bruciare|Diamantes não podem queimar == - ## reiner Kohlenstoff|pure carbon|carbono puro|du carbone pur|carbonio puro|carbono puro
+Atome bestehen überwiegend aus leerem Raum|Atoms are mostly empty space|Los átomos son sobre todo espacio vacío|Les atomes sont surtout du vide|Gli atomi sono per lo più spazio vuoto|Os átomos são sobretudo espaço vazio == +
+
+F noble-metals e | Rostet es (bei Nässe)?|Does it rust (when wet)?|¿Se oxida con herrumbre (si se moja)?|Est-ce que ça rouille (à l’humidité) ?|Arrugginisce (se bagnato)?|Enferruja (se molhado)?
+Eisennagel|Iron nail|Clavo de hierro|Clou en fer|Chiodo di ferro|Prego de ferro == +
+Fahrradkette aus Stahl|Steel bicycle chain|Cadena de acero de bicicleta|Chaîne de vélo en acier|Catena di bici in acciaio|Corrente de aço de bicicleta == +
+Gusseiserne Pfanne|Cast-iron pan|Sartén de hierro fundido|Poêle en fonte|Padella di ghisa|Frigideira de ferro fundido == +
+Stahlwolle|Steel wool|Lana de acero|Laine d’acier|Lana d’acciaio|Palha de aço == +
+Goldring|Gold ring|Anillo de oro|Bague en or|Anello d’oro|Anel de ouro == -
+Aluminiumdose|Aluminium can|Lata de aluminio|Canette en aluminium|Lattina di alluminio|Lata de alumínio == -
+Kupferrohr|Copper pipe|Tubo de cobre|Tuyau en cuivre|Tubo di rame|Cano de cobre == -
+Silberlöffel|Silver spoon|Cuchara de plata|Cuillère en argent|Cucchiaio d’argento|Colher de prata == -
+Plastikflasche|Plastic bottle|Botella de plástico|Bouteille en plastique|Bottiglia di plastica|Garrafa plástica == -
+Messingtrompete|Brass trumpet|Trompeta de latón|Trompette en laiton|Tromba di ottone|Trompete de latão == -
+Glasscheibe|Window pane|Cristal de ventana|Vitre|Vetro di finestra|Vidro de janela == -
+
+R material-density | Ordne die Stoffe nach Dichte.|Order the materials by density.|Ordena los materiales por densidad.|Classe les matières par densité.|Ordina i materiali per densità.|Ordene os materiais pela densidade.|@low
+Styropor|Polystyrene foam|Poliestireno expandido|Polystyrène|Polistirolo|Isopor # 0,02 g/cm³|0.02 g/cm³|0,02 g/cm³|0,02 g/cm³|0,02 g/cm³|0,02 g/cm³
+Kork|Cork|Corcho|Liège|Sughero|Cortiça # 0,2 g/cm³|0.2 g/cm³|0,2 g/cm³|0,2 g/cm³|0,2 g/cm³|0,2 g/cm³
+Olive oil # 0,91 g/cm³|0.91 g/cm³|0,91 g/cm³|0,91 g/cm³|0,91 g/cm³|0,91 g/cm³
+Water # 1,0 g/cm³|1.0 g/cm³|1,0 g/cm³|1,0 g/cm³|1,0 g/cm³|1,0 g/cm³
+Honey # 1,4 g/cm³|1.4 g/cm³|1,4 g/cm³|1,4 g/cm³|1,4 g/cm³|1,4 g/cm³
+Aluminium # 2,7 g/cm³|2.7 g/cm³|2,7 g/cm³|2,7 g/cm³|2,7 g/cm³|2,7 g/cm³
+Diamond # 3,5 g/cm³|3.5 g/cm³|3,5 g/cm³|3,5 g/cm³|3,5 g/cm³|3,5 g/cm³
+Iron # 7,9 g/cm³|7.9 g/cm³|7,9 g/cm³|7,9 g/cm³|7,9 g/cm³|7,9 g/cm³
+Silver # 10,5 g/cm³|10.5 g/cm³|10,5 g/cm³|10,5 g/cm³|10,5 g/cm³|10,5 g/cm³
+Lead # 11,3 g/cm³|11.3 g/cm³|11,3 g/cm³|11,3 g/cm³|11,3 g/cm³|11,3 g/cm³
+Gold # 19,3 g/cm³|19.3 g/cm³|19,3 g/cm³|19,3 g/cm³|19,3 g/cm³|19,3 g/cm³
+
+R spectrum | Ordne die Strahlung nach Wellenlänge.|Order the radiation by wavelength.|Ordena la radiación por longitud de onda.|Classe les rayonnements par longueur d’onde.|Ordina le radiazioni per lunghezza d’onda.|Ordene a radiação pelo comprimento de onda.|@short
+Gammastrahlen|Gamma rays|Rayos gamma|Rayons gamma|Raggi gamma|Raios gama # 0,001 nm|0.001 nm|0,001 nm|0,001 nm|0,001 nm|0,001 nm
+Röntgenstrahlen|X-rays|Rayos X|Rayons X|Raggi X|Raios X # 1 nm
+UV-Strahlung|Ultraviolet|Ultravioleta|Ultraviolet|Ultravioletto|Ultravioleta # 300 nm
+Violettes Licht|Violet light|Luz violeta|Lumière violette|Luce viola|Luz violeta # 400 nm
+Blaues Licht|Blue light|Luz azul|Lumière bleue|Luce blu|Luz azul # 470 nm
+Grünes Licht|Green light|Luz verde|Lumière verte|Luce verde|Luz verde # 530 nm
+Gelbes Licht|Yellow light|Luz amarilla|Lumière jaune|Luce gialla|Luz amarela # 580 nm
+Rotes Licht|Red light|Luz roja|Lumière rouge|Luce rossa|Luz vermelha # 700 nm
+Infrarot (Wärmebild)|Infrared (thermal camera)|Infrarrojo (cámara térmica)|Infrarouge (caméra thermique)|Infrarosso (termocamera)|Infravermelho (câmera térmica) # 0,01 mm|0.01 mm|0,01 mm|0,01 mm|0,01 mm|0,01 mm
+Mikrowellen im Herd|Microwaves in the oven|Microondas del horno|Micro-ondes du four|Microonde del forno|Micro-ondas do forno # 12 cm
+UKW-Radio|FM radio waves|Radio FM|Radio FM|Radio FM|Rádio FM # 3 m
+
+R mohs h | Ordne nach Härte (Mohs-Skala).|Order by hardness (Mohs scale).|Ordena por dureza (escala de Mohs).|Classe par dureté (échelle de Mohs).|Ordina per durezza (scala di Mohs).|Ordene pela dureza (escala de Mohs).|@low
+Talk|Talc|Talco|Talc|Talco|Talco # 1
+Gips|Gypsum|Yeso|Gypse|Gesso|Gesso (mineral) # 2
+Fingernagel|Fingernail|Uña|Ongle|Unghia|Unha # 2,5|2.5|2,5|2,5|2,5|2,5
+Calcit (Kalkspat)|Calcite|Calcita|Calcite|Calcite|Calcita # 3
+Fluorit|Fluorite|Fluorita|Fluorite|Fluorite|Fluorita # 4
+Apatit|Apatite|Apatita|Apatite|Apatite|Apatita # 5
+Feldspat|Feldspar|Feldespato|Feldspath|Feldspato|Feldspato # 6
+Quarz|Quartz|Cuarzo|Quartz|Quarzo|Quartzo # 7
+Topaz # 8
+Ruby # 9
+Diamond # 10
+
+R discoveries | Ordne die Meilensteine der Wissenschaft.|Order the milestones of science.|Ordena los hitos de la ciencia.|Classe les grandes étapes de la science.|Ordina le tappe della scienza.|Ordene os marcos da ciência.|@early
+Kopernikus rückt die Sonne in die Mitte|Copernicus puts the Sun at the centre|Copérnico pone el Sol en el centro|Copernic place le Soleil au centre|Copernico mette il Sole al centro|Copérnico põe o Sol no centro # 1543
+Newtons Gravitationsgesetz|Newton’s law of gravitation|Ley de gravitación de Newton|Loi de la gravitation de Newton|Legge di gravitazione di Newton|Lei da gravitação de Newton # 1687
+Darwins „Entstehung der Arten“|Darwin’s “Origin of Species”|«El origen de las especies» de Darwin|« L’Origine des espèces » de Darwin|«L’origine delle specie» di Darwin|“A Origem das Espécies” de Darwin # 1859
+Mendelejews Periodensystem|Mendeleev’s periodic table|Tabla periódica de Mendeléyev|Tableau périodique de Mendeleïev|Tavola periodica di Mendeleev|Tabela periódica de Mendeleiev # 1869
+Entdeckung der Röntgenstrahlen|Discovery of X-rays|Descubrimiento de los rayos X|Découverte des rayons X|Scoperta dei raggi X|Descoberta dos raios X # 1895
+Spezielle Relativitätstheorie|Special relativity|Relatividad especial|Relativité restreinte|Relatività ristretta|Relatividade restrita # 1905
+Penicillin|Penicillin|Penicilina|Pénicilline|Penicillina|Penicilina # 1928
+Struktur der DNA|Structure of DNA|Estructura del ADN|Structure de l’ADN|Struttura del DNA|Estrutura do DNA # 1953
+Klonschaf Dolly|Dolly the cloned sheep|La oveja clonada Dolly|La brebis clonée Dolly|La pecora clonata Dolly|A ovelha clonada Dolly # 1996
+Nachweis des Higgs-Bosons|Higgs boson detected|Detección del bosón de Higgs|Détection du boson de Higgs|Rilevato il bosone di Higgs|Detecção do bóson de Higgs # 2012
+Erstes Foto eines Schwarzen Lochs|First image of a black hole|Primera foto de un agujero negro|Première photo d’un trou noir|Prima foto di un buco nero|Primeira foto de um buraco negro # 2019
+
+R ph-scale | Ordne nach pH-Wert.|Order by pH value.|Ordena por pH.|Classe par pH.|Ordina per pH.|Ordene pelo pH.|@low
+Batteriesäure|Battery acid|Ácido de batería|Acide de batterie|Acido per batterie|Ácido de bateria # 0
+Magensäure|Stomach acid|Ácido gástrico|Acide gastrique|Acido gastrico|Ácido gástrico # 1,5|1.5|1,5|1,5|1,5|1,5
+Zitronensaft|Lemon juice|Zumo de limón|Jus de citron|Succo di limone|Suco de limão # 2,3|2.3|2,3|2,3|2,3|2,3
+Orangensaft|Orange juice|Zumo de naranja|Jus d’orange|Succo d’arancia|Suco de laranja # 3,7|3.7|3,7|3,7|3,7|3,7
+Schwarzer Kaffee|Black coffee|Café solo|Café noir|Caffè nero|Café preto # 5
+Milk # 6,6|6.6|6,6|6,6|6,6|6,6
+Reines Wasser|Pure water|Agua pura|Eau pure|Acqua pura|Água pura # 7
+Meerwasser|Seawater|Agua de mar|Eau de mer|Acqua di mare|Água do mar # 8,1|8.1|8,1|8,1|8,1|8,1
+Seifenlauge|Soapy water|Agua jabonosa|Eau savonneuse|Acqua saponata|Água com sabão # 9,5|9.5|9,5|9,5|9,5|9,5
+Ammoniakreiniger|Ammonia cleaner|Limpiador con amoníaco|Nettoyant à l’ammoniaque|Detergente all’ammoniaca|Limpador com amônia # 11,5|11.5|11,5|11,5|11,5|11,5
+Rohrreiniger|Drain cleaner|Desatascador químico|Déboucheur chimique|Disgorgante|Desentupidor químico # 14
+
+R mammal-heart | Ordne die Tiere nach Ruhepuls.|Order the animals by resting heart rate.|Ordena los animales por pulso en reposo.|Classe les animaux par rythme cardiaque au repos.|Ordina gli animali per battito a riposo.|Ordene os animais pelo pulso em repouso.|@low
+Blue whale # 10/min
+Elephant # 30/min
+Horse # 38/min
+Mensch|Human|Ser humano|Être humain|Essere umano|Ser humano # 70/min
+Mittelgroßer Hund|Medium-sized dog|Perro mediano|Chien de taille moyenne|Cane di taglia media|Cachorro de porte médio # 95/min
+Cat # 150/min
+Kaninchen|Rabbit|Conejo|Lapin|Coniglio|Coelho # 205/min
+Chicken # 275/min
+Hamster # 400/min
+Mouse # 600/min
+Kolibri im Flug|Hummingbird in flight|Colibrí en vuelo|Colibri en vol|Colibrì in volo|Beija-flor em voo # 1.200/min|1,200/min|1200/min|1 200/min|1200/min|1200/min
+
+N science-numbers | Naturwissenschaft in Zahlen|Science in numbers|La ciencia en cifras|La science en chiffres|La scienza in numeri|A ciência em números
+Neutraler pH-Wert|Neutral pH value|pH neutro|pH neutre|pH neutro|pH neutro == 7
+Gefrierpunkt von Wasser in Fahrenheit|Freezing point of water in Fahrenheit|Punto de congelación del agua en Fahrenheit|Point de congélation de l’eau en Fahrenheit|Punto di congelamento dell’acqua in Fahrenheit|Ponto de congelamento da água em Fahrenheit == 32
+Schallgeschwindigkeit in der Luft in m/s|Speed of sound in air in m/s|Velocidad del sonido en el aire en m/s|Vitesse du son dans l’air en m/s|Velocità del suono nell’aria in m/s|Velocidade do som no ar em m/s == 343
+Lichtgeschwindigkeit in km/s (gerundet)|Speed of light in km/s (rounded)|Velocidad de la luz en km/s (redondeada)|Vitesse de la lumière en km/s (arrondie)|Velocità della luce in km/s (arrotondata)|Velocidade da luz em km/s (arredondada) == 300000
+Ordnungszahl von Kohlenstoff|Atomic number of carbon|Número atómico del carbono|Numéro atomique du carbone|Numero atomico del carbonio|Número atômico do carbono == 6
+Chromosomen in einer menschlichen Körperzelle|Chromosomes in a human body cell|Cromosomas de una célula humana|Chromosomes d’une cellule humaine|Cromosomi di una cellula umana|Cromossomos de uma célula humana == 46
+Farben des Regenbogens nach Newton|Colours of the rainbow, according to Newton|Colores del arcoíris según Newton|Couleurs de l’arc-en-ciel selon Newton|Colori dell’arcobaleno secondo Newton|Cores do arco-íris segundo Newton == 7
+Wasserstoffatome in einem Wassermolekül|Hydrogen atoms in a water molecule|Átomos de hidrógeno en una molécula de agua|Atomes d’hydrogène dans une molécule d’eau|Atomi di idrogeno in una molecola d’acqua|Átomos de hidrogênio em uma molécula de água == 2
+Basen (Buchstaben) der DNA|Bases (letters) of DNA|Bases (letras) del ADN|Bases (lettres) de l’ADN|Basi (lettere) del DNA|Bases (letras) do DNA == 4
+Nobelpreise für Marie Curie|Nobel Prizes won by Marie Curie|Premios Nobel de Marie Curie|Prix Nobel de Marie Curie|Premi Nobel di Marie Curie|Prêmios Nobel de Marie Curie == 2
+Siedepunkt von Wasser in Kelvin (gerundet)|Boiling point of water in kelvin (rounded)|Punto de ebullición del agua en kelvin (redondeado)|Point d’ébullition de l’eau en kelvins (arrondi)|Punto di ebollizione dell’acqua in kelvin (arrotondato)|Ponto de ebulição da água em kelvin (arredondado) == 373
+
+C energy-kind e | Welche Art von Energiequelle ist das?|What kind of energy source is it?|¿Qué tipo de fuente de energía es?|De quel type de source d’énergie s’agit-il ?|Che tipo di fonte di energia è?|Que tipo de fonte de energia é?
+ch: r | Erneuerbar|Renewable|Renovable|Renouvelable|Rinnovabile|Renovável ; Regenerativ
+ch: f | Fossil|Fossil fuel|Fósil|Fossile|Fossile|Fóssil ; Fossile Energie
+ch: n | Kernenergie|Nuclear energy|Nuclear|Nucléaire|Nucleare|Nuclear ; Atomkraft ; Atomenergie ; Nuklear ; Kernkraft
+Wind|Wind|Viento|Vent|Vento|Vento == r
+Kohle|Coal|Carbón|Charbon|Carbone|Carvão == f
+Erdgas|Natural gas|Gas natural|Gaz naturel|Gas naturale|Gás natural == f
+Uranium == n
+Biogas == r
+Erdwärme|Geothermal heat|Calor geotérmico|Géothermie|Calore geotermico|Calor geotérmico == r
+Torf|Peat|Turba|Tourbe|Torba|Turfa == f
+Gezeiten|Tides|Mareas|Marées|Maree|Marés == r
+Erdöl|Crude oil|Petróleo|Pétrole|Petrolio|Petróleo == f
+Plutonium == n
+Holzpellets|Wood pellets|Pellets de madera|Granulés de bois|Pellet di legno|Pellets de madeira == r
+
+R boiling h | Ordne nach dem Siedepunkt.|Order by boiling point.|Ordena por punto de ebullición.|Classe par point d’ébullition.|Ordina per punto di ebollizione.|Ordene pelo ponto de ebulição.|@low
+Helium|Helium|Helio|Hélium|Elio|Hélio # −269 °C
+Stickstoff|Nitrogen|Nitrógeno|Azote|Azoto|Nitrogênio # −196 °C
+Sauerstoff|Oxygen|Oxígeno|Oxygène|Ossigeno|Oxigênio # −183 °C
+Propan (Campinggas)|Propane (camping gas)|Propano (gas de camping)|Propane (gaz de camping)|Propano (gas da campeggio)|Propano (gás de camping) # −42 °C
+Butan (Feuerzeuggas)|Butane (lighter gas)|Butano (gas de mechero)|Butane (gaz à briquet)|Butano (gas da accendino)|Butano (gás de isqueiro) # −1 °C
+Trinkalkohol|Drinking alcohol (ethanol)|Alcohol de beber (etanol)|Alcool de boisson (éthanol)|Alcol etilico|Álcool de beber (etanol) # 78 °C
+Wasser|Water|Agua|Eau|Acqua|Água # 100 °C
+Quecksilber|Mercury (metal)|Mercurio (metal)|Mercure (métal)|Mercurio (metallo)|Mercúrio (metal) # 357 °C
+Blei|Lead|Plomo|Plomb|Piombo|Chumbo # 1.749 °C|1,749 °C|1749 °C|1 749 °C|1.749 °C|1.749 °C
+Eisen|Iron|Hierro|Fer|Ferro|Ferro # 2.862 °C|2,862 °C|2862 °C|2 862 °C|2.862 °C|2.862 °C
+Wolfram|Tungsten|Wolframio|Tungstène|Tungsteno|Tungstênio # ca. 5.900 °C|c. 5,900 °C|5900 °C|env. 5 900 °C|circa 5.900 °C|cerca de 5.900 °C
+
+C science-branch | Zu welchem Fach gehört der Begriff?|Which subject does the term belong to?|¿A qué materia pertenece el término?|À quelle matière appartient ce terme ?|A quale materia appartiene il termine?|A que matéria pertence o termo?
+ch: b | Biologie|Biology|Biología|Biologie|Biologia|Biologia
+ch: c | Chemie|Chemistry|Química|Chimie|Chimica|Química
+ch: p | Physik|Physics|Física|Physique|Fisica|Física
+ch: m | Mathematik|Mathematics|Matemáticas|Mathématiques|Matematica|Matemática
+Fotosynthese|Photosynthesis|Fotosíntesis|Photosynthèse|Fotosintesi|Fotossíntese == b
+Periodensystem|Periodic table|Tabla periódica|Tableau périodique|Tavola periodica|Tabela periódica == c
+Fliehkraft|Centrifugal force|Fuerza centrífuga|Force centrifuge|Forza centrifuga|Força centrífuga == p
+Primfaktor|Prime factor|Factor primo|Facteur premier|Fattore primo|Fator primo == m
+Mitochondrium|Mitochondrion|Mitocondria|Mitochondrie|Mitocondrio|Mitocôndria == b
+Edelgas|Noble gas|Gas noble|Gaz noble|Gas nobile|Gás nobre == c
+Hypotenuse|Hypotenuse|Hipotenusa|Hypoténuse|Ipotenusa|Hipotenusa == m
+Lichtbrechung|Refraction of light|Refracción de la luz|Réfraction de la lumière|Rifrazione della luce|Refração da luz == p
+Logarithmus|Logarithm|Logaritmo|Logarithme|Logaritmo|Logaritmo == m
+Chromosom|Chromosome|Cromosoma|Chromosome|Cromosoma|Cromossomo == b
+Elektrischer Widerstand|Electrical resistance|Resistencia eléctrica|Résistance électrique|Resistenza elettrica|Resistência elétrica == p

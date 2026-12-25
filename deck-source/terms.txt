@@ -1,0 +1,74 @@
+# words used often: de|en|es|fr|it|pt ; also accepted
+Angola|Angola|=|=|=|=
+Benin|Benin|Benín|Bénin|=|=
+Bhutan|Bhutan|Bután|Bhoutan|=|Butão
+Burundi|Burundi|=|=|=|=
+Kamerun|Cameroon|Camerún|Cameroun|Camerun|Camarões
+Kap Verde|Cape Verde|Cabo Verde|Cap-Vert|Capo Verde|Cabo Verde ; Cabo Verde
+Zentralafrikanische Republik|Central African Republic|República Centroafricana|République centrafricaine|Repubblica Centrafricana|República Centro-Africana ; Zentralafrika
+Tschad|Chad|=|Tchad|Ciad|Chade
+Demokratische Republik Kongo|DR Congo|República Democrática del Congo|République démocratique du Congo|Repubblica Democratica del Congo|República Democrática do Congo ; Kongo ~ Congo ; DR Kongo ~ Democratic Republic of the Congo ; Kongo-Kinshasa ; Zaire
+Dschibuti|Djibouti|Yibuti|=|Gibuti|Djibuti
+Eswatini|Eswatini|Esuatini|=|=|Essuatíni ; Swasiland ~ Swaziland
+Gabun|Gabon|Gabón|=|=|Gabão
+Gambia|Gambia|=|Gambie|=|Gâmbia
+Grenada|Grenada|Granada|Grenade|=|Granada
+Guinea|Guinea|=|Guinée|=|Guiné
+Kuwait|Kuwait|=|Koweït|=|=
+Kirgisistan|Kyrgyzstan|Kirguistán|Kirghizistan|Kirghizistan|Quirguistão ; Kirgistan ; Kirgisien
+Liberia|Liberia|=|Libéria|=|Libéria
+Malawi|Malawi|Malaui|=|=|=
+Mauretanien|Mauritania|=|Mauritanie|=|Mauritânia
+Nauru|Nauru|=|=|=|=
+Niger|Niger|Níger|=|=|Níger
+Samoa|Samoa|=|=|=|=
+Sierra Leone|Sierra Leone|Sierra Leona|=|=|Serra Leoa
+Slowakei|Slovakia|Eslovaquia|Slovaquie|Slovacchia|Eslováquia
+Tadschikistan|Tajikistan|Tayikistán|Tadjikistan|Tagikistan|Tajiquistão
+Tonga|Tonga|=|=|=|=
+Turkmenistan|Turkmenistan|Turkmenistán|Turkménistan|=|Turcomenistão
+Wales|Wales|Gales|Pays de Galles|Galles|País de Gales
+Neapel|Naples|Nápoles|=|Napoli|Nápoles ; Napoli
+Genua|Genoa|Génova|Gênes|Genova|Gênova ; Genova
+Sevilla|Seville|Sevilla|Séville|Siviglia|Sevilha
+Jerusalem|Jerusalem|Jerusalén|Jérusalem|Gerusalemme|Jerusalém
+Delhi|Delhi|=|=|=|Déli ; Neu-Delhi ~ New Delhi
+Danzig|Gdansk|=|=|Danzica|= ; Gdańsk ; Danzig
+Nizza|Nice|Niza|=|Nizza|=
+Innsbruck|Innsbruck|=|=|=|=
+Nashorn|Rhinoceros|Rinoceronte|Rhinocéros|Rinoceronte|Rinoceronte ; Rhino ; Breitmaulnashorn ~ White rhino
+Kamel|Camel|Camello|Chameau|Cammello|Camelo ; Dromedar ~ Dromedary ; Trampeltier ~ Bactrian camel
+Hase|Hare|Liebre|Lièvre|Lepre|Lebre ; Feldhase ~ Brown hare ; Kaninchen ~ Rabbit
+Ente|Duck|Pato|Canard|Anatra|Pato ; Stockente ~ Mallard
+Truthahn|Turkey (bird)|Pavo|Dinde|Tacchino|Peru ; Pute ~ Turkey ; Truthuhn
+Krähe|Crow|Corneja|Corneille|Cornacchia|Gralha
+Schwalbe|Swallow|Golondrina|Hirondelle|Rondine|Andorinha
+Schlange|Snake|Serpiente|Serpent|Serpente|Cobra ; es:Culebra ; pt:Serpente
+Landschildkröte|Tortoise|Tortuga de tierra|Tortue terrestre|Tartaruga di terra|Jabuti ; Schildkröte ~ Turtle ; Riesenschildkröte ~ Giant tortoise ; es:Tortuga ; fr:Tortue ; it:Tartaruga ; pt:Tartaruga
+Eidechse|Lizard|Lagarto|Lézard|Lucertola|Lagarto ; Echse
+Schnecke|Snail|Caracol|Escargot|Chiocciola|Caracol ; Slug ; it:Lumaca
+Orang-Utan|Orangutan|Orangután|Orang-outan|Orango|Orangotango
+Luchs|Lynx|Lince|=|Lince|Lince
+Lama|Llama|=|Lama|Lama|Lhama
+Taube|Pigeon|Paloma|=|Piccione|Pombo ; Dove ; it:Colomba
+Salz|Salt|Sal|Sel|Sale|Sal ; Kochsalz ~ Table salt
+Milch|Milk|Leche|Lait|Latte|Leite
+Zwiebeln|Onions|Cebollas|Oignons|Cipolle|Cebolas ; Zwiebel ~ Onion
+Banane|Banana|Plátano|Banane|=|= ; es:Banana
+Kirsche|Cherry|Cereza|Cerise|Ciliegia|Cereja ; Kirschen ~ Cherries
+Tee|Tea|Té|Thé|Tè|Chá
+Schokolade|Chocolate|=|Chocolat|Cioccolato|=
+Ei|Egg|Huevo|Œuf|Uovo|Ovo ; Eier ~ Eggs
+Rindfleisch|Beef|Carne de vaca|Bœuf|Manzo|Carne de boi ; Rind ~ Cow
+Schweinefleisch|Pork|Carne de cerdo|Porc|Maiale|Carne de porco ; Schwein ~ Pig
+Boxen|Boxing|Boxeo|Boxe|Pugilato|Boxe ; it:Boxe
+Leichtathletik|Athletics|Atletismo|Athlétisme|Atletica leggera|Atletismo ; Track and field
+Skifahren|Skiing|Esquí|Ski|Sci|Esqui ; Ski alpin ~ Alpine skiing ; Ski
+Lunge|Lung|Pulmón|Poumon|Polmone|Pulmão ; Lungen ~ Lungs
+Zunge|Tongue|Lengua|Langue|Lingua|Língua
+Latein|Latin|Latín|=|Latino|Latim ; Lateinisch
+Russisch|Russian|Ruso|Russe|Russo|Russo
+Persisch|Persian|Persa|Persan|Persiano|Persa ; Farsi
+Schwedisch|Swedish|Sueco|Suédois|Svedese|Sueco
+Norwegisch|Norwegian|Noruego|Norvégien|Norvegese|Norueguês
+Antarktis|Antarctica|Antártida|Antarctique|Antartide|Antártida

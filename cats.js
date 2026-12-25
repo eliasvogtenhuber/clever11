@@ -37,3 +37,15 @@ window.C11Cats = {
   netz: ['Internet & Technik', 'Internet & Tech', '💻', `programming n-alphabet n-operating-systems n-rank-data-units n-rank-apple n-rank-apps n-tlds x-tech-abbr x-chat-abbr x-tech-founders x-file-types x-tech-facts x-rank-tech x-tech-terms x-num-tech x-tech-countries`],
   kurios: ['Kurios, aber wahr?', 'Weird but True?', '🤯', `x-odd-food x-odd-countries x-odd-festivals x-odd-animals x-record-countries x-odd-history x-odd-numbers x-by-accident x-rank-lifespan x-more-than-people x-before-1889 x-rank-heavy`]
 };
+/* Difficulty: cards that are very easy (e) or very hard (h); all others are medium */
+window.C11Level = {
+  e: `n-potato-dishes mammals legs states-of-matter cartoon-colours n-dairy n-pasta italian-dishes n-caffeine n-underground n-disney n-star-wars n-pokemon n-board-games n-german-cars german-companies
+    n-zodiac-signs n-dances n-strings n-fish n-insects n-reptiles n-can-fly africa n-color-mixing n-num-calendar n-num-polygons n-num-story-groups n-months n-holidays n-baby-animals landmark-city
+    dish-origin n-dish-origin-2 continent-countries continent-cities n-div-by-3 n-length-units n-rank-number-words n-rank-length-units n-rank-durations rank-animal-weight n-math-terms n-fruit-riddles
+    n-bavaria state-capitals-de n-de-state-capitals n-german-tv capitals-1 flags-1 n-austrian-states n-vienna-districts n-football-terms n-tennis-terms n-racket-sports n-sports-equipment
+    n-instruments-clues n-airlines n-num-roman x-tabletop n-tlds n-hello n-animal-products n-measuring-devices n-bird-riddles marvel harry-potter dog-breeds fur-patterns animal-class flower-colours
+    n-in-paris n-comics n-sidekicks`,
+  h: `n-rank-capital-altitude n-rank-state-area polyhedra n-rank-atomic-number rank-companies n-rank-bond-films n-rank-f1-champions n-rank-rulers x-rank-rotation n-capitals-small n-us-state-capitals
+    n-au-ca-capitals n-at-ch-capitals n-parliaments n-loanwords x-star-constellation n-rank-painters n-rank-composers n-pharaohs n-red-grapes n-poem-forms n-num-century n-rank-lakes n-rank-islands
+    x-rank-cars n-num-vertices x-made-in-body n-de-national-parks n-geneva x-comic-countries n-rank-capitals-lat x-owners n-hormones`
+};

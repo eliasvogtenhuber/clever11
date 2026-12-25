@@ -3,7 +3,7 @@
 const P = 'demo-clever11', H = 'http://127.0.0.1:8085', ROOT = `projects/${P}/databases/(default)/documents`, B = `${H}/v1/${ROOT}`;
 const b64 = o => Buffer.from(JSON.stringify(o)).toString('base64url');
 const tok = uid => `${b64({ alg: 'none' })}.${b64({ sub: uid, user_id: uid, iss: `https://securetoken.google.com/${P}`, aud: P, iat: 1, auth_time: 1, exp: 9999999999, firebase: { sign_in_provider: uid.startsWith('gast') ? 'anonymous' : 'password' } })}.`;
-const val = v => v === null ? { nullValue: null } : typeof v === 'string' ? { stringValue: v } : typeof v === 'boolean' ? { booleanValue: v } : Number.isInteger(v) ? { integerValue: String(v) } : typeof v === 'number' ? { doubleValue: v } : { mapValue: { fields: fields(v) } };
+const val = v => v === null ? { nullValue: null } : Array.isArray(v) ? { arrayValue: { values: v.map(val) } } : typeof v === 'string' ? { stringValue: v } : typeof v === 'boolean' ? { booleanValue: v } : Number.isInteger(v) ? { integerValue: String(v) } : typeof v === 'number' ? { doubleValue: v } : { mapValue: { fields: fields(v) } };
 const fields = o => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, val(v)]));
 const head = uid => ({ 'Content-Type': 'application/json', ...(uid ? { Authorization: 'Bearer ' + (uid === 'admin' ? 'owner' : tok(uid)) } : {}) });
 const put = (path, data, { at = true, exists, mask } = {}) => ({ update: { name: `${ROOT}/${path}`, fields: fields(data) }, ...(mask ? { updateMask: { fieldPaths: mask } } : {}), ...(at ? { updateTransforms: [{ fieldPath: 'at', setToServerValue: 'REQUEST_TIME' }] } : {}), ...(exists === undefined ? {} : { currentDocument: { exists } }) });
@@ -34,6 +34,14 @@ for (const [what, d, u, data] of [
   ['guest', T, '', res()], ['for someone else', T, 'b', res()], ['day before yesterday', Y2, 'a', res()], ['in two days', TM, 'a', res()], ['12 points', T, 'a', res(12)], ['minus', T, 'a', res(-1)],
   ['half point', T, 'a', res(9.5)], ['too fast', T, 'a', res(9, 4999)], ['too slow', T, 'a', res(9, 330001)], ['wrong rank value', T, 'a', { ...res(), p: 11e6 }], ['bad name', T, 'a', { ...res(), name: '' }], ['extra field', T, 'a', res(9, 1e5, { vip: true })], ['not a day', 'heute', 'a', res()], ['no name', T, 'a', { score: 9, ms: 1e5, p: 89e5 }]
 ]) is('result: ' + what, await commit(u, put(R(d, 'a'), data)), 403);
+/* r = which answers were right (0 to 10) and the mark 11 */
+for (const [what, r] of [['one too few', [0, 11]], ['one too many', [0, 1, 2, 11]], ['no mark', [0, 1, 2]], ['twice the same', [1, 1, 11]], ['mark twice', [1, 11, 11]], ['answer 12', [0, 12, 11]], ['minus', [-1, 0, 11]], ['words', ['0', '1', 11]], ['no list', 3], ['nothing', null]])
+  is('right answers: ' + what, await commit('a', put(R(T, 'a'), res(2, 1e5, { r }))), 403);
+for (const [u, score, r] of [['r1', 2, [0, 10, 11]], ['r2', 0, [11]], ['gastr', 11, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]]]) {
+  is('right answers ok: ' + u, await commit(u, put(R(T, u), res(score, 1e5, { r }))), 200);
+  is('right answers: change later', await commit(u, put(R(T, u), { r: [9, 11] }, { at: false, mask: ['r'] })), 403);
+  await commit('admin', del(R(T, u)));
+}
 is('result: own time stamp', await commit('a', put(R(T, 'a'), { ...res(), at: 5 }, { at: false })), 403);
 is('result ok', await commit('a', put(R(T, 'a'), res())), 200);
 is('second try', await commit('a', put(R(T, 'a'), res(11))), 403);

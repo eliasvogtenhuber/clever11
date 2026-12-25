@@ -1,0 +1,289 @@
+F fibonacci h | Ist es eine Fibonacci-Zahl?|Is it a Fibonacci number?|¿Es un número de Fibonacci?|Est-ce un nombre de Fibonacci ?|È un numero di Fibonacci?|É um número de Fibonacci?
+8 == +
+13 == +
+21 == +
+34 == +
+89 == +
+144 == +
+18 == -
+45 == -
+65 == -
+100 == -
+120 == -
+
+F sums-true | Stimmt die Rechnung?|Is the sum correct?|¿Es correcta la operación?|Le calcul est-il juste ?|Il calcolo è giusto?|A conta está certa?
+13 × 7 = 91 == +
+17 × 6 = 102 == +
+15 × 15 = 225 == +
+125 × 8 = 1000 == +
+1000 − 387 = 613 == +
+2 × 2 × 2 × 2 × 2 = 32 == +
+9 × 16 = 154 == - ## 144
+11 × 11 = 111 == - ## 121
+14 × 14 = 186 == - ## 196
+7 × 8 = 54 == - ## 56
+99 × 3 = 287 == - ## 297
+
+F more-than-half | Ist der Bruch größer als ½?|Is the fraction greater than ½?|¿Es la fracción mayor que ½?|La fraction est-elle supérieure à ½ ?|La frazione è maggiore di ½?|A fração é maior que ½?
+5/9 == +
+4/7 == +
+7/13 == +
+12/23 == +
+11/20 == +
+51/101 == +
+6/13 == -
+8/17 == -
+5/11 == -
+24/49 == -
+99/200 == -
+
+F by-seven | Ist die Zahl durch 7 teilbar?|Is the number divisible by 7?|¿Es divisible entre 7?|Le nombre est-il divisible par 7 ?|Il numero è divisibile per 7?|O número é divisível por 7?
+84 == + ## 12 × 7
+91 == + ## 13 × 7
+119 == + ## 17 × 7
+133 == + ## 19 × 7
+161 == + ## 23 × 7
+686 == + ## 98 × 7
+57 == - ## 3 × 19
+93 == - ## 3 × 31
+117 == - ## 9 × 13
+129 == - ## 3 × 43
+204 == - ## 12 × 17
+
+F number-facts | Mathematik: Stimmt das?|Maths: is it true?|Matemáticas: ¿es verdad?|Maths : vrai ou faux ?|Matematica: è vero?|Matemática: é verdade?
+0 ist eine gerade Zahl|0 is an even number|El 0 es par|0 est un nombre pair|Lo 0 è un numero pari|0 é um número par == +
+Jedes Quadrat ist auch ein Rechteck|Every square is also a rectangle|Todo cuadrado es también un rectángulo|Tout carré est aussi un rectangle|Ogni quadrato è anche un rettangolo|Todo quadrado também é um retângulo == +
+Eine Milliarde Sekunden sind mehr als 30 Jahre|A billion seconds is more than 30 years|Mil millones de segundos son más de 30 años|Un milliard de secondes fait plus de 30 ans|Un miliardo di secondi sono più di 30 anni|Um bilhão de segundos são mais de 30 anos == + ## 31,7 Jahre|31.7 years|31,7 años|31,7 ans|31,7 anni|31,7 anos
+Ein Kreis hat unendlich viele Symmetrieachsen|A circle has infinitely many lines of symmetry|Un círculo tiene infinitos ejes de simetría|Un cercle a une infinité d’axes de symétrie|Un cerchio ha infiniti assi di simmetria|Um círculo tem infinitos eixos de simetria == +
+20 % von 50 ist gleich viel wie 50 % von 20|20% of 50 is the same as 50% of 20|El 20 % de 50 es igual al 50 % de 20|20 % de 50, c’est comme 50 % de 20|Il 20% di 50 è uguale al 50% di 20|20% de 50 é igual a 50% de 20 == +
+0,999… (unendlich viele Neunen) ist genau 1|0.999… (with endless nines) equals exactly 1|0,999… (con infinitos nueves) es exactamente 1|0,999… (une infinité de 9) vaut exactement 1|0,999… (infiniti nove) è esattamente 1|0,999… (com infinitos noves) é exatamente 1 == +
+1 ist eine Primzahl|1 is a prime number|El 1 es un número primo|1 est un nombre premier|1 è un numero primo|1 é um número primo == -
+Pi ist genau 3,14|Pi is exactly 3.14|Pi es exactamente 3,14|Pi vaut exactement 3,14|Pi greco è esattamente 3,14|Pi é exatamente 3,14 == -
+Nach fünfmal Kopf ist Zahl wahrscheinlicher|After five heads in a row, tails is more likely|Tras cinco caras seguidas, es más probable cruz|Après cinq fois face, pile est plus probable|Dopo cinque teste di fila, croce è più probabile|Depois de cinco caras seguidas, coroa é mais provável == -
+Man kann jede Zahl durch 0 teilen|You can divide any number by 0|Se puede dividir cualquier número entre 0|On peut diviser n’importe quel nombre par 0|Si può dividere qualsiasi numero per 0|Dá para dividir qualquer número por 0 == -
+Die Winkel im Dreieck ergeben zusammen 360°|The angles of a triangle add up to 360°|Los ángulos de un triángulo suman 360°|La somme des angles d’un triangle est 360°|Gli angoli di un triangolo sommano 360°|Os ângulos de um triângulo somam 360° == - ## 180°
+
+F over-1-km | Ist es länger, höher oder tiefer als 1 Kilometer?|Is it longer, taller or deeper than 1 kilometre?|¿Mide más de 1 kilómetro de largo, alto o hondo?|Est-ce plus long, haut ou profond qu’un kilomètre ?|È più lungo, alto o profondo di 1 chilometro?|Tem mais de 1 quilômetro de comprimento, altura ou profundidade?
+Golden Gate Bridge == + ## 2,7 km|2.7 km|2,7 km|2,7 km|2,7 km|2,7 km
+Champs-Élysées == + ## 1,9 km|1.9 km|1,9 km|1,9 km|1,9 km|1,9 km
+Tiefe des Grand Canyon|Depth of the Grand Canyon|Profundidad del Gran Cañón|Profondeur du Grand Canyon|Profondità del Grand Canyon|Profundidade do Grand Canyon == + ## 1,8 km|1.8 km|1,8 km|1,8 km|1,8 km|1,8 km
+Tafelberg (Kapstadt)|Table Mountain (Cape Town)|Montaña de la Mesa (Ciudad del Cabo)|Montagne de la Table (Le Cap)|Table Mountain (Città del Capo)|Montanha da Mesa (Cidade do Cabo) == + ## 1.085 m|1,085 m|1085 m|1 085 m|1085 m|1085 m
+Eine Seemeile|A nautical mile|Una milla náutica|Un mille marin|Un miglio nautico|Uma milha náutica == + ## 1.852 m|1,852 m|1852 m|1 852 m|1852 m|1852 m
+Burj Khalifa == - ## 828 m
+Titanic == - ## 269 m
+Eine Runde im Leichtathletikstadion|One lap of an athletics track|Una vuelta a la pista de atletismo|Un tour de piste d’athlétisme|Un giro della pista di atletica|Uma volta na pista de atletismo == - ## 400 m
+Salto Ángel (Wasserfall)|Angel Falls|Salto Ángel|Salto Ángel (chute d’eau)|Salto Angel (cascata)|Salto Ángel (cachoeira) == - ## 979 m
+Größtes Kreuzfahrtschiff|Largest cruise ship|El mayor crucero|Le plus grand paquebot|La nave da crociera più grande|O maior navio de cruzeiro == - ## 365 m
+Tiefe von Loch Ness|Depth of Loch Ness|Profundidad del lago Ness|Profondeur du Loch Ness|Profondità di Loch Ness|Profundidade do lago Ness == - ## 230 m
+
+N powers | Wie lautet das Ergebnis?|What is the result?|¿Cuál es el resultado?|Quel est le résultat ?|Qual è il risultato?|Qual é o resultado?
+2⁶ == 64
+√144 == 12
+3⁴ == 81
+5³ == 125
+10⁰ == 1
+13² == 169
+√81 == 9
+2⁸ == 256
+4! (1 × 2 × 3 × 4) == 24
+√10000 == 100
+1¹⁰⁰ == 1
+
+N binary h | Binärzahlen: Welche Zahl ist das im Zehnersystem?|Binary numbers: what is it in decimal?|Números binarios: ¿cuál es en decimal?|Nombres binaires : que valent-ils en décimal ?|Numeri binari: quanto fa in decimale?|Números binários: quanto é em decimal?
+10 == 2
+11 == 3
+101 == 5
+111 == 7
+1000 == 8
+1010 == 10
+1100 == 12
+1111 == 15
+10000 == 16
+11001 == 25
+100000 == 32
+
+N percent | Prozentrechnen: Wie viel ist das?|Percentages: how much is it?|Porcentajes: ¿cuánto es?|Pourcentages : combien cela fait-il ?|Percentuali: quanto fa?|Porcentagens: quanto é?
+25 % von 80|25% of 80|25 % de 80|25 % de 80|25% di 80|25% de 80 == 20
+10 % von 450|10% of 450|10 % de 450|10 % de 450|10% di 450|10% de 450 == 45
+75 % von 40|75% of 40|75 % de 40|75 % de 40|75% di 40|75% de 40 == 30
+15 % von 60|15% of 60|15 % de 60|15 % de 60|15% di 60|15% de 60 == 9
+20 % von 35|20% of 35|20 % de 35|20 % de 35|20% di 35|20% de 35 == 7
+1 % von 1.200|1% of 1,200|1 % de 1200|1 % de 1 200|1% di 1200|1% de 1200 == 12
+90 % von 70|90% of 70|90 % de 70|90 % de 70|90% di 70|90% de 70 == 63
+150 % von 30|150% of 30|150 % de 30|150 % de 30|150% di 30|150% de 30 == 45
+12 % von 50|12% of 50|12 % de 50|12 % de 50|12% di 50|12% de 50 == 6
+5 % von 340|5% of 340|5 % de 340|5 % de 340|5% di 340|5% de 340 == 17
+30 % von 110|30% of 110|30 % de 110|30 % de 110|30% di 110|30% de 110 == 33
+
+N time-convert | Zeit umrechnen: Wie viele sind es?|Converting time: how many?|Convertir tiempo: ¿cuántos son?|Convertir le temps : combien ?|Convertire il tempo: quanti sono?|Converter tempo: quantos são?
+Stunden in 3 Tagen|Hours in 3 days|Horas en 3 días|Heures en 3 jours|Ore in 3 giorni|Horas em 3 dias == 72
+Minuten in 2½ Stunden|Minutes in 2½ hours|Minutos en 2 horas y media|Minutes en 2 h 30|Minuti in 2 ore e mezza|Minutos em 2 horas e meia == 150
+Sekunden in einer Stunde|Seconds in an hour|Segundos en una hora|Secondes en une heure|Secondi in un’ora|Segundos em uma hora == 3600
+Stunden in einer Woche|Hours in a week|Horas en una semana|Heures en une semaine|Ore in una settimana|Horas em uma semana == 168
+Monate in 15 Jahren|Months in 15 years|Meses en 15 años|Mois en 15 ans|Mesi in 15 anni|Meses em 15 anos == 180
+Tage in 9 Wochen|Days in 9 weeks|Días en 9 semanas|Jours en 9 semaines|Giorni in 9 settimane|Dias em 9 semanas == 63
+Jahre in 7 Jahrzehnten|Years in 7 decades|Años en 7 décadas|Années en 7 décennies|Anni in 7 decenni|Anos em 7 décadas == 70
+Quartale in 3 Jahren|Quarters in 3 years|Trimestres en 3 años|Trimestres en 3 ans|Trimestri in 3 anni|Trimestres em 3 anos == 12
+Minuten eines Tages|Minutes in a day|Minutos en un día|Minutes en un jour|Minuti in un giorno|Minutos em um dia == 1440
+Tage vom 1. Januar bis 1. März (Schaltjahr)|Days from 1 January to 1 March (leap year)|Días del 1 de enero al 1 de marzo (bisiesto)|Jours du 1er janvier au 1er mars (année bissextile)|Giorni dal 1º gennaio al 1º marzo (bisestile)|Dias de 1º de janeiro a 1º de março (bissexto) == 60
+Stunden von 22:30 bis 6:30 Uhr|Hours from 10:30 pm to 6:30 am|Horas de 22:30 a 6:30|Heures de 22 h 30 à 6 h 30|Ore dalle 22:30 alle 6:30|Horas das 22h30 às 6h30 == 8
+
+N foreign-numbers | Welche Zahl ist das?|Which number is it?|¿Qué número es?|Quel est ce nombre ?|Che numero è?|Que número é?
+Quinze (Französisch)|Quinze (French)|Quinze (francés)|Quinze (français)|Quinze (francese)|Quinze (francês) == 15
+Quatre-vingt-dix (Französisch)|Quatre-vingt-dix (French)|Quatre-vingt-dix (francés)|Quatre-vingt-dix (français)|Quatre-vingt-dix (francese)|Quatre-vingt-dix (francês) == 90
+Otto (Italienisch)|Otto (Italian)|Otto (italiano)|Otto (italien)|Otto (italiano)|Otto (italiano) == 8
+Catorce (Spanisch)|Catorce (Spanish)|Catorce (español)|Catorce (espagnol)|Catorce (spagnolo)|Catorce (espanhol) == 14
+Venti (Italienisch)|Venti (Italian)|Venti (italiano)|Venti (italien)|Venti (italiano)|Venti (italiano) == 20
+Go (Japanisch)|Go (Japanese)|Go (japonés)|Go (japonais)|Go (giapponese)|Go (japonês) == 5
+Tjugo (Schwedisch)|Tjugo (Swedish)|Tjugo (sueco)|Tjugo (suédois)|Tjugo (svedese)|Tjugo (sueco) == 20
+Cem (Portugiesisch)|Cem (Portuguese)|Cem (portugués)|Cem (portugais)|Cem (portoghese)|Cem (português) == 100
+Pjat (Russisch)|Pyat (Russian)|Piat (ruso)|Piat (russe)|Pjat’ (russo)|Piat (russo) == 5
+Elf (Niederländisch)|Elf (Dutch)|Elf (neerlandés)|Elf (néerlandais)|Elf (olandese)|Elf (holandês) == 11
+Yedi (Türkisch)|Yedi (Turkish)|Yedi (turco)|Yedi (turc)|Yedi (turco)|Yedi (turco) == 7
+
+N geometry-numbers | Geometrie: Wie viele sind es?|Geometry: how many?|Geometría: ¿cuántos son?|Géométrie : combien ?|Geometria: quanti sono?|Geometria: quantos são?
+Kanten eines Würfels|Edges of a cube|Aristas de un cubo|Arêtes d’un cube|Spigoli di un cubo|Arestas de um cubo == 12
+Winkelsumme im Viereck in Grad|Sum of the angles of a quadrilateral, in degrees|Suma de los ángulos de un cuadrilátero, en grados|Somme des angles d’un quadrilatère, en degrés|Somma degli angoli di un quadrilatero, in gradi|Soma dos ângulos de um quadrilátero, em graus == 360
+Symmetrieachsen eines Quadrats|Lines of symmetry of a square|Ejes de simetría de un cuadrado|Axes de symétrie d’un carré|Assi di simmetria di un quadrato|Eixos de simetria de um quadrado == 4
+Grad in einem gleichseitigen Dreieck (pro Winkel)|Degrees in each angle of an equilateral triangle|Grados de cada ángulo de un triángulo equilátero|Degrés de chaque angle d’un triangle équilatéral|Gradi di ogni angolo di un triangolo equilatero|Graus de cada ângulo de um triângulo equilátero == 60
+Diagonalen eines Quadrats|Diagonals of a square|Diagonales de un cuadrado|Diagonales d’un carré|Diagonali di un quadrato|Diagonais de um quadrado == 2
+Diagonalen eines Fünfecks|Diagonals of a pentagon|Diagonales de un pentágono|Diagonales d’un pentagone|Diagonali di un pentagono|Diagonais de um pentágono == 5
+Flächen einer Schachtel (Quader)|Faces of a box (cuboid)|Caras de una caja (ortoedro)|Faces d’une boîte (pavé)|Facce di una scatola (parallelepipedo)|Faces de uma caixa (paralelepípedo) == 6
+Fläche eines Rechtecks 7 × 6|Area of a 7 × 6 rectangle|Área de un rectángulo de 7 × 6|Aire d’un rectangle de 7 × 6|Area di un rettangolo 7 × 6|Área de um retângulo de 7 × 6 == 42
+Umfang eines Quadrats mit Seite 9|Perimeter of a square with side 9|Perímetro de un cuadrado de lado 9|Périmètre d’un carré de côté 9|Perimetro di un quadrato di lato 9|Perímetro de um quadrado de lado 9 == 36
+Rauminhalt eines Würfels mit Kante 3|Volume of a cube with edge 3|Volumen de un cubo de arista 3|Volume d’un cube d’arête 3|Volume di un cubo di spigolo 3|Volume de um cubo de aresta 3 == 27
+Teile am Zauberwürfel, die drei Farben zeigen|Pieces of a Rubik’s Cube that show three colours|Piezas del cubo de Rubik con tres colores|Pièces du Rubik’s Cube à trois couleurs|Pezzi del cubo di Rubik con tre colori|Peças do cubo mágico com três cores == 8
+
+R fractions | Ordne nach Wert.|Order by value.|Ordena por valor.|Classe par valeur.|Ordina per valore.|Ordene pelo valor.|@flat
+1/9 # 11 %
+1/5 # 20 %
+2/7 # 29 %
+3/8 # 37,5 %|37.5%|37,5 %|37,5 %|37,5%|37,5%
+4/9 # 44 %
+1/2 # 50 %
+4/7 # 57 %
+2/3 # 67 %
+3/4 # 75 %
+5/6 # 83 %
+9/10 # 90 %
+
+R results | Ordne die Ergebnisse nach Größe.|Order the results by size.|Ordena los resultados por tamaño.|Classe les résultats par taille.|Ordina i risultati per grandezza.|Ordene os resultados pelo tamanho.|@flat
+63 ÷ 9 # 7
+√100 # 10
+2 × 2 × 2 × 2 # 16
+100 ÷ 4 # 25
+4 × 9 # 36
+7 × 7 # 49
+2⁶ # 64
+6 × 13 # 78
+9 × 9 # 81
+12 × 12 # 144
+5 × 5 × 5 × 5 # 625
+
+R areas | Ordne nach Fläche.|Order by area.|Ordena por superficie.|Classe par surface.|Ordina per superficie.|Ordene pela área.|@small
+Bankkarte|Bank card|Tarjeta de crédito|Carte bancaire|Carta di credito|Cartão de crédito # 46 cm²
+A4-Blatt|Sheet of A4 paper|Hoja A4|Feuille A4|Foglio A4|Folha A4 # 624 cm²
+Tischtennisplatte|Table tennis table|Mesa de ping-pong|Table de ping-pong|Tavolo da ping pong|Mesa de pingue-pongue # 4,2 m²|4.2 m²|4,2 m²|4,2 m²|4,2 m²|4,2 m²
+Boxring|Boxing ring|Ring de boxeo|Ring de boxe|Ring di pugilato|Ringue de boxe # 37 m²
+Volleyballfeld|Volleyball court|Pista de voleibol|Terrain de volley|Campo da pallavolo|Quadra de vôlei # 162 m²
+Tennisplatz (Doppel)|Tennis court (doubles)|Pista de tenis (dobles)|Court de tennis (double)|Campo da tennis (doppio)|Quadra de tênis (duplas) # 261 m²
+Basketballfeld|Basketball court|Pista de baloncesto|Terrain de basket|Campo da basket|Quadra de basquete # 420 m²
+Eishockeyfeld|Ice hockey rink|Pista de hockey sobre hielo|Patinoire de hockey|Pista da hockey|Rinque de hóquei no gelo # ca. 1.600 m²|c. 1,600 m²|aprox. 1600 m²|env. 1 600 m²|circa 1600 m²|cerca de 1600 m²
+Fußballfeld|Football pitch|Campo de fútbol|Terrain de football|Campo da calcio|Campo de futebol # 7.140 m²|7,140 m²|7140 m²|7 140 m²|7140 m²|7140 m²
+Vatican City # 0,44 km²|0.44 km²|0,44 km²|0,44 km²|0,44 km²|0,44 km²
+Central Park # 3,4 km²|3.4 km²|3,4 km²|3,4 km²|3,4 km²|3,4 km²
+
+R volumes | Ordne nach Rauminhalt.|Order by volume.|Ordena por volumen.|Classe par volume.|Ordina per volume.|Ordene pelo volume.|@small
+Teelöffel|Teaspoon|Cucharadita|Cuillère à café|Cucchiaino|Colher de chá # 5 ml
+Espresso (Portion)|Shot of espresso|Taza de espresso|Dose d’expresso|Tazzina di espresso|Dose de espresso # 30 ml
+Coladose|Can of cola|Lata de refresco|Canette de soda|Lattina di cola|Lata de refrigerante # 330 ml
+Weinflasche|Wine bottle|Botella de vino|Bouteille de vin|Bottiglia di vino|Garrafa de vinho # 750 ml
+Putzeimer|Bucket|Cubo de fregar|Seau|Secchio|Balde # 10 l
+Autotank|Car fuel tank|Depósito de un coche|Réservoir d’une voiture|Serbatoio di un’auto|Tanque de um carro # 50 l
+Barrel Öl|Barrel of oil|Barril de petróleo|Baril de pétrole|Barile di petrolio|Barril de petróleo # 159 l
+Kubikmeter|Cubic metre|Metro cúbico|Mètre cube|Metro cubo|Metro cúbico # 1.000 l|1,000 l|1000 l|1 000 l|1000 l|1000 l
+Tanklaster|Tanker lorry|Camión cisterna|Camion-citerne|Autocisterna|Caminhão-tanque # 30.000 l|30,000 l|30 000 l|30 000 l|30.000 l|30 mil l
+Olympisches Schwimmbecken|Olympic swimming pool|Piscina olímpica|Piscine olympique|Piscina olimpionica|Piscina olímpica # 2,5 Mio. l|2.5 million l|2,5 M l|2,5 M l|2,5 mln l|2,5 mi l
+Bodensee|Lake Constance|Lago de Constanza|Lac de Constance|Lago di Costanza|Lago de Constança # 48 km³
+
+R count-order | Ordne nach Anzahl.|Order by number.|Ordena por cantidad.|Classe par nombre.|Ordina per quantità.|Ordene pela quantidade.|@few
+Räder eines Einrads|Wheels on a unicycle|Ruedas de un monociclo|Roues d’un monocycle|Ruote di un monociclo|Rodas de um monociclo # 1
+Musketiere im Titel bei Dumas|Musketeers in Dumas’ title|Mosqueteros en el título de Dumas|Mousquetaires dans le titre de Dumas|Moschettieri nel titolo di Dumas|Mosqueteiros no título de Dumas # 3
+Todsünden|Deadly sins|Pecados capitales|Péchés capitaux|Peccati capitali|Pecados capitais # 7
+Musen der Antike|Muses of antiquity|Musas de la Antigüedad|Muses de l’Antiquité|Muse dell’antichità|Musas da Antiguidade # 9
+Sternzeichen|Signs of the zodiac|Signos del zodiaco|Signes du zodiaque|Segni zodiacali|Signos do zodíaco # 12
+Buchstaben im englischen Alphabet|Letters in the English alphabet|Letras del alfabeto inglés|Lettres de l’alphabet anglais|Lettere dell’alfabeto inglese|Letras do alfabeto inglês # 26
+Schachfiguren zu Beginn|Chess pieces at the start|Piezas de ajedrez al empezar|Pièces d’échecs au départ|Pezzi degli scacchi all’inizio|Peças de xadrez no início # 32
+Felder auf dem Schachbrett|Squares on a chessboard|Casillas del tablero de ajedrez|Cases d’un échiquier|Caselle della scacchiera|Casas do tabuleiro de xadrez # 64
+Tasten eines Klaviers|Keys on a piano|Teclas de un piano|Touches d’un piano|Tasti di un pianoforte|Teclas de um piano # 88
+Dalmatiner bei Disney|Dalmatians in the Disney film|Dálmatas de Disney|Dalmatiens de Disney|Dalmata di Disney|Dálmatas da Disney # 101
+Mitglieder der Vereinten Nationen|Members of the United Nations|Miembros de las Naciones Unidas|Membres des Nations unies|Membri delle Nazioni Unite|Membros das Nações Unidas # 193
+
+T shape-objects e | Welche Form hat das?|What shape is it?|¿Qué forma tiene?|Quelle est sa forme ?|Che forma ha?|Que forma tem?
+Bienenwabe (eine Zelle)|Cell of a honeycomb|Celda de un panal|Alvéole de ruche|Cella di un favo|Célula de um favo de mel == Sechseck|Hexagon|Hexágono|Hexagone|Esagono|Hexágono ; Hexagon ; sechseckig ~ hexagonal
+Stoppschild|Stop sign|Señal de stop|Panneau stop|Segnale di stop|Placa de pare == Achteck|Octagon|Octógono|Octogone|Ottagono|Octógono ; Oktogon ; achteckig ~ octagonal
+Vorfahrt-gewähren-Schild|Give-way sign|Señal de ceda el paso|Panneau « cédez le passage »|Segnale di dare precedenza|Placa “dê a preferência” == Dreieck|Triangle|Triángulo|Triangle|Triangolo|Triângulo ; dreieckig ~ triangular
+Konservendose|Tin can|Lata de conservas|Boîte de conserve|Scatoletta|Lata de conserva == Zylinder|Cylinder|Cilindro|Cylindre|Cilindro|Cilindro
+Globus|Globe|Globo terráqueo|Globe terrestre|Mappamondo|Globo terrestre == Kugel|Sphere|Esfera|Sphère|Sfera|Esfera ; ~ Ball ; es:Bola ; fr:Boule ; it:Palla ; pt:Bola ; rund ~ round
+Partyhut|Party hat|Gorro de cumpleaños|Chapeau de fête|Cappellino di compleanno|Chapéu de aniversário == Kegel|Cone|Cono|Cône|Cono|Cone
+Toblerone == Prisma|Prism|Prisma|Prisme|Prisma|Prisma ; Dreiecksprisma ~ Triangular prism ; Dreieck ~ Triangle ; es:Triángulo ; fr:Triangle ; it:Triangolo ; pt:Triângulo
+Umlaufbahn der Erde|Orbit of the Earth|Órbita de la Tierra|Orbite de la Terre|Orbita della Terra|Órbita da Terra == Ellipse|Ellipse|Elipse|Ellipse|Ellisse|Elipse ; elliptisch ~ elliptical ; Oval
+Donut|Doughnut|Dónut|Donut|Ciambella|Donut == Torus|Torus|Toro|Tore|Toro|Toro ; Ring ; es:Anillo ; fr:Anneau ; it:Anello ; pt:Anel
+Zuckerstück|Sugar lump|Terrón de azúcar|Morceau de sucre|Zolletta di zucchero|Torrão de açúcar == Würfel|Cube|Cubo|Cube|Cubo|Cubo ; Quader ~ Cuboid
+US-Verteidigungsministerium von oben|US defence ministry seen from above|Ministerio de Defensa de EE. UU. desde arriba|Ministère américain de la Défense, vu d’en haut|Ministero della Difesa USA dall’alto|Ministério da Defesa dos EUA visto de cima == Fünfeck|Pentagon|Pentágono|Pentagone|Pentagono|Pentágono ; Pentagon ; fünfeckig ~ pentagonal
+
+T symbols | Wie heißt das Zeichen?|What is the symbol called?|¿Cómo se llama el signo?|Comment s’appelle ce signe ?|Come si chiama il simbolo?|Como se chama o sinal?
+% == Prozent|Per cent|Porcentaje|Pourcentage|Percentuale|Porcentagem ; Prozentzeichen ~ Percent ; ~ Percentage ; es:Por ciento ; es:Tanto por ciento ; fr:Pour cent ; it:Per cento ; it:Percento ; pt:Por cento
+& == Und-Zeichen|Ampersand|Et|Esperluette|E commerciale|E comercial ; Et-Zeichen ~ And ; Und ~ And sign ; Kaufmanns-Und ; es:Ampersand ; fr:Et commercial ; fr:Et ; it:Ampersand ; it:E ; pt:Ampersand ; es:Y comercial
+!# == Raute|Hash|Almohadilla|Dièse|Cancelletto|Cerquilha ; Hashtag ; Rautezeichen ; Rautenzeichen ; Doppelkreuz ~ Number sign ; ~ Pound sign ; ~ Pound ; es:Numeral ; fr:Croisillon ; pt:Jogo da velha ; es:Gato ; pt:Sustenido ; ~ Hash sign
+∞ == Unendlich|Infinity|Infinito|Infini|Infinito|Infinito ; Unendlichkeit ~ Infinite
+√ == Wurzel|Square root|Raíz cuadrada|Racine carrée|Radice quadrata|Raiz quadrada ; Quadratwurzel ~ Root ; Wurzelzeichen ~ Radical ; es:Raíz ; fr:Racine ; it:Radice ; pt:Raiz
+§ == Paragraf|Section sign|Párrafo|Paragraphe|Paragrafo|Parágrafo ; Paragraph ~ Section ; ~ Paragraph ; es:Sección
+!! == Ausrufezeichen|Exclamation mark|Signo de exclamación|Point d’exclamation|Punto esclamativo|Ponto de exclamação ; Rufzeichen ~ Exclamation point ; es:Exclamación ; it:Esclamativo ; pt:Exclamação
++ == Plus|Plus|Más|Plus|Più|Mais ; Pluszeichen ~ Plus sign ; es:Suma ; fr:Addition ; it:Addizione ; pt:Adição ; Additionszeichen ~ Add
+© == !Copyright|Copyright|Copyright|Copyright|Copyright|Copyright ; Urheberrecht ; es:Derechos de autor ; fr:Droit d’auteur ; it:Diritto d’autore ; pt:Direitos autorais
+≠ == Ungleich|Not equal|Distinto|Différent|Diverso|Diferente ; Ungleichheitszeichen ~ Not equal to ; ist nicht gleich ~ Unequal ; es:Desigual ; fr:N’est pas égal ; it:Non uguale ; it:Disuguale ; pt:Desigual ; pt:Não igual ; nicht gleich ~ Does not equal
+Σ == Summe|Sum|Suma|Somme|Somma|Soma ; Sigma ; Summenzeichen ~ Summation ; es:Sumatorio ; it:Sommatoria ; pt:Somatório
+
+T math-people | Mathematik: Wer ist gemeint?|Mathematics: who is it?|Matemáticas: ¿quién es?|Mathématiques : de qui s’agit-il ?|Matematica: di chi si tratta?|Matemática: quem é?
+a² + b² = c² == Pythagoras|Pythagoras|Pitágoras|Pythagore|Pitagora|Pitágoras
+Sprang nackt aus der Badewanne: „Heureka!“|Leapt naked from the bath: “Eureka!”|Saltó desnudo de la bañera: «¡Eureka!»|Bondit nu de son bain : « Eurêka ! »|Saltò nudo dalla vasca: «Eureka!»|Pulou nu da banheira: “Eureka!” == Archimedes
+Addierte als Kind blitzschnell 1 bis 100|As a child, added 1 to 100 in a flash|De niño sumó del 1 al 100 en un instante|Enfant, additionna 1 à 100 en un éclair|Da bambino sommò da 1 a 100 in un lampo|Quando criança, somou de 1 a 100 num instante == Carl Friedrich Gauß|Carl Friedrich Gauss|Carl Friedrich Gauss|Carl Friedrich Gauss|Carl Friedrich Gauss|Carl Friedrich Gauss ; Gauß ~ Gauss
+Zählte Kaninchenpaare: 1, 1, 2, 3, 5, 8 …|Counted pairs of rabbits: 1, 1, 2, 3, 5, 8 …|Contó parejas de conejos: 1, 1, 2, 3, 5, 8…|Compta des couples de lapins : 1, 1, 2, 3, 5, 8…|Contò coppie di conigli: 1, 1, 2, 3, 5, 8…|Contou casais de coelhos: 1, 1, 2, 3, 5, 8… == !Fibonacci ; Leonardo Fibonacci ; Leonardo von Pisa ~ Leonardo of Pisa ; es:Leonardo de Pisa ; it:Leonardo Pisano
+Schrieb „Die Elemente“ über Geometrie|Wrote “Elements” on geometry|Escribió los «Elementos» de geometría|Écrivit les « Éléments » de géométrie|Scrisse gli «Elementi» di geometria|Escreveu “Os Elementos” de geometria == Euklid|Euclid|Euclides|Euclide|Euclide|Euclides ; Eukleides
+„Das macht nach …“: deutscher Rechenmeister|His name is a German byword for sums done right|Maestro alemán de cálculo, proverbial en su país|Maître de calcul allemand, passé en proverbe|Maestro di calcolo tedesco, proverbiale in patria|Mestre de cálculo alemão, proverbial em seu país == !Adam Ries ; Adam Riese ; Riese
+Koordinatensystem und „Ich denke, also bin ich“|Coordinates and “I think, therefore I am”|Coordenadas y «Pienso, luego existo»|Coordonnées et « Je pense, donc je suis »|Coordinate e «Penso, dunque sono»|Coordenadas e “Penso, logo existo” == !René Descartes ; Descartes
+Schrieb das erste Computerprogramm der Welt|Wrote the world’s first computer program|Escribió el primer programa de ordenador|Écrivit le premier programme informatique|Scrisse il primo programma per computer|Escreveu o primeiro programa de computador == Ada Lovelace
+Nobelpreisträger aus „A Beautiful Mind“|Nobel winner in “A Beautiful Mind”|Premio Nobel de «Una mente maravillosa»|Prix Nobel d’« Un homme d’exception »|Premio Nobel di «A Beautiful Mind»|Nobel de “Uma Mente Brilhante” == !John Nash ; John Forbes Nash ; Nash
+Dreieck aus Zahlen und eine frühe Rechenmaschine|A number triangle and an early calculator|Un triángulo de números y una de las primeras calculadoras|Un triangle de nombres et une des premières calculatrices|Un triangolo di numeri e una delle prime calcolatrici|Um triângulo de números e uma calculadora pioneira == !Blaise Pascal ; Pascal
+Großer Satz von 1637, erst 1994 bewiesen|His last theorem of 1637 was proved only in 1994|Su último teorema, de 1637, se demostró en 1994|Son dernier théorème (1637) ne fut prouvé qu’en 1994|Il suo ultimo teorema (1637) fu dimostrato nel 1994|Seu último teorema (1637) só foi provado em 1994 == !Pierre de Fermat ; Fermat
+
+C bigger-unit | Welche Größe misst man damit?|What is measured with this unit?|¿Qué se mide con esta unidad?|Que mesure-t-on avec cette unité ?|Che cosa si misura con questa unità?|O que se mede com esta unidade?
+ch: l | Länge|Length|Longitud|Longueur|Lunghezza|Comprimento ; Strecke ; Distance
+ch: g | Gewicht|Weight|Peso|Poids|Peso|Peso ; Masse ; Mass
+ch: f | Fläche|Area|Superficie|Surface|Superficie|Área
+ch: v | Volumen|Volume|Volumen|Volume|Volume|Volume ; Rauminhalt ; Hohlmaß
+Hektar|Hectare|Hectárea|Hectare|Ettaro|Hectare == f
+Unze|Ounce|Onza|Once|Oncia|Onça == g
+Gallone|Gallon|Galón|Gallon|Gallone|Galão == v
+Zoll|Inch|Pulgada|Pouce|Pollice|Polegada == l
+Karat (Edelsteine)|Carat (gems)|Quilate (gemas)|Carat (gemmes)|Carato (gemme)|Quilate (gemas) == g
+Lichtjahr|Light year|Año luz|Année-lumière|Anno luce|Ano-luz == l
+Barrel|Barrel|Barril|Baril|Barile|Barril == v
+Acre|Acre|Acre|Acre|Acro|Acre == f
+Faden (Seefahrt)|Fathom (at sea)|Braza (náutica)|Brasse (marine)|Braccio (nautico)|Braça (náutica) == l
+Pint|Pint|Pinta|Pinte|Pinta|Pinta == v
+Pfund|Pound|Libra|Livre|Libbra|Libra == g
+
+T number-groups | Wie nennt man das?|What is it called?|¿Cómo se llama?|Comment appelle-t-on cela ?|Come si chiama?|Como se chama?
+12 Stück|12 items|12 unidades|12 unités|12 pezzi|12 unidades == Dutzend|Dozen|Docena|Douzaine|Dozzina|Dúzia
+100 Jahre|100 years|100 años|100 ans|100 anni|100 anos == Jahrhundert|Century|Siglo|Siècle|Secolo|Século ; es:Centuria
+1.000 Jahre|1,000 years|1000 años|1 000 ans|1000 anni|1000 anos == Jahrtausend|Millennium|Milenio|Millénaire|Millennio|Milênio ; Millennium
+10 Jahre|10 years|10 años|10 ans|10 anni|10 anos == Jahrzehnt|Decade|Década|Décennie|Decennio|Década ; Dekade ; es:Decenio ; it:Decade
+4 Musiker|4 musicians|4 músicos|4 musiciens|4 musicisti|4 músicos == Quartett|Quartet|Cuarteto|Quatuor|Quartetto|Quarteto
+3 zusammengehörige Bücher oder Filme|3 books or films that belong together|3 libros o películas que forman un conjunto|3 livres ou films qui forment un tout|3 libri o film che vanno insieme|3 livros ou filmes que formam um conjunto == Trilogie|Trilogy|Trilogía|Trilogie|Trilogia|Trilogia
+Wettkampf mit 5 Disziplinen|Contest with 5 events|Competición de 5 pruebas|Compétition de 5 épreuves|Gara con 5 prove|Competição de 5 provas == Fünfkampf|Pentathlon|Pentatlón|Pentathlon|Pentathlon|Pentatlo ; Moderner Fünfkampf ~ Modern pentathlon
+90 Grad|90 degrees|90 grados|90 degrés|90 gradi|90 graus == Rechter Winkel|Right angle|Ángulo recto|Angle droit|Angolo retto|Ângulo reto
+1.000 Kilogramm|1,000 kilograms|1000 kilogramos|1 000 kilogrammes|1000 chilogrammi|1000 quilogramas == Tonne|Tonne|Tonelada|Tonne|Tonnellata|Tonelada ; ~ Ton ; ~ Metric ton
+Die Hälfte vom Durchmesser|Half of the diameter|La mitad del diámetro|La moitié du diamètre|La metà del diametro|A metade do diâmetro == Radius|Radius|Radio|Rayon|Raggio|Raio ; Halbmesser
+Ziffer 1 mit 100 Nullen|The digit 1 with 100 zeros|Un 1 con 100 ceros|Un 1 suivi de 100 zéros|Un 1 con 100 zeri|O número 1 com 100 zeros == Googol|Googol|Gúgol|Gogol|Googol|Googol ; Google ; es:Googol ; fr:Googol

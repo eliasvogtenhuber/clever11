@@ -1,0 +1,419 @@
+T land-clue-1 | Welches Land ist gemeint?|Which country is meant?|¿Qué país es?|De quel pays s’agit-il ?|Di quale paese si tratta?|Que país é?
+Größter Staat ohne Zugang zum Ozean|Largest country with no access to the ocean|El mayor país sin salida al océano|Le plus grand pays sans accès à l’océan|Il più grande Stato senza accesso all’oceano|O maior país sem acesso ao oceano == Kazakhstan
+Angkor Wat ist auf der Flagge|Angkor Wat is on its flag|Angkor Wat está en su bandera|Angkor Vat figure sur son drapeau|Angkor Wat è sulla sua bandiera|Angkor Wat está na bandeira == Cambodia
+Misst das „Bruttonationalglück“|Measures “gross national happiness”|Mide la «felicidad nacional bruta»|Mesure le « bonheur national brut »|Misura la «felicità interna lorda»|Mede a “felicidade interna bruta” == Bhutan
+Hat seit 1948 keine Armee|Has had no army since 1948|No tiene ejército desde 1948|N’a plus d’armée depuis 1948|Non ha un esercito dal 1948|Não tem exército desde 1948 == Costa Rica
+Hier liegt Transsilvanien|Home of Transylvania|Aquí está Transilvania|On y trouve la Transylvanie|Qui si trova la Transilvania|Aqui fica a Transilvânia == Romania
+Jüngster Staat der Welt (2011)|World’s newest country (2011)|El país más joven del mundo (2011)|Le plus jeune État du monde (2011)|Lo Stato più giovane del mondo (2011)|O país mais novo do mundo (2011) == South Sudan
+Liegt ganz im Inneren von Südafrika|Lies entirely inside South Africa|Está totalmente dentro de Sudáfrica|Entièrement entouré par l’Afrique du Sud|Si trova tutto dentro il Sudafrica|Fica todo dentro da África do Sul == Lesotho
+Insel der Lemuren|Island of the lemurs|La isla de los lémures|L’île des lémuriens|L’isola dei lemuri|A ilha dos lêmures == Madagaskar|Madagascar|=|=|=|Madagáscar
+Drehort von „Der Herr der Ringe“|“The Lord of the Rings” was filmed here|Aquí se rodó «El señor de los anillos»|« Le Seigneur des anneaux » y fut tourné|Qui girarono «Il Signore degli Anelli»|Aqui filmaram “O Senhor dos Anéis” == New Zealand
+Trug bis 1935 im Ausland den Namen Persien|Known abroad as Persia until 1935|Llamado Persia en el extranjero hasta 1935|Appelé Perse à l’étranger jusqu’en 1935|All’estero si chiamava Persia fino al 1935|Chamado de Pérsia no exterior até 1935 == Iran
+Atatürk war hier der erste Präsident|Atatürk was its first president|Atatürk fue su primer presidente|Atatürk fut son premier président|Atatürk fu il suo primo presidente|Atatürk foi o primeiro presidente == Turkey
+
+T land-clue-2 | Welches Land ist gemeint?|Which country is meant?|¿Qué país es?|De quel pays s’agit-il ?|Di quale paese si tratta?|Que país é?
+Machu Picchu und Nazca-Linien|Machu Picchu and the Nazca Lines|Machu Picchu y las líneas de Nazca|Le Machu Picchu et les lignes de Nazca|Machu Picchu e le linee di Nazca|Machu Picchu e as linhas de Nazca == Peru
+Hier regierte Fidel Castro|Fidel Castro ruled here|Aquí gobernó Fidel Castro|Fidel Castro y gouverna|Qui governò Fidel Castro|Aqui governou Fidel Castro == Cuba
+Hier steht die blaue Stadt Chefchaouen|Home of the blue city of Chefchaouen|Aquí está la ciudad azul de Chefchaouen|On y trouve la ville bleue de Chefchaouen|Qui si trova la città blu di Chefchaouen|Aqui fica a cidade azul de Chefchaouen == Morocco
+Völkermord an den Tutsi 1994|Genocide of the Tutsi in 1994|Genocidio de los tutsis en 1994|Génocide des Tutsi en 1994|Genocidio dei tutsi nel 1994|Genocídio dos tútsis em 1994 == Rwanda
+Sein Nationalheld heißt Skanderbeg|Its national hero is Skanderbeg|Su héroe nacional es Skanderbeg|Son héros national est Skanderbeg|Il suo eroe nazionale è Scanderbeg|Seu herói nacional é Skanderbeg == Albania
+Marco Polo diente hier Kublai Khan|Marco Polo served Kublai Khan here|Marco Polo sirvió aquí a Kublai Kan|Marco Polo y servit Kubilaï Khan|Qui Marco Polo servì Kublai Khan|Marco Polo serviu Kublai Khan aqui == China
+Tango, Pampa und Patagonien|Tango, pampas and Patagonia|Tango, pampa y Patagonia|Tango, pampa et Patagonie|Tango, pampa e Patagonia|Tango, pampas e Patagônia == Argentina
+Das europäische Land der Fjorde|Europe’s land of fjords|El país europeo de los fiordos|Le pays européen des fjords|Il paese europeo dei fiordi|O país europeu dos fiordes == Norway
+Hier liegt Timbuktu|Timbuktu is here|Aquí está Tombuctú|On y trouve Tombouctou|Qui si trova Timbuctù|Aqui fica Timbuktu == Mali
+Bollywood und Taj Mahal|Bollywood and the Taj Mahal|Bollywood y el Taj Mahal|Bollywood et le Taj Mahal|Bollywood e il Taj Mahal|Bollywood e Taj Mahal == India
+Der Vulkan Krakatau brach hier 1883 aus|The volcano Krakatoa erupted here in 1883|Aquí estalló el volcán Krakatoa en 1883|Le volcan Krakatoa y explosa en 1883|Qui il vulcano Krakatoa esplose nel 1883|O vulcão Krakatoa explodiu aqui em 1883 == Indonesia
+
+T flag-clue | Zu welchem Land gehört die beschriebene Flagge?|Which country’s flag is described?|¿De qué país es la bandera descrita?|À quel pays appartient le drapeau décrit ?|Di quale paese è la bandiera descritta?|De que país é a bandeira descrita?
+Zwei übereinanderliegende Dreiecke|Two stacked triangles|Dos triángulos superpuestos|Deux triangles superposés|Due triangoli sovrapposti|Dois triângulos sobrepostos == Nepal
+Ein Sturmgewehr AK-47|An AK-47 assault rifle|Un fusil de asalto AK-47|Un fusil d’assaut AK-47|Un fucile d’assalto AK-47|Um fuzil AK-47 == Mozambique
+Eine grüne Zeder|A green cedar|Un cedro verde|Un cèdre vert|Un cedro verde|Um cedro verde == Lebanon
+Roter Kreis auf grünem Grund|Red disc on green|Círculo rojo sobre verde|Disque rouge sur fond vert|Cerchio rosso su verde|Círculo vermelho sobre verde == Bangladesh
+Umriss der Insel und zwei Olivenzweige|Outline of the island and two olive branches|Silueta de la isla y dos ramas de olivo|Contour de l’île et deux rameaux d’olivier|Sagoma dell’isola e due rami d’ulivo|Contorno da ilha e dois ramos de oliveira == Cyprus
+Rad mit 24 Speichen|Wheel with 24 spokes|Rueda de 24 radios|Roue à 24 rayons|Ruota con 24 raggi|Roda com 24 raios == India
+Schwarzer Doppeladler auf Rot|Black double-headed eagle on red|Águila bicéfala negra sobre rojo|Aigle noir à deux têtes sur fond rouge|Aquila nera a due teste su rosso|Águia negra de duas cabeças sobre vermelho == Albania
+Vorder- und Rückseite sind verschieden|Front and back are different|El anverso y el reverso son distintos|Le recto et le verso sont différents|Fronte e retro sono diversi|Frente e verso são diferentes == Paraguay
+Goldene Sonne mit Gesicht zwischen zwei hellblauen Streifen|Golden sun with a face between two light blue stripes|Sol dorado con rostro entre dos franjas celestes|Soleil doré à visage entre deux bandes bleu clair|Sole dorato con volto tra due strisce celesti|Sol dourado com rosto entre duas faixas azul-claras == Argentina
+Dieselben Farben wie Rumänien|Same colours as Romania|Los mismos colores que Rumanía|Les mêmes couleurs que la Roumanie|Gli stessi colori della Romania|As mesmas cores da Romênia == Chad
+Yin und Yang mit vier Trigrammen|Yin and yang with four trigrams|Yin y yang con cuatro trigramas|Yin et yang et quatre trigrammes|Yin e yang con quattro trigrammi|Yin e yang com quatro trigramas == South Korea
+
+T endonyms | Welches Land nennt sich selbst so?|Which country calls itself this?|¿Qué país se llama así a sí mismo?|Quel pays s’appelle ainsi dans sa langue ?|Quale paese si chiama così nella sua lingua?|Que país chama a si mesmo assim?
+!Suomi == Finland
+!Magyarország == Hungary
+!Hrvatska == Croatia
+!Shqipëria == Albania
+!Sakartvelo == Georgien|Georgia|=|Géorgie|=|Geórgia
+!Hajastan|Hayastan|=|=|=|= == Armenia
+!Nippon == Japan
+!Misr == Egypt
+!Eesti == Estonia
+!Bharat == India
+!Zhongguo == China
+
+T named-after | Wonach bzw. nach wem ist das Land benannt?|What or whom is the country named after?|¿De qué o de quién viene el nombre del país?|D’où ou de qui vient le nom du pays ?|Da cosa o da chi prende il nome il paese?|De que ou de quem vem o nome do país?
+Bolivia == *Simón Bolívar
+Colombia == Christoph Kolumbus|Christopher Columbus|Cristóbal Colón|Christophe Colomb|Cristoforo Colombo|Cristóvão Colombo ; Kolumbus ~ Columbus ; es:Colón ; fr:Colomb ; it:Colombo ; pt:Colombo
+Argentina == Silver
+Venezuela == Venice
+Liberia == Freiheit|Freedom|Libertad|Liberté|Libertà|Liberdade ; ~ Liberty
+Philippines == Philipp II.|Philip II|Felipe II|Philippe II|Filippo II|Filipe II ; Philipp ~ Philip ; Philipp II. von Spanien ~ Philip II of Spain ; es:Felipe ; fr:Philippe ; it:Filippo ; pt:Filipe
+Morocco == Marrakesch|Marrakesh|Marrakech|Marrakech|Marrakech|Marrakech ; Marrakech
+USA (das „Amerika“ darin)|USA (the “America” in it)|EE. UU. (lo de «América»)|États-Unis (le mot « Amérique »)|USA (la parola «America»)|EUA (a palavra “América”) == *Amerigo Vespucci|Amerigo Vespucci|Américo Vespucio|Amerigo Vespucci|Amerigo Vespucci|Américo Vespúcio ; Amerigo
+Saudi Arabia == Familie Saud|House of Saud|Casa de Saúd|Famille Saoud|Famiglia Saud|Família Saud ; Saud ; Ibn Saud ; Al Saud ; Haus Saud ~ Saud family ; fr:Saoud ; Königsfamilie ~ Royal family
+Montenegro == Schwarzer Berg|Black mountain|Montaña negra|Montagne noire|Montagna nera|Montanha negra ; Berg ~ Mountain ; Schwarze Berge ~ Black mountains ; es:Monte negro ; it:Monte nero ; pt:Monte negro
+El Salvador == Jesus
+
+T colonial | Welches europäische Land war die Kolonialmacht?|Which European country was the colonial power?|¿Qué país europeo fue la potencia colonial?|Quel pays européen était la puissance coloniale ?|Quale paese europeo era la potenza coloniale?|Que país europeu era a potência colonial?
+Angola == Portugal
+Indonesia == Netherlands
+DR Congo == Belgium
+Namibia (bis 1915)|Namibia (until 1915)|Namibia (hasta 1915)|Namibie (jusqu’en 1915)|Namibia (fino al 1915)|Namíbia (até 1915) == Germany
+Philippinen (bis 1898)|Philippines (until 1898)|Filipinas (hasta 1898)|Philippines (jusqu’en 1898)|Filippine (fino al 1898)|Filipinas (até 1898) == Spain
+Vietnam == France
+Libya == Italy
+Pakistan == Vereinigtes Königreich|United Kingdom|Reino Unido|Royaume-Uni|Regno Unito|Reino Unido
+Suriname == Netherlands
+Brazil == Portugal
+Senegal == France
+
+T spoken-here | In welchem Land wird die Sprache vor allem gesprochen?|In which country is the language mainly spoken?|¿En qué país se habla sobre todo esta lengua?|Dans quel pays parle-t-on surtout cette langue ?|In quale paese si parla soprattutto questa lingua?|Em que país se fala principalmente esta língua?
+Tagalog|Tagalog|Tagalo|Tagalog|Tagalog|Tagalo == Philippines
+Amharisch|Amharic|Amárico|Amharique|Amarico|Amárico == Ethiopia
+!Guaraní|Guaraní|Guaraní|Guarani|Guaraní|Guarani == Paraguay
+Urdu|Urdu|Urdu|Ourdou|Urdu|Urdu == Pakistan ; Indien ~ India
+Singhalesisch|Sinhala|Cingalés|Cingalais|Singalese|Cingalês == Sri Lanka
+!Māori|Māori|Maorí|Maori|Maori|Maori == New Zealand
+!Afrikaans|Afrikaans|Afrikáans|Afrikaans|Afrikaans|Africâner == South Africa ; Namibia
+Bengalisch|Bengali|Bengalí|Bengali|Bengalese|Bengali == Bangladesh ; Indien ~ India
+Khmer (Sprache)|Khmer (language)|Jemer (lengua)|Khmer (langue)|Khmer (lingua)|Khmer (língua) == Cambodia
+Farsi == Iran
+Katalanisch|Catalan|Catalán|Catalan|Catalano|Catalão == Spain ; Andorra
+
+T cities-3 | In welchem Land liegen diese Städte?|In which country are these cities?|¿En qué país están estas ciudades?|Dans quel pays se trouvent ces villes ?|In quale paese si trovano queste città?|Em que país ficam estas cidades?
+!Izmir, Bursa, Antalya == Turkey
+Medellín, Cali, Cartagena == Colombia
+Lahore, Karatschi, Peschawar|Lahore, Karachi, Peshawar|Lahore, Karachi, Peshawar|Lahore, Karachi, Peshawar|Lahore, Karachi, Peshawar|Lahore, Karachi, Peshawar == Pakistan
+Osaka, Nagoya, Sapporo == Japan
+Split, Rijeka, Zadar == Croatia
+Durban, Port Elizabeth, Bloemfontein == South Africa
+Porto, Braga, Coimbra == Portugal
+Haifa, Eilat, Beerscheba|Haifa, Eilat, Beersheba|Haifa, Eilat, Beerseba|Haïfa, Eilat, Beer-Sheva|Haifa, Eilat, Be’er Sheva|Haifa, Eilat, Bersebá == Israel
+Łódź, Posen, Stettin|Łódź, Poznań, Szczecin|Łódź, Poznań, Szczecin|Łódź, Poznań, Szczecin|Łódź, Poznań, Stettino|Łódź, Poznań, Szczecin == Poland
+Malmö, Göteborg, Uppsala|Malmö, Gothenburg, Uppsala|Malmö, Gotemburgo, Upsala|Malmö, Göteborg, Uppsala|Malmö, Göteborg, Uppsala|Malmö, Gotemburgo, Uppsala == Sweden
+Guadalajara, Puebla, Tijuana == Mexico
+
+T territories | Zu welchem Staat gehört das Gebiet?|Which country does the territory belong to?|¿A qué país pertenece el territorio?|À quel État appartient ce territoire ?|A quale Stato appartiene il territorio?|A que país pertence o território?
+Puerto Rico|Puerto Rico|=|Porto Rico|Porto Rico|Porto Rico == USA
+Réunion|Réunion|Reunión|La Réunion|Réunion|Reunião == France
+Aruba == Netherlands
+Gibraltar == Vereinigtes Königreich|United Kingdom|Reino Unido|Royaume-Uni|Regno Unito|Reino Unido
+Macau|Macau|Macao|Macao|Macao|Macau == China
+Osterinsel|Easter Island|Isla de Pascua|Île de Pâques|Isola di Pasqua|Ilha de Páscoa == Chile
+Galápagos-Inseln|Galápagos Islands|Islas Galápagos|Îles Galápagos|Isole Galápagos|Ilhas Galápagos == Ecuador
+Tahiti|Tahiti|Tahití|Tahiti|Tahiti|Taiti == France
+Ceuta == Spain
+Färöer|Faroe Islands|Islas Feroe|Îles Féroé|Fær Øer|Ilhas Faroé == Denmark
+Kaliningrad|Kaliningrad|Kaliningrado|Kaliningrad|Kaliningrad|Kaliningrado == Russia
+
+T producers | Welches Land produziert am meisten davon?|Which country produces the most of it?|¿Qué país es el mayor productor?|Quel pays en produit le plus ?|Quale paese ne produce di più?|Que país é o maior produtor?
+Coffee == Brazil
+Kakao|Cocoa|Cacao|Cacao|Cacao|Cacau == Ivory Coast
+Vanilla == Madagaskar|Madagascar|=|=|=|Madagáscar
+Olivenöl|Olive oil|Aceite de oliva|Huile d’olive|Olio d’oliva|Azeite de oliva == Spain
+Ahornsirup|Maple syrup|Sirope de arce|Sirop d’érable|Sciroppo d’acero|Xarope de bordo == Canada
+Tee|Tea|Té|Thé|Tè|Chá == China
+Kork|Cork|Corcho|Liège|Sughero|Cortiça == Portugal
+Haselnüsse|Hazelnuts|Avellanas|Noisettes|Nocciole|Avelãs == Turkey
+Kupfer|Copper|Cobre|Cuivre|Rame|Cobre == Chile
+Palmöl|Palm oil|Aceite de palma|Huile de palme|Olio di palma|Óleo de palma == Indonesia
+Safran|Saffron|Azafrán|Safran|Zafferano|Açafrão == Iran
+
+T microstates | Welcher Kleinstaat ist gemeint?|Which tiny country is meant?|¿Qué pequeño país es?|De quel petit État s’agit-il ?|Di quale piccolo Stato si tratta?|Que pequeno país é?
+Formel 1 mitten in der Stadt|Formula 1 right through the city|Fórmula 1 en plena ciudad|La Formule 1 en pleine ville|Formula 1 in mezzo alla città|Fórmula 1 no meio da cidade == Monaco
+Die Schweizergarde bewacht es|Guarded by the Swiss Guard|Lo protege la Guardia Suiza|La Garde suisse le protège|Lo protegge la Guardia Svizzera|A Guarda Suíça o protege == Vatican City
+Zwischen Österreich und der Schweiz|Between Austria and Switzerland|Entre Austria y Suiza|Entre l’Autriche et la Suisse|Tra Austria e Svizzera|Entre a Áustria e a Suíça == Liechtenstein
+Republik ganz im Inneren von Italien, nicht der Vatikan|Republic inside Italy, not the Vatican|República dentro de Italia, no el Vaticano|République enclavée en Italie, pas le Vatican|Repubblica dentro l’Italia, non il Vaticano|República dentro da Itália, não o Vaticano == San Marino
+Regiert von einem Bischof und Frankreichs Präsident|Headed by a bishop and France’s president|Lo encabezan un obispo y el presidente francés|Dirigé par un évêque et le président français|Retto da un vescovo e dal presidente francese|Chefiado por um bispo e pelo presidente francês == Andorra
+Letztes Großherzogtum der Welt|The world’s last grand duchy|El último gran ducado del mundo|Le dernier grand-duché du monde|L’ultimo granducato del mondo|O último grão-ducado do mundo == Luxembourg
+Insel des Johanniterordens mit Hauptstadt Valletta|Island of the Knights, capital Valletta|Isla de los caballeros, capital La Valeta|Île des chevaliers, capitale La Valette|Isola dei cavalieri, capitale La Valletta|Ilha dos cavaleiros, capital Valeta == Malta
+Dort ist Kaugummi verkaufen verboten|Selling chewing gum is banned here|Está prohibido vender chicle|La vente de chewing-gum y est interdite|È vietato vendere gomme da masticare|É proibido vender chiclete == Singapore
+Flachstes Land der Welt, lauter Atolle|World’s flattest country, all atolls|El país más plano, solo atolones|Le pays le plus plat, rien que des atolls|Il paese più piatto, solo atolli|O país mais plano, só atóis == Maldives
+Wurde durch Phosphat aus Vogelkot reich|Got rich from phosphate|Se hizo rico con el fosfato|S’est enrichi grâce au phosphate|Si arricchì con il fosfato|Enriqueceu com o fosfato == Nauru
+Verdient an der Internet-Endung .tv|Earns money from .tv web addresses|Gana dinero con el dominio .tv|Gagne de l’argent avec le domaine .tv|Guadagna con il dominio .tv|Ganha dinheiro com o domínio .tv == Tuvalu
+
+F two-languages | Hat das Land mehr als eine Amtssprache?|Does the country have more than one official language?|¿Tiene el país más de una lengua oficial?|Le pays a-t-il plusieurs langues officielles ?|Il paese ha più di una lingua ufficiale?|O país tem mais de uma língua oficial?
+Belgium == + ## Niederländisch, Französisch, Deutsch|Dutch, French, German|neerlandés, francés, alemán|néerlandais, français, allemand|olandese, francese, tedesco|holandês, francês, alemão
+Finland == + ## Finnisch, Schwedisch|Finnish, Swedish|finés, sueco|finnois, suédois|finlandese, svedese|finlandês, sueco
+Ireland == + ## Irisch, Englisch|Irish, English|irlandés, inglés|irlandais, anglais|irlandese, inglese|irlandês, inglês
+Canada == + ## Englisch, Französisch|English, French|inglés, francés|anglais, français|inglese, francese|inglês, francês
+Singapore == + ## vier Sprachen|four languages|cuatro lenguas|quatre langues|quattro lingue|quatro línguas
+Afghanistan == + ## Paschtu, Dari|Pashto, Dari|pastún, dari|pachto, dari|pashtu, dari|pachto, dari
+Japan == -
+Hungary == -
+Brazil == -
+Denmark == -
+Egypt == -
+
+F commonwealth h | Ist Mitglied im Commonwealth?|Is it a member of the Commonwealth?|¿Es miembro de la Commonwealth?|Est-il membre du Commonwealth ?|È membro del Commonwealth?|É membro da Commonwealth?
+India == +
+Malta == +
+Cyprus == +
+Mozambique == + ## war portugiesische Kolonie|a former Portuguese colony|fue colonia portuguesa|ancienne colonie portugaise|ex colonia portoghese|ex-colônia portuguesa
+Rwanda == + ## seit 2009|since 2009|desde 2009|depuis 2009|dal 2009|desde 2009
+Jamaica == +
+Ireland == - ## trat 1949 aus|left in 1949|salió en 1949|parti en 1949|uscì nel 1949|saiu em 1949
+Philippines == -
+USA == -
+Egypt == -
+Nepal == -
+
+F french-colony | War das Land früher Kolonie oder Protektorat Frankreichs?|Was the country once a French colony or protectorate?|¿Fue colonia o protectorado de Francia?|Le pays a-t-il été une colonie ou un protectorat français ?|Il paese fu una colonia o un protettorato francese?|O país foi colônia ou protetorado da França?
+Cambodia == +
+Haiti == +
+Algeria == +
+Laos == +
+Mali == +
+Tunisia == +
+Thailand == - ## nie eine Kolonie|never a colony|nunca fue colonia|jamais colonisé|mai stata una colonia|nunca foi colônia
+Kenya == - ## britische Kolonie|British colony|colonia británica|colonie britannique|colonia britannica|colônia britânica
+Angola == - ## portugiesische Kolonie|Portuguese colony|colonia portuguesa|colonie portugaise|colonia portoghese|colônia portuguesa
+Indonesia == - ## niederländische Kolonie|Dutch colony|colonia neerlandesa|colonie néerlandaise|colonia olandese|colônia holandesa
+Philippines == - ## spanisch, dann amerikanisch|Spanish, then American|española, luego estadounidense|espagnole, puis américaine|spagnola, poi americana|espanhola, depois americana
+
+F soviet | Gehörte zur Sowjetunion?|Was it part of the Soviet Union?|¿Formó parte de la Unión Soviética?|Faisait-il partie de l’Union soviétique ?|Faceva parte dell’Unione Sovietica?|Fez parte da União Soviética?
+Estonia == +
+Moldova == +
+Kazakhstan == +
+Azerbaijan == +
+Belarus == +
+Tajikistan == +
+Mongolia == -
+Bulgaria == -
+Afghanistan == -
+Finland == -
+Poland == -
+
+F yugoslavia | Gehörte zu Jugoslawien?|Was it part of Yugoslavia?|¿Formó parte de Yugoslavia?|Faisait-il partie de la Yougoslavie ?|Faceva parte della Jugoslavia?|Fez parte da Iugoslávia?
+Slovenia == +
+Croatia == +
+Bosnia and Herzegovina == +
+North Macedonia == +
+Montenegro == +
+Albania == -
+Bulgaria == -
+Romania == -
+Greece == -
+Hungary == -
+Slovakia == - ## Tschechoslowakei|Czechoslovakia|Checoslovaquia|Tchécoslovaquie|Cecoslovacchia|Tchecoslováquia
+
+F dollar | Zahlt man dort mit Dollar (eigenem oder US-Dollar)?|Do people pay in dollars there (their own or US)?|¿Se paga allí en dólares (propios o de EE. UU.)?|Y paie-t-on en dollars (locaux ou américains) ?|Si paga in dollari (locali o statunitensi)?|Paga-se lá em dólares (próprios ou dos EUA)?
+Australia == +
+Singapore == +
+Ecuador == + ## US-Dollar|US dollar|dólar estadounidense|dollar américain|dollaro USA|dólar americano
+Jamaica == +
+Namibia == +
+El Salvador == + ## US-Dollar|US dollar|dólar estadounidense|dollar américain|dollaro USA|dólar americano
+Mexico == - ## Peso|Peso|peso|peso|peso|peso
+Philippines == - ## Peso|Peso|peso|peso|peso|peso
+Malaysia == - ## Ringgit
+South Africa == - ## Rand
+Peru == - ## Sol
+
+F schengen | Gehört zum Schengen-Raum?|Is it in the Schengen Area?|¿Está en el espacio Schengen?|Fait-il partie de l’espace Schengen ?|Fa parte dell’area Schengen?|Faz parte do Espaço Schengen?
+Switzerland == +
+Norway == +
+Iceland == +
+Croatia == + ## seit 2023|since 2023|desde 2023|depuis 2023|dal 2023|desde 2023
+Romania == + ## ganz seit 2025|fully since 2025|del todo desde 2025|entièrement depuis 2025|del tutto dal 2025|totalmente desde 2025
+Estonia == +
+Ireland == -
+United Kingdom == -
+Serbia == -
+Albania == -
+Turkey == -
+
+F border-russia | Grenzt an Russland?|Does it border Russia?|¿Tiene frontera con Rusia?|A-t-il une frontière avec la Russie ?|Confina con la Russia?|Faz fronteira com a Rússia?
+Norway == +
+Poland == + ## Gebiet Kaliningrad|Kaliningrad region|región de Kaliningrado|région de Kaliningrad|regione di Kaliningrad|região de Kaliningrado
+Latvia == +
+Azerbaijan == +
+North Korea == +
+Mongolia == +
+Sweden == -
+Romania == -
+Moldova == -
+Uzbekistan == -
+Armenia == -
+
+F border-brazil | Grenzt an Brasilien?|Does it border Brazil?|¿Tiene frontera con Brasil?|A-t-il une frontière avec le Brésil ?|Confina con il Brasile?|Faz fronteira com o Brasil?
+Bolivia == +
+Colombia == +
+Suriname == +
+Peru == +
+Uruguay == +
+Venezuela == +
+Chile == -
+Ecuador == -
+Panama == -
+Nicaragua == -
+Trinidad and Tobago == -
+
+F border-austria e | Grenzt an Österreich?|Does it border Austria?|¿Tiene frontera con Austria?|A-t-il une frontière avec l’Autriche ?|Confina con l’Austria?|Faz fronteira com a Áustria?
+Slovenia == +
+Slovakia == +
+Hungary == +
+Liechtenstein == +
+Italy == +
+Czechia == +
+Croatia == -
+Poland == -
+France == -
+Serbia == -
+Romania == -
+
+F red-white-blue | Besteht die Flagge nur aus Rot, Weiß und Blau?|Is its flag only red, white and blue?|¿Su bandera es solo roja, blanca y azul?|Son drapeau est-il uniquement bleu, blanc et rouge ?|La sua bandiera è solo rossa, bianca e blu?|A bandeira é só vermelha, branca e azul?
+Norway == +
+Czechia == +
+Thailand == +
+Cuba == +
+Iceland == +
+Netherlands == +
+Finland == - ## Weiß und Blau|white and blue|blanca y azul|blanc et bleu|bianco e blu|branca e azul
+Estonia == - ## Blau, Schwarz, Weiß|blue, black, white|azul, negra, blanca|bleu, noir, blanc|blu, nero, bianco|azul, preta, branca
+Hungary == - ## Rot, Weiß, Grün|red, white, green|roja, blanca, verde|rouge, blanc, vert|rosso, bianco, verde|vermelha, branca, verde
+Greece == - ## Blau und Weiß|blue and white|azul y blanca|bleu et blanc|blu e bianco|azul e branca
+Latvia == - ## Dunkelrot und Weiß|dark red and white|rojo oscuro y blanca|rouge foncé et blanc|rosso scuro e bianco|vermelho-escura e branca
+
+R density | Ordne die Länder nach Bevölkerungsdichte.|Order the countries by population density.|Ordena los países por densidad de población.|Classe les pays par densité de population.|Ordina i paesi per densità di popolazione.|Ordene os países por densidade populacional.|@low
+Mongolia # 2/km²
+Australia # 4/km²
+Russia # 9/km²
+Norway # 15/km²
+USA # 37/km²
+Spain # 97/km²
+Germany # 240/km²
+Netherlands # 530/km²
+Bangladesh # 1300/km²
+Singapore # 8000/km²
+Monaco # 19000/km²
+
+R microstates-area | Ordne die Kleinstaaten nach Fläche.|Order the small countries by area.|Ordena los países pequeños por superficie.|Classe les petits États par superficie.|Ordina i piccoli Stati per superficie.|Ordene os pequenos países por área.|@small
+Vatican City # 0,5 km²|0.5 km²|0,5 km²|0,5 km²|0,5 km²|0,5 km²
+Monaco # 2 km²
+Nauru # 21 km²
+San Marino # 61 km²
+Liechtenstein # 160 km²
+Maldives # 300 km²
+Andorra # 468 km²
+Singapore # 735 km²
+Luxembourg # 2.586 km²|2,586 km²|2.586 km²|2 586 km²|2.586 km²|2.586 km²
+Cyprus # 9.250 km²|9,250 km²|9.250 km²|9 250 km²|9.250 km²|9.250 km²
+Montenegro # 13.800 km²|13,800 km²|13.800 km²|13 800 km²|13.800 km²|13.800 km²
+
+R independence h | Ordne die Länder nach dem Jahr ihrer Unabhängigkeit.|Order the countries by year of independence.|Ordena los países por año de independencia.|Classe les pays par année d’indépendance.|Ordina i paesi per anno di indipendenza.|Ordene os países pelo ano da independência.|@early
+USA # 1776
+Haiti # 1804
+Brazil # 1822
+Finland # 1917
+India # 1947
+Ghana # 1957
+Algeria # 1962
+Angola # 1975
+Namibia # 1990
+Osttimor|East Timor|Timor Oriental|Timor oriental|Timor Est|Timor-Leste # 2002
+South Sudan # 2011
+
+R africa-pop h | Ordne die afrikanischen Länder nach Einwohnerzahl.|Order the African countries by population.|Ordena los países africanos por población.|Classe les pays africains par population.|Ordina i paesi africani per popolazione.|Ordene os países africanos por população.|@small
+Seychelles # 0,1 Mio.|0.1 million|0,1 millones|0,1 million|0,1 milioni|0,1 milhão
+Botswana # 2,5 Mio.|2.5 million|2,5 millones|2,5 millions|2,5 milioni|2,5 milhões
+Tunisia # 12 Mio.|12 million|12 millones|12 millions|12 milioni|12 milhões
+Senegal # 18 Mio.|18 million|18 millones|18 millions|18 milioni|18 milhões
+Ghana # 34 Mio.|34 million|34 millones|34 millions|34 milioni|34 milhões
+Uganda # 50 Mio.|50 million|50 millones|50 millions|50 milioni|50 milhões
+South Africa # 64 Mio.|64 million|64 millones|64 millions|64 milioni|64 milhões
+DR Congo # 109 Mio.|109 million|109 millones|109 millions|109 milioni|109 milhões
+Egypt # 117 Mio.|117 million|117 millones|117 millions|117 milioni|117 milhões
+Ethiopia # 132 Mio.|132 million|132 millones|132 millions|132 milioni|132 milhões
+Nigeria # 233 Mio.|233 million|233 millones|233 millions|233 milioni|233 milhões
+
+N neighbours | Wie viele Nachbarländer hat das Land?|How many neighbouring countries does it have?|¿Con cuántos países limita?|Combien de pays voisins a-t-il ?|Con quanti paesi confina?|Com quantos países faz fronteira?
+Germany == 9
+Austria == 8
+Switzerland == 5
+Italy == 6 ## mit San Marino und dem Vatikan|including San Marino and the Vatican|con San Marino y el Vaticano|avec Saint-Marin et le Vatican|con San Marino e Vaticano|com San Marino e Vaticano
+Poland == 7
+China == 14
+Brazil == 10
+Portugal == 1
+Czechia == 4
+Mongolia == 2
+Thailand == 4
+
+N flag-stars h | Wie viele Sterne sind auf der Flagge?|How many stars are on the flag?|¿Cuántas estrellas tiene la bandera?|Combien d’étoiles y a-t-il sur le drapeau ?|Quante stelle ci sono sulla bandiera?|Quantas estrelas há na bandeira?
+Brazil == 27
+Venezuela == 8
+Cape Verde == 10
+Honduras == 5
+Philippines == 3
+Panama == 2
+Tajikistan == 7
+Australia == 6
+Singapore == 5
+New Zealand == 4
+Slovenia == 3
+
+C africa-part | In welchem Teil Afrikas liegt das Land?|In which part of Africa is the country?|¿En qué parte de África está el país?|Dans quelle partie de l’Afrique se trouve le pays ?|In quale parte dell’Africa si trova il paese?|Em que parte da África fica o país?
+ch: n | Nordafrika|North Africa|Norte de África|Afrique du Nord|Nordafrica|Norte da África ; Norden ; North ; Nord
+ch: s | Südliches Afrika|Southern Africa|Sur de África|Afrique australe|Africa meridionale|África Austral ; Süden ; South ; Süd
+ch: w | Westafrika|West Africa|África Occidental|Afrique de l’Ouest|Africa occidentale|África Ocidental ; Westen ; West
+ch: e | Ostafrika|East Africa|África Oriental|Afrique de l’Est|Africa orientale|África Oriental ; Osten ; East ; Ost
+Morocco == n
+Tunisia == n
+Algeria == n
+Ghana == w
+Senegal == w
+Liberia == w
+Kenya == e
+Tanzania == e
+Somalia == e
+Botswana == s
+Lesotho == s
+
+T former-names | Welches Land hieß früher so?|Which country used to be called this?|¿Qué país se llamaba así antes?|Quel pays s’appelait autrefois ainsi ?|Quale paese si chiamava così un tempo?|Que país se chamava assim antigamente?
+Siam|Siam|Siam|Siam|Siam|Sião == Thailand
+Ceylon|Ceylon|Ceilán|Ceylan|Ceylon|Ceilão == Sri Lanka
+Persien|Persia|Persia|Perse|Persia|Pérsia == Iran
+Kampuchea|Kampuchea|Kampuchea|Kampuchéa|Kampuchea|Kampuchea == Cambodia
+Zaire|Zaire|Zaire|Zaïre|Zaire|Zaire == Demokratische Republik Kongo|DR Congo|República Democrática del Congo|République démocratique du Congo|Repubblica Democratica del Congo|República Democrática do Congo ; Kongo ~ Congo ; DR Kongo ~ Democratic Republic of the Congo ; Kongo-Kinshasa ; es:Congo ; es:RD Congo ; fr:Congo ; fr:RDC ; fr:RD Congo ; it:Congo ; it:RD Congo ; pt:Congo ; pt:RD Congo
+Rhodesien|Rhodesia|Rodesia|Rhodésie|Rhodesia|Rodésia == Simbabwe|Zimbabwe|Zimbabue|Zimbabwe|Zimbabwe|Zimbábue ; Zimbabwe ; es:Zimbabwe ; pt:Zimbabwe ; Sambia ~ Zambia ; es:Zambia ; fr:Zambie ; it:Zambia ; pt:Zâmbia
+Abessinien|Abyssinia|Abisinia|Abyssinie|Abissinia|Abissínia == Ethiopia
+Swasiland|Swaziland|Suazilandia|Swaziland|Swaziland|Suazilândia == Eswatini|Eswatini|Esuatini|Eswatini|Eswatini|Essuatíni ; es:Eswatini ; pt:Eswatini ; pt:Eswatíni
+Obervolta|Upper Volta|Alto Volta|Haute-Volta|Alto Volta|Alto Volta == Burkina Faso|Burkina Faso|Burkina Faso|Burkina Faso|Burkina Faso|Burkina Fasso ; pt:Burkina Faso
+Dahomey|Dahomey|Dahomey|Dahomey|Dahomey|Daomé == Benin
+Französisch-Sudan|French Sudan|Sudán francés|Soudan français|Sudan francese|Sudão Francês == Mali
+
+T euro-coins | Aus welchem Land kommt die Euromünze mit diesem Motiv?|Which country’s euro coin shows this?|¿De qué país es la moneda de euro con este motivo?|De quel pays vient la pièce d’euro à ce motif ?|Di quale paese è la moneta da euro con questo motivo?|De que país é a moeda de euro com este desenho?
+Harfe|Harp|Arpa|Harpe|Arpa|Harpa == Ireland
+Bundesadler|Federal eagle|Águila federal|Aigle fédéral|Aquila federale|Águia federal == Germany
+Wolfgang Amadeus Mozart == Austria
+Leonardos Mann im Kreis|Leonardo’s Vitruvian Man|El hombre de Vitruvio, de Leonardo|L’Homme de Vitruve, de Léonard|L’Uomo vitruviano di Leonardo|O Homem Vitruviano, de Leonardo == Italy
+Eule der Athene|Athena’s owl|El búho de Atenea|La chouette d’Athéna|La civetta di Atena|A coruja de Atena == Greece
+Miguel de Cervantes == Spain
+Baum mit „Liberté, Égalité, Fraternité“|Tree with “Liberté, Égalité, Fraternité”|Árbol con «Liberté, Égalité, Fraternité»|Arbre et « Liberté, Égalité, Fraternité »|Albero con «Liberté, Égalité, Fraternité»|Árvore com “Liberté, Égalité, Fraternité” == France
+Zwei fliegende Schwäne|Two swans in flight|Dos cisnes volando|Deux cygnes en vol|Due cigni in volo|Dois cisnes voando == Finland
+Landkarte und das Wort „Eesti“|Map outline with the word “Eesti”|Mapa con la palabra «Eesti»|Carte avec le mot « Eesti »|Mappa con la parola «Eesti»|Mapa com a palavra “Eesti” == Estonia
+Schachbrettmuster, darauf ein Marder|Chequerboard with a marten|Tablero de ajedrez con una marta|Damier et une martre|Scacchiera con una martora|Xadrez com uma marta == Croatia
+Königliches Siegel von 1144|Royal seal from 1144|Sello real de 1144|Sceau royal de 1144|Sigillo reale del 1144|Selo real de 1144 == Portugal
+
+T three-words-country e | Drei Stichwörter, ein Land: Welches?|Three clues, one country: which?|Tres pistas, un país: ¿cuál?|Trois indices, un pays : lequel ?|Tre indizi, un paese: quale?|Três pistas, um país: qual?
+Fjorde, Lachs, a-ha|Fjords, salmon, a-ha|Fiordos, salmón, a-ha|Fjords, saumon, a-ha|Fiordi, salmone, a-ha|Fiordes, salmão, a-ha == Norway
+Sushi, Manga, Kirschblüten|Sushi, manga, cherry blossom|Sushi, manga, cerezos en flor|Sushis, mangas, cerisiers en fleurs|Sushi, manga, ciliegi in fiore|Sushi, mangá, cerejeiras em flor == Japan
+Ahornsirup, Eishockey, Québec|Maple syrup, ice hockey, Quebec|Sirope de arce, hockey, Quebec|Sirop d’érable, hockey, Québec|Sciroppo d’acero, hockey, Québec|Xarope de bordo, hóquei, Quebec == Canada
+Samba, Copacabana, Pelé|Samba, Copacabana, Pelé|Samba, Copacabana, Pelé|Samba, Copacabana, Pelé|Samba, Copacabana, Pelé|Samba, Copacabana, Pelé == Brazil
+Uhren, Schokolade, Banken|Watches, chocolate, banks|Relojes, chocolate, bancos|Montres, chocolat, banques|Orologi, cioccolato, banche|Relógios, chocolate, bancos == Switzerland
+Flamenco, Paella, Real Madrid|Flamenco, paella, Real Madrid|Flamenco, paella, Real Madrid|Flamenco, paella, Real Madrid|Flamenco, paella, Real Madrid|Flamenco, paella, Real Madrid == Spain
+Pyramiden, Nil, Kamele|Pyramids, Nile, camels|Pirámides, Nilo, camellos|Pyramides, Nil, chameaux|Piramidi, Nilo, cammelli|Pirâmides, Nilo, camelos == Egypt ; Sudan ~ Sudan ; es:Sudán ; fr:Soudan ; it:Sudan ; pt:Sudão
+Kängurus, Outback, Great Barrier Reef|Kangaroos, outback, Great Barrier Reef|Canguros, outback, Gran Barrera de Coral|Kangourous, outback, Grande Barrière|Canguri, outback, Grande barriera corallina|Cangurus, outback, Grande Barreira de Coral == Australia
+IKEA, ABBA, Pippi Langstrumpf|IKEA, ABBA, Pippi Longstocking|IKEA, ABBA, Pippi Calzaslargas|IKEA, ABBA, Fifi Brindacier|IKEA, ABBA, Pippi Calzelunghe|IKEA, ABBA, Píppi Meialonga == Sweden
+Guinness, Kobolde, grüne Hügel|Guinness, leprechauns, green hills|Guinness, duendes, colinas verdes|Guinness, lutins, collines vertes|Guinness, folletti, colline verdi|Guinness, duendes, colinas verdes == Ireland
+Tacos, Mariachi, Maya-Ruinen|Tacos, mariachi, Mayan ruins|Tacos, mariachis, ruinas mayas|Tacos, mariachis, ruines mayas|Tacos, mariachi, rovine maya|Tacos, mariachis, ruínas maias == Mexico

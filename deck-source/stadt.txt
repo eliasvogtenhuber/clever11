@@ -1,0 +1,311 @@
+T city-clue-1 | Welche Stadt ist gemeint?|Which city is meant?|¿Qué ciudad es?|De quelle ville s’agit-il ?|Di quale città si tratta?|Que cidade é?
+Der Vesuv bedroht sie, die Pizza Margherita ist von hier|Vesuvius looms over it, pizza Margherita was born here|Bajo el Vesubio, cuna de la pizza margarita|Menacée par le Vésuve, berceau de la pizza margherita|Minacciata dal Vesuvio, patria della pizza margherita|Ameaçada pelo Vesúvio, berço da pizza margherita == Naples
+War von 1961 bis 1989 durch eine Mauer geteilt|A wall divided it from 1961 to 1989|Un muro la dividió de 1961 a 1989|Un mur la divisa de 1961 à 1989|Un muro la divise dal 1961 al 1989|Um muro a dividiu de 1961 a 1989 == Berlin
+Heilig für Juden, Christen und Muslime|Holy to Jews, Christians and Muslims|Santa para judíos, cristianos y musulmanes|Sainte pour juifs, chrétiens et musulmans|Santa per ebrei, cristiani e musulmani|Sagrada para judeus, cristãos e muçulmanos == Jerusalem
+Copacabana und Zuckerhut|Copacabana and Sugarloaf Mountain|Copacabana y el Pan de Azúcar|Copacabana et le Pain de Sucre|Copacabana e il Pan di Zucchero|Copacabana e Pão de Açúcar == Rio de Janeiro
+Brannte 1666 fast völlig ab|Almost entirely burned down in 1666|Ardió casi entera en 1666|Brûla presque entièrement en 1666|Bruciò quasi tutta nel 1666|Queimou quase inteira em 1666 == London
+Ziel der Pilger auf der Haddsch|Destination of the hajj pilgrimage|Destino de la peregrinación del hach|Destination du pèlerinage du hajj|Meta del pellegrinaggio dell’hajj|Destino da peregrinação do hajj == Mekka|Mecca|La Meca|La Mecque|La Mecca|Meca ; es:Meca ; fr:Mecque ; it:Mecca
+Kleine Meerjungfrau, Tivoli und Nyhavn|Little Mermaid, Tivoli and Nyhavn|La Sirenita, el Tívoli y Nyhavn|La Petite Sirène, Tivoli et Nyhavn|La Sirenetta, Tivoli e Nyhavn|A Pequena Sereia, Tivoli e Nyhavn == Copenhagen
+Trams, Fado und der Torre de Belém|Trams, fado and Belém Tower|Tranvías, fado y la Torre de Belém|Tramways, fado et tour de Belém|Tram, fado e la Torre di Belém|Bondes, fado e a Torre de Belém == Lisbon
+Gaudís Stadt am Meer|Gaudí’s city by the sea|La ciudad de Gaudí junto al mar|La ville de Gaudí au bord de la mer|La città di Gaudí sul mare|A cidade de Gaudí à beira-mar == Barcelona
+Mozarts Geburtsort|Mozart’s birthplace|La ciudad natal de Mozart|La ville natale de Mozart|La città natale di Mozart|A cidade natal de Mozart == Salzburg
+Hieß früher Edo|Formerly called Edo|Antes se llamaba Edo|S’appelait autrefois Edo|Un tempo si chiamava Edo|Antes se chamava Edo == Tokyo
+
+T city-clue-2 | Welche Stadt ist gemeint?|Which city is meant?|¿Qué ciudad es?|De quelle ville s’agit-il ?|Di quale città si tratta?|Que cidade é?
+Heimat der Beatles|Home of the Beatles|La ciudad de los Beatles|La ville des Beatles|La città dei Beatles|A cidade dos Beatles == !Liverpool
+Shakespeares „Romeo und Julia“ spielt hier|Setting of Shakespeare’s “Romeo and Juliet”|Aquí transcurre «Romeo y Julieta»|« Roméo et Juliette » s’y déroule|Qui è ambientato «Romeo e Giulietta»|Aqui se passa “Romeu e Julieta” == Verona|Verona|=|Vérone|=|=
+Auf diese Stadt fiel die erste Atombombe|The first atomic bomb was dropped on it|Sobre ella cayó la primera bomba atómica|La première bombe atomique tomba sur elle|Su di lei cadde la prima bomba atomica|Sobre ela caiu a primeira bomba atômica == !Hiroshima ; Hiroschima
+Der Schiefe Turm steht hier|Home of the Leaning Tower|Aquí está la torre inclinada|On y voit la tour penchée|Qui c’è la torre pendente|Aqui fica a torre inclinada == Pisa|Pisa|=|Pise|=|=
+Die Akropolis thront über ihr|The Acropolis towers above it|La Acrópolis la domina|L’Acropole la domine|L’Acropoli la domina|A Acrópole a domina == Athens
+Hier wurde John F. Kennedy erschossen|John F. Kennedy was shot here|Aquí mataron a John F. Kennedy|John F. Kennedy y fut abattu|Qui fu ucciso John F. Kennedy|Aqui mataram John F. Kennedy == !Dallas
+Italiens Hauptstadt der Mode|Italy’s capital of fashion|La capital italiana de la moda|La capitale italienne de la mode|La capitale italiana della moda|A capital italiana da moda == Milan
+Der Tafelberg überragt sie|Table Mountain rises above it|La domina la Montaña de la Mesa|La montagne de la Table la domine|La domina la Montagna della Tavola|A Montanha da Mesa a domina == Kapstadt|Cape Town|Ciudad del Cabo|Le Cap|Città del Capo|Cidade do Cabo
+Kreml und Basilius-Kathedrale|The Kremlin and Saint Basil’s Cathedral|El Kremlin y la catedral de San Basilio|Le Kremlin et la cathédrale Saint-Basile|Il Cremlino e la cattedrale di San Basilio|O Kremlin e a Catedral de São Basílio == Moscow
+Karneval mit Masken und Gondeln|Masked carnival and gondolas|Carnaval de máscaras y góndolas|Carnaval masqué et gondoles|Carnevale in maschera e gondole|Carnaval de máscaras e gôndolas == Venice
+Hier tagt der Internationale Gerichtshof|Seat of the International Court of Justice|Sede de la Corte Internacional de Justicia|Siège de la Cour internationale de justice|Sede della Corte internazionale di giustizia|Sede da Corte Internacional de Justiça == The Hague
+
+T city-clue-us | Welche Stadt in den USA ist gemeint?|Which US city is meant?|¿Qué ciudad de EE. UU. es?|De quelle ville des États-Unis s’agit-il ?|Di quale città degli USA si tratta?|Que cidade dos EUA é?
+Ford, General Motors und Motown|Ford, General Motors and Motown|Ford, General Motors y Motown|Ford, General Motors et Motown|Ford, General Motors e Motown|Ford, General Motors e Motown == Detroit
+Jazz, Mardi Gras und Hurrikan Katrina|Jazz, Mardi Gras and Hurricane Katrina|Jazz, Mardi Gras y el huracán Katrina|Jazz, Mardi gras et l’ouragan Katrina|Jazz, Mardi Gras e l’uragano Katrina|Jazz, Mardi Gras e o furacão Katrina == New Orleans|New Orleans|Nueva Orleans|La Nouvelle-Orléans|New Orleans|Nova Orleans ; fr:Nouvelle-Orléans
+Hauptstadt der Country-Musik|Capital of country music|La capital de la música country|Capitale de la musique country|Capitale della musica country|Capital da música country == !Nashville
+„… , wir haben ein Problem“|“… , we have a problem”|«… , tenemos un problema»|« … , nous avons un problème »|«… , abbiamo un problema»|“… , temos um problema” == !Houston
+Tee landete 1773 im Hafen|Tea was dumped in its harbour in 1773|En 1773 tiraron té a su puerto|En 1773, du thé fut jeté dans son port|Nel 1773 gettarono il tè nel suo porto|Em 1773 jogaram chá no seu porto == Boston
+Hier wurde 1776 die Unabhängigkeit erklärt|Independence was declared here in 1776|Aquí se declaró la independencia en 1776|L’indépendance y fut déclarée en 1776|Qui fu dichiarata l’indipendenza nel 1776|Aqui foi declarada a independência em 1776 == Philadelphia ; Philly ; es:Filadelfia ; fr:Philadelphie ; it:Filadelfia
+Sitz von Coca-Cola, Olympia 1996|Home of Coca-Cola, 1996 Olympics|Sede de Coca-Cola, Juegos de 1996|Siège de Coca-Cola, JO de 1996|Sede della Coca-Cola, Olimpiadi 1996|Sede da Coca-Cola, Olimpíadas de 1996 == !Atlanta
+Space Needle und Grunge|Space Needle and grunge|Space Needle y grunge|Space Needle et grunge|Space Needle e grunge|Space Needle e grunge == !Seattle
+Hauptstadt der Mormonen|Headquarters of the Mormon Church|Sede de la Iglesia mormona|Siège de l’Église mormone|Sede della Chiesa mormone|Sede da Igreja mórmon == !Salt Lake City
+Alcatraz, Cable Cars und Nebel|Alcatraz, cable cars and fog|Alcatraz, tranvías de cable y niebla|Alcatraz, tramways à câble et brouillard|Alcatraz, tram a fune e nebbia|Alcatraz, bondes a cabo e neblina == San Francisco
+Kasinos in der Wüste|Casinos in the desert|Casinos en el desierto|Des casinos dans le désert|Casinò nel deserto|Cassinos no deserto == Las Vegas
+
+T museum-city | In welcher Stadt steht das Museum?|In which city is the museum?|¿En qué ciudad está el museo?|Dans quelle ville se trouve le musée ?|In quale città si trova il museo?|Em que cidade fica o museu?
+Eremitage|Hermitage|Hermitage|Ermitage|Ermitage|Hermitage == Saint Petersburg
+Guggenheim-Museum aus Titan|Guggenheim Museum clad in titanium|Museo Guggenheim de titanio|Musée Guggenheim en titane|Museo Guggenheim in titanio|Museu Guggenheim de titânio == !Bilbao
+Vasa-Museum|Vasa Museum|Museo Vasa|Musée Vasa|Museo Vasa|Museu Vasa == Stockholm
+Albertina == Vienna
+Deutsches Museum == Munich
+Tate Modern == London
+MoMA == New York
+Smithsonian == Washington, D.C.|Washington, D.C.|=|=|=|= ; Washington
+Topkapı-Palast|Topkapı Palace|Palacio de Topkapi|Palais de Topkapı|Palazzo Topkapı|Palácio Topkapi == Istanbul
+Pergamonmuseum|Pergamon Museum|Museo de Pérgamo|Musée de Pergame|Pergamonmuseum|Museu Pergamon == Berlin
+Anne-Frank-Haus|Anne Frank House|Casa de Ana Frank|Maison d’Anne Frank|Casa di Anna Frank|Casa de Anne Frank == Amsterdam
+
+T concert-halls h | In welcher Stadt steht das Opern- bzw. Konzerthaus?|In which city is the opera house or concert hall?|¿En qué ciudad está el teatro o la sala?|Dans quelle ville se trouve cette salle ?|In quale città si trova il teatro o la sala?|Em que cidade fica o teatro ou a sala?
+Scala|La Scala|La Scala|La Scala|La Scala|La Scala == Milan
+La Fenice == Venice
+Semperoper == Dresden|Dresden|Dresde|Dresde|Dresda|Dresden
+Carnegie Hall == New York
+Royal Albert Hall == London
+Bolschoi-Theater|Bolshoi Theatre|Teatro Bolshói|Théâtre Bolchoï|Teatro Bol’šoj|Teatro Bolshoi == Moscow
+Elbphilharmonie == Hamburg
+Gewandhaus == Leipzig
+Musikverein == Vienna
+Palais Garnier == Paris
+Opernhaus mit den weißen Muscheln|Opera house with the white shells|Ópera de las conchas blancas|L’opéra aux coques blanches|Teatro con le vele bianche|Ópera das conchas brancas == Sydney
+
+T squares | In welcher Stadt ist der Platz?|In which city is the square?|¿En qué ciudad está la plaza?|Dans quelle ville se trouve la place ?|In quale città si trova la piazza?|Em que cidade fica a praça?
+Trafalgar Square == London
+Roter Platz|Red Square|Plaza Roja|Place Rouge|Piazza Rossa|Praça Vermelha == Moscow
+Tiananmen-Platz|Tiananmen Square|Plaza de Tiananmén|Place Tian’anmen|Piazza Tienanmen|Praça da Paz Celestial == Beijing
+Taksim-Platz|Taksim Square|Plaza Taksim|Place Taksim|Piazza Taksim|Praça Taksim == Istanbul
+Wenzelsplatz|Wenceslas Square|Plaza de Wenceslao|Place Venceslas|Piazza San Venceslao|Praça Venceslau == Prague
+Puerta del Sol == Madrid
+Syntagma-Platz|Syntagma Square|Plaza Sintagma|Place Syntagma|Piazza Syntagma|Praça Sintagma == Athens
+Alexanderplatz == Berlin
+Djemaa el Fna|Jemaa el-Fnaa|Yamaa el Fna|Jemaa el-Fna|Jamaa el Fna|Jemaa el-Fna == Marrakesch|Marrakesh|Marrakech|Marrakech|Marrakech|Marrakech
+Zócalo == Mexico City
+Stephansplatz == Vienna
+
+T streets h | In welcher Stadt ist die Straße?|In which city is the street?|¿En qué ciudad está la calle?|Dans quelle ville se trouve la rue ?|In quale città si trova la strada?|Em que cidade fica a rua?
+Abbey Road == London
+Reeperbahn == Hamburg
+La Rambla == Barcelona
+Bourbon Street == New Orleans|New Orleans|Nueva Orleans|La Nouvelle-Orléans|New Orleans|Nova Orleans ; fr:Nouvelle-Orléans
+Lombard Street mit acht Haarnadelkurven|Lombard Street with eight hairpin bends|Lombard Street, con ocho curvas cerradas|Lombard Street et ses huit virages en épingle|Lombard Street, con otto tornanti|Lombard Street, com oito curvas fechadas == San Francisco
+Fifth Avenue == New York
+Champs-Élysées == Paris
+Newski-Prospekt|Nevsky Prospect|Avenida Nevski|Perspective Nevski|Prospettiva Nevskij|Avenida Niévski == Saint Petersburg
+Via Dolorosa|Via Dolorosa|Vía Dolorosa|Via Dolorosa|Via Dolorosa|Via Dolorosa == Jerusalem
+Getreidegasse == Salzburg
+Mariahilfer Straße == Vienna
+
+T region-capitals | Wie heißt die Hauptstadt der Region?|What is the capital of the region?|¿Cuál es la capital de la región?|Quelle est la capitale de la région ?|Qual è il capoluogo o la capitale della regione?|Qual é a capital da região?
+Katalonien|Catalonia|Cataluña|Catalogne|Catalogna|Catalunha == Barcelona
+Toskana|Tuscany|Toscana|Toscane|Toscana|Toscana == Florence
+Sizilien|Sicily|Sicilia|Sicile|Sicilia|Sicília == Palermo|Palermo|=|Palerme|=|=
+Scotland == Edinburgh
+Wales == !Cardiff
+Nordirland|Northern Ireland|Irlanda del Norte|Irlande du Nord|Irlanda del Nord|Irlanda do Norte == !Belfast
+Andalusien|Andalusia|Andalucía|Andalousie|Andalusia|Andaluzia == Seville
+Greenland == !Nuuk ; Godthåb
+Sardinien|Sardinia|Cerdeña|Sardaigne|Sardegna|Sardenha == Cagliari
+Lombardei|Lombardy|Lombardía|Lombardie|Lombardia|Lombardia == Milan
+Korsika|Corsica|Córcega|Corse|Corsica|Córsega == !Ajaccio
+
+T building-clue-1 | Welches Bauwerk ist gemeint?|Which structure is meant?|¿Qué construcción es?|De quel édifice s’agit-il ?|Di quale costruzione si tratta?|Que construção é?
+Märchenschloss von Ludwig II.|Fairy-tale castle of Ludwig II of Bavaria|Castillo de cuento de Luis II de Baviera|Château de conte de fées de Louis II de Bavière|Castello da fiaba di Ludwig II di Baviera|Castelo de conto de fadas de Luís II da Baviera == !Neuschwanstein ; Schloss Neuschwanstein ~ Neuschwanstein Castle
+Hier kämpften Gladiatoren|Gladiators fought here|Aquí luchaban los gladiadores|Des gladiateurs y combattaient|Qui combattevano i gladiatori|Aqui lutavam gladiadores == Kolosseum|Colosseum|Coliseo|Colisée|Colosseo|Coliseu ; Amphitheater ~ Amphitheatre
+Steinkreis in Südengland|Stone circle in southern England|Círculo de piedras del sur de Inglaterra|Cercle de pierres du sud de l’Angleterre|Cerchio di pietre nel sud dell’Inghilterra|Círculo de pedras no sul da Inglaterra == !Stonehenge
+Mausoleum für die Lieblingsfrau eines Großmoguls|Mausoleum for a Mughal emperor’s favourite wife|Mausoleo para la esposa favorita de un emperador mogol|Mausolée pour l’épouse favorite d’un empereur moghol|Mausoleo per la moglie prediletta di un imperatore moghul|Mausoléu para a esposa favorita de um imperador mogol == !Taj Mahal ; Tadsch Mahal
+Höchstes Gebäude der Welt|Tallest building in the world|El edificio más alto del mundo|Le plus haut bâtiment du monde|L’edificio più alto del mondo|O edifício mais alto do mundo == !Burj Khalifa ; Burdsch Chalifa
+Erst Kirche, dann Moschee, dann Museum, wieder Moschee|Church, then mosque, museum and mosque again|Iglesia, mezquita, museo y otra vez mezquita|Église, mosquée, musée, puis de nouveau mosquée|Chiesa, moschea, museo e di nuovo moschea|Igreja, mesquita, museu e de novo mesquita == Hagia Sophia|Hagia Sophia|Santa Sofía|Sainte-Sophie|Santa Sofia|Santa Sofia
+Neun Kugeln aus Stahl in Brüssel|Nine steel spheres in Brussels|Nueve esferas de acero en Bruselas|Neuf sphères d’acier à Bruxelles|Nove sfere d’acciaio a Bruxelles|Nove esferas de aço em Bruxelas == Atomium|Atomium|Atomium|Atomium|Atomium|Atomium
+Geschenk Frankreichs an die USA|France’s gift to the USA|Regalo de Francia a EE. UU.|Cadeau de la France aux États-Unis|Dono della Francia agli USA|Presente da França aos EUA == Freiheitsstatue|Statue of Liberty|Estatua de la Libertad|Statue de la Liberté|Statua della Libertà|Estátua da Liberdade
+Maurische Festung in Granada|Moorish fortress in Granada|Fortaleza nazarí de Granada|Forteresse maure à Grenade|Fortezza moresca a Granada|Fortaleza moura em Granada == Alhambra|Alhambra|Alhambra|Alhambra|Alhambra|Alhambra
+Gaudís unvollendete Kirche|Gaudí’s unfinished church|La iglesia inacabada de Gaudí|L’église inachevée de Gaudí|La chiesa incompiuta di Gaudí|A igreja inacabada de Gaudí == !Sagrada Família ; Sagrada Familia
+Über 20.000 km Stein gegen Reitervölker aus dem Norden|Over 20,000 km of stone against northern horsemen|Más de 20.000 km de piedra contra los jinetes del norte|Plus de 20 000 km de pierre contre les cavaliers du nord|Oltre 20.000 km di pietra contro i cavalieri del nord|Mais de 20 mil km de pedra contra os cavaleiros do norte == Chinesische Mauer|Great Wall of China|Gran Muralla china|Grande Muraille de Chine|Grande Muraglia cinese|Grande Muralha da China ; Große Mauer ~ Great Wall ; Chinesische Mauer ; es:Gran Muralla ; fr:Grande Muraille ; it:Grande Muraglia ; pt:Grande Muralha
+
+T architects h | Wer hat das Bauwerk entworfen?|Who designed the building?|¿Quién diseñó el edificio?|Qui a conçu ce bâtiment ?|Chi ha progettato l’edificio?|Quem projetou o edifício?
+Sagrada Família in Barcelona|Sagrada Família in Barcelona|Sagrada Família de Barcelona|Sagrada Família à Barcelone|Sagrada Família a Barcellona|Sagrada Família em Barcelona == *Antoni Gaudí
+Glaspyramide des Louvre|Glass pyramid of the Louvre|Pirámide de cristal del Louvre|Pyramide de verre du Louvre|Piramide di vetro del Louvre|Pirâmide de vidro do Louvre == *I. M. Pei ; Ieoh Ming Pei
+Guggenheim-Museum in Bilbao|Guggenheim Museum in Bilbao|Museo Guggenheim de Bilbao|Musée Guggenheim de Bilbao|Museo Guggenheim di Bilbao|Museu Guggenheim de Bilbao == *Frank Gehry
+Haus über dem Wasserfall in Pennsylvania|House over a waterfall in Pennsylvania|Casa de la cascada en Pensilvania|Maison sur la cascade en Pennsylvanie|Casa sulla cascata in Pennsylvania|Casa da Cascata na Pensilvânia == *Frank Lloyd Wright ; Lloyd Wright
+Glaskuppel des Reichstags in Berlin|Glass dome of the Reichstag in Berlin|Cúpula de cristal del Reichstag de Berlín|Coupole de verre du Reichstag à Berlin|Cupola di vetro del Reichstag di Berlino|Cúpula de vidro do Reichstag em Berlim == *Norman Foster
+Regierungsbauten von Brasília|Government buildings of Brasília|Edificios de gobierno de Brasilia|Bâtiments officiels de Brasilia|Palazzi del governo di Brasilia|Edifícios do governo de Brasília == *Oscar Niemeyer
+Bauhaus-Gebäude in Dessau|Bauhaus building in Dessau|Edificio de la Bauhaus en Dessau|Bâtiment du Bauhaus à Dessau|Edificio del Bauhaus a Dessau|Edifício da Bauhaus em Dessau == *Walter Gropius
+St Paul’s Cathedral in London|St Paul’s Cathedral in London|Catedral de San Pablo de Londres|Cathédrale Saint-Paul de Londres|Cattedrale di St Paul a Londra|Catedral de São Paulo em Londres == *Christopher Wren
+Kuppel des Doms von Florenz|Dome of Florence Cathedral|Cúpula de la catedral de Florencia|Coupole de la cathédrale de Florence|Cupola del Duomo di Firenze|Cúpula da catedral de Florença == *Filippo Brunelleschi
+Villa Savoye bei Paris|Villa Savoye near Paris|Villa Savoye, cerca de París|Villa Savoye, près de Paris|Villa Savoye vicino a Parigi|Villa Savoye, perto de Paris == Le Corbusier ; Corbusier
+Müllverbrennung Spittelau in Wien|Spittelau incineration plant in Vienna|Incineradora Spittelau de Viena|Incinérateur de Spittelau à Vienne|Inceneritore Spittelau di Vienna|Incinerador Spittelau em Viena == Friedensreich Hundertwasser ; Hundertwasser
+
+T german-city-names g | Wie heißt die Stadt auf Deutsch?|What is the city’s German name?
+Wrocław == Breslau
+Brno == Brünn
+Ljubljana == Laibach
+Bratislava == Pressburg ; Preßburg
+Poznań == Posen
+Sibiu == Hermannstadt
+Sopron == Ödenburg
+Cluj-Napoca == Klausenburg
+Trento == Trient
+Liberec == Reichenberg
+Zagreb == Agram
+
+F is-capital | Ist die Stadt die Hauptstadt ihres Landes?|Is the city the capital of its country?|¿Es la capital de su país?|Est-ce la capitale de son pays ?|È la capitale del suo paese?|É a capital do seu país?
+Ottawa == +
+Rabat == +
+Abuja == +
+Canberra == +
+Hanoi|Hanoi|Hanói|Hanoï|Hanoi|Hanói == +
+Auckland == - ## Wellington
+Toronto == - ## Ottawa
+Istanbul == - ## Ankara
+Casablanca == - ## Rabat
+Dubai|Dubai|Dubái|Dubaï|Dubai|Dubai == - ## Abu Dhabi
+Lagos == - ## Abuja
+
+F million-cities | Hat die Stadt mehr als eine Million Einwohner? (ohne Umland)|Does the city proper have over a million people?|¿Tiene más de un millón de habitantes? (sin el área metropolitana)|La ville a-t-elle plus d’un million d’habitants ? (sans l’agglomération)|La città ha più di un milione di abitanti? (senza hinterland)|A cidade tem mais de um milhão de habitantes? (sem a região metropolitana)
+Cologne == +
+Prague == +
+Milan == +
+Warsaw == +
+Birmingham (England)|Birmingham (England)|Birmingham (Inglaterra)|Birmingham (Angleterre)|Birmingham (Inghilterra)|Birmingham (Inglaterra) == +
+Munich == +
+Amsterdam == - ## rund 930.000|about 930,000|unos 930.000|environ 930 000|circa 930.000|cerca de 930.000
+Zurich == - ## rund 440.000|about 440,000|unos 440.000|environ 440 000|circa 440.000|cerca de 440.000
+Lisbon == - ## rund 570.000|about 570,000|unos 570.000|environ 570 000|circa 570.000|cerca de 570.000
+Copenhagen == - ## rund 660.000|about 660,000|unos 660.000|environ 660 000|circa 660.000|cerca de 660.000
+Frankfurt == - ## rund 770.000|about 770,000|unos 770.000|environ 770 000|circa 770.000|cerca de 770.000
+
+F by-the-sea | Liegt die Stadt am Meer?|Is the city on the sea?|¿Está la ciudad junto al mar?|La ville est-elle au bord de la mer ?|La città è sul mare?|A cidade fica à beira-mar?
+Casablanca == +
+Helsinki == +
+Lima == +
+Mumbai|Mumbai|Bombay|Bombay|Mumbai|Mumbai == +
+Dublin == +
+Tel Aviv == +
+Turin == -
+Seville == -
+Marrakesch|Marrakesh|Marrakech|Marrakech|Marrakech|Marrakech == -
+Bogotá == -
+Delhi == -
+
+F culture-capital h | War schon Kulturhauptstadt Europas?|Has it been a European Capital of Culture?|¿Ha sido Capital Europea de la Cultura?|A-t-elle été capitale européenne de la culture ?|È stata Capitale europea della cultura?|Já foi Capital Europeia da Cultura?
+Graz == + ## 2003
+Linz == + ## 2009
+Essen (Ruhrgebiet)|Essen (Ruhr area)|Essen (cuenca del Ruhr)|Essen (Ruhr)|Essen (Ruhr)|Essen (Ruhr) == + ## 2010
+Weimar == + ## 1999
+Liverpool == + ## 2008
+Marseille == + ## 2013
+Vienna == -
+Munich == -
+Hamburg == -
+Zurich == -
+Cologne == -
+
+F has-metro | Hat die Stadt eine U-Bahn?|Does the city have a metro?|¿Tiene metro la ciudad?|La ville a-t-elle un métro ?|La città ha una metropolitana?|A cidade tem metrô?
+Nuremberg == +
+Lausanne|Lausanne|Lausana|Lausanne|Losanna|Lausanne == +
+Helsinki == +
+Lisbon == +
+Copenhagen == +
+Turin == +
+Zurich == -
+Dublin == -
+Dresden|Dresden|Dresde|Dresde|Dresda|Dresden == -
+Salzburg == -
+!Reykjavík|Reykjavik|Reikiavik|Reykjavik|Reykjavík|Reykjavik == -
+
+F in-barcelona | Steht in Barcelona?|Is it in Barcelona?|¿Está en Barcelona?|Est-ce à Barcelone ?|Si trova a Barcellona?|Fica em Barcelona?
+Park Güell|Park Güell|Parque Güell|Parc Güell|Parco Güell|Parque Güell == +
+Casa Batlló == +
+Camp Nou == +
+Sagrada Família == +
+Casa Milà == +
+Alhambra == - ## Granada
+Prado-Museum|Prado Museum|Museo del Prado|Musée du Prado|Museo del Prado|Museu do Prado == - ## Madrid
+Königspalast (Palacio Real)|Royal Palace (Palacio Real)|Palacio Real|Palais royal (Palacio Real)|Palazzo Reale (Palacio Real)|Palácio Real == - ## Madrid
+Mezquita|Mosque–Cathedral|Mezquita-catedral|Mosquée-cathédrale|Moschea-cattedrale|Mesquita-catedral == - ## Córdoba|Córdoba|Córdoba|Cordoue|Cordova|Córdoba
+Kathedrale mit dem Grab von Kolumbus|Cathedral with Columbus’s tomb|Catedral con la tumba de Colón|Cathédrale avec le tombeau de Colomb|Cattedrale con la tomba di Colombo|Catedral com o túmulo de Colombo == - ## Seville
+Stadt der Künste und der Wissenschaften|City of Arts and Sciences|Ciudad de las Artes y las Ciencias|Cité des arts et des sciences|Città delle arti e delle scienze|Cidade das Artes e das Ciências == - ## Valencia|Valencia|Valencia|Valence|Valencia|Valência
+
+F in-new-york | Steht in New York?|Is it in New York?|¿Está en Nueva York?|Est-ce à New York ?|Si trova a New York?|Fica em Nova York?
+Flatiron Building == +
+Chrysler Building == +
+Grand Central Terminal == +
+Rockefeller Center == +
+The High Line == +
+Yankee Stadium == +
+Willis Tower == - ## Chicago
+Space Needle == - ## Seattle
+Fenway Park == - ## Boston
+Capitol|Capitol|Capitolio|Capitole|Campidoglio|Capitólio == - ## Washington
+Alcatraz == - ## San Francisco
+
+F in-vienna e | Steht in Wien?|Is it in Vienna?|¿Está en Viena?|Est-ce à Vienne ?|Si trova a Vienna?|Fica em Viena?
+Schloss Schönbrunn|Schönbrunn Palace|Palacio de Schönbrunn|Château de Schönbrunn|Castello di Schönbrunn|Palácio de Schönbrunn == +
+Hofburg == +
+Karlskirche == +
+Belvedere == +
+Spanische Hofreitschule|Spanish Riding School|Escuela Española de Equitación|École espagnole d’équitation|Scuola di equitazione spagnola|Escola Espanhola de Equitação == +
+Riesenrad im Prater|Giant Ferris wheel in the Prater|Noria gigante del Prater|Grande roue du Prater|Ruota panoramica del Prater|Roda-gigante do Prater == +
+Goldenes Dachl|Golden Roof|Tejadillo de Oro|Petit Toit d’or|Tettuccio d’oro|Telhado Dourado == - ## Innsbruck
+Festung Hohensalzburg|Hohensalzburg Fortress|Fortaleza de Hohensalzburg|Forteresse de Hohensalzburg|Fortezza di Hohensalzburg|Fortaleza de Hohensalzburg == - ## Salzburg
+Schloss Mirabell|Mirabell Palace|Palacio Mirabell|Château Mirabell|Castello di Mirabell|Palácio Mirabell == - ## Salzburg
+Schloss Sanssouci|Sanssouci Palace|Palacio de Sanssouci|Château de Sans-Souci|Castello di Sanssouci|Palácio de Sanssouci == - ## Potsdam
+Karlsbrücke|Charles Bridge|Puente de Carlos|Pont Charles|Ponte Carlo|Ponte Carlos == - ## Prague
+
+R city-pop | Ordne die Städte nach Einwohnerzahl (ohne Umland).|Order the cities by population (city proper).|Ordena las ciudades por población (sin el área metropolitana).|Classe les villes par population (sans l’agglomération).|Ordina le città per abitanti (senza hinterland).|Ordene as cidades por população (sem a região metropolitana).|@small
+Zurich # 0,4 Mio.|0.4 million|0,4 millones|0,4 million|0,4 milioni|0,4 milhão
+Amsterdam # 0,9 Mio.|0.9 million|0,9 millones|0,9 million|0,9 milioni|0,9 milhão
+Munich # 1,5 Mio.|1.5 million|1,5 millones|1,5 million|1,5 milioni|1,5 milhão
+Barcelona # 1,7 Mio.|1.7 million|1,7 millones|1,7 million|1,7 milioni|1,7 milhão
+Paris # 2,1 Mio.|2.1 million|2,1 millones|2,1 millions|2,1 milioni|2,1 milhões
+Rome # 2,7 Mio.|2.7 million|2,7 millones|2,7 millions|2,7 milioni|2,7 milhões
+Madrid # 3,4 Mio.|3.4 million|3,4 millones|3,4 millions|3,4 milioni|3,4 milhões
+Berlin # 3,7 Mio.|3.7 million|3,7 millones|3,7 millions|3,7 milioni|3,7 milhões
+Saint Petersburg # 5,6 Mio.|5.6 million|5,6 millones|5,6 millions|5,6 milioni|5,6 milhões
+London # 9 Mio.|9 million|9 millones|9 millions|9 milioni|9 milhões
+Moscow # 13 Mio.|13 million|13 millones|13 millions|13 milioni|13 milhões
+
+R city-founded | Ordne die Städte nach ihrer Gründung.|Order the cities by when they were founded.|Ordena las ciudades por su fundación.|Classe les villes par date de fondation.|Ordina le città per fondazione.|Ordene as cidades pela fundação.|@early
+Rome # 753 v. Chr. (Sage)|753 BC (legend)|753 a. C. (leyenda)|753 av. J.-C. (légende)|753 a.C. (leggenda)|753 a.C. (lenda)
+Marseille # um 600 v. Chr.|c. 600 BC|hacia 600 a. C.|vers 600 av. J.-C.|circa 600 a.C.|c. 600 a.C.
+London # um 47 n. Chr.|c. AD 47|hacia 47 d. C.|vers 47 apr. J.-C.|circa 47 d.C.|c. 47 d.C.
+Munich # 1158
+Berlin # 1237
+Helsinki # 1550
+New York # 1624
+Saint Petersburg # 1703
+Washington # 1790
+Canberra # 1913
+Brasília # 1960
+
+R from-berlin | Ordne die Städte nach Luftlinie von Berlin.|Order the cities by distance from Berlin.|Ordena las ciudades por distancia a Berlín.|Classe les villes par distance à vol d’oiseau de Berlin.|Ordina le città per distanza da Berlino.|Ordene as cidades pela distância até Berlim.|@near
+Prague # 280 km
+Copenhagen # 355 km
+Vienna # 520 km
+Zurich # 670 km
+Paris # 880 km
+Rome # 1.180 km|1,180 km|1.180 km|1 180 km|1.180 km|1.180 km
+Madrid # 1.870 km|1,870 km|1.870 km|1 870 km|1.870 km|1.870 km
+Cairo # 2.890 km|2,890 km|2.890 km|2 890 km|2.890 km|2.890 km
+New York # 6.390 km|6,390 km|6.390 km|6 390 km|6.390 km|6.390 km
+Tokyo # 8.920 km|8,920 km|8.920 km|8 920 km|8.920 km|8.920 km
+Sydney # 16.100 km|16,100 km|16.100 km|16 100 km|16.100 km|16.100 km
+
+N city-numbers | Städte und Bauwerke: Wie viele?|Cities and landmarks: how many?|Ciudades y monumentos: ¿cuántos?|Villes et monuments : combien ?|Città e monumenti: quanti?|Cidades e monumentos: quantos?
+Bezirke von Wien|Districts of Vienna|Distritos de Viena|Arrondissements de Vienne|Distretti di Vienna|Distritos de Viena == 23
+Arrondissements von Paris|Arrondissements of Paris|Distritos de París|Arrondissements de Paris|Arrondissement di Parigi|Distritos de Paris == 20
+Stadtbezirke (Boroughs) von New York|Boroughs of New York|Distritos (boroughs) de Nueva York|Boroughs de New York|Borough di New York|Distritos (boroughs) de Nova York == 5
+Bezirke von Berlin|Districts of Berlin|Distritos de Berlín|Arrondissements de Berlin|Distretti di Berlino|Distritos de Berlim == 12
+Hügel, auf denen Rom erbaut wurde|Hills Rome was built on|Colinas de Roma|Collines de Rome|Colli di Roma|Colinas de Roma == 7
+Pferde auf dem Brandenburger Tor|Horses on the Brandenburg Gate|Caballos en la Puerta de Brandeburgo|Chevaux sur la porte de Brandebourg|Cavalli sulla Porta di Brandeburgo|Cavalos no Portão de Brandemburgo == 4
+Stockwerke des Empire State Building|Floors of the Empire State Building|Pisos del Empire State Building|Étages de l’Empire State Building|Piani dell’Empire State Building|Andares do Empire State Building == 102
+Höhe des Eiffelturms in Metern|Height of the Eiffel Tower in metres|Altura de la torre Eiffel en metros|Hauteur de la tour Eiffel en mètres|Altezza della Torre Eiffel in metri|Altura da Torre Eiffel em metros == 330
+Stockwerke des Turms von Pisa|Storeys of the Tower of Pisa|Pisos de la torre de Pisa|Étages de la tour de Pise|Piani della Torre di Pisa|Andares da Torre de Pisa == 8
+Zifferblätter von Big Ben|Clock faces of Big Ben|Esferas del reloj del Big Ben|Cadrans de Big Ben|Quadranti del Big Ben|Mostradores do Big Ben == 4
+Säulen am Brandenburger Tor|Columns of the Brandenburg Gate|Columnas de la Puerta de Brandeburgo|Colonnes de la porte de Brandebourg|Colonne della Porta di Brandeburgo|Colunas do Portão de Brandemburgo == 12
+
+T three-words-city e | Drei Stichwörter, eine Stadt: Welche?|Three clues, one city: which?|Tres pistas, una ciudad: ¿cuál?|Trois indices, une ville : laquelle ?|Tre indizi, una città: quale?|Três pistas, uma cidade: qual?
+Grachten, Fahrräder, Anne Frank|Canals, bicycles, Anne Frank|Canales, bicicletas, Ana Frank|Canaux, vélos, Anne Frank|Canali, biciclette, Anna Frank|Canais, bicicletas, Anne Frank == Amsterdam
+Gondeln, Tauben, Karneval|Gondolas, pigeons, carnival|Góndolas, palomas, carnaval|Gondoles, pigeons, carnaval|Gondole, piccioni, carnevale|Gôndolas, pombos, carnaval == Venice
+Jazz, Mardi Gras, Hurrikan Katrina|Jazz, Mardi Gras, Hurricane Katrina|Jazz, Mardi Gras, huracán Katrina|Jazz, Mardi gras, ouragan Katrina|Jazz, Mardi Gras, uragano Katrina|Jazz, Mardi Gras, furacão Katrina == New Orleans|New Orleans|Nueva Orleans|La Nouvelle-Orléans|New Orleans|Nova Orleans ; es:New Orleans ; fr:Nouvelle-Orléans ; fr:New Orleans ; pt:New Orleans
+Rote Busse, Themse, Big Ben|Red buses, Thames, Big Ben|Autobuses rojos, Támesis, Big Ben|Bus rouges, Tamise, Big Ben|Autobus rossi, Tamigi, Big Ben|Ônibus vermelhos, Tâmisa, Big Ben == London
+Casinos, Wüste, schnelle Hochzeiten|Casinos, desert, quick weddings|Casinos, desierto, bodas exprés|Casinos, désert, mariages express|Casinò, deserto, matrimoni lampo|Cassinos, deserto, casamentos relâmpago == Las Vegas
+Fado, gelbe Straßenbahn, Tejo|Fado, yellow trams, Tagus|Fado, tranvía amarillo, Tajo|Fado, tramway jaune, Tage|Fado, tram giallo, Tago|Fado, bonde amarelo, Tejo == Lisbon
+Kreml, Lenin, Bolschoi|Kremlin, Lenin, Bolshoi|Kremlin, Lenin, Bolshói|Kremlin, Lénine, Bolchoï|Cremlino, Lenin, Bolshoi|Kremlin, Lênin, Bolshoi == Moscow
+Thermalbäder, Paprika, Kettenbrücke|Thermal baths, paprika, Chain Bridge|Baños termales, paprika, Puente de las Cadenas|Bains thermaux, paprika, pont des Chaînes|Terme, paprica, Ponte delle Catene|Banhos termais, páprica, Ponte das Correntes == Budapest|Budapest|Budapest|Budapest|Budapest|Budapeste ; pt:Budapest
+Akropolis, Sokrates, Olympia 1896|Acropolis, Socrates, 1896 Olympics|Acrópolis, Sócrates, Juegos de 1896|Acropole, Socrate, Jeux de 1896|Acropoli, Socrate, Olimpiadi del 1896|Acrópole, Sócrates, Jogos de 1896 == Athens
+Basar, Bosporus, zwei Kontinente|Bazaar, Bosphorus, two continents|Bazar, Bósforo, dos continentes|Bazar, Bosphore, deux continents|Bazar, Bosforo, due continenti|Bazar, Bósforo, dois continentes == Istanbul
+Hollywood, Palmen, Stau auf zwölf Spuren|Hollywood, palm trees, twelve-lane traffic jams|Hollywood, palmeras, atascos|Hollywood, palmiers, embouteillages|Hollywood, palme, ingorghi|Hollywood, palmeiras, engarrafamentos == Los Angeles

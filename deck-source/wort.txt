@@ -1,0 +1,528 @@
+T latin-gap | Latein: Welches Wort fehlt?|Latin: which word is missing?|Latín: ¿qué palabra falta?|Latin : quel mot manque ?|Latino: quale parola manca?|Latim: que palavra falta?
+Veni, vidi, … == !Vici
+Carpe … == !Diem
+In vino … == !Veritas
+Cogito, ergo … == !Sum
+Memento … == !Mori
+Persona non … == !Grata
+Quo … ? == !Vadis
+Alea iacta … == !Est
+Habemus … == !Papam
+Per aspera ad … == !Astra
+Mens sana in corpore … == !Sano
+
+T native-names | Welches Land nennt sich selbst so?|Which country calls itself this?|¿Qué país se llama así a sí mismo?|Quel pays s’appelle ainsi dans sa langue ?|Quale paese si chiama così nella sua lingua?|Que país chama a si mesmo assim?
+!Éire == Ireland
+!Sverige == Sweden
+!Lietuva == Lithuania
+!Crna Gora == Montenegro
+!Polska == Poland
+!Elláda == Greece
+!Al-Maghrib == Morocco
+Aotearoa (Maori)|Aotearoa (Māori)|Aotearoa (maorí)|Aotearoa (maori)|Aotearoa (maori)|Aotearoa (maori) == New Zealand
+!Hanguk == South Korea
+!Slovensko == Slovakia
+!Latvija == Latvia
+
+T i-love-you | In welcher Sprache heißt das „Ich liebe dich“?|In which language does this mean “I love you”?|¿En qué idioma significa esto «te quiero»?|Dans quelle langue cela veut-il dire « je t’aime » ?|In quale lingua significa «ti amo»?|Em que língua isto significa “eu te amo”?
+Je t’aime == French
+Ti amo == Italian
+Te quiero == Spanish
+Jag älskar dig == Swedish
+Ik hou van jou == Dutch
+Seni seviyorum == Turkish
+Miluji tě == Czech
+Kocham cię == Polish
+Szeretlek == Hungarian
+Eu te amo == Portuguese
+Aishiteru == Japanese
+
+T water-word | In welcher Sprache heißt Wasser so?|In which language is this the word for water?|¿En qué idioma se llama así el agua?|Dans quelle langue dit-on « eau » ainsi ?|In quale lingua si dice così «acqua»?|Em que língua a água se chama assim?
+!Water == English ; Niederländisch ~ Dutch ; Holländisch ; es:Neerlandés ; es:Holandés ; fr:Néerlandais ; it:Olandese ; pt:Holandês ; Afrikaans
+Eau == French
+Acqua == Italian
+Agua == Spanish
+Vesi == Finnish ; Estnisch ~ Estonian ; es:Estonio ; fr:Estonien ; it:Estone ; pt:Estoniano
+Víz == Hungarian
+Su == Turkish
+Voda == Czech ; Russisch ~ Russian ; Slowakisch ~ Slovak ; Kroatisch ~ Croatian ; Slowenisch ~ Slovenian ; Serbisch ~ Serbian ; Bosnisch ~ Bosnian ; Bulgarisch ~ Bulgarian ; ~ Slovene ; es:Ruso ; es:Eslovaco ; es:Croata ; es:Esloveno ; es:Serbio ; es:Búlgaro ; fr:Russe ; fr:Slovaque ; fr:Croate ; fr:Slovène ; fr:Serbe ; fr:Bulgare ; it:Russo ; it:Slovacco ; it:Croato ; it:Sloveno ; it:Serbo ; it:Bulgaro ; pt:Russo ; pt:Eslovaco ; pt:Croata ; pt:Esloveno ; pt:Sérvio ; pt:Búlgaro ; Ukrainisch ~ Ukrainian ; Mazedonisch ~ Macedonian ; Montenegrinisch
+Mizu == Japanese
+Vatten == Swedish
+Woda == Polish
+
+T which-script | In welcher Sprache steht hier ein Ländername?|In which language is this country name written?|¿En qué idioma está escrito este país?|Dans quelle langue ce nom de pays est-il écrit ?|In quale lingua è scritto questo paese?|Em que língua está escrito este país?
+日本 == Japanese ; Chinesisch ~ Chinese ; es:Chino ; fr:Chinois ; it:Cinese ; pt:Chinês ; ~ Mandarin
+한국 == Korean
+Ελλάδα == Greek
+Россия == Russian
+ישראל == Hebrew
+مصر == Arabic ; Persisch ~ Persian ; Farsi ; es:Persa ; fr:Persan ; it:Persiano ; pt:Persa
+ประเทศไทย == Thai|Thai|Tailandés|Thaï|Thailandese|Tailandês ; Thailändisch ; it:Thai ; es:Thai
+भारत == Hindi
+Україна == Ukrainian
+საქართველო == Georgian
+Հայաստան == Armenisch|Armenian|Armenio|Arménien|Armeno|Armênio
+
+T language-clue | Welche Sprache ist gemeint?|Which language is it?|¿Qué idioma es?|De quelle langue s’agit-il ?|Di quale lingua si tratta?|Que língua é?
+Sprache von Cicero und Cäsar|Language of Cicero and Caesar|Lengua de Cicerón y César|Langue de Cicéron et de César|Lingua di Cicerone e Cesare|Língua de Cícero e César == Latin
+Erfunden 1887 von Ludwik Zamenhof|Invented by Ludwik Zamenhof in 1887|Creada por Ludwik Zamenhof en 1887|Inventée par Ludwik Zamenhof en 1887|Inventata da Ludwik Zamenhof nel 1887|Criada por Ludwik Zamenhof em 1887 == !Esperanto|Esperanto|Esperanto|Espéranto|Esperanto|Esperanto
+Einzige semitische Amtssprache der EU|The only Semitic official language of the EU|Única lengua semítica oficial de la UE|Seule langue sémitique officielle de l’UE|Unica lingua semitica ufficiale dell’UE|Única língua semítica oficial da UE == Maltesisch|Maltese|Maltés|Maltais|Maltese|Maltês
+Tochtersprache des Niederländischen am Kap|Offshoot of Dutch at the Cape|Derivada del neerlandés en el Cabo|Issue du néerlandais, parlée au Cap|Deriva dall’olandese, parlata al Capo|Derivada do holandês, falada no Cabo == Afrikaans|Afrikaans|Afrikáans|Afrikaans|Afrikaans|Africâner
+Sprache der Inka|Language of the Incas|Lengua de los incas|Langue des Incas|Lingua degli Inca|Língua dos incas == Quechua|Quechua|Quechua|Quechua|Quechua|Quíchua ; Ketschua
+Sprache rund um Bilbao, mit keiner anderen verwandt|Spoken around Bilbao, related to no other|Se habla en Bilbao, sin parientes conocidos|Parlée à Bilbao, sans parenté connue|Parlata a Bilbao, senza parenti noti|Falada em Bilbao, sem parentes conhecidas == Baskisch|Basque|Euskera|Basque|Basco|Basco ; es:Vasco ; Euskara
+Mischung aus Deutsch und Hebräisch|Blend of German and Hebrew, spoken by Jews|Mezcla de alemán y hebreo de los judíos|Mélange d’allemand et d’hébreu des Juifs|Misto di tedesco ed ebraico degli ebrei|Mistura de alemão e hebraico dos judeus == Jiddisch|Yiddish|Yidis|Yiddish|Yiddish|Iídiche ; es:Yiddish ; pt:Ídiche
+Sprache Brasiliens|Language of Brazil|Lengua de Brasil|Langue du Brésil|Lingua del Brasile|Língua do Brasil == Portuguese
+Meiste Muttersprachler der Welt|Most native speakers in the world|La que tiene más hablantes nativos|Celle qui a le plus de locuteurs natifs|Quella con più madrelingua al mondo|A que tem mais falantes nativos == Chinese ; Mandarin ; Hochchinesisch ~ Mandarin Chinese ; es:Mandarín ; it:Mandarino ; pt:Mandarim ; es:Chino mandarín ; fr:Chinois mandarin ; it:Cinese mandarino
+Vierte Landessprache der Schweiz|The fourth national language of Switzerland|Cuarta lengua nacional de Suiza|Quatrième langue nationale de la Suisse|Quarta lingua nazionale della Svizzera|Quarta língua nacional da Suíça == Rätoromanisch|Romansh|Romanche|Romanche|Romancio|Romanche ; Romanisch ; Bündnerromanisch ~ Romansch ; es:Retorrománico ; it:Romancio
+Keltisch, mit Orten wie Llanfairpwll|Celtic, with place names like Llanfairpwll|Celta, con lugares como Llanfairpwll|Celtique, avec des lieux comme Llanfairpwll|Celtica, con luoghi come Llanfairpwll|Celta, com lugares como Llanfairpwll == Walisisch|Welsh|Galés|Gallois|Gallese|Galês ; Kymrisch ; Englisch ~ English ; es:Inglés ; fr:Anglais ; it:Inglese ; pt:Inglês
+
+C language-family | Zu welcher Gruppe gehört die Sprache?|Which group does the language belong to?|¿A qué grupo pertenece el idioma?|À quel groupe appartient cette langue ?|A quale gruppo appartiene la lingua?|A que grupo pertence a língua?
+ch: g | Germanisch|Germanic|Germánica|Germanique|Germanica|Germânica
+ch: r | Romanisch|Romance|Románica|Romane|Romanza|Românica ; es:Romance ; it:Neolatina
+ch: s | Slawisch|Slavic|Eslava|Slave|Slava|Eslava
+ch: o | keine davon|none of these|ninguna|aucun des trois|nessuno|nenhum ; Andere ; Other ; keine
+Norwegian == g
+Romanian == r
+Bulgarian == s
+Hungarian == o ## finno-ugrisch|Finno-Ugric|ugrofinesa|finno-ougrienne|ugrofinnica|fino-úgrica
+Catalan == r
+Dutch == g
+Finnish == o ## finno-ugrisch|Finno-Ugric|ugrofinesa|finno-ougrienne|ugrofinnica|fino-úgrica
+Slovenian == s
+Albanian == o ## eigener Zweig|its own branch|rama propia|branche à part|ramo a sé|ramo próprio
+Greek == o ## eigener Zweig|its own branch|rama propia|branche à part|ramo a sé|ramo próprio
+Afrikaans|Afrikaans|Afrikáans|Afrikaans|Afrikaans|Africâner == g
+
+F invented-languages | Ist es eine erfundene Sprache?|Is it an invented language?|¿Es un idioma inventado?|Est-ce une langue inventée ?|È una lingua inventata?|É uma língua inventada?
+Klingonisch|Klingon|Klingon|Klingon|Klingon|Klingon == + ## Star Trek
+Esperanto|Esperanto|Esperanto|Espéranto|Esperanto|Esperanto == +
+Dothraki == + ## Game of Thrones
+Sindarin == + ## J. R. R. Tolkien
+Na’vi == + ## Avatar
+Volapük == + ## 1879
+Quechua|Quechua|Quechua|Quechua|Quechua|Quíchua == - ## Anden|Andes|Andes|Andes|Ande|Andes
+Xhosa == - ## Südafrika|South Africa|Sudáfrica|Afrique du Sud|Sudafrica|África do Sul
+Baskisch|Basque|Euskera|Basque|Basco|Basco == -
+Tagalog|Tagalog|Tagalo|Tagalog|Tagalog|Tagalo == - ## Philippinen|Philippines|Filipinas|Philippines|Filippine|Filipinas
+Sorbisch|Sorbian|Sorabo|Sorabe|Sorabo|Sorábio == - ## Lausitz|Lusatia (Germany)|Lusacia (Alemania)|Lusace (Allemagne)|Lusazia (Germania)|Lusácia (Alemanha)
+
+F german-in-english | Gibt es das deutsche Wort auch im Englischen?|Is this German word used in English?|¿Se usa en inglés esta palabra alemana?|Ce mot allemand s’emploie-t-il en anglais ?|Questa parola tedesca si usa in inglese?|Esta palavra alemã é usada em inglês?
+Kindergarten == +
+Rucksack == +
+Poltergeist == +
+Zeitgeist == +
+Angst == +
+Schadenfreude == +
+Wanderlust == +
+Schmetterling == -
+Feierabend == -
+Handschuh == -
+Streichholz == -
+
+F palindromes | Liest es sich rückwärts genauso?|Does it read the same backwards?|¿Se lee igual al revés?|Se lit-il pareil à l’envers ?|Si legge uguale al contrario?|Lê-se igual de trás para a frente?
+ANNA == +
+ROTOR == +
+HANNAH == +
+KAJAK|KAYAK|KAYAK|KAYAK|KAYAK|KAYAK == +
+RADAR == +
+AIBOHPHOBIA == + ## Angst vor Palindromen|fear of palindromes|miedo a los palíndromos|peur des palindromes|paura dei palindromi|medo de palíndromos
+12.02.2021 == + ## 12022021
+MAMA == -
+TOMATO == -
+SISSI == -
+BANANA == -
+
+F language-facts | Sprachen: Stimmt das?|Languages: is it true?|Idiomas: ¿es verdad?|Langues : vrai ou faux ?|Lingue: è vero?|Línguas: é verdade?
+In Papua-Neuguinea gibt es über 800 Sprachen|Papua New Guinea has over 800 languages|En Papúa Nueva Guinea hay más de 800 idiomas|La Papouasie-Nouvelle-Guinée a plus de 800 langues|In Papua Nuova Guinea ci sono oltre 800 lingue|Papua-Nova Guiné tem mais de 800 línguas == +
+Finnisch hat 15 Fälle|Finnish has 15 cases|El finés tiene 15 casos|Le finnois a 15 cas|Il finlandese ha 15 casi|O finlandês tem 15 casos == +
+Chinesisch hat kein Alphabet|Chinese has no alphabet|El chino no tiene alfabeto|Le chinois n’a pas d’alphabet|Il cinese non ha un alfabeto|O chinês não tem alfabeto == +
+Auf La Gomera gibt es eine Pfeifsprache|There is a whistled language on La Gomera|En La Gomera hay un lenguaje silbado|Sur La Gomera, il existe une langue sifflée|A La Gomera c’è una lingua fischiata|Em La Gomera há uma língua assobiada == +
+Hebräisch liest man von rechts nach links|Hebrew is read from right to left|El hebreo se lee de derecha a izquierda|L’hébreu se lit de droite à gauche|L’ebraico si legge da destra a sinistra|O hebraico é lido da direita para a esquerda == +
+„Emoji“ kommt aus dem Japanischen|“Emoji” comes from Japanese|«Emoji» viene del japonés|« Emoji » vient du japonais|«Emoji» viene dal giapponese|“Emoji” vem do japonês == +
+Gebärdensprache ist weltweit gleich|Sign language is the same worldwide|La lengua de signos es igual en todo el mundo|La langue des signes est la même partout|La lingua dei segni è uguale in tutto il mondo|A língua de sinais é igual no mundo todo == -
+In Brasilien spricht man Spanisch|People in Brazil speak Spanish|En Brasil se habla español|Au Brésil, on parle espagnol|In Brasile si parla spagnolo|No Brasil se fala espanhol == - ## Portuguese
+Österreichisch ist eine eigene Amtssprache|“Austrian” is an official language|El «austriaco» es un idioma oficial|L’« autrichien » est une langue officielle|L’«austriaco» è una lingua ufficiale|“Austríaco” é uma língua oficial == - ## German
+Ungarisch ist mit Russisch eng verwandt|Hungarian is closely related to Russian|El húngaro es pariente cercano del ruso|Le hongrois est proche du russe|L’ungherese è parente stretto del russo|O húngaro é parente próximo do russo == -
+Das Englische hat mehr als 26 Buchstaben|The English alphabet has more than 26 letters|El alfabeto inglés tiene más de 26 letras|L’alphabet anglais a plus de 26 lettres|L’alfabeto inglese ha più di 26 lettere|O alfabeto inglês tem mais de 26 letras == -
+
+T anagram-countries | Buchstabensalat: Welches Land ist das?|Jumbled letters: which country is it?|Letras mezcladas: ¿qué país es?|Lettres mélangées : quel est ce pays ?|Lettere mischiate: quale paese è?|Letras embaralhadas: que país é?
+REALIS == Israel
+LAGONA == Angola
+MANAPA == Panama
+MASOA == Samoa
+DIRUNUB == Burundi
+RUHSONDA == Honduras
+GUACARINA == Nicaragua
+ROSTICACA == Costa Rica
+ZELUNEVEA == Venezuela
+GAMETAULA == Guatemala
+KARLASIN == Sri Lanka
+
+T nato-alphabet | Welches Wort steht im Funkalphabet für den Buchstaben?|Which word stands for the letter in the NATO alphabet?|¿Qué palabra representa la letra en el alfabeto de la OTAN?|Quel mot désigne la lettre dans l’alphabet de l’OTAN ?|Quale parola indica la lettera nell’alfabeto NATO?|Que palavra representa a letra no alfabeto da OTAN?
+B == !Bravo
+G == !Golf
+F == !Foxtrot
+H == !Hotel
+J == !Juliett ; Juliet ; Juliette ; Julia
+K == !Kilo
+M == !Mike
+R == !Romeo
+T == !Tango
+W == !Whiskey ; Whisky
+Z == !Zulu
+
+T morse h | Morsezeichen: Welcher Buchstabe ist das?|Morse code: which letter is it?|Código morse: ¿qué letra es?|Code Morse : quelle est cette lettre ?|Codice Morse: che lettera è?|Código Morse: que letra é?
+· == !E
+– == !T
+· · · == !S
+– – – == !O
+· – == !A
+– – == !M
+· · == !I
+– · == !N
+· · · · == !H
+– · – == !K
+· · · – == !V
+
+N alphabet-position | An welcher Stelle steht der Buchstabe im Alphabet (A–Z)?|What position is the letter in the alphabet (A–Z)?|¿Qué posición ocupa la letra en el alfabeto inglés (A-Z)?|Quel est le rang de la lettre dans l’alphabet (A-Z) ?|Che posizione ha la lettera nell’alfabeto inglese (A-Z)?|Que posição a letra ocupa no alfabeto (A–Z)?
+E == 5
+H == 8
+J == 10
+L == 12
+M == 13
+O == 15
+Q == 17
+S == 19
+U == 21
+W == 23
+Y == 25
+
+N language-numbers | Sprachen und Schrift: Wie viele?|Languages and writing: how many?|Idiomas y escritura: ¿cuántos?|Langues et écriture : combien ?|Lingue e scrittura: quanti?|Línguas e escrita: quantos?
+Amtssprachen der Vereinten Nationen|Official languages of the United Nations|Idiomas oficiales de las Naciones Unidas|Langues officielles des Nations unies|Lingue ufficiali delle Nazioni Unite|Línguas oficiais das Nações Unidas == 6
+Landessprachen der Schweiz|National languages of Switzerland|Lenguas nacionales de Suiza|Langues nationales de la Suisse|Lingue nazionali della Svizzera|Línguas nacionais da Suíça == 4
+Amtssprachen der EU|Official languages of the EU|Idiomas oficiales de la UE|Langues officielles de l’UE|Lingue ufficiali dell’UE|Línguas oficiais da UE == 24
+Amtssprachen Belgiens|Official languages of Belgium|Idiomas oficiales de Bélgica|Langues officielles de la Belgique|Lingue ufficiali del Belgio|Línguas oficiais da Bélgica == 3
+Buchstaben im griechischen Alphabet|Letters in the Greek alphabet|Letras del alfabeto griego|Lettres de l’alphabet grec|Lettere dell’alfabeto greco|Letras do alfabeto grego == 24
+Buchstaben im englischen Alphabet|Letters in the English alphabet|Letras del alfabeto inglés|Lettres de l’alphabet anglais|Lettere dell’alfabeto inglese|Letras do alfabeto inglês == 26
+Punkte eines Braille-Zeichens (Raster)|Dots in a Braille cell|Puntos de una celda braille|Points d’une cellule braille|Punti di una cella Braille|Pontos de uma cela braille == 6
+Silben eines Haikus|Syllables in a haiku|Sílabas de un haiku|Syllabes d’un haïku|Sillabe di un haiku|Sílabas de um haicai == 17
+Verse eines Sonetts|Lines in a sonnet|Versos de un soneto|Vers d’un sonnet|Versi di un sonetto|Versos de um soneto == 14
+Zeilen eines Limericks|Lines in a limerick|Versos de un limerick|Vers d’un limerick|Versi di un limerick|Versos de um limerique == 5
+Vokale im lateinischen Alphabet (ohne Y)|Vowels in the Latin alphabet (without Y)|Vocales del alfabeto latino (sin la Y)|Voyelles de l’alphabet latin (sans Y)|Vocali dell’alfabeto latino (senza Y)|Vogais do alfabeto latino (sem Y) == 5
+
+T greek-prefixes | Was bedeutet der Wortteil?|What does this part of a word mean?|¿Qué significa este elemento de palabra?|Que signifie cet élément de mot ?|Che cosa significa questa parte di parola?|O que significa este elemento de palavra?
+bio- == Leben|Life|Vida|Vie|Vita|Vida ; lebendig ~ Living ; es:Vivo ; fr:Vivant ; it:Vivente
+geo- == Erde|Earth|Tierra|Terre|Terra|Terra
+hydro-|hydro-|hidro-|hydro-|idro-|hidro- == Water
+tele- == Fern|Far|Lejos|Loin|Lontano|Longe ; Weit ~ Distant ; Entfernt ~ Distance ; Ferne ~ Far away ; weit weg ~ At a distance ; es:Distancia ; es:Lejano ; es:A distancia ; fr:À distance ; fr:Distance ; fr:Lointain ; it:Distante ; it:Distanza ; it:A distanza ; pt:Distante ; pt:Distância ; pt:À distância
+photo-|photo-|foto-|photo-|foto-|foto- == Licht|Light|Luz|Lumière|Luce|Luz
+auto- == Selbst|Self|Uno mismo|Soi-même|Sé stesso|A si mesmo ; ~ Oneself ; es:Propio ; es:Sí mismo ; es:Mismo ; fr:Soi ; fr:Même ; it:Da sé ; it:Stesso ; it:Se stesso ; it:Proprio ; pt:Próprio ; pt:Si mesmo ; pt:Mesmo
+poly-|poly-|poli-|poly-|poli-|poli- == Viele|Many|Muchos|Plusieurs|Molti|Muitos ; Viel ~ Much ; ~ Multiple ; ~ Several ; es:Varios ; es:Mucho ; fr:Nombreux ; fr:Beaucoup ; it:Molto ; it:Tanti ; pt:Vários ; pt:Muito
+pseudo-|pseudo-|seudo-|pseudo-|pseudo-|pseudo- == Falsch|False|Falso|Faux|Falso|Falso ; Unecht ~ Fake ; Scheinbar ; vorgetäuscht ~ Not genuine ; Schein ~ Pretend ; Schein- ; nicht echt ~ Not real
+thermo-|thermo-|termo-|thermo-|termo-|termo- == Wärme|Heat|Calor|Chaleur|Calore|Calor ; Hitze ~ Warmth ; warm ~ Warm ; Temperatur ~ Temperature ; es:Temperatura ; fr:Température ; it:Temperatura ; pt:Temperatura ; heiß ~ Hot
+-phobie|-phobia|-fobia|-phobie|-fobia|-fobia == Angst|Fear|Miedo|Peur|Paura|Medo ; Furcht ; fr:Crainte ; Abneigung
+-kratie|-cracy|-cracia|-cratie|-crazia|-cracia == Herrschaft|Rule|Gobierno|Pouvoir|Potere|Governo ; Macht ~ Power ; Regierung ~ Government ; Regieren ; es:Poder ; fr:Gouvernement ; it:Governo ; pt:Poder
+
+T foreign-words-1 | Welches Wort ist gemeint?|Which word is it?|¿Qué palabra es?|De quel mot s’agit-il ?|Quale parola è?|Que palavra é?
+Gefühl, etwas schon einmal erlebt zu haben|Feeling that you have lived a moment before|Sensación de haber vivido ya un momento|Impression de vivre un moment pour la seconde fois|Sensazione di aver già vissuto un momento|Sensação de já ter vivido um momento == Déjà-vu|Déjà vu|Déjà vu|Déjà-vu|Déjà-vu|Déjà vu ; Deja vu
+Singen zu Musik vom Band in der Bar|Singing along to backing tracks in a bar|Cantar en un bar con música grabada|Chanter dans un bar sur une bande-son|Cantare su basi musicali in un bar|Cantar num bar com música gravada == Karaoke|Karaoke|Karaoke|Karaoké|Karaoke|Karaokê
+Mittagsschlaf auf Spanisch|A Spanish afternoon nap|Sueño después de comer|Sommeil d’après-midi à l’espagnole|Il sonnellino pomeridiano alla spagnola|Soneca da tarde à espanhola == Siesta|Siesta|Siesta|Sieste|Siesta|Sesta ; pt:Siesta
+Sehnsucht nach vergangenen Zeiten|Longing for the past|Añoranza del pasado|Regret du passé|Rimpianto del passato|Saudade do passado == Nostalgie|Nostalgia|Nostalgia|Nostalgie|Nostalgia|Nostalgia
+Staat verbietet unliebsame Texte|State control of what may be published|Control estatal de lo que se publica|Contrôle de l’État sur les publications|Controllo dello Stato su ciò che si pubblica|Controle do Estado sobre o que se publica == Zensur|Censorship|Censura|Censure|Censura|Censura
+Erstes Modell eines neuen Produkts|First working model of a product|Primer modelo de un producto|Premier modèle d’un produit|Primo modello di un prodotto|Primeiro modelo de um produto == Prototyp|Prototype|Prototipo|Prototype|Prototipo|Protótipo
+Etwas, worüber man nicht spricht|Something nobody talks about|Algo de lo que nadie habla|Ce dont on ne parle pas|Ciò di cui non si parla|Aquilo de que ninguém fala == Tabu|Taboo|Tabú|Tabou|Tabù|Tabu
+Erfundener Name eines Autors|An author’s invented name|Nombre inventado de un autor|Nom d’emprunt d’un auteur|Nome inventato di un autore|Nome inventado de um autor == Pseudonym|Pseudonym|Seudónimo|Pseudonyme|Pseudonimo|Pseudônimo ; Künstlername ~ Pen name ; es:Nombre artístico ; es:Alias ; fr:Nom de plume ; fr:Nom d’artiste ; it:Nome d’arte ; pt:Nome artístico ; Deckname ~ Alias
+Fähigkeit, sich in andere hineinzufühlen|The ability to feel what others feel|Capacidad de ponerse en el lugar del otro|Capacité de se mettre à la place d’autrui|Capacità di mettersi nei panni altrui|Capacidade de se pôr no lugar do outro == Empathie|Empathy|Empatía|Empathie|Empatia|Empatia ; Mitgefühl ~ Compassion ; Einfühlungsvermögen
+Genau zur gleichen Zeit|At exactly the same time|Exactamente al mismo tiempo|Exactement en même temps|Esattamente nello stesso momento|Exatamente ao mesmo tempo == Synchron|Synchronous|Sincrónico|Synchrone|Sincrono|Síncrono ; Simultan ~ Simultaneous ; Gleichzeitig ~ In sync ; ~ Simultaneously ; Zeitgleich ; es:Simultáneo ; es:Síncrono ; fr:Simultané ; it:Simultaneo ; it:Sincronico ; pt:Simultâneo ; es:Simultáneamente ; pt:Sincronizado ; pt:Sincrônico ; fr:Simultanément
+Angeblich geheimer Plan von Mächtigen|Belief in a secret plot by the powerful|Creencia en un complot de los poderosos|Croyance en un plan secret des puissants|Credenza in un piano segreto dei potenti|Crença num complô dos poderosos == Verschwörungstheorie|Conspiracy theory|Teoría de la conspiración|Théorie du complot|Teoria del complotto|Teoria da conspiração ; Verschwörung ~ Conspiracy ; Verschwörungsmythos ; es:Conspiración ; fr:Complot ; fr:Complotisme ; it:Complotto ; it:Complottismo ; pt:Conspiração ; es:Teoría conspirativa
+
+T literary-devices h | Welches Stilmittel ist das?|Which figure of speech is it?|¿Qué figura retórica es?|Quelle figure de style est-ce ?|Quale figura retorica è?|Que figura de linguagem é?
+Milch macht müde Männer munter|Peter Piper picked a peck of pickled peppers|Tres tristes tigres tragaban trigo|Pour qui sont ces serpents qui sifflent|Tre tigri contro tre tigri|O rato roeu a roupa do rei de Roma == Alliteration|Alliteration|Aliteración|Allitération|Allitterazione|Aliteração ; Stabreim
+„Das hast du ja toll gemacht!“ (Vase kaputt)|“Well done!” (the vase is broken)|«¡Qué bien lo has hecho!» (jarrón roto)|« Bravo ! » (le vase est cassé)|«Ma bravo!» (il vaso è rotto)|“Que beleza!” (o vaso quebrou) == Ironie|Irony|Ironía|Ironie|Ironia|Ironia ; Sarkasmus ~ Sarcasm ; es:Sarcasmo ; fr:Sarcasme ; it:Sarcasmo ; pt:Sarcasmo
+„Ich habe es dir tausendmal gesagt“|“I’ve told you a million times”|«Te lo he dicho mil veces»|« Je te l’ai dit mille fois »|«Te l’ho detto mille volte»|“Já te disse mil vezes” == Hyperbel|Hyperbole|Hipérbole|Hyperbole|Iperbole|Hipérbole ; Übertreibung ~ Exaggeration ; es:Exageración ; fr:Exagération ; it:Esagerazione ; pt:Exagero
+Bittersüß, offenes Geheimnis|Bittersweet, open secret|Agridulce, secreto a voces|Doux-amer, silence assourdissant|Agrodolce, silenzio assordante|Agridoce, silêncio ensurdecedor == Oxymoron|Oxymoron|Oxímoron|Oxymore|Ossimoro|Oxímoro ; Widerspruch ~ Contradiction ; es:Contradicción ; fr:Oxymoron ; pt:Contradição
+Stark wie ein Löwe|Strong as a lion|Fuerte como un león|Fort comme un lion|Forte come un leone|Forte como um leão == Vergleich|Simile|Símil|Comparaison|Similitudine|Comparação ; ~ Comparison ; es:Comparación ; it:Paragone ; pt:Símile
+Ein Meer von Sorgen, ein Herz aus Stein|A sea of troubles, a heart of stone|Un mar de dudas, un corazón de piedra|Une mer de soucis, un cœur de pierre|Un mare di guai, un cuore di pietra|Um mar de dúvidas, um coração de pedra == Metapher|Metaphor|Metáfora|Métaphore|Metafora|Metáfora
+Entschlafen statt sterben|“Passed away” instead of “died”|«Pasar a mejor vida» en vez de morir|« S’éteindre » au lieu de mourir|«Spegnersi» invece di morire|“Partir” em vez de morrer == Euphemismus|Euphemism|Eufemismo|Euphémisme|Eufemismo|Eufemismo ; Beschönigung ; Verharmlosung ; Schönfärberei
+Der Wind flüstert, die Sonne lacht|The wind whispers, the sun smiles|El viento susurra, el sol sonríe|Le vent murmure, le soleil sourit|Il vento sussurra, il sole ride|O vento sussurra, o sol sorri == Personifikation|Personification|Personificación|Personnification|Personificazione|Personificação ; Vermenschlichung ; es:Prosopopeya ; it:Prosopopea ; pt:Prosopopeia
+Boing, Wumm, Miau|Bang, boom, miaow|Bum, zas, miau|Boum, vlan, miaou|Bum, bang, miao|Bum, bang, miau == Onomatopöie|Onomatopoeia|Onomatopeya|Onomatopée|Onomatopea|Onomatopeia ; Lautmalerei ; Onomatopoesie
+„Wer will das schon wissen?“|“Who cares?”|«¿A quién le importa?»|« Qui s’en soucie ? »|«Ma chi se ne importa?»|“Quem se importa?” == Rhetorische Frage|Rhetorical question|Pregunta retórica|Question rhétorique|Domanda retorica|Pergunta retórica ; es:Interrogación retórica ; fr:Question oratoire ; it:Interrogativa retorica
+Weißer Schimmel, tote Leiche|Free gift, added bonus|Subir arriba, bajar abajo|Monter en haut, prévoir à l’avance|Uscire fuori, salire su|Subir para cima, sair para fora == Pleonasmus|Pleonasm|Pleonasmo|Pléonasme|Pleonasmo|Pleonasmo ; Tautologie ~ Tautology ; es:Redundancia ; fr:Tautologie ; it:Tautologia ; pt:Tautologia ; es:Tautología ; pt:Redundância ; ~ Redundancy
+
+T grammar-clue | Wie heißt das in der Grammatik?|What is it called in grammar?|¿Cómo se llama en gramática?|Comment appelle-t-on cela en grammaire ?|Come si chiama in grammatica?|Como se chama na gramática?
+Schön, groß, blau|Beautiful, big, blue|Bonito, grande, azul|Beau, grand, bleu|Bello, grande, blu|Bonito, grande, azul == Adjektiv|Adjective|Adjetivo|Adjectif|Aggettivo|Adjetivo ; Eigenschaftswort ; Wiewort
+Laufen, denken, sein|Run, think, be|Correr, pensar, ser|Courir, penser, être|Correre, pensare, essere|Correr, pensar, ser == Verb|Verb|Verbo|Verbe|Verbo|Verbo ; Zeitwort ; Tunwort ; Tuwort
+Haus, Liebe, Hund|House, love, dog|Casa, amor, perro|Maison, amour, chien|Casa, amore, cane|Casa, amor, cachorro == Substantiv|Noun|Sustantivo|Nom|Sostantivo|Substantivo ; Nomen ; Hauptwort ; Namenwort ; es:Nombre ; fr:Substantif ; it:Nome
+Und, aber, weil|And, but, because|Y, pero, porque|Et, mais, parce que|E, ma, perché|E, mas, porque == Konjunktion|Conjunction|Conjunción|Conjonction|Congiunzione|Conjunção ; Bindewort
+Ich, du, wir|I, you, we|Yo, tú, nosotros|Je, tu, nous|Io, tu, noi|Eu, você, nós == Pronomen|Pronoun|Pronombre|Pronom|Pronome|Pronome ; Fürwort ; Personalpronomen ~ Personal pronoun ; persönliches Fürwort ; es:Pronombre personal ; fr:Pronom personnel ; it:Pronome personale ; pt:Pronome pessoal
+Auf, unter, zwischen|On, under, between|En, bajo, entre|Sur, sous, entre|Su, sotto, tra|Em, sob, entre == Präposition|Preposition|Preposición|Préposition|Preposizione|Preposição ; Verhältniswort ; Vorwort
+Der, die, das|The, a, an|El, la, los|Le, la, les|Il, lo, la|O, a, os == Artikel|Article|Artículo|Article|Articolo|Artigo ; Geschlechtswort ; Begleiter
+„Häuser“ statt „Haus“|“Houses” instead of “house”|«Casas» en vez de «casa»|« Maisons » au lieu de « maison »|«Case» invece di «casa»|“Casas” em vez de “casa” == Plural|Plural|Plural|Pluriel|Plurale|Plural ; Mehrzahl
+Höchste Stufe: am besten|Highest degree: the best|El grado más alto: el mejor|Le plus haut degré : le meilleur|Il grado più alto: il migliore|O grau mais alto: o melhor == Superlativ|Superlative|Superlativo|Superlatif|Superlativo|Superlativo ; Höchststufe
+Wer oder was tut etwas im Satz?|Who or what does something in the sentence?|¿Quién hace la acción en la frase?|Qui fait l’action dans la phrase ?|Chi compie l’azione nella frase?|Quem faz a ação na frase? == Subjekt|Subject|Sujeto|Sujet|Soggetto|Sujeito ; Satzgegenstand
+„Geh!“, „Hör auf!“|“Go!”, “Stop it!”|«¡Vete!», «¡Para!»|« Va ! », « Arrête ! »|«Vai!», «Smettila!»|“Vá!”, “Pare!” == Imperativ|Imperative|Imperativo|Impératif|Imperativo|Imperativo ; Befehlsform ~ Command
+
+R native-speakers h | Ordne die Sprachen nach Zahl der Muttersprachler.|Order the languages by number of native speakers.|Ordena los idiomas por número de hablantes nativos.|Classe les langues par nombre de locuteurs natifs.|Ordina le lingue per numero di madrelingua.|Ordene as línguas pelo número de falantes nativos.|@few
+Icelandic # 0,35 Mio.|0.35 m|0,35 M|0,35 M|0,35 mln|0,35 mi
+Estonian # 1,1 Mio.|1.1 m|1,1 M|1,1 M|1,1 mln|1,1 mi
+Finnish # 5 Mio.|5 m|5 M|5 M|5 mln|5 mi
+Swedish # 10 Mio.|10 m|10 M|10 M|10 mln|10 mi
+Greek # 13 Mio.|13 m|13 M|13 M|13 mln|13 mi
+Polish # 40 Mio.|40 m|40 M|40 M|40 mln|40 mi
+German # ca. 90 Mio.|c. 90 m|unos 90 M|env. 90 M|circa 90 mln|cerca de 90 mi
+Japanese # 123 Mio.|123 m|123 M|123 M|123 mln|123 mi
+Portuguese # 240 Mio.|240 m|240 M|240 M|240 mln|240 mi
+English # ca. 380 Mio.|c. 380 m|unos 380 M|env. 380 M|circa 380 mln|cerca de 380 mi
+Spanish # ca. 480 Mio.|c. 480 m|unos 480 M|env. 480 M|circa 480 mln|cerca de 480 mi
+
+R alphabet-size h | Ordne die Alphabete nach Zahl der Buchstaben.|Order the alphabets by number of letters.|Ordena los alfabetos por número de letras.|Classe les alphabets par nombre de lettres.|Ordina gli alfabeti per numero di lettere.|Ordene os alfabetos pelo número de letras.|@few
+Rotokas (Bougainville) # 12
+Hawaiisch|Hawaiian|Hawaiano|Hawaïen|Hawaiano|Havaiano # 13
+Italian # 21
+Hebrew # 22
+Greek # 24
+English # 26
+Spanish # 27
+Arabic # 28
+Russian # 33
+Armenisch|Armenian|Armenio|Arménien|Armeno|Armênio # 38
+Khmer (Kambodscha)|Khmer (Cambodia)|Jemer (Camboya)|Khmer (Cambodge)|Khmer (Cambogia)|Khmer (Camboja) # 74
+
+T proverbs-1 g | Sprichwörter: Welches Wort fehlt?|Proverbs: which word is missing?
+Wer andern eine Grube gräbt, fällt selbst …|A bird in the hand is worth two in the … == Hinein|Bush ; Rein
+Morgenstund hat Gold im …|The early bird catches the … == Mund|Worm
+Der Apfel fällt nicht weit vom …|The apple never falls far from the … == Stamm|Tree
+Viele Köche verderben den …|Too many cooks spoil the … == Brei|Broth
+Wer im Glashaus sitzt, soll nicht mit … werfen|People in glass houses shouldn’t throw … == Steinen|Stones ; Steine ~ Stone
+Lügen haben kurze …|Actions speak louder than … == Beine|Words
+Wo gehobelt wird, da fallen …|You can’t make an omelette without breaking … == Späne|Eggs
+Übung macht den …|Practice makes … == Meister|Perfect
+Einem geschenkten Gaul schaut man nicht ins …|Never look a gift horse in the … == Maul|Mouth
+Steter Tropfen höhlt den …|A rolling stone gathers no … == Stein|Moss
+Hochmut kommt vor dem …|Pride comes before a … == Fall|Fall
+
+T animal-idioms g | Redensarten: Welches Tier fehlt?|Idioms: which animal is missing?
+Die … im Sack kaufen|Buy a … in a poke == Katze|Pig
+Da steppt der …|A … in the room (nobody mentions it) == Bär|Elephant
+Einen … im Hals haben|Have a … in your throat == Frosch|Frog
+Aus einer Mücke einen … machen|Straight from the …’s mouth == Elefanten|Horse ; Elefant
+Den … bei den Hörnern packen|Take the … by the horns == Stier|Bull
+Mein Name ist …|A … in the headlights == Hase|Deer
+Mit jemandem ein … rupfen|Kill two … with one stone == Hühnchen|Birds ; Huhn
+Zwei … mit einer Klappe schlagen|Let the … out of the bag == Fliegen|Cat ; Fliege
+Auf den … kommen|Hold your … (be patient) == Hund|Horses
+Jemandem einen … aufbinden|Go on a wild … chase == Bären|Goose ; Bär
+Stur wie ein …|Stubborn as a … == Esel|Mule ; Bock ~ Donkey ; Ochse
+
+T two-meanings g | Ein Wort, zwei Bedeutungen: Welches?|One word, two meanings: which one?
+Sitzgelegenheit und Geldinstitut|Money house and riverside == Bank|Bank
+Obst und Leuchtmittel|Flying mammal and baseball stick == Birne|Bat
+Königssitz und Teil der Tür|Small animal and computer device == Schloss|Mouse
+Vogel und Baumaschine|Bird and building-site machine == Kran|Crane ; Kranich
+Tanzfest und rundes Spielgerät|Round toy and formal dance == Ball|Ball
+Kleines Pferd und Frisur über der Stirn|Dog’s noise and tree’s skin == Pony|Bark
+Blutstiller und Straßenbelag|Part of a clock and part of the body == Pflaster|Hand
+Teil des Baums und Papier|Page of a book and part of a tree == Blatt|Leaf
+Teil der Wasserleitung und Bauernhoftier|Season and metal coil == Hahn|Spring
+Nadelbaum und Teil des Gesichts|Tree and hollow part of the hand == Kiefer|Palm
+Töpfermaterial und Geräusch|Fruit and calendar day == Ton|Date
+
+F spelling g | Ist das Wort richtig geschrieben?|Is the word spelt correctly?
+Rhythmus|Rhythm == +
+Standard|Necessary == +
+Portemonnaie|Accommodation == +
+Kommissar|Embarrass == +
+Atmosphäre|Queue == +
+Voraussetzung|Millennium == +
+Addresse|Seperate == - ## Adresse|separate
+Reperatur|Definately == - ## Reparatur|definitely
+Wiederspruch|Goverment == - ## Widerspruch|government
+Entgültig|Occured == - ## endgültig|occurred
+Packet|Wierd == - ## Paket|weird
+
+
+T book-clue-1 | Welches Buch ist gemeint?|Which book is it?|¿Qué libro es?|De quel livre s’agit-il ?|Di quale libro si tratta?|Que livro é?
+Mann wacht als riesiges Ungeziefer auf|A man wakes up as a giant insect|Un hombre despierta convertido en insecto|Un homme se réveille en insecte géant|Un uomo si sveglia insetto|Um homem acorda transformado em inseto == Die Verwandlung|The Metamorphosis|La metamorfosis|La Métamorphose|La metamorfosi|A Metamorfose ; Verwandlung ~ Metamorphosis
+Kapitän jagt besessen einen weißen Wal|A captain is obsessed with a white whale|Un capitán obsesionado con una ballena blanca|Un capitaine obsédé par une baleine blanche|Un capitano ossessionato da una balena bianca|Um capitão obcecado por uma baleia branca == Moby-Dick|Moby-Dick|Moby-Dick|Moby-Dick|Moby Dick|Moby Dick
+Ritter kämpft gegen Windmühlen|A knight fights windmills|Un caballero lucha contra molinos|Un chevalier se bat contre des moulins|Un cavaliere combatte contro i mulini a vento|Um cavaleiro luta contra moinhos == Don Quijote|Don Quixote|Don Quijote|Don Quichotte|Don Chisciotte|Dom Quixote
+„Der Große Bruder sieht dich“|“Big Brother is watching you”|«El Gran Hermano te vigila»|« Big Brother vous regarde »|«Il Grande Fratello vi guarda»|“O Grande Irmão está de olho em você” == 1984 ; Neunzehnhundertvierundachtzig ~ Nineteen Eighty-Four
+Junge vom Asteroiden B 612 und sein Fuchs|A boy from asteroid B 612 and a fox|Un niño del asteroide B 612 y un zorro|Un garçon de l’astéroïde B 612 et un renard|Un bambino dell’asteroide B 612 e una volpe|Um menino do asteroide B 612 e uma raposa == Der kleine Prinz|The Little Prince|El principito|Le Petit Prince|Il piccolo principe|O Pequeno Príncipe ; Kleiner Prinz ~ Little Prince
+Gelehrter schließt einen Pakt mit Mephisto|A scholar makes a pact with Mephistopheles|Un sabio pacta con Mefistófeles|Un savant pactise avec Méphistophélès|Uno studioso fa un patto con Mefistofele|Um sábio faz um pacto com Mefistófeles == Faust|Faust|Fausto|Faust|Faust|Fausto
+Schweine reißen nach einem Aufstand die Macht an sich|Pigs seize power after an uprising|Unos cerdos toman el poder tras una revuelta|Des cochons prennent le pouvoir après une révolte|I maiali prendono il potere dopo una rivolta|Porcos tomam o poder depois de uma revolta == Farm der Tiere|Animal Farm|Rebelión en la granja|La Ferme des animaux|La fattoria degli animali|A Revolução dos Bichos
+Mörder mit genialer Nase und ohne Eigengeruch|A murderer with a brilliant nose and no scent|Un asesino de olfato genial y sin olor propio|Un meurtrier au nez génial et sans odeur|Un assassino dal naso geniale e senza odore|Um assassino de olfato genial e sem cheiro == Das Parfum|Perfume|El perfume|Le Parfum|Il profumo|O Perfume ; Parfum ; Das Parfüm
+Jungen stranden ohne Erwachsene auf einer Insel|Boys stranded on an island without adults|Unos niños solos en una isla|Des garçons seuls sur une île|Ragazzi soli su un’isola|Meninos sozinhos numa ilha == Herr der Fliegen|Lord of the Flies|El señor de las moscas|Sa Majesté des mouches|Il signore delle mosche|O Senhor das Moscas ; Der Herr der Fliegen
+Symbolforscher und ein Geheimnis im Louvre|A symbologist and a secret in the Louvre|Un simbologista y un secreto en el Louvre|Un symbologiste et un secret au Louvre|Un simbologista e un segreto al Louvre|Um simbologista e um segredo no Louvre == Sakrileg|The Da Vinci Code|El código Da Vinci|Da Vinci Code|Il codice Da Vinci|O Código Da Vinci ; Der Da Vinci Code ~ Da Vinci Code ; Da Vinci Code ; Da-Vinci-Code
+Schiffbrüchiger trifft Freitag|A castaway meets Friday|Un náufrago conoce a Viernes|Un naufragé rencontre Vendredi|Un naufrago incontra Venerdì|Um náufrago conhece Sexta-Feira == Robinson Crusoe|Robinson Crusoe|Robinson Crusoe|Robinson Crusoé|Robinson Crusoe|Robinson Crusoé ; Robinson
+
+T book-clue-2 | Welches Buch ist gemeint?|Which book is it?|¿Qué libro es?|De quel livre s’agit-il ?|Di quale libro si tratta?|Que livro é?
+24 Jugendliche kämpfen vor Kameras ums Überleben|24 teenagers fight to survive in Panem|24 jóvenes luchan por sobrevivir en Panem|24 jeunes luttent pour survivre à Panem|24 ragazzi lottano per sopravvivere a Panem|24 jovens lutam para sobreviver em Panem == Die Tribute von Panem|The Hunger Games|Los juegos del hambre|Hunger Games|Hunger Games|Jogos Vorazes ; Tribute von Panem ~ Hunger Games
+Bella liebt einen Vampir|Bella falls in love with a vampire|Bella se enamora de un vampiro|Bella tombe amoureuse d’un vampire|Bella si innamora di un vampiro|Bella se apaixona por um vampiro == Bis(s) zum Morgengrauen|Twilight|Crepúsculo|Twilight|Twilight|Crepúsculo ; Twilight ; Biss zum Morgengrauen ; Biss ; Bis(s) ; fr:Fascination
+Phileas Fogg wettet 20.000 Pfund und bricht auf|Phileas Fogg bets £20,000 and sets off|Phileas Fogg apuesta 20.000 libras y se marcha|Phileas Fogg parie 20 000 livres et s’en va|Phileas Fogg scommette 20.000 sterline e parte|Phileas Fogg aposta 20 mil libras e parte == Reise um die Erde in 80 Tagen|Around the World in Eighty Days|La vuelta al mundo en ochenta días|Le Tour du monde en quatre-vingts jours|Il giro del mondo in 80 giorni|A Volta ao Mundo em 80 Dias ; In 80 Tagen um die Welt ~ Around the World in 80 Days ; es:La vuelta al mundo en 80 días ; fr:Le Tour du monde en 80 jours ; pt:A Volta ao Mundo em Oitenta Dias
+Mädchen folgt einem weißen Kaninchen|A girl follows a white rabbit|Una niña sigue a un conejo blanco|Une fille suit un lapin blanc|Una bambina segue un coniglio bianco|Uma menina segue um coelho branco == Alice im Wunderland|Alice in Wonderland|Alicia en el país de las maravillas|Alice au pays des merveilles|Alice nel paese delle meraviglie|Alice no País das Maravilhas
+Student erschlägt eine Pfandleiherin|A student kills a pawnbroker|Un estudiante mata a una usurera|Un étudiant tue une usurière|Uno studente uccide un’usuraia|Um estudante mata uma agiota == Schuld und Sühne|Crime and Punishment|Crimen y castigo|Crime et Châtiment|Delitto e castigo|Crime e Castigo ; Verbrechen und Strafe
+Mönch ermittelt im Kloster, 1327|A friar investigates in an abbey, 1327|Un fraile investiga en una abadía, 1327|Un moine enquête dans une abbaye, 1327|Un frate indaga in un’abbazia, 1327|Um frade investiga numa abadia, 1327 == Der Name der Rose|The Name of the Rose|El nombre de la rosa|Le Nom de la rose|Il nome della rosa|O Nome da Rosa ; Name der Rose ~ Name of the Rose
+Zwei Liebende aus verfeindeten Familien in Verona|Lovers from feuding families in Verona|Amantes de familias enemistadas en Verona|Amants de familles ennemies à Vérone|Amanti di famiglie nemiche a Verona|Amantes de famílias rivais em Verona == Romeo und Julia|Romeo and Juliet|Romeo y Julieta|Roméo et Juliette|Romeo e Giulietta|Romeu e Julieta
+Bilbo, 13 Zwerge und der Schatz eines Drachen|Bilbo, 13 dwarves and a dragon’s treasure|Bilbo, 13 enanos y el tesoro de un dragón|Bilbon, 13 nains et le trésor d’un dragon|Bilbo, 13 nani e il tesoro di un drago|Bilbo, 13 anões e o tesouro de um dragão == Der Hobbit|The Hobbit|El hobbit|Le Hobbit|Lo Hobbit|O Hobbit ; Hobbit ; Der kleine Hobbit ; fr:Bilbo le Hobbit
+„Graue Herren“ stehlen den Menschen die Zeit|Grey men steal people’s time|Unos hombres grises roban el tiempo|Des hommes gris volent le temps|Uomini grigi rubano il tempo|Homens cinzentos roubam o tempo == !Momo
+Mr. Darcy und Elizabeth Bennet|Mr Darcy and Elizabeth Bennet|El señor Darcy y Elizabeth Bennet|M. Darcy et Elizabeth Bennet|Mr. Darcy ed Elizabeth Bennet|Sr. Darcy e Elizabeth Bennet == Stolz und Vorurteil|Pride and Prejudice|Orgullo y prejuicio|Orgueil et Préjugés|Orgoglio e pregiudizio|Orgulho e Preconceito
+Bücher werden verbrannt, Feuerwehrmann Montag|Firemen burn books, Guy Montag|Los bomberos queman libros, Guy Montag|Les pompiers brûlent les livres, Guy Montag|I pompieri bruciano libri, Guy Montag|Bombeiros queimam livros, Guy Montag == !Fahrenheit 451
+
+T author-clue | Literatur: Wer ist gemeint?|Literature: who is it?|Literatura: ¿quién es?|Littérature : de qui s’agit-il ?|Letteratura: di chi si tratta?|Literatura: quem é?
+Schrieb „Hamlet“ und „Macbeth“|Wrote “Hamlet” and “Macbeth”|Escribió «Hamlet» y «Macbeth»|Écrivit « Hamlet » et « Macbeth »|Scrisse «Amleto» e «Macbeth»|Escreveu “Hamlet” e “Macbeth” == William Shakespeare
+„Queen of Crime“ mit 66 Krimis|Queen of crime with 66 detective novels|Reina del crimen con 66 novelas|Reine du crime, 66 romans policiers|Regina del giallo, 66 romanzi|Rainha do crime, 66 romances policiais == Agatha Christie
+Horror aus Maine: „Es“, „Shining“, „Carrie“|Horror from Maine: “It”, “The Shining”, “Carrie”|Terror desde Maine: «It», «El resplandor», «Carrie»|L’horreur du Maine : « Ça », « Shining », « Carrie »|Horror dal Maine: «It», «Shining», «Carrie»|Terror do Maine: “It”, “O Iluminado”, “Carrie” == Stephen King
+Versicherungsangestellter aus Prag, „Der Process“|Insurance clerk from Prague, “The Trial”|Empleado de seguros de Praga, «El proceso»|Employé d’assurances à Prague, « Le Procès »|Impiegato di Praga, «Il processo»|Funcionário de seguros de Praga, “O Processo” == !Franz Kafka ; Kafka
+Fischte auf Kuba und liebte Daiquiris|Fished in Cuba and loved daiquiris|Pescaba en Cuba y adoraba los daiquiris|Pêchait à Cuba et adorait les daiquiris|Pescava a Cuba e amava i daiquiri|Pescava em Cuba e adorava daiquiris == !Ernest Hemingway ; Hemingway
+Aus Nantes, schickte Kapitän Nemo unter Wasser|Nantes-born author who sent Nemo under the sea|Autor de Nantes que envió a Nemo bajo el mar|Le Nantais qui envoya Nemo sous les mers|L’autore di Nantes che mandò Nemo sotto i mari|Autor de Nantes que pôs Nemo no fundo do mar == Jules Verne|Jules Verne|Julio Verne|Jules Verne|Jules Verne|Júlio Verne ; Verne ; es:Jules Verne ; it:Giulio Verne ; pt:Jules Verne
+Schwedin, erfand Pippi und Michel|Swedish creator of Pippi Longstocking|Sueca, creadora de Pippi Calzaslargas|Suédoise, créatrice de Fifi Brindacier|Svedese, creatrice di Pippi Calzelunghe|Sueca, criadora de Píppi Meialonga == Astrid Lindgren
+Ire, wegen seiner Liebe in Haft, „Dorian Gray“|Irish wit jailed for his love, “Dorian Gray”|Irlandés encarcelado por amor, «Dorian Gray»|Irlandais emprisonné pour ses amours, « Dorian Gray »|Irlandese incarcerato per amore, «Dorian Gray»|Irlandês preso por amor, “Dorian Gray” == !Oscar Wilde ; Wilde
+Dichterfürst in Weimar|Poet of Weimar, “The Sorrows of Young Werther”|Poeta de Weimar, «Las penas del joven Werther»|Poète de Weimar, « Les Souffrances du jeune Werther »|Poeta di Weimar, «I dolori del giovane Werther»|Poeta de Weimar, “Os Sofrimentos do Jovem Werther” == !Johann Wolfgang von Goethe ; Goethe
+Kolumbianer, „Hundert Jahre Einsamkeit“|Colombian, “One Hundred Years of Solitude”|Colombiano, «Cien años de soledad»|Colombien, « Cent ans de solitude »|Colombiano, «Cent’anni di solitudine»|Colombiano, “Cem Anos de Solidão” == !Gabriel García Márquez ; García Márquez ; Garcia Marquez ; Márquez
+Alleinerziehend in Edinburgh, schrieb im Café|Single mother who wrote in Edinburgh cafés|Madre soltera que escribía en cafés de Edimburgo|Mère célibataire, écrivait dans les cafés d’Édimbourg|Madre single, scriveva nei caffè di Edimburgo|Mãe solteira, escrevia em cafés de Edimburgo == J. K. Rowling
+
+T author-countries | Aus welchem heutigen Land stammt die Schriftstellerin bzw. der Schriftsteller?|Which present-day country is the writer from?|¿De qué país actual es la escritora o el escritor?|De quel pays actuel vient cet écrivain ou cette écrivaine ?|Da quale paese attuale viene chi ha scritto?|De que país atual é a escritora ou o escritor?
+Franz Kafka == Tschechien|Czechia|Chequia|Tchéquie|Cechia|Tchéquia ; Tschechische Republik ~ Czech Republic ; es:República Checa ; fr:République tchèque ; it:Repubblica Ceca ; pt:República Tcheca
+Isabel Allende == Chile ; Peru
+Umberto Eco == Italy
+Astrid Lindgren == Sweden
+Oscar Wilde == Ireland
+Jane Austen == England ; Großbritannien ~ United Kingdom ; ~ Great Britain ; es:Reino Unido ; fr:Royaume-Uni ; it:Regno Unito ; pt:Reino Unido
+Margaret Atwood == Canada
+Hans Christian Andersen == Denmark
+Elena Ferrante == Italy
+Orhan Pamuk == Turkey
+Jorge Luis Borges == Argentina
+
+T kids-book-heroes | Kinderbücher: Wer ist gemeint?|Children’s books: who is it?|Libros infantiles: ¿quién es?|Livres pour enfants : de qui s’agit-il ?|Libri per bambini: di chi si tratta?|Livros infantis: quem é?
+Holzpuppe, deren Nase beim Lügen wächst|Wooden puppet whose nose grows when it lies|Muñeco de madera al que le crece la nariz|Pantin de bois dont le nez s’allonge|Burattino di legno col naso che si allunga|Boneco de madeira cujo nariz cresce == Pinocchio|Pinocchio|Pinocho|Pinocchio|Pinocchio|Pinóquio
+Junge, der nie erwachsen wird|Boy who never grows up|Niño que nunca crece|Garçon qui ne grandit jamais|Bambino che non cresce mai|Menino que nunca cresce == !Peter Pan
+Bär liebt Honig und wohnt im Hundertmorgenwald|Honey-loving bear of the Hundred Acre Wood|Oso amante de la miel del bosque de los Cien Acres|Ours amateur de miel de la forêt des Rêves bleus|Orso goloso di miele del Bosco dei Cento Acri|Urso que adora mel do Bosque dos Cem Acres == Winnie Puuh|Winnie-the-Pooh|Winnie the Pooh|Winnie l’ourson|Winnie the Pooh|Ursinho Pooh ; Pu der Bär ~ Winnie the Pooh ; Puuh ; Pu ~ Pooh ; es:Winnie de Pooh ; it:Winnie Puh ; pt:Ursinho Puff ; pt:Winnie-the-Pooh
+Mädchen auf der Alm mit Geißenpeter|Girl in the Swiss Alps with Peter the goatherd|Niña de los Alpes suizos, amiga de Pedro|Fillette des Alpes suisses, amie de Peter|Bambina delle Alpi svizzere, amica di Peter|Menina dos Alpes suíços, amiga de Pedro == !Heidi
+Bär aus Peru, mag Orangenmarmelade|Bear from Peru who loves marmalade|Oso de Perú que adora la mermelada|Ours du Pérou, amateur de marmelade|Orso dal Perù, goloso di marmellata|Urso do Peru que adora geleia == !Paddington ; Paddington Bär ~ Paddington Bear
+Stärkstes Mädchen der Welt|Strongest girl in the world|La niña más fuerte del mundo|La fille la plus forte du monde|La bambina più forte del mondo|A menina mais forte do mundo == Pippi Langstrumpf|Pippi Longstocking|Pippi Calzaslargas|Fifi Brindacier|Pippi Calzelunghe|Píppi Meialonga ; Pippi ; fr:Fifi ; pt:Píppi
+Weiße Trollfamilie aus Finnland|White troll family from Finland|Familia finlandesa de trols blancos|Famille finlandaise de trolls blancs|Famiglia finlandese di troll bianchi|Família finlandesa de trolls brancos == Mumins|Moomins|Mumins|Moumines|Mumin|Mumins ; Die Mumins ~ The Moomins ; Mumin ~ Moomin ; es:Mumin ; fr:Moomins ; pt:Mumin
+Magisches Kindermädchen mit Regenschirm|Magical nanny with an umbrella|Niñera mágica con paraguas|Nounou magique au parapluie|Tata magica con l’ombrello|Babá mágica de guarda-chuva == !Mary Poppins
+Wolfsjunge im indischen Dschungel|Boy raised by wolves in the Indian jungle|Niño criado por lobos en la selva india|Enfant élevé par des loups dans la jungle|Bambino allevato dai lupi nella giungla|Menino criado por lobos na selva == Mogli|Mowgli|Mowgli|Mowgli|Mowgli|Mogli ; Mowgli ; pt:Mowgli
+Findet eine goldene Eintrittskarte im Schokoriegel|Boy who finds a golden ticket to a factory|Niño que gana un billete dorado|Garçon qui trouve un ticket d’or|Bambino che trova un biglietto d’oro|Menino que acha um bilhete dourado == !Charlie Bucket ; Charlie
+Jagt mit Freunden einen Dieb durch Berlin|Berlin boy who chases a thief with his friends|Niño que persigue a un ladrón en Berlín|Garçon qui poursuit un voleur à Berlin|Bambino che insegue un ladro a Berlino|Menino que persegue um ladrão em Berlim == Emil|Emil|Emilio|Émile|Emilio|Emílio ; Emil Tischbein ; Emil und die Detektive ~ Emil and the Detectives ; it:Emil ; es:Emil ; pt:Emil
+
+T detectives | Welcher Detektiv bzw. welche Ermittlerin ist gemeint?|Which detective is it?|¿Qué detective es?|De quel détective s’agit-il ?|Di quale detective si tratta?|Que detetive é?
+Baker Street 221b, Geige und Pfeife|221B Baker Street, violin and pipe|Baker Street 221B, violín y pipa|221B Baker Street, violon et pipe|Baker Street 221B, violino e pipa|Baker Street 221B, violino e cachimbo == Sherlock Holmes
+Belgier mit gezwirbeltem Schnurrbart|Belgian with a waxed moustache|Belga de bigote engominado|Belge à la moustache cirée|Belga dai baffi impomatati|Belga de bigode engomado == Hercule Poirot
+Strickende alte Dame in St. Mary Mead|Knitting old lady of St Mary Mead|Anciana que hace punto en St. Mary Mead|Vieille dame qui tricote à St. Mary Mead|Anziana che lavora a maglia a St. Mary Mead|Velhinha que faz tricô em St. Mary Mead == !Miss Marple ; Jane Marple
+Pariser Kommissar mit Pfeife, von Simenon|Paris police inspector by Simenon|Comisario de París, de Simenon|Commissaire parisien de Simenon|Commissario parigino di Simenon|Comissário parisiense de Simenon == !Jules Maigret ; Maigret ; Kommissar Maigret
+„Ich hätte da noch eine Frage“, Trenchcoat|“Just one more thing”, raincoat|«Solo una cosa más», gabardina|« Encore une petite chose », imperméable|«Ancora una cosa», impermeabile|“Só mais uma coisa”, capa de chuva == Columbo|Columbo|Colombo|Columbo|Colombo|Columbo ; Inspektor Columbo ; pt:Colombo ; es:Columbo ; it:Columbo
+Schwede aus Ystad, von Henning Mankell|Swede from Ystad, by Henning Mankell|Sueco de Ystad, de Henning Mankell|Suédois d’Ystad, de Henning Mankell|Svedese di Ystad, di Henning Mankell|Sueco de Ystad, de Henning Mankell == !Kurt Wallander ; Wallander
+Kommissar in Venedig, von Donna Leon|Commissario in Venice, by Donna Leon|Comisario de Venecia, de Donna Leon|Commissaire à Venise, de Donna Leon|Commissario a Venezia, di Donna Leon|Comissário em Veneza, de Donna Leon == !Guido Brunetti ; Brunetti ; Commissario Brunetti
+Professor aus Harvard, Romane von Dan Brown|Harvard professor in Dan Brown’s novels|Profesor de Harvard de Dan Brown|Professeur de Harvard chez Dan Brown|Professore di Harvard di Dan Brown|Professor de Harvard de Dan Brown == !Robert Langdon ; Langdon
+Hackerin aus Schweden mit Drachentattoo|Swedish hacker with a dragon tattoo|Hacker sueca con un dragón tatuado|Hackeuse suédoise au dragon tatoué|Hacker svedese col drago tatuato|Hacker sueca com tatuagem de dragão == !Lisbeth Salander ; Salander ; Lisbeth
+Sizilianer, isst gern gut, von Andrea Camilleri|Sicilian gourmet, by Andrea Camilleri|Siciliano de buen comer, de Andrea Camilleri|Sicilien gourmet, d’Andrea Camilleri|Siciliano buongustaio, di Andrea Camilleri|Siciliano bom de garfo, de Andrea Camilleri == !Salvo Montalbano ; Montalbano
+Hawaiihemd, Schnurrbart, Ferrari|Hawaiian shirt, moustache, Ferrari|Camisa hawaiana, bigote, Ferrari|Chemise hawaïenne, moustache, Ferrari|Camicia hawaiana, baffi, Ferrari|Camisa havaiana, bigode, Ferrari == !Thomas Magnum ; Magnum
+
+T literary-terms | Literatur: Welcher Begriff ist gemeint?|Literature: which term is it?|Literatura: ¿qué término es?|Littérature : de quel terme s’agit-il ?|Letteratura: di quale termine si tratta?|Literatura: que termo é?
+Eigene Lebensgeschichte|The story of one’s own life|Historia de la propia vida|Récit de sa propre vie|Storia della propria vita|História da própria vida == Autobiografie|Autobiography|Autobiografía|Autobiographie|Autobiografia|Autobiografia ; Memoiren ~ Memoir ; ~ Memoirs ; es:Memorias ; fr:Mémoires ; it:Memorie ; pt:Memórias
+Geschichte mit Tieren und einer Moral|A story with animals and a moral|Historia con animales y moraleja|Récit avec des animaux et une morale|Racconto con animali e una morale|História com animais e uma moral == Fabel|Fable|Fábula|Fable|Favola|Fábula
+Bühnenstück mit schlimmem Ende|A play that ends badly|Obra de teatro de final funesto|Pièce de théâtre à l’issue fatale|Opera teatrale dal finale funesto|Peça de teatro de fim funesto == Tragödie|Tragedy|Tragedia|Tragédie|Tragedia|Tragédia ; Trauerspiel ; Drama
+Gruppe von Zeilen in einem Gedicht|A group of lines in a poem|Grupo de versos de un poema|Groupe de vers d’un poème|Gruppo di versi di una poesia|Grupo de versos de um poema == Strophe|Stanza|Estrofa|Strophe|Strofa|Estrofe ; ~ Verse ; it:Stanza
+Text auf dem Grabstein|Text on a gravestone|Texto de una lápida|Texte sur une tombe|Testo su una lapide|Texto de uma lápide == Epitaph|Epitaph|Epitafio|Épitaphe|Epitaffio|Epitáfio ; Grabinschrift ~ Inscription ; Inschrift ; es:Inscripción ; fr:Inscription ; it:Iscrizione ; pt:Inscrição ; Grabspruch
+Schlussteil nach dem Ende der Geschichte|Closing section after the end of a novel|Parte final tras el desenlace|Partie finale après le dénouement|Parte finale dopo la conclusione|Parte final depois do desfecho == Epilog|Epilogue|Epílogo|Épilogue|Epilogo|Epílogo ; Nachwort ~ Afterword ; Nachspiel ; fr:Postface ; pt:Posfácio
+Buch nur aus Post, z. B. Goethes „Werther“|A novel made up of letters|Novela hecha de cartas|Roman composé de lettres|Romanzo fatto di lettere|Romance feito de cartas == Briefroman|Epistolary novel|Novela epistolar|Roman épistolaire|Romanzo epistolare|Romance epistolar ; ~ Epistolary
+Steht hinten auf dem Buch und soll neugierig machen|Short text on the back cover|Texto breve de la contraportada|Texte au dos du livre|Testo sul retro del libro|Texto no verso do livro == Klappentext|Blurb|Sinopsis|Quatrième de couverture|Quarta di copertina|Sinopse ; ~ Synopsis ; es:Contraportada ; es:Texto de contraportada ; fr:Résumé ; it:Sinossi ; pt:Quarta capa ; pt:Contracapa ; es:Contracubierta
+Hauptfigur|Main character|Personaje principal|Personnage principal|Personaggio principale|Personagem principal == Protagonist|Protagonist|Protagonista|Protagoniste|Protagonista|Protagonista ; Held ~ Hero ; Protagonistin ; es:Héroe ; fr:Héros ; it:Eroe ; pt:Herói
+Unerlaubtes Abschreiben|Copying someone else’s work|Copia ilegal de una obra ajena|Copie de l’œuvre d’autrui|Copia dell’opera altrui|Cópia da obra alheia == Plagiat|Plagiarism|Plagio|Plagiat|Plagio|Plágio
+Böse Welt der Zukunft, Gegenteil der Utopie|A terrible future world, the opposite of utopia|Mundo futuro terrible, lo contrario de utopía|Monde futur terrible, contraire de l’utopie|Terribile mondo futuro, contrario di utopia|Mundo futuro terrível, o contrário de utopia == Dystopie|Dystopia|Distopía|Dystopie|Distopia|Distopia
+
+C book-type | Was ist das Werk vor allem?|What kind of work is it mainly?|¿Qué tipo de obra es?|De quel genre d’œuvre s’agit-il ?|Che tipo di opera è?|Que tipo de obra é?
+ch: r | Roman|Novel|Novela|Roman|Romanzo|Romance ; Erzählung
+ch: t | Theaterstück|Play|Teatro|Pièce de théâtre|Opera teatrale|Peça de teatro ; Drama
+ch: g | Dichtung in Versen|Poem|Poesía|Poème|Poesia|Poesia ; Gedicht ; Poetry
+ch: s | Sachbuch|Non-fiction|No ficción|Essai|Saggio|Não ficção ; Sachtext ; Essay
+Die Odyssee|The Odyssey|La Odisea|L’Odyssée|L’Odissea|A Odisseia == g
+Hamlet|Hamlet|Hamlet|Hamlet|Amleto|Hamlet == t
+Frankenstein == r
+Eine kurze Geschichte der Zeit|A Brief History of Time|Breve historia del tiempo|Une brève histoire du temps|Dal big bang ai buchi neri|Uma Breve História do Tempo == s
+Die Göttliche Komödie|The Divine Comedy|La Divina Comedia|La Divine Comédie|La Divina Commedia|A Divina Comédia == g
+Dracula|Dracula|Drácula|Dracula|Dracula|Drácula == r
+Warten auf Godot|Waiting for Godot|Esperando a Godot|En attendant Godot|Aspettando Godot|Esperando Godot == t
+Über die Entstehung der Arten|On the Origin of Species|El origen de las especies|L’Origine des espèces|L’origine delle specie|A Origem das Espécies == s
+Schöne neue Welt|Brave New World|Un mundo feliz|Le Meilleur des mondes|Il mondo nuovo|Admirável Mundo Novo == r
+Der Kaufmann von Venedig|The Merchant of Venice|El mercader de Venecia|Le Marchand de Venise|Il mercante di Venezia|O Mercador de Veneza == t
+Anna Karenina|Anna Karenina|Ana Karenina|Anna Karénine|Anna Karenina|Anna Kariênina == r
+
+F nobel-literature | Hat die Person den Literaturnobelpreis bekommen?|Did the person win the Nobel Prize in Literature?|¿Recibió el Premio Nobel de Literatura?|Cette personne a-t-elle eu le prix Nobel de littérature ?|Ha vinto il Premio Nobel per la letteratura?|A pessoa ganhou o Nobel de Literatura?
+Bob Dylan == + ## 2016
+Ernest Hemingway == + ## 1954
+Thomas Mann == + ## 1929
+Gabriel García Márquez == + ## 1982
+Günter Grass == + ## 1999
+Winston Churchill == + ## 1953
+Toni Morrison == + ## 1993
+Franz Kafka == -
+Leo Tolstoi|Leo Tolstoy|León Tolstói|Léon Tolstoï|Lev Tolstoj|Liev Tolstói == -
+J. K. Rowling == -
+James Joyce == -
+
+F stephen-king | Ist es ein Buch von Stephen King?|Is it a book by Stephen King?|¿Es un libro de Stephen King?|Est-ce un livre de Stephen King ?|È un libro di Stephen King?|É um livro de Stephen King?
+Es|It|It|Ça|It|It == +
+Shining|The Shining|El resplandor|Shining|Shining|O Iluminado == +
+Friedhof der Kuscheltiere|Pet Sematary|Cementerio de animales|Simetierre|Pet Sematary|O Cemitério == +
+Carrie == +
+Sie|Misery|Misery|Misery|Misery|Misery == +
+The Green Mile|The Green Mile|El pasillo de la muerte|La Ligne verte|Il miglio verde|À Espera de um Milagre == +
+Das Schweigen der Lämmer|The Silence of the Lambs|El silencio de los corderos|Le Silence des agneaux|Il silenzio degli innocenti|O Silêncio dos Inocentes == - ## Thomas Harris
+Der Exorzist|The Exorcist|El exorcista|L’Exorciste|L’esorcista|O Exorcista == - ## William Peter Blatty
+Rosemaries Baby|Rosemary’s Baby|La semilla del diablo|Un bébé pour Rosemary|Rosemary’s Baby|O Bebê de Rosemary == - ## Ira Levin
+Die Vögel|The Birds|Los pájaros|Les Oiseaux|Gli uccelli|Os Pássaros == - ## Daphne du Maurier
+Jurassic Park|Jurassic Park|Parque Jurásico|Jurassic Park|Jurassic Park|Jurassic Park == - ## Michael Crichton
+
+R books-published | Ordne die Bücher nach Erscheinen.|Order the books by publication.|Ordena los libros por publicación.|Classe les livres par parution.|Ordina i libri per pubblicazione.|Ordene os livros por publicação.|@early
+Don Quijote (Teil 1)|Don Quixote (part one)|Don Quijote (primera parte)|Don Quichotte (partie 1)|Don Chisciotte (parte prima)|Dom Quixote (parte 1) # 1605
+Robinson Crusoe|Robinson Crusoe|Robinson Crusoe|Robinson Crusoé|Robinson Crusoe|Robinson Crusoé # 1719
+Frankenstein # 1818
+Moby-Dick|Moby-Dick|Moby-Dick|Moby-Dick|Moby Dick|Moby Dick # 1851
+Dracula|Dracula|Drácula|Dracula|Dracula|Drácula # 1897
+Mord im Orient-Express|Murder on the Orient Express|Asesinato en el Orient Express|Le Crime de l’Orient-Express|Assassinio sull’Orient Express|Assassinato no Expresso do Oriente # 1934
+Der kleine Prinz|The Little Prince|El principito|Le Petit Prince|Il piccolo principe|O Pequeno Príncipe # 1943
+Lolita # 1955
+Der Name der Rose|The Name of the Rose|El nombre de la rosa|Le Nom de la rose|Il nome della rosa|O Nome da Rosa # 1980
+Harry Potter und der Stein der Weisen|Harry Potter and the Philosopher’s Stone|Harry Potter y la piedra filosofal|Harry Potter à l’école des sorciers|Harry Potter e la pietra filosofale|Harry Potter e a Pedra Filosofal # 1997
+Die Tribute von Panem|The Hunger Games|Los juegos del hambre|Hunger Games|Hunger Games|Jogos Vorazes # 2008
+
+R authors-born h | Ordne nach Geburtsjahr.|Order by year of birth.|Ordena por año de nacimiento.|Classe par année de naissance.|Ordina per anno di nascita.|Ordene pelo ano de nascimento.|@early
+Homer|Homer|Homero|Homère|Omero|Homero # 8. Jh. v. Chr.|8th century BC|s. VIII a. C.|VIIIe s. av. J.-C.|VIII sec. a.C.|séc. VIII a.C.
+Dante Alighieri # 1265
+Miguel de Cervantes # 1547
+William Shakespeare # 1564
+Johann Wolfgang von Goethe # 1749
+Jane Austen # 1775
+Charles Dickens # 1812
+Mark Twain # 1835
+Franz Kafka # 1883
+Astrid Lindgren # 1907
+Stephen King # 1947
+
+N book-titles-numbers | Welche Zahl fehlt im Titel?|Which number is missing from the title?|¿Qué número falta en el título?|Quel nombre manque dans le titre ?|Quale numero manca nel titolo?|Que número falta no título?
+Ali Baba und die … Räuber|Ali Baba and the … Thieves|Alí Babá y los … ladrones|Ali Baba et les … Voleurs|Alì Babà e i … ladroni|Ali Babá e os … Ladrões == 40
+… Jahre Einsamkeit|… Years of Solitude|… años de soledad|… ans de solitude|… anni di solitudine|… Anos de Solidão == 100
+Fahrenheit … == 451
+Catch-… == 22
+Schlachthof …|Slaughterhouse-…|Matadero …|Abattoir …|Mattatoio n. …|Matadouro … == 5
+Die … Musketiere|The … Musketeers|Los … mosqueteros|Les … Mousquetaires|I … moschettieri|Os … Mosqueteiros == 3
+…000 Meilen unter dem Meer|… Thousand Leagues Under the Seas|… mil leguas de viaje submarino|… mille lieues sous les mers|…mila leghe sotto i mari|… mil léguas submarinas == 20
+Harry Potter: Gleis … ¾|Harry Potter: Platform … ¾|Harry Potter: andén … y ¾|Harry Potter : voie … ¾|Harry Potter: binario … e ¾|Harry Potter: Plataforma … e ¾ == 9
+Der Wolf und die … Geißlein|The Wolf and the … Young Goats|El lobo y los … cabritillos|Le Loup et les … Chevreaux|Il lupo e i … capretti|O Lobo e os … Cabritinhos == 7
+… (Roman von George Orwell)|… (novel by George Orwell)|… (novela de George Orwell)|… (roman de George Orwell)|… (romanzo di George Orwell)|… (romance de George Orwell) == 1984
+Shades of Grey: … Schatten|… Shades of Grey|… sombras de Grey|… nuances de Grey|… sfumature di grigio|… Tons de Cinza == 50
+
+T german-literature g | Deutschsprachige Bücher: Welches ist gemeint?|German-language books: which one is it?
+Oskar Matzerath hört mit drei Jahren auf zu wachsen|Oskar Matzerath stops growing at the age of three == Die Blechtrommel|The Tin Drum ; Blechtrommel
+Lübecker Kaufmannsfamilie verfällt|Decline of a Lübeck merchant family == !Buddenbrooks ; Die Buddenbrooks ~ The Buddenbrooks
+Unglücklich verliebter Briefschreiber, Goethe|Unhappy letter writer, by Goethe == Die Leiden des jungen Werthers|The Sorrows of Young Werther ; Werther ; Die Leiden des jungen Werther
+Apache und Old Shatterhand|Apache chief and Old Shatterhand == !Winnetou
+Hitler wacht 2011 in Berlin auf|Hitler wakes up in Berlin in 2011 == Er ist wieder da|Look Who’s Back
+Zwei Jungen fahren im Lada in die Walachei|Two boys drive off in a stolen Lada == Tschick|Why We Took the Car ; ~ Tschick
+Gauß und Humboldt, von Daniel Kehlmann|Gauss and Humboldt, by Daniel Kehlmann == Die Vermessung der Welt|Measuring the World ; Vermessung der Welt
+Zwei Lausbuben und sieben Streiche|Two boys and seven pranks == Max und Moritz|Max and Moritz
+Analphabetin und ein Schüler|An illiterate woman and a schoolboy == Der Vorleser|The Reader ; Vorleser
+Harry Haller, halb Mensch, halb Tier|Harry Haller, half man, half beast == Der Steppenwolf|Steppenwolf ; Steppenwolf
+Klaut Großmutters Kaffeemühle, trägt sieben Messer|Steals Grandmother’s coffee mill, carries seven knives == Räuber Hotzenplotz|The Robber Hotzenplotz ; Hotzenplotz ; Der Räuber Hotzenplotz

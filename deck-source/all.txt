@@ -1,0 +1,289 @@
+T space-people | Raumfahrt und Sternenkunde: Wer ist gemeint?|Space and astronomy: who is it?|Espacio y astronomía: ¿quién es?|Espace et astronomie : de qui s’agit-il ?|Spazio e astronomia: di chi si tratta?|Espaço e astronomia: quem é?
+Sah als Erster vier Monde des Jupiter|First to see four moons of Jupiter|El primero en ver cuatro lunas de Júpiter|Le premier à voir quatre lunes de Jupiter|Il primo a vedere quattro lune di Giove|O primeiro a ver quatro luas de Júpiter == Galileo Galilei
+Baute erst Hitlers V2, dann die Mondrakete|Built Hitler’s V-2, then the Moon rocket|Construyó la V2 de Hitler y luego el cohete lunar|Construisit la V2 de Hitler, puis la fusée lunaire|Costruì la V2 di Hitler, poi il razzo lunare|Construiu a V2 de Hitler e depois o foguete lunar == !Wernher von Braun ; von Braun
+Erster zahlender Weltraumtourist, 2001|First paying space tourist, 2001|Primer turista espacial de pago, 2001|Premier touriste spatial payant, 2001|Primo turista spaziale pagante, 2001|Primeiro turista espacial pagante, 2001 == !Dennis Tito ; Tito
+Rechnete für die NASA, Heldin in „Hidden Figures“|NASA mathematician in “Hidden Figures”|Matemática de la NASA en «Figuras ocultas»|Mathématicienne de la NASA dans « Les Figures de l’ombre »|Matematica della NASA in «Il diritto di contare»|Matemática da NASA em “Estrelas Além do Tempo” == !Katherine Johnson ; Johnson
+Straßenhündin aus Moskau, 1957 in der Umlaufbahn|Stray dog from Moscow, in orbit in 1957|Perra callejera de Moscú, en órbita en 1957|Chienne errante de Moscou, en orbite en 1957|Cagnetta randagia di Mosca, in orbita nel 1957|Cadela de rua de Moscou, em órbita em 1957 == Laika|Laika|Laika|Laïka|Laika|Laika
+Zeigte, dass sich das All ausdehnt|Showed that the universe is expanding|Demostró que el universo se expande|Montra que l’Univers est en expansion|Dimostrò che l’universo si espande|Mostrou que o universo está se expandindo == !Edwin Hubble ; Hubble
+Präsentierte die Serie „Unser Kosmos“|Presented the TV series “Cosmos”|Presentó la serie «Cosmos»|Présenta la série « Cosmos »|Presentò la serie «Cosmos»|Apresentou a série “Cosmos” == !Carl Sagan ; Sagan
+Letzter Mensch auf dem Mond, 1972|Last person on the Moon, 1972|Última persona en la Luna, 1972|Dernier homme sur la Lune, 1972|Ultimo uomo sulla Luna, 1972|Última pessoa na Lua, 1972 == !Eugene Cernan ; Cernan ; Gene Cernan
+Darsteller von Captain Kirk, flog mit 90 wirklich ins All|Captain Kirk actor who really flew to space at 90|Actor del capitán Kirk que voló al espacio a los 90|Interprète du capitaine Kirk, dans l’espace à 90 ans|Interprete del capitano Kirk, nello spazio a 90 anni|Ator do capitão Kirk que foi ao espaço aos 90 == !William Shatner ; Shatner
+Steuerte die Landefähre „Eagle“ auf den Mond|Piloted the lander “Eagle” to the Moon|Pilotó el módulo «Eagle» hasta la Luna|Posa le module « Eagle » sur la Lune|Pilotò il modulo «Eagle» sulla Luna|Pilotou o módulo “Eagle” até a Lua == Neil Armstrong
+Gründete SpaceX|Founded SpaceX|Fundó SpaceX|A fondé SpaceX|Ha fondato SpaceX|Fundou a SpaceX == Elon Musk
+
+T astronaut-countries | Aus welchem Land kommt die Raumfahrerin bzw. der Raumfahrer?|Which country is the astronaut from?|¿De qué país es el o la astronauta?|De quel pays vient cet ou cette astronaute ?|Da quale paese viene l’astronauta?|De que país é o ou a astronauta?
+Alexander Gerst == Germany
+Samantha Cristoforetti == Italy
+Chris Hadfield == Canada
+Thomas Pesquet == France
+Yang Liwei == China
+Tim Peake == United Kingdom
+Franz Viehböck == Austria
+Claude Nicollier == Switzerland
+Andreas Mogensen == Denmark
+Rakesh Sharma == India
+Mark Shuttleworth == South Africa
+
+T space-agencies h | Zu welchem Land gehört die Raumfahrtbehörde?|Which country does the space agency belong to?|¿De qué país es la agencia espacial?|À quel pays appartient cette agence spatiale ?|A quale paese appartiene l’agenzia spaziale?|A que país pertence a agência espacial?
+NASA == USA
+Roskosmos|Roscosmos|Roscosmos|Roscosmos|Roscosmos|Roscosmos == Russia
+JAXA == Japan
+ISRO == India
+CNES == France
+DLR == Germany
+ASI == Italy
+CNSA == China
+CSA|CSA|CSA|ASC / CSA|CSA|CSA == Canada
+KASA (seit 2024)|KASA (since 2024)|KASA (desde 2024)|KASA (depuis 2024)|KASA (dal 2024)|KASA (desde 2024) == South Korea
+UKSA == United Kingdom
+
+T launch-sites h | In welchem Land liegt der Weltraumbahnhof?|In which country is the spaceport?|¿En qué país está el puerto espacial?|Dans quel pays se trouve le cosmodrome ?|In quale paese si trova la base di lancio?|Em que país fica o centro de lançamento?
+Cape Canaveral|Cape Canaveral|Cabo Cañaveral|Cap Canaveral|Cape Canaveral|Cabo Canaveral == USA
+Baikonur|Baikonur|Baikonur|Baïkonour|Bajkonur|Baikonur == Kazakhstan
+Plessezk|Plesetsk|Plesetsk|Plessetsk|Pleseck|Plesetsk == Russia
+Jiuquan == China
+Sriharikota == India
+Tanegashima == Japan
+Alcântara == Brazil
+Mahia|Māhia Peninsula|Península de Māhia|Péninsule de Māhia|Penisola di Māhia|Península de Māhia == New Zealand
+Esrange bei Kiruna|Esrange near Kiruna|Esrange, cerca de Kiruna|Esrange, près de Kiruna|Esrange, vicino a Kiruna|Esrange, perto de Kiruna == Sweden
+Andøya|Andøya|Andøya|Andøya|Andøya|Andøya == Norway
+Palmachim|Palmachim|Palmachim|Palmachim|Palmachim|Palmachim == Israel
+
+T mission-targets | Zu welchem Himmelskörper flog die Mission?|Which celestial body did the mission go to?|¿A qué cuerpo celeste fue la misión?|Vers quel astre cette mission est-elle allée ?|Verso quale corpo celeste è andata la missione?|Para qual corpo celeste foi a missão?
+Apollo 17 == Moon
+Perseverance == Mars
+Juno == Jupiter
+Cassini-Huygens == Saturn
+Parker Solar Probe == Sonne|Sun|Sol|Soleil|Sole|Sol
+Magellan|Magellan|Magallanes|Magellan|Magellano|Magalhães == Venus
+Messenger == Merkur|Mercury (planet)|Mercurio|Mercure|Mercurio|Mercúrio ; ~ Mercury
+New Horizons == Pluto
+Chang’e 4 == Moon
+Viking 1 == Mars
+Galileo == Jupiter
+
+T planet-features | Auf bzw. bei welchem Planeten findet man das?|On or around which planet is it found?|¿En qué planeta se encuentra?|Sur ou autour de quelle planète trouve-t-on cela ?|Su o intorno a quale pianeta si trova?|Em que planeta se encontra isso?
+Großer Roter Fleck|Great Red Spot|Gran Mancha Roja|Grande Tache rouge|Grande Macchia Rossa|Grande Mancha Vermelha == Jupiter
+Olympus Mons, höchster Vulkan des Sonnensystems|Olympus Mons, the tallest volcano|Monte Olimpo, el volcán más alto|Olympus Mons, le plus haut volcan|Monte Olimpo, il vulcano più alto|Monte Olimpo, o vulcão mais alto == Mars
+Marianengraben|Mariana Trench|Fosa de las Marianas|Fosse des Mariannes|Fossa delle Marianne|Fossa das Marianas == Earth
+Ein Tag dauert länger als ein Jahr|A day lasts longer than a year|Un día dura más que un año|Un jour y dure plus qu’une année|Un giorno dura più di un anno|Um dia dura mais que um ano == Venus
+Cassinische Teilung|Cassini Division|División de Cassini|Division de Cassini|Divisione di Cassini|Divisão de Cassini == Saturn
+Monde mit Namen von Shakespeare-Figuren|Moons named after Shakespeare characters|Lunas con nombres de Shakespeare|Lunes aux noms shakespeariens|Lune con nomi shakespeariani|Luas com nomes de Shakespeare == Uranus
+Caloris-Becken und kaum Atmosphäre|Caloris Basin and hardly any atmosphere|Cuenca Caloris y casi sin atmósfera|Bassin Caloris et presque pas d’atmosphère|Bacino Caloris e quasi niente atmosfera|Bacia Caloris e quase sem atmosfera == Merkur|Mercury (planet)|Mercurio|Mercure|Mercurio|Mercúrio ; ~ Mercury
+Winde mit über 2.000 km/h, 1846 durch Rechnen gefunden|Winds above 2,000 km/h, found by calculation in 1846|Vientos de más de 2000 km/h, hallado por cálculo en 1846|Vents de plus de 2 000 km/h, trouvée par calcul en 1846|Venti oltre 2000 km/h, trovato coi calcoli nel 1846|Ventos de mais de 2000 km/h, achado por cálculo em 1846 == Neptune
+Van-Allen-Gürtel und flüssige Ozeane|Van Allen belts and liquid oceans|Cinturones de Van Allen y océanos líquidos|Ceintures de Van Allen et océans liquides|Fasce di Van Allen e oceani liquidi|Cinturões de Van Allen e oceanos líquidos == Earth
+Rover namens Opportunity und Spirit|Rovers called Opportunity and Spirit|Los róveres Opportunity y Spirit|Les rovers Opportunity et Spirit|I rover Opportunity e Spirit|Os robôs Opportunity e Spirit == Mars
+Sechseckiger Sturm am Nordpol|Hexagonal storm at the north pole|Tormenta hexagonal en el polo norte|Tempête hexagonale au pôle Nord|Tempesta esagonale al polo nord|Tempestade hexagonal no polo norte == Saturn
+
+T constellation-clue | Welches Sternbild ist gemeint?|Which constellation is it?|¿Qué constelación es?|De quelle constellation s’agit-il ?|Di quale costellazione si tratta?|Que constelação é?
+Jäger mit drei Sternen als Gürtel|Hunter with three stars as a belt|Cazador con tres estrellas en el cinturón|Chasseur avec trois étoiles à la ceinture|Cacciatore con tre stelle per cintura|Caçador com três estrelas no cinto == Orion|Orion|Orión|Orion|Orione|Órion
+Sieht aus wie ein großes W|Looks like a big W|Parece una gran W|Ressemble à un grand W|Sembra una grande W|Parece um grande W == Kassiopeia|Cassiopeia|Casiopea|Cassiopée|Cassiopea|Cassiopeia ; Cassiopeia
+Enthält den Großen Wagen|Contains the Plough (Big Dipper)|Contiene el Carro|Contient la Grande Casserole|Contiene il Grande Carro|Contém a “panela” (Grande Carro) == Großer Bär|Great Bear|Osa Mayor|Grande Ourse|Orsa Maggiore|Ursa Maior ; Ursa Major ; Große Bärin
+Der Polarstern sitzt an seiner Schwanzspitze|The Pole Star is at the tip of its tail|La estrella polar está en la punta de su cola|L’étoile polaire est au bout de sa queue|La stella polare è sulla punta della coda|A estrela polar fica na ponta da cauda == Kleiner Bär|Little Bear|Osa Menor|Petite Ourse|Orsa Minore|Ursa Menor ; Kleiner Wagen ~ Little Dipper ; Ursa Minor ; Kleine Bärin
+Ist auf der Flagge Australiens zu sehen|Shown on Australia’s flag|Sale en la bandera de Australia|Figure sur le drapeau australien|Compare sulla bandiera australiana|Aparece na bandeira da Austrália == Kreuz des Südens|Southern Cross|Cruz del Sur|Croix du Sud|Croce del Sud|Cruzeiro do Sul ; Crux
+Geflügeltes Pferd|Winged horse|Caballo alado|Cheval ailé|Cavallo alato|Cavalo alado == Pegasus|Pegasus|Pegaso|Pégase|Pegaso|Pégaso
+Tier mit Giftstachel, sein Herz heißt Antares|Its red heart is the star Antares and it has a sting|Su corazón rojo es Antares y tiene aguijón|Son cœur rouge est Antarès, il a un dard|Il suo cuore rosso è Antares e ha un pungiglione|Seu coração vermelho é Antares e tem ferrão == Skorpion|Scorpius|Escorpio|Scorpion|Scorpione|Escorpião ; ~ Scorpio ; ~ Scorpion ; es:Escorpión
+Fliegt mit ausgebreiteten Flügeln die Milchstraße entlang|Bird flying along the Milky Way|Ave que vuela por la Vía Láctea|Oiseau qui vole le long de la Voie lactée|Uccello che vola lungo la Via Lattea|Ave que voa pela Via Láctea == Schwan|Cygnus|Cisne|Cygne|Cigno|Cisne ; ~ Swan ; Kreuz des Nordens ~ Northern Cross
+Hier sitzen die Plejaden auf dem Rücken eines Tieres|The Pleiades sit on this animal’s back|Las Pléyades están en su lomo|Les Pléiades sont sur son dos|Le Pleiadi sono sulla sua schiena|As Plêiades ficam em suas costas == Stier|Taurus|Tauro|Taureau|Toro|Touro ; ~ Bull
+Heimat der Sterne Kastor und Pollux|Home of the stars Castor and Pollux|Hogar de Cástor y Pólux|Celle de Castor et Pollux|Quella di Castore e Polluce|A de Castor e Pólux == Zwillinge|Gemini|Géminis|Gémeaux|Gemelli|Gêmeos ; ~ Twins
+Instrument des Orpheus mit dem Stern Wega|Orpheus’ instrument, with the star Vega|Instrumento de Orfeo, con la estrella Vega|Instrument d’Orphée, avec l’étoile Véga|Strumento di Orfeo, con la stella Vega|Instrumento de Orfeu, com a estrela Vega == Leier|Lyra|Lira|Lyre|Lira|Lira ; ~ Lyre ; ~ Harp ; Harfe
+
+T movie-spaceships | Aus welchem Film bzw. welcher Serie stammt das Raumschiff?|Which film or series is the spaceship from?|¿De qué película o serie es la nave espacial?|De quel film ou série vient ce vaisseau spatial ?|Da quale film o serie viene l’astronave?|De que filme ou série é a nave espacial?
+USS Enterprise == !Star Trek ; Raumschiff Enterprise
+Rasender Falke|Millennium Falcon|Halcón Milenario|Faucon Millenium|Millennium Falcon|Millennium Falcon == !Star Wars ; Krieg der Sterne ; es:La guerra de las galaxias ; fr:La Guerre des étoiles ; it:Guerre stellari ; pt:Guerra nas Estrelas
+Nostromo == !Alien ; es:Alien, el octavo pasajero ; pt:Alien, o Oitavo Passageiro
+Discovery One mit HAL 9000|Discovery One with HAL 9000|Discovery One con HAL 9000|Discovery One avec HAL 9000|Discovery One con HAL 9000|Discovery One com HAL 9000 == 2001: Odyssee im Weltraum|2001: A Space Odyssey|2001: Una odisea del espacio|2001, l’Odyssée de l’espace|2001: Odissea nello spazio|2001: Uma Odisseia no Espaço ; 2001
+Endurance == !Interstellar
+Planet Express == !Futurama
+Axiom == !WALL·E ; Wall-E ; Wall E ; WALL-E – Der Letzte räumt die Erde auf ; es:Batallón de limpieza
+Serenity == !Firefly ; Serenity – Flucht in neue Welten
+Heart of Gold / Herz aus Gold|Heart of Gold|Corazón de Oro|Cœur en or|Cuore d’Oro|Coração de Ouro == Per Anhalter durch die Galaxis|The Hitchhiker’s Guide to the Galaxy|Guía del autoestopista galáctico|H2G2 : le guide du voyageur galactique|Guida galattica per autostoppisti|O Guia do Mochileiro das Galáxias ; Per Anhalter durch die Galaxie ~ Hitchhiker’s Guide ; Per Anhalter ; fr:H2G2 ; fr:Le Guide du voyageur galactique ; es:Autoestopista galáctico
+Milano == Guardians of the Galaxy|Guardians of the Galaxy|Guardianes de la Galaxia|Les Gardiens de la Galaxie|Guardiani della Galassia|Guardiões da Galáxia
+Rocinante == !The Expanse ; Expanse
+
+T fictional-planets | In welchem Film, Buch oder welcher Serie gibt es diese Welt?|Which film, book or series is this world from?|¿De qué película, libro o serie es este mundo?|Dans quel film, livre ou série trouve-t-on ce monde ?|In quale film, libro o serie c’è questo mondo?|De que filme, livro ou série é este mundo?
+Tatooine == !Star Wars ; Krieg der Sterne ; es:La guerra de las galaxias ; fr:La Guerre des étoiles ; it:Guerre stellari ; pt:Guerra nas Estrelas
+Arrakis == Dune|Dune|Dune|Dune|Dune|Duna ; Der Wüstenplanet ; pt:Dune
+Pandora == !Avatar
+Krypton|Krypton|Krypton|Krypton|Krypton|Krypton == !Superman ; Man of Steel ; Supergirl
+Vulkan (Heimat von Spock)|Vulcan (home of Spock)|Vulcano (hogar de Spock)|Vulcain (planète de Spock)|Vulcano (patria di Spock)|Vulcano (lar de Spock) == !Star Trek ; Raumschiff Enterprise
+Cybertron == !Transformers
+Melmac == Alf|ALF|ALF|Alf|ALF|Alf
+Gallifrey == !Doctor Who ; Dr. Who
+Asgard == !Thor ; Marvel ; Avengers ; Marvel Cinematic Universe ; MCU
+Asteroid B 612|Asteroid B 612|Asteroide B 612|Astéroïde B 612|Asteroide B 612|Asteroide B 612 == Der kleine Prinz|The Little Prince|El principito|Le Petit Prince|Il piccolo principe|O Pequeno Príncipe
+Mongo == !Flash Gordon
+
+T space-songs | Wer singt bzw. spielt den Song mit Weltall-Titel?|Who performs this song with a space title?|¿Quién canta esta canción «espacial»?|Qui chante cette chanson « spatiale » ?|Chi canta questa canzone «spaziale»?|Quem canta esta música “espacial”?
+Space Oddity == !David Bowie ; Bowie
+Rocket Man == !Elton John
+Walking on the Moon == !The Police ; Police ; Sting
+Supermassive Black Hole == !Muse
+Champagne Supernova == !Oasis
+Man on the Moon == !R.E.M. ; REM
+Brain Damage („The Dark Side of the Moon“)|Brain Damage (“The Dark Side of the Moon”)|Brain Damage («The Dark Side of the Moon»)|Brain Damage (« The Dark Side of the Moon »)|Brain Damage («The Dark Side of the Moon»)|Brain Damage (“The Dark Side of the Moon”) == !Pink Floyd
+Moonlight Shadow == !Mike Oldfield ; Maggie Reilly
+Space Cowboy == !Jamiroquai
+A Sky Full of Stars == !Coldplay
+Drops of Jupiter == !Train
+
+T sky-events | Am Himmel: Was ist gemeint?|In the sky: what is it?|En el cielo: ¿qué es?|Dans le ciel : qu’est-ce que c’est ?|In cielo: che cos’è?|No céu: o que é?
+Grüne Schleier über Norwegen|Green veils over Norway|Velos verdes sobre Noruega|Voiles verts au-dessus de la Norvège|Veli verdi sopra la Norvegia|Véus verdes sobre a Noruega == Polarlicht|Northern lights|Aurora boreal|Aurore boréale|Aurora boreale|Aurora boreal ; Polarlichter ~ Aurora borealis ; Nordlicht ~ Aurora ; Nordlichter ; Aurora borealis
+Verglüht, und man darf sich etwas wünschen|It burns up and you make a wish|Se quema y pides un deseo|Elle se consume et on fait un vœu|Brucia e si esprime un desiderio|Queima e se faz um pedido == Sternschnuppe|Shooting star|Estrella fugaz|Étoile filante|Stella cadente|Estrela cadente ; Meteor ~ Meteor ; it:Meteora ; es:Meteoro
+Zieht einen leuchtenden Schweif hinter sich her|Pulls a glowing tail behind it|Arrastra una cola brillante|Traîne une queue lumineuse|Trascina una coda luminosa|Arrasta uma cauda brilhante == Komet|Comet|Cometa|Comète|Cometa|Cometa
+Der Mond färbt sich im Erdschatten rot|The Moon turns red in the Earth’s shadow|La Luna se vuelve roja a la sombra de la Tierra|La Lune rougit dans l’ombre de la Terre|La Luna diventa rossa nell’ombra della Terra|A Lua fica vermelha na sombra da Terra == Mondfinsternis|Lunar eclipse|Eclipse lunar|Éclipse de Lune|Eclissi lunare|Eclipse lunar ; Blutmond ~ Blood moon ; Totale Mondfinsternis ~ Total lunar eclipse ; it:Eclissi di Luna ; es:Eclipse de Luna ; fr:Éclipse lunaire
+Der ganze Mond ist beleuchtet, Werwölfe erwachen|Werewolves come out when it happens|Salen los hombres lobo|Les loups-garous sortent|Escono i lupi mannari|Os lobisomens aparecem == Vollmond|Full moon|Luna llena|Pleine lune|Luna piena|Lua cheia
+Der Mond ist gar nicht zu sehen|The Moon cannot be seen at all|La Luna no se ve|La Lune est invisible|La Luna non si vede|A Lua não é visível == Neumond|New moon|Luna nueva|Nouvelle lune|Luna nuova|Lua nova
+Hellster Punkt am Morgenhimmel, eigentlich ein Planet|Brightest point at dawn, really a planet|Punto más brillante al alba, en realidad un planeta|Point le plus brillant à l’aube, en fait une planète|Il punto più luminoso all’alba, in realtà un pianeta|Ponto mais brilhante ao amanhecer, na verdade um planeta == Venus|Venus|Venus|Vénus|Venere|Vênus ; Morgenstern ~ Morning star ; es:Lucero del alba ; fr:Étoile du Berger ; it:Stella del mattino ; pt:Estrela-d’alva
+Heller Punkt, zieht in Minuten vorbei, Menschen an Bord|Bright dot crossing in minutes, with people on board|Punto brillante que cruza en minutos, con gente a bordo|Point brillant qui passe en minutes, avec des gens à bord|Punto luminoso che passa in minuti, con persone a bordo|Ponto brilhante que cruza em minutos, com gente a bordo == Internationale Raumstation|International Space Station|Estación Espacial Internacional|Station spatiale internationale|Stazione Spaziale Internazionale|Estação Espacial Internacional ; ISS ; Raumstation ~ Space station ; es:EEI
+Der längste Tag des Jahres|The longest day of the year|El día más largo del año|Le jour le plus long de l’année|Il giorno più lungo dell’anno|O dia mais longo do ano == Sommersonnenwende|Summer solstice|Solsticio de verano|Solstice d’été|Solstizio d’estate|Solstício de verão ; Sonnenwende ~ Solstice ; Sommeranfang ~ First day of summer ; es:Solsticio ; fr:Solstice ; it:Solstizio ; pt:Solstício
+Um den 20. März: zwölf Stunden hell, zwölf dunkel|Around 20 March: twelve hours light, twelve dark|Hacia el 20 de marzo: doce horas de luz, doce sin ella|Vers le 20 mars : douze heures claires, douze sombres|Verso il 20 marzo: dodici ore di luce, dodici di buio|Perto de 20 de março: doze horas claras, doze escuras == Tagundnachtgleiche|Equinox|Equinoccio|Équinoxe|Equinozio|Equinócio ; Äquinoktium ; Tag-und-Nacht-Gleiche ; Frühlingsanfang ~ Spring equinox ; Frühlingstagundnachtgleiche ~ Vernal equinox ; es:Equinoccio de primavera ; fr:Équinoxe de printemps ; it:Equinozio di primavera ; pt:Equinócio de março
+Orion und Schwan gehören dazu, es gibt genau 88|Orion and Cygnus are two of exactly 88|Orión y el Cisne son dos de las 88|Orion et le Cygne sont deux des 88|Orione e il Cigno sono due delle 88|Órion e Cisne são duas das 88 == Sternbild|Constellation|Constelación|Constellation|Costellazione|Constelação ; Sternzeichen ~ Star sign ; Sternbilder ~ Constellations
+
+T weekday-planets | Welchem Himmelskörper verdankt der Wochentag seinen Namen?|Which celestial body gave the weekday its name?|¿Qué cuerpo celeste da nombre al día?|Quel astre a donné son nom à ce jour ?|Quale corpo celeste dà il nome al giorno?|Que corpo celeste dá nome ao dia?
+Lundi (Französisch)|Lundi (French)|Lundi (francés)|Lundi (français)|Lundi (francese)|Lundi (francês) == Moon
+Martes (Spanisch)|Martes (Spanish)|Martes (español)|Martes (espagnol)|Martes (spagnolo)|Martes (espanhol) == Mars
+Mercredi (Französisch)|Mercredi (French)|Mercredi (francés)|Mercredi (français)|Mercredi (francese)|Mercredi (francês) == Merkur|Mercury (planet)|Mercurio|Mercure|Mercurio|Mercúrio ; ~ Mercury
+Giovedì (Italienisch)|Giovedì (Italian)|Giovedì (italiano)|Giovedì (italien)|Giovedì (italiano)|Giovedì (italiano) == Jupiter
+Viernes (Spanisch)|Viernes (Spanish)|Viernes (español)|Viernes (espagnol)|Viernes (spagnolo)|Viernes (espanhol) == Venus|Venus|Venus|Vénus|Venere|Vênus
+Saturday (Englisch)|Saturday (English)|Saturday (inglés)|Saturday (anglais)|Saturday (inglese)|Saturday (inglês) == Saturn
+Zondag (Niederländisch)|Zondag (Dutch)|Zondag (neerlandés)|Zondag (néerlandais)|Zondag (olandese)|Zondag (holandês) == Sonne|Sun|Sol|Soleil|Sole|Sol
+Nichiyōbi, 日曜日 (Japanisch)|Nichiyōbi, 日曜日 (Japanese)|Nichiyōbi, 日曜日 (japonés)|Nichiyōbi, 日曜日 (japonais)|Nichiyōbi, 日曜日 (giapponese)|Nichiyōbi, 日曜日 (japonês) == Sonne|Sun|Sol|Soleil|Sole|Sol
+Lunedì (Italienisch)|Lunedì (Italian)|Lunedì (italiano)|Lunedì (italien)|Lunedì (italiano)|Lunedì (italiano) == Moon
+Vendredi (Französisch)|Vendredi (French)|Vendredi (francés)|Vendredi (français)|Vendredi (francese)|Vendredi (francês) == Venus|Venus|Venus|Vénus|Venere|Vênus
+Mardi (Französisch)|Mardi (French)|Mardi (francés)|Mardi (français)|Mardi (francese)|Mardi (francês) == Mars
+
+F space-films | Spielt der Film mindestens teilweise im Weltall?|Is at least part of the film set in space?|¿Transcurre la película al menos en parte en el espacio?|Le film se déroule-t-il au moins en partie dans l’espace ?|Il film si svolge almeno in parte nello spazio?|O filme se passa pelo menos em parte no espaço?
+Gravity|Gravity|Gravity|Gravity|Gravity|Gravidade == +
+Interstellar == +
+Armageddon == +
+Apollo 13 == +
+WALL·E == +
+Alien == +
+Der Marsianer|The Martian|Marte|Seul sur Mars|Sopravvissuto|Perdido em Marte == +
+Arrival|Arrival|La llegada|Premier Contact|Arrival|A Chegada == - ## Die Außerirdischen kommen zu uns|the aliens come to us|los alienígenas vienen a la Tierra|les extraterrestres viennent sur Terre|gli alieni vengono sulla Terra|os alienígenas vêm à Terra
+Signs – Zeichen|Signs|Señales|Signes|Signs|Sinais == - ## Kornkreise auf einer Farm|crop circles on a farm|círculos en los cultivos|des cercles de culture|cerchi nel grano|círculos nas plantações
+District 9|District 9|Distrito 9|District 9|District 9|Distrito 9 == - ## Johannesburg
+Tenet == -
+
+F is-star | Ist es ein Stern (eine selbst leuchtende Sonne)?|Is it a star (a sun that shines by itself)?|¿Es una estrella (un sol con luz propia)?|Est-ce une étoile (un soleil qui brille par lui-même) ?|È una stella (un sole che brilla di luce propria)?|É uma estrela (um sol com luz própria)?
+Sirius|Sirius|Sirio|Sirius|Sirio|Sirius == +
+Beteigeuze|Betelgeuse|Betelgeuse|Bételgeuse|Betelgeuse|Betelgeuse == +
+Wega|Vega|Vega|Véga|Vega|Vega == +
+Proxima Centauri|Proxima Centauri|Próxima Centauri|Proxima du Centaure|Proxima Centauri|Proxima Centauri == +
+Rigel == +
+Polarstern|Pole Star (Polaris)|Estrella Polar|Étoile polaire|Stella polare|Estrela Polar == +
+Morgenstern|Morning star|Lucero del alba|Étoile du Berger|Stella del mattino|Estrela-d’alva == - ## Venus|Venus|Venus|Vénus|Venere|Vênus
+Ganymed|Ganymede|Ganímedes|Ganymède|Ganimede|Ganimedes == - ## Jupitermond|a moon of Jupiter|luna de Júpiter|lune de Jupiter|luna di Giove|lua de Júpiter
+Andromeda-Galaxie|Andromeda Galaxy|Galaxia de Andrómeda|Galaxie d’Andromède|Galassia di Andromeda|Galáxia de Andrômeda == - ## Billion Sterne|a trillion stars|un billón de estrellas|mille milliards d’étoiles|mille miliardi di stelle|um trilhão de estrelas
+Vesta == - ## Asteroid|asteroid|asteroide|astéroïde|asteroide|asteroide
+Eris|Eris|Eris|Éris|Eris|Éris == - ## Zwergplanet|dwarf planet|planeta enano|planète naine|pianeta nano|planeta-anão
+
+F naked-eye | Kann man es am Himmel mit bloßem Auge sehen?|Can you see it in the sky with the naked eye?|¿Se ve en el cielo a simple vista?|Peut-on le voir dans le ciel à l’œil nu ?|Si vede in cielo a occhio nudo?|Dá para ver no céu a olho nu?
+Jupiter == +
+Saturn == +
+Merkur|Mercury (planet)|Mercurio|Mercure|Mercurio|Mercúrio == + ## kurz nach Sonnenuntergang oder vor Sonnenaufgang|just after sunset or before sunrise|justo tras el ocaso o antes del alba|juste après le coucher ou avant le lever du soleil|appena dopo il tramonto o prima dell’alba|logo após o pôr ou antes do nascer do sol
+Internationale Raumstation|International Space Station|Estación Espacial Internacional|Station spatiale internationale|Stazione Spaziale Internazionale|Estação Espacial Internacional == +
+Andromeda-Galaxie|Andromeda Galaxy|Galaxia de Andrómeda|Galaxie d’Andromède|Galassia di Andromeda|Galáxia de Andrômeda == + ## 2,5 Mio. Lichtjahre entfernt|2.5 million light years away|a 2,5 millones de años luz|à 2,5 millions d’années-lumière|a 2,5 milioni di anni luce|a 2,5 milhões de anos-luz
+Mars == +
+Neptune == -
+Pluto == -
+Proxima Centauri|Proxima Centauri|Próxima Centauri|Proxima du Centaure|Proxima Centauri|Proxima Centauri == - ## nah, aber zu schwach|close, but too faint|cerca, pero muy débil|proche, mais trop faible|vicina, ma troppo debole|perto, mas fraca demais
+Fußspuren auf dem Mond|Footprints on the Moon|Huellas en la Luna|Traces de pas sur la Lune|Impronte sulla Luna|Pegadas na Lua == -
+Hubble-Tiefenfeld-Galaxien|Galaxies in the Hubble Deep Field|Galaxias del campo profundo del Hubble|Galaxies du champ profond de Hubble|Galassie del campo profondo di Hubble|Galáxias do campo profundo do Hubble == -
+
+F moon-facts | Rund um den Mond: Stimmt das?|All about the Moon: is it true?|Sobre la Luna: ¿es verdad?|Autour de la Lune : vrai ou faux ?|Intorno alla Luna: è vero?|Sobre a Lua: é verdade?
+Man sieht von der Erde aus immer dieselbe Seite|We always see the same side from Earth|Desde la Tierra se ve siempre la misma cara|Depuis la Terre, on voit toujours la même face|Dalla Terra si vede sempre la stessa faccia|Da Terra sempre se vê a mesma face == +
+Dort wurde Golf gespielt|Golf has been played there|Allí se ha jugado al golf|On y a joué au golf|Ci si è giocato a golf|Já jogaram golfe lá == + ## Alan Shepard, 1971
+Er entfernt sich langsam von der Erde|It is slowly moving away from Earth|Se aleja poco a poco de la Tierra|Elle s’éloigne lentement de la Terre|Si allontana lentamente dalla Terra|Afasta-se lentamente da Terra == + ## 3,8 cm pro Jahr|3.8 cm a year|3,8 cm al año|3,8 cm par an|3,8 cm all’anno|3,8 cm por ano
+Zwölf Menschen haben ihn betreten|Twelve people have walked on it|Doce personas la han pisado|Douze personnes y ont marché|Dodici persone ci hanno camminato|Doze pessoas pisaram nela == +
+Alle Menschen auf dem Mond waren Amerikaner|Everyone who walked on it was American|Todos los que la pisaron eran estadounidenses|Tous ceux qui y ont marché étaient américains|Tutti quelli che ci hanno camminato erano americani|Todos que pisaram nela eram americanos == +
+Die Rückseite ist immer dunkel|The far side is always dark|La cara oculta está siempre a oscuras|La face cachée est toujours dans le noir|La faccia nascosta è sempre al buio|O lado oculto está sempre escuro == -
+Er leuchtet aus eigener Kraft|It shines with its own light|Brilla con luz propia|Elle brille de sa propre lumière|Brilla di luce propria|Brilha com luz própria == -
+Dort herrscht gar keine Schwerkraft|There is no gravity there at all|Allí no hay nada de gravedad|Il n’y a aucune gravité|Non c’è gravità|Lá não há gravidade nenhuma == - ## ein Sechstel der Erde|a sixth of Earth’s|una sexta parte de la terrestre|un sixième de celle de la Terre|un sesto di quella terrestre|um sexto da terrestre
+Seine Meere waren einst mit Wasser gefüllt|Its “seas” were once full of water|Sus «mares» estuvieron llenos de agua|Ses « mers » ont été remplies d’eau|I suoi «mari» erano pieni d’acqua|Seus “mares” já tiveram água == - ## erstarrte Lava|solidified lava|lava solidificada|de la lave solidifiée|lava solidificata|lava solidificada
+Ein Mondtag dauert rund 24 Stunden|A lunar day lasts about 24 hours|Un día lunar dura unas 24 horas|Un jour lunaire dure environ 24 heures|Un giorno lunare dura circa 24 ore|Um dia lunar dura cerca de 24 horas == - ## rund 29,5 Erdentage|about 29.5 Earth days|unos 29,5 días terrestres|environ 29,5 jours terrestres|circa 29,5 giorni terrestri|cerca de 29,5 dias terrestres
+Eine Frau war schon auf dem Mond|A woman has walked on the Moon|Una mujer ya ha pisado la Luna|Une femme a déjà marché sur la Lune|Una donna ha già camminato sulla Luna|Uma mulher já pisou na Lua == -
+
+F dwarf-planets h | Ist es einer der fünf anerkannten Zwergplaneten?|Is it one of the five recognised dwarf planets?|¿Es uno de los cinco planetas enanos reconocidos?|Est-ce l’une des cinq planètes naines reconnues ?|È uno dei cinque pianeti nani riconosciuti?|É um dos cinco planetas-anões reconhecidos?
+Pluto == +
+Ceres|Ceres|Ceres|Cérès|Cerere|Ceres == +
+Eris|Eris|Eris|Éris|Eris|Éris == +
+Makemake|Makemake|Makemake|Makémaké|Makemake|Makemake == +
+Haumea|Haumea|Haumea|Hauméa|Haumea|Haumea == +
+Titan|Titan (moon)|Titán|Titan|Titano|Titã == - ## Saturnmond|a moon of Saturn|luna de Saturno|lune de Saturne|luna di Saturno|lua de Saturno
+Vesta|Vesta|Vesta|Vesta|Vesta|Vesta == - ## Asteroid|asteroid|asteroide|astéroïde|asteroide|asteroide
+Charon|Charon|Caronte|Charon|Caronte|Caronte == - ## Plutomond|a moon of Pluto|luna de Plutón|lune de Pluton|luna di Plutone|lua de Plutão
+Triton|Triton|Tritón|Triton|Tritone|Tritão == - ## Neptunmond|a moon of Neptune|luna de Neptuno|lune de Neptune|luna di Nettuno|lua de Netuno
+Oumuamua|ʻOumuamua|Oumuamua|Oumuamua|Oumuamua|Oumuamua == - ## Besucher von außerhalb des Sonnensystems|visitor from outside the solar system|visitante de fuera del sistema solar|visiteur venu d’un autre système|visitatore da fuori del sistema solare|visitante de fora do sistema solar
+Antares|Antares|Antares|Antarès|Antares|Antares == - ## Stern|star|estrella|étoile|stella|estrela
+
+R sky-brightness | Ordne nach Helligkeit am Himmel (maximal).|Order by brightness in the sky (at its brightest).|Ordena por brillo en el cielo (máximo).|Classe par éclat dans le ciel (maximum).|Ordina per luminosità in cielo (massima).|Ordene pelo brilho no céu (máximo).|@bright
+Sonne|Sun|Sol|Soleil|Sole|Sol # −26,7 mag|−26.7 mag|−26,7 mag|−26,7 mag|−26,7 mag|−26,7 mag
+Full moon # −12,7 mag|−12.7 mag|−12,7 mag|−12,7 mag|−12,7 mag|−12,7 mag
+Venus|Venus|Venus|Vénus|Venere|Vênus # −4,9 mag|−4.9 mag|−4,9 mag|−4,9 mag|−4,9 mag|−4,9 mag
+Jupiter # −2,9 mag|−2.9 mag|−2,9 mag|−2,9 mag|−2,9 mag|−2,9 mag
+Sirius|Sirius|Sirio|Sirius|Sirio|Sirius # −1,5 mag|−1.5 mag|−1,5 mag|−1,5 mag|−1,5 mag|−1,5 mag
+Wega|Vega|Vega|Véga|Vega|Vega # 0,0 mag|0.0 mag|0,0 mag|0,0 mag|0,0 mag|0,0 mag
+Polarstern|Pole Star (Polaris)|Estrella Polar|Étoile polaire|Stella polare|Estrela Polar # 2,0 mag|2.0 mag|2,0 mag|2,0 mag|2,0 mag|2,0 mag
+Andromeda-Galaxie|Andromeda Galaxy|Galaxia de Andrómeda|Galaxie d’Andromède|Galassia di Andromeda|Galáxia de Andrômeda # 3,4 mag|3.4 mag|3,4 mag|3,4 mag|3,4 mag|3,4 mag
+Uranus # 5,4 mag|5.4 mag|5,4 mag|5,4 mag|5,4 mag|5,4 mag
+Neptune # 7,8 mag|7.8 mag|7,8 mag|7,8 mag|7,8 mag|7,8 mag
+Pluto # 13,7 mag|13.7 mag|13,7 mag|13,7 mag|13,7 mag|13,7 mag
+
+R gravity h | Ordne nach Schwerkraft an der Oberfläche.|Order by surface gravity.|Ordena por gravedad en la superficie.|Classe par gravité en surface.|Ordina per gravità in superficie.|Ordene pela gravidade na superfície.|@low
+Ceres|Ceres|Ceres|Cérès|Cerere|Ceres # 0,03 g|0.03 g|0,03 g|0,03 g|0,03 g|0,03 g
+Pluto # 0,06 g|0.06 g|0,06 g|0,06 g|0,06 g|0,06 g
+Moon # 0,17 g|0.17 g|0,17 g|0,17 g|0,17 g|0,17 g
+Mars # 0,38 g|0.38 g|0,38 g|0,38 g|0,38 g|0,38 g
+Uranus # 0,89 g|0.89 g|0,89 g|0,89 g|0,89 g|0,89 g
+Venus|Venus|Venus|Vénus|Venere|Vênus # 0,90 g|0.90 g|0,90 g|0,90 g|0,90 g|0,90 g
+Earth # 1 g
+Neptune # 1,14 g|1.14 g|1,14 g|1,14 g|1,14 g|1,14 g
+Jupiter # 2,5 g|2.5 g|2,5 g|2,5 g|2,5 g|2,5 g
+Sonne|Sun|Sol|Soleil|Sole|Sol # 28 g
+Neutronenstern|Neutron star|Estrella de neutrones|Étoile à neutrons|Stella di neutroni|Estrela de nêutrons # 200 Mrd. g|200 bn g|200 000 M g|200 Md g|200 mld g|200 bi g
+
+R universe-history | Ordne die Geschichte von Weltall und Erde.|Order the history of the universe and Earth.|Ordena la historia del universo y la Tierra.|Classe l’histoire de l’Univers et de la Terre.|Ordina la storia dell’universo e della Terra.|Ordene a história do universo e da Terra.|@early
+Urknall|Big Bang|Big Bang|Big Bang|Big Bang|Big Bang # vor 13,8 Mrd. Jahren|13.8 bn years ago|hace 13 800 M de años|il y a 13,8 Md d’années|13,8 mld di anni fa|há 13,8 bi de anos
+Erste Sterne leuchten|First stars shine|Brillan las primeras estrellas|Premières étoiles|Prime stelle|Primeiras estrelas # vor 13,6 Mrd. Jahren|13.6 bn years ago|hace 13 600 M de años|il y a 13,6 Md d’années|13,6 mld di anni fa|há 13,6 bi de anos
+Entstehung der Erde|Formation of the Earth|Formación de la Tierra|Formation de la Terre|Formazione della Terra|Formação da Terra # vor 4,5 Mrd. Jahren|4.5 bn years ago|hace 4500 M de años|il y a 4,5 Md d’années|4,5 mld di anni fa|há 4,5 bi de anos
+Erstes Leben|First life|Primera vida|Première vie|Prima vita|Primeira vida # vor 3,8 Mrd. Jahren|3.8 bn years ago|hace 3800 M de años|il y a 3,8 Md d’années|3,8 mld di anni fa|há 3,8 bi de anos
+Sauerstoff reichert sich in der Luft an|Oxygen builds up in the air|El oxígeno se acumula en el aire|L’oxygène s’accumule dans l’air|L’ossigeno si accumula nell’aria|O oxigênio se acumula no ar # vor 2,4 Mrd. Jahren|2.4 bn years ago|hace 2400 M de años|il y a 2,4 Md d’années|2,4 mld di anni fa|há 2,4 bi de anos
+Erste Fische|First fish|Primeros peces|Premiers poissons|Primi pesci|Primeiros peixes # vor 520 Mio. Jahren|520 m years ago|hace 520 M de años|il y a 520 M d’années|520 mln di anni fa|há 520 mi de anos
+Erste Dinosaurier|First dinosaurs|Primeros dinosaurios|Premiers dinosaures|Primi dinosauri|Primeiros dinossauros # vor 235 Mio. Jahren|235 m years ago|hace 235 M de años|il y a 235 M d’années|235 mln di anni fa|há 235 mi de anos
+Asteroid löscht die Dinosaurier aus|Asteroid wipes out the dinosaurs|Un asteroide extingue a los dinosaurios|Un astéroïde anéantit les dinosaures|Un asteroide stermina i dinosauri|Asteroide extingue os dinossauros # vor 66 Mio. Jahren|66 m years ago|hace 66 M de años|il y a 66 M d’années|66 mln di anni fa|há 66 mi de anos
+Homo sapiens # vor 300.000 Jahren|300,000 years ago|hace 300 000 años|il y a 300 000 ans|300.000 anni fa|há 300 mil anos
+Ackerbau|Farming|Agricultura|Agriculture|Agricoltura|Agricultura # vor 11.000 Jahren|11,000 years ago|hace 11 000 años|il y a 11 000 ans|11.000 anni fa|há 11 mil anos
+Pyramiden von Gizeh|Pyramids of Giza|Pirámides de Guiza|Pyramides de Gizeh|Piramidi di Giza|Pirâmides de Gizé # vor 4.500 Jahren|4,500 years ago|hace 4500 años|il y a 4 500 ans|4500 anni fa|há 4500 anos
+
+N spaceflight-numbers | Raumfahrt in Zahlen|Spaceflight in numbers|Los viajes espaciales en cifras|Le vol spatial en chiffres|Il volo spaziale in numeri|Voos espaciais em números
+Nummer der ersten Apollo-Mission mit Landung|Number of the first Apollo mission to land|Número de la primera misión Apolo que alunizó|Numéro de la première mission Apollo à se poser|Numero della prima missione Apollo atterrata|Número da primeira missão Apollo a pousar == 11
+Jahr des ersten Menschen im All|Year of the first human in space|Año de la primera persona en el espacio|Année du premier homme dans l’espace|Anno del primo uomo nello spazio|Ano do primeiro ser humano no espaço == 1961
+Jahr der ersten Mondlandung|Year of the first Moon landing|Año de la primera llegada a la Luna|Année du premier pas sur la Lune|Anno del primo sbarco sulla Luna|Ano do primeiro pouso na Lua == 1969
+Jahr der bisher letzten Landung von Menschen auf dem Mond|Year people last walked on the Moon|Año en que se pisó la Luna por última vez|Dernière année où l’on a marché sur la Lune|Ultimo anno in cui si è camminato sulla Luna|Último ano em que se pisou na Lua == 1972
+Menschen, die auf dem Mond waren|People who have walked on the Moon|Personas que han pisado la Luna|Personnes ayant marché sur la Lune|Persone che hanno camminato sulla Luna|Pessoas que pisaram na Lua == 12
+Space Shuttles, die ins All flogen|Space shuttles that flew into space|Transbordadores que volaron al espacio|Navettes ayant volé dans l’espace|Shuttle che volarono nello spazio|Ônibus espaciais que foram ao espaço == 5
+Umläufe der ISS um die Erde pro Tag|ISS orbits of the Earth per day|Vueltas de la EEI a la Tierra al día|Tours de la Terre de l’ISS par jour|Giri della ISS intorno alla Terra al giorno|Voltas da ISS na Terra por dia == 16
+Jahr, in dem Pluto den Planetenstatus verlor|Year Pluto stopped being a planet|Año en que Plutón dejó de ser planeta|Année où Pluton a perdu son statut de planète|Anno in cui Plutone smise di essere un pianeta|Ano em que Plutão deixou de ser planeta == 2006
+Jahr, in dem die erste Crew auf die ISS zog|Year the first crew moved into the ISS|Año en que llegó la primera tripulación a la EEI|Année d’arrivée du premier équipage de l’ISS|Anno del primo equipaggio sulla ISS|Ano da chegada da primeira tripulação à ISS == 2000
+Jahr, in dem die Hunde Belka und Strelka lebend zurückkehrten|Year the dogs Belka and Strelka came back alive|Año en que volvieron vivas las perras Belka y Strelka|Année du retour des chiennes Belka et Strelka|Anno del ritorno delle cagnette Belka e Strelka|Ano da volta das cadelas Belka e Strelka == 1960
+Planeten in unserem Sonnensystem|Planets in our solar system|Planetas de nuestro sistema solar|Planètes de notre système solaire|Pianeti del nostro sistema solare|Planetas do nosso sistema solar == 8
+
+C body-kind | Was ist es?|What is it?|¿Qué es?|Qu’est-ce que c’est ?|Che cos’è?|O que é?
+ch: p | Planet|Planet|Planeta|Planète|Pianeta|Planeta
+ch: m | Mond|Moon|Luna|Lune|Luna|Lua
+ch: s | Stern|Star|Estrella|Étoile|Stella|Estrela ; Sonne ; Sun
+ch: r | Raumfahrzeug|Spacecraft|Nave espacial|Engin spatial|Veicolo spaziale|Nave espacial ; Sonde ; Raumsonde ; Probe ; Satellit ; Satellite
+Europa|Europa (moon)|Europa|Europe|Europa|Europa == m ## Jupiter
+Aldebaran|Aldebaran|Aldebarán|Aldébaran|Aldebaran|Aldebaran == s
+Hayabusa == r ## Japan
+Callisto|Callisto|Calisto|Callisto|Callisto|Calisto == m ## Jupiter
+Uranus == p
+Enceladus|Enceladus|Encélado|Encelade|Encelado|Encélado == m ## Saturn
+Mariner 9 == r ## Mars
+Antares|Antares|Antares|Antarès|Antares|Antares == s
+Phobos|Phobos|Fobos|Phobos|Fobos|Fobos == m ## Mars
+Rosetta == r ## ESA
+Deneb == s

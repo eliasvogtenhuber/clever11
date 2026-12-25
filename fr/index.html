@@ -26,7 +26,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="La roue de Clever11 avec onze cases colorées">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://clever11-quiz.web.app/#site","name":"Clever11","alternateName":["Clever 11","clever11-quiz.web.app"],"url":"https://clever11-quiz.web.app/","inLanguage":["de","en","es","fr","it","pt"]},{"@type":["WebApplication","Game"],"name":"Clever11","url":"https://clever11-quiz.web.app/fr/","description":"Un quiz gratuit avec onze réponses sur une roue : une nouvelle carte chaque jour, et des parties sur un téléphone ou en ligne entre amis. Sans inscription ni appli.","image":"https://clever11-quiz.web.app/img/site/vorschau-en.png","applicationCategory":"GameApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"fr","isAccessibleForFree":true,"numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":8},"offers":{"@type":"Offer","price":0,"priceCurrency":"EUR"},"isPartOf":{"@id":"https://clever11-quiz.web.app/#site"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Combien coûte Clever11 ?","acceptedAnswer":{"@type":"Answer","text":"Rien. Clever11 est gratuit et sans publicité. Tu n’as besoin ni de compte ni d’appli, même pour le classement. Avec un compte gratuit, tu as tes stats sur tous tes appareils."}},{"@type":"Question","name":"Quand y a-t-il un nouveau défi du jour ?","acceptedAnswer":{"@type":"Answer","text":"Chaque jour à minuit, heure allemande. Tout le monde reçoit la même carte et un seul essai."}},{"@type":"Question","name":"Les fautes de frappe comptent-elles comme fausses ?","acceptedAnswer":{"@type":"Answer","text":"Les petites fautes sont pardonnées et les majuscules n’ont pas d’importance. Les autres noms courants et les réponses en anglais et en allemand comptent aussi."}},{"@type":"Question","name":"Combien de personnes peuvent jouer ?","acceptedAnswer":{"@type":"Answer","text":"Le défi du jour se joue seul. Entre amis, de deux à huit, sur un appareil ou en ligne avec un code ou un lien."}},{"@type":"Question","name":"Sur quels appareils ?","acceptedAnswer":{"@type":"Answer","text":"Dans le navigateur, sur téléphone, tablette et ordinateur. Rien à installer."}},{"@type":"Question","name":"Qu’est-ce qui est enregistré sur moi ?","acceptedAnswer":{"@type":"Answer","text":"Sans compte, tes stats restent sur ton appareil. Le classement montre les points et le temps de ton défi du jour sous un numéro au hasard ou le nom de ton choix, et tu peux t’y masquer. Avec un compte, nous enregistrons aussi ton e-mail et tes résultats. Tu peux le supprimer toi-même à tout moment."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://clever11-quiz.web.app/#site","name":"Clever11","alternateName":["Clever 11","clever11-quiz.web.app"],"url":"https://clever11-quiz.web.app/","inLanguage":["de","en","es","fr","it","pt"]},{"@type":["WebApplication","Game"],"name":"Clever11","url":"https://clever11-quiz.web.app/fr/","description":"Un quiz gratuit avec onze réponses sur une roue : une nouvelle carte chaque jour, et des parties sur un téléphone ou en ligne entre amis. Sans inscription ni appli.","image":"https://clever11-quiz.web.app/img/site/vorschau-en.png","applicationCategory":"GameApplication","operatingSystem":"Any","browserRequirements":"JavaScript","inLanguage":"fr","isAccessibleForFree":true,"numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":8},"offers":{"@type":"Offer","price":0,"priceCurrency":"EUR"},"isPartOf":{"@id":"https://clever11-quiz.web.app/#site"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Combien coûte Clever11 ?","acceptedAnswer":{"@type":"Answer","text":"Rien. Clever11 est gratuit et sans publicité. Tu n’as besoin ni de compte ni d’appli, même pour le classement. Avec un compte gratuit, tu as tes stats sur tous tes appareils."}},{"@type":"Question","name":"Quand y a-t-il un nouveau défi du jour ?","acceptedAnswer":{"@type":"Answer","text":"Chaque jour à minuit, heure allemande. Tout le monde reçoit la même carte et un seul essai."}},{"@type":"Question","name":"Les fautes de frappe comptent-elles comme fausses ?","acceptedAnswer":{"@type":"Answer","text":"Les petites fautes sont pardonnées et les majuscules n’ont pas d’importance. Les autres noms courants et les réponses en anglais et en allemand comptent aussi."}},{"@type":"Question","name":"Combien de personnes peuvent jouer ?","acceptedAnswer":{"@type":"Answer","text":"Le défi du jour se joue seul. Entre amis, de deux à huit, sur un appareil ou en ligne avec un code ou un lien."}},{"@type":"Question","name":"Sur quels appareils ?","acceptedAnswer":{"@type":"Answer","text":"Dans le navigateur, sur téléphone, tablette et ordinateur. Rien à installer."}},{"@type":"Question","name":"Qu’est-ce qui est enregistré sur moi ?","acceptedAnswer":{"@type":"Answer","text":"Sans compte, tes stats restent sur ton appareil. Le classement montre les points et le temps de ton défi du jour sous un numéro au hasard ou le nom de ton choix, et tu peux t’y masquer. Nous comptons aussi les cases justes, pour les pourcentages sur la roue. Avec un compte, nous enregistrons aussi ton e-mail et tes résultats. Tu peux le supprimer toi-même à tout moment."}}]}]}</script>
 <!-- /SEO -->
 <script>/* old address and Firebase's second address → the main one; invite links, the running game and the cards already seen come along */
 (function(h){if(!/^eliasvogtenhuber\.github\.io$|\.firebaseapp\.com$/.test(h))return;var m=location.hash;try{if(!m){var o={},k,v;for(k of ['clever11.state.v1','clever11.seen.v1'])if(v=localStorage.getItem(k))o[k]=JSON.parse(v);if(Object.keys(o).length)m='#alt='+encodeURIComponent(JSON.stringify(o))}}catch(e){}
@@ -100,6 +100,7 @@ main{max-width:1180px;margin:auto;padding:0 16px 48px}
 .dot{width:14px;height:14px;border-radius:50%;flex:none;background:var(--pc)}
 input{font:700 16px Nunito,system-ui,sans-serif;color:var(--ink);background:var(--field);border:2px solid var(--line);border-radius:12px;padding:10px 12px;min-height:44px;width:100%}
 .chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.lvs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;width:min(100%,430px)}.lvs .chip{display:grid;gap:1px;align-content:center;justify-items:center;padding:6px 0;line-height:1.15;font-size:clamp(14px,4vw,16px)}.lvs small{font-weight:600;opacity:.75;font-size:13px}
 .chip{min-width:46px;min-height:44px;border-radius:12px;border:2px solid var(--line);background:none;color:var(--ink);font-weight:800}
 #tCustom{width:84px}
 .sub{display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:space-between;align-items:center;color:var(--soft);font-size:14px}
@@ -141,6 +142,14 @@ input{font:700 16px Nunito,system-ui,sans-serif;color:var(--ink);background:var(
 .sl.open:focus-visible{stroke:#fff;stroke-width:2.5}
 .sl.ok,.sl.bad,.sl.void{filter:saturate(.3) brightness(1.18)}
 .sl.rev{filter:saturate(.6) brightness(1.1)}
+.pct .sl{filter:none;fill-opacity:.3}.pct .wsvg{background:radial-gradient(#fff 69%,transparent 70%)}
+.fill{pointer-events:none}.grow .fill{animation:fillup .9s cubic-bezier(.2,.7,.2,1) calc(var(--k)*70ms - var(--el,0ms)) backwards}
+.edges{fill:none;stroke:var(--bg);stroke-width:1.3;pointer-events:none}.pct .lab{width:16.4%}.pct .lab .lt{font-size:max(8.5px,.86em)!important}
+@keyframes fillup{from{transform:scale(var(--s))}}
+.pcn{position:absolute;transform:translate(-50%,-50%);font:800 1em/1 var(--head);color:#17172b;background:#fff;border-radius:999px;padding:.22em .45em;box-shadow:0 1px 3px rgba(0,0,0,.3);white-space:nowrap;pointer-events:none}
+.pcnote{margin:10px auto 0;max-width:44ch;text-align:center;font-size:15px;line-height:1.35}
+.pcr{display:flex;align-items:center;gap:8px}.pcr i{flex:none;width:64px;height:7px;border-radius:9px;background:linear-gradient(90deg,var(--ok) var(--p),var(--line) 0)}
+@media(prefers-reduced-motion:reduce){.grow .fill{animation:none}}
 .hubbg{fill:var(--hub)}
 .lab{position:absolute;transform:translate(-50%,-50%);width:19.5%;text-align:center;pointer-events:none;color:#17172b;display:flex;flex-direction:column;align-items:center;gap:.2em;line-height:1.08;font-weight:800}
 .lt{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;hyphens:auto;overflow-wrap:anywhere}
@@ -274,7 +283,7 @@ figcaption{font-size:13px;color:var(--soft);margin-top:4px}
 .sumb{margin-top:10px}.setdlg{display:grid;gap:16px;margin:12px 0}.setdlg input[type=number]{width:84px}
 .turnbar{margin:-16px -20px 14px;padding:9px 20px;border-radius:22px 22px 0 0;background:color-mix(in oklab,var(--pc) 88%,#000);color:#fff;font:800 22px/1.2 var(--head);overflow-wrap:anywhere}
 .turnbar span{font-size:.8em;margin-right:.15em}.turnbar.me{font-size:27px}
-.wheel.turn .hubbg{fill:color-mix(in oklab,var(--pc) 88%,#000)}.wheel.turn .hub,.wheel.turn .hn{color:#fff}.wheel.turn .hubbtn{background:#fff;color:#15173a}
+.wheel.turn .hn::before{content:"";display:inline-block;width:.62em;height:.62em;border-radius:50%;background:var(--pc);margin-right:.35em;vertical-align:.02em}
 body.myturn::after{content:"";position:fixed;inset:0;border:5px solid var(--turn);pointer-events:none;z-index:40}
 #news{position:fixed;inset:64px 0 auto;z-index:70;display:grid;justify-items:center;gap:8px;padding:0 14px;pointer-events:none}
 .flash{display:flex;align-items:center;gap:14px;max-width:100%;padding:12px 22px 12px 18px;border-radius:20px;border:3px solid #fff;background:color-mix(in oklab,var(--pc) 88%,#000);color:#fff;box-shadow:0 12px 34px rgba(0,0,0,.45);animation:flashout .3s 3.3s both}
@@ -364,7 +373,7 @@ nav button.ava:hover{background:#ffe066}
 .status .good{color:#8ce99a}.status .neg{color:#ffc9c9}
 /* daily result */
 .dres{display:grid;gap:20px;justify-items:center}
-.dres .wheelwrap{grid-area:auto;width:100%}.dres .wheel{width:min(92vw,60vh,560px)}
+.dres .wheelwrap{grid-area:auto;width:100%;flex-direction:column;align-items:center}.dres .wheel{width:min(92vw,60vh,560px)}
 .dside{display:grid;gap:14px;width:min(100%,440px);align-content:center}
 .dside .hdate{margin:0}.nextin{margin:0;font-weight:800}
 .squares{display:flex;gap:6px;margin:0}.squares i{flex:1;aspect-ratio:1;max-width:34px;border-radius:7px;background:rgba(255,255,255,.28)}
@@ -469,7 +478,7 @@ a.ghost{display:grid;place-items:center;text-decoration:none}
     <div><h3>En ligne entre amis</h3><p>Crée un salon et envoie le code ou le lien. Chacun joue sur son propre appareil, même si vous n’êtes pas au même endroit.</p></div>
     <div><h3>Défi du jour</h3><p>Une nouvelle carte chaque jour, la même pour tout le monde. Tu as un essai et cinq minutes et demie. Ensuite, tu vois toutes les solutions et ta place au classement.</p></div>
   </div>
-  <h3>414 questions dans 20 catégories</h3>
+  <h3>926 questions dans 21 catégories</h3>
   <p>Pays, histoire, films, musique, sport, animaux, espace, tech, cuisine et plus : jouez avec tout mélangé ou choisissez vos catégories préférées. Et en mode soirée, vous inventez les réponses et le groupe décide si elles comptent.</p>
   <h2>Questions et réponses</h2>
   <details><summary>Combien coûte Clever11 ?</summary><p>Rien. Clever11 est gratuit et sans publicité. Tu n’as besoin ni de compte ni d’appli, même pour le classement. Avec un compte gratuit, tu as tes stats sur tous tes appareils.</p></details>
@@ -477,7 +486,7 @@ a.ghost{display:grid;place-items:center;text-decoration:none}
   <details><summary>Les fautes de frappe comptent-elles comme fausses ?</summary><p>Les petites fautes sont pardonnées et les majuscules n’ont pas d’importance. Les autres noms courants et les réponses en anglais et en allemand comptent aussi.</p></details>
   <details><summary>Combien de personnes peuvent jouer ?</summary><p>Le défi du jour se joue seul. Entre amis, de deux à huit, sur un appareil ou en ligne avec un code ou un lien.</p></details>
   <details><summary>Sur quels appareils ?</summary><p>Dans le navigateur, sur téléphone, tablette et ordinateur. Rien à installer.</p></details>
-  <details><summary>Qu’est-ce qui est enregistré sur moi ?</summary><p>Sans compte, tes stats restent sur ton appareil. Le classement montre les points et le temps de ton défi du jour sous un numéro au hasard ou le nom de ton choix, et tu peux t’y masquer. Avec un compte, nous enregistrons aussi ton e-mail et tes résultats. Tu peux le supprimer toi-même à tout moment.</p></details>
+  <details><summary>Qu’est-ce qui est enregistré sur moi ?</summary><p>Sans compte, tes stats restent sur ton appareil. Le classement montre les points et le temps de ton défi du jour sous un numéro au hasard ou le nom de ton choix, et tu peux t’y masquer. Nous comptons aussi les cases justes, pour les pourcentages sur la roue. Avec un compte, nous enregistrons aussi ton e-mail et tes résultats. Tu peux le supprimer toi-même à tout moment.</p></details>
   <p class="alt"><a href="../" hreflang="de" lang="de">Deutsch</a> · <a href="../en/" hreflang="en" lang="en">English</a> · <a href="../es/" hreflang="es" lang="es">Español</a> · <a href="../it/" hreflang="it" lang="it">Italiano</a> · <a href="../pt/" hreflang="pt" lang="pt">Português</a> · <a href="../datenschutz.html#en">Confidentialité et mentions légales (en anglais)</a></p>
 </section>
 <!-- /ABOUT -->
@@ -489,13 +498,17 @@ a.ghost{display:grid;place-items:center;text-decoration:none}
 <script src="../cards-text2b.js?v=3"></script>
 <script src="../cards-text2c.js?v=3"></script>
 <script src="../cards-new3.js?v=1"></script>
-<script src="../cats.js?v=1"></script>
+<script src="../cards-4a.js?v=1"></script>
+<script src="../cards-4b.js?v=1"></script>
+<script src="../cards-4c.js?v=1"></script>
+<script src="../cats.js?v=2"></script>
+<script src="../cats-2.js?v=1"></script>
 <script src="../party.js?v=1"></script>
-<script src="../words.js?v=1"></script>
+<script src="../words.js?v=2"></script>
 <script src="../credits.js?v=2"></script>
-<script src="../match.js?v=5"></script>
+<script src="../match.js?v=6"></script>
 <script src="../net.js?v=1"></script>
-<script src="../account.js?v=2"></script>
-<script src="../app.js?v=32"></script>
+<script src="../account.js?v=3"></script>
+<script src="../app.js?v=33"></script>
 </body>
 </html>

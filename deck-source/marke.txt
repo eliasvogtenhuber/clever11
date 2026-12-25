@@ -1,0 +1,323 @@
+T ikea-names | IKEA: Was für ein Produkt ist das?|IKEA: what kind of product is it?|IKEA: ¿qué producto es?|IKEA : quel type de produit est-ce ?|IKEA: che prodotto è?|IKEA: que produto é?
+BILLY == Bücherregal|Bookcase|Librería|Bibliothèque|Libreria|Estante ; Regal ~ Bookshelf ; ~ Shelf ; Schrank ; es:Estantería ; es:Estante ; es:Librero ; fr:Étagère ; it:Scaffale ; pt:Estante de livros ; ~ Shelves ; Bücherschrank
+MALM == Bett|Bed|Cama|Lit|Letto|Cama ; Kommode ~ Chest of drawers ; ~ Dresser ; Nachttisch ~ Bedside table ; es:Cómoda ; fr:Commode ; it:Cassettiera ; pt:Cômoda ; Schminktisch
+PAX == Kleiderschrank|Wardrobe|Armario|Armoire|Armadio|Guarda-roupa ; Schrank ~ Closet ; es:Ropero ; fr:Penderie ; fr:Dressing ; it:Guardaroba ; pt:Armário ; Schranksystem ; pt:Roupeiro
+FRAKTA (blau)|FRAKTA (blue)|FRAKTA (azul)|FRAKTA (bleu)|FRAKTA (blu)|FRAKTA (azul) == Tasche|Bag|Bolsa|Sac|Borsa|Sacola ; Tragetasche ~ Carrier bag ; Einkaufstasche ~ Shopping bag ; Sack ; Tüte ~ Tote bag ; fr:Sac de courses ; it:Borsone ; pt:Bolsa ; it:Sacca ; pt:Saco
+POÄNG == Sessel|Armchair|Sillón|Fauteuil|Poltrona|Poltrona ; Stuhl ~ Chair ; Schwingsessel ; Lehnstuhl ; es:Butaca ; es:Silla ; fr:Chaise ; it:Sedia ; pt:Cadeira ; Schaukelstuhl ~ Rocking chair ; es:Mecedora
+LACK == Beistelltisch|Side table|Mesa auxiliar|Table d’appoint|Tavolino|Mesa lateral ; Tisch ~ Table ; Couchtisch ~ Coffee table ; Wandregal ~ Wall shelf ; es:Mesa ; es:Mesita ; fr:Table ; fr:Table basse ; it:Tavolo ; pt:Mesa ; pt:Mesinha ; es:Mesa de centro ; Regal ~ Shelf ; pt:Mesa de centro
+KLIPPAN == Sofa|Sofa|Sofá|Canapé|Divano|Sofá ; Couch ~ Couch ; ~ Settee ; Zweisitzer ; fr:Sofa ; it:Sofà
+BLÅHAJ == Stoffhai|Toy shark|Tiburón de peluche|Requin en peluche|Squalo di peluche|Tubarão de pelúcia ; Hai ~ Shark ; Stofftier ~ Soft toy ; Kuscheltier ~ Cuddly toy ; Plüschhai ; Plüschtier ~ Plush shark ; ~ Stuffed shark ; es:Tiburón ; es:Peluche ; fr:Requin ; fr:Peluche ; it:Squalo ; it:Peluche ; pt:Tubarão ; pt:Pelúcia ; Kuschelhai
+FÄRGRIK == Tasse|Mug|Taza|Tasse|Tazza|Caneca ; Kaffeetasse ~ Cup ; Becher ~ Coffee mug ; Häferl ; fr:Mug ; pt:Xícara ; Geschirr
+MARKUS == Bürostuhl|Office chair|Silla de oficina|Chaise de bureau|Sedia da ufficio|Cadeira de escritório ; Schreibtischstuhl ~ Desk chair ; Drehstuhl ~ Swivel chair ; Stuhl ~ Chair ; es:Silla ; fr:Chaise ; it:Sedia ; pt:Cadeira ; es:Silla de escritorio ; Sessel ; Bürosessel
+HUVUDROLL (im Restaurant)|HUVUDROLL (in the restaurant)|HUVUDROLL (en el restaurante)|HUVUDROLL (au restaurant)|HUVUDROLL (al ristorante)|HUVUDROLL (no restaurante) == Fleischbällchen|Meatballs|Albóndigas|Boulettes|Polpette|Almôndegas ; Köttbullar ; Fleischklößchen ~ Meatball ; Hackbällchen ; es:Albóndiga ; fr:Boulettes de viande ; it:Polpettine ; pt:Almôndega
+
+T brand-product | Wofür ist die Marke vor allem bekannt?|What is the brand mainly known for?|¿Por qué producto es conocida la marca?|Pour quel produit la marque est-elle connue ?|Per che prodotto è nota la marca?|Por qual produto a marca é conhecida?
+Steinway & Sons == Klaviere|Pianos|Pianos|Pianos|Pianoforti|Pianos ; Flügel ~ Grand pianos ; Klavier ~ Piano ; fr:Piano ; it:Pianoforte ; es:Piano ; pt:Piano ; Konzertflügel ; es:Pianos de cola
+Stihl == Motorsägen|Chainsaws|Motosierras|Tronçonneuses|Motoseghe|Motosserras ; Kettensägen ~ Chainsaw ; Motorsäge ; Kettensäge ; Sägen ~ Saws ; es:Motosierra ; fr:Tronçonneuse ; it:Motosega ; pt:Motosserra ; it:Seghe
+Rimowa == Koffer|Suitcases|Maletas|Valises|Valigie|Malas ; Reisekoffer ~ Luggage ; ~ Suitcase ; ~ Bags ; es:Maleta ; es:Equipaje ; fr:Valise ; fr:Bagages ; it:Valigia ; pt:Mala ; Gepäck ; it:Bagagli ; pt:Malas de viagem
+Fender == Gitarren|Guitars|Guitarras|Guitares|Chitarre|Guitarras ; E-Gitarren ~ Electric guitars ; Gitarre ~ Guitar ; E-Gitarre ; Verstärker ~ Amplifiers ; fr:Guitare ; it:Chitarra ; es:Guitarra ; pt:Guitarra ; es:Guitarras eléctricas ; fr:Guitares électriques ; it:Chitarre elettriche ; pt:Guitarras elétricas
+Montblanc == Füllfederhalter|Fountain pens|Plumas estilográficas|Stylos-plumes|Penne stilografiche|Canetas-tinteiro ; Füller ~ Pens ; Füllfedern ; Stifte ~ Pen ; Kugelschreiber ~ Fountain pen ; Schreibgeräte ; Füllfeder ; es:Plumas ; es:Bolígrafos ; fr:Stylos ; fr:Stylo ; it:Penne ; it:Penna ; pt:Canetas ; pt:Caneta ; es:Pluma ; fr:Stylo-plume ; it:Stilografiche
+Leica == Kameras|Cameras|Cámaras|Appareils photo|Macchine fotografiche|Câmeras ; Fotoapparate ~ Camera ; Kamera ; Objektive ~ Lenses ; es:Cámaras de fotos ; es:Cámara ; fr:Appareil photo ; it:Fotocamere ; pt:Câmera ; pt:Máquinas fotográficas ; Fotokameras ; it:Fotocamera
+Ray-Ban == Sonnenbrillen|Sunglasses|Gafas de sol|Lunettes de soleil|Occhiali da sole|Óculos de sol ; Brillen ~ Glasses ; Sonnenbrille ; Brille ; es:Gafas ; es:Lentes de sol ; es:Lentes ; fr:Lunettes ; it:Occhiali ; pt:Óculos ; pt:Óculos escuros
+Swarovski == Kristalle|Crystals|Cristales|Cristaux|Cristalli|Cristais ; Kristallglas ~ Crystal ; Glaskristalle ; Glas ~ Glass ; Schmuck ~ Jewellery ; es:Cristal ; es:Joyas ; fr:Cristal ; fr:Bijoux ; it:Gioielli ; it:Cristallo ; pt:Joias ; pt:Cristal ; Glassteine ; ~ Jewelry
+Pirelli == Reifen|Tyres|Neumáticos|Pneus|Pneumatici|Pneus ; Autoreifen ~ Tires ; Kalender ~ Calendar ; es:Llantas ; fr:Pneu ; it:Gomme ; pt:Pneu ; it:Calendario ; es:Calendario ; fr:Calendrier ; pt:Calendário ; es:Cubiertas
+Dyson == Staubsauger|Vacuum cleaners|Aspiradoras|Aspirateurs|Aspirapolvere|Aspiradores ; Föhn ~ Vacuums ; ~ Vacuum cleaner ; ~ Hoovers ; Haartrockner ~ Hair dryers ; es:Aspiradora ; es:Aspirador ; es:Secadores ; fr:Aspirateur ; fr:Sèche-cheveux ; it:Asciugacapelli ; pt:Aspirador de pó ; pt:Aspirador ; pt:Secadores de cabelo
+Zippo == Feuerzeuge|Lighters|Encendedores|Briquets|Accendini|Isqueiros ; Feuerzeug ~ Lighter ; Benzinfeuerzeuge ~ Cigarette lighters ; es:Mecheros ; es:Encendedor ; es:Mechero ; fr:Briquet ; it:Accendino ; pt:Isqueiro ; Sturmfeuerzeuge
+
+T car-logo | Welche Automarke hat dieses Logo?|Which car brand has this logo?|¿Qué marca de coches tiene este logo?|Quelle marque de voiture a ce logo ?|Quale marca d’auto ha questo logo?|Que marca de carro tem este logo?
+Springendes Pferd auf Gelb|Prancing horse on yellow|Caballo rampante sobre amarillo|Cheval cabré sur fond jaune|Cavallino rampante su giallo|Cavalo empinado sobre amarelo == Ferrari
+Weiß-blauer Kreis mit vier Feldern|Blue and white quartered circle|Círculo azul y blanco en cuartos|Cercle bleu et blanc en quartiers|Cerchio blu e bianco a quarti|Círculo azul e branco em quartos == BMW
+Stern mit drei Zacken|Three-pointed star|Estrella de tres puntas|Étoile à trois branches|Stella a tre punte|Estrela de três pontas == Mercedes-Benz ; Mercedes ; Daimler
+Löwe auf den Hinterbeinen|Lion standing on its hind legs|León erguido|Lion dressé|Leone rampante|Leão em pé == Peugeot
+Zorniger Stier|Raging bull|Toro embistiendo|Taureau furieux|Toro infuriato|Touro furioso == Lamborghini
+Drei ovale Ringe, die ein T bilden|Three ovals that form a T|Tres óvalos que forman una T|Trois ovales formant un T|Tre ovali che formano una T|Três elipses que formam um T == Toyota
+Geflügelter Pfeil in Grün|Green winged arrow|Flecha verde con alas|Flèche verte ailée|Freccia verde alata|Flecha verde com asas == Škoda ; Skoda
+Schlange, die einen Menschen verschlingt|Snake swallowing a person|Serpiente que traga a una persona|Serpent avalant un homme|Serpente che inghiotte un uomo|Serpente engolindo uma pessoa == !Alfa Romeo
+Goldenes Kreuz, wie eine Fliege|Golden cross shaped like a bow tie|Cruz dorada con forma de pajarita|Croix dorée en forme de nœud papillon|Croce dorata a forma di papillon|Cruz dourada em forma de gravata-borboleta == !Chevrolet ; Chevy
+Pferd auf rot-schwarz-goldenem Wappen|Horse on a red, black and gold crest|Caballo en un escudo rojo, negro y oro|Cheval sur un blason rouge, noir et or|Cavallo su uno stemma rosso, nero e oro|Cavalo num brasão vermelho, preto e ouro == Porsche
+Geflügeltes „B“|Winged “B”|Una «B» con alas|Un « B » ailé|Una «B» alata|Um “B” com asas == !Bentley
+
+T car-group h | Zu welchem Konzern gehört die Automarke?|Which group owns the car brand?|¿A qué grupo pertenece la marca de coches?|À quel groupe appartient la marque automobile ?|A quale gruppo appartiene la marca d’auto?|A que grupo pertence a marca de carros?
+Audi == Volkswagen ; VW ; Volkswagen Group ; Volkswagen-Konzern
+Mini == BMW ; BMW Group
+Lexus == Toyota
+Opel == !Stellantis ; PSA
+Jeep == !Stellantis ; Fiat Chrysler ; Chrysler
+Jaguar == Tata ; Tata Motors ; Jaguar Land Rover ; JLR
+Volvo (Pkw)|Volvo (cars)|Volvo (turismos)|Volvo (voitures)|Volvo (auto)|Volvo (carros) == !Geely
+Dacia == Renault ; Renault Group
+Bentley == Volkswagen ; VW ; Volkswagen Group ; Volkswagen-Konzern
+Kia == Hyundai ; Hyundai Motor Group
+Rolls-Royce == BMW ; BMW Group
+
+T car-countries-2 | Aus welchem Land stammt die Automarke?|Which country is the car brand from?|¿De qué país es la marca de coches?|De quel pays vient la marque automobile ?|Da quale paese viene la marca d’auto?|De que país é a marca de carros?
+Ferrari == Italy
+Citroën == France
+Kia == South Korea
+Subaru == Japan
+BYD == China
+Cupra == Spain
+Mini == Vereinigtes Königreich|United Kingdom|Reino Unido|Royaume-Uni|Regno Unito|Reino Unido ; England ; Großbritannien ~ Great Britain ; ~ UK ; es:Inglaterra ; es:Gran Bretaña ; fr:Angleterre ; fr:Grande-Bretagne ; it:Inghilterra ; it:Gran Bretagna ; pt:Inglaterra ; pt:Grã-Bretanha ; ~ Britain
+Lada == Russia
+Koenigsegg == Sweden
+Rimac == Croatia
+Chevrolet == USA
+
+T mascots | Zu welcher Marke gehört die Figur?|Which brand does the character belong to?|¿De qué marca es el personaje?|À quelle marque appartient ce personnage ?|Di quale marca è il personaggio?|De que marca é o personagem?
+Lila Kuh|Purple cow|Vaca morada|Vache violette|Mucca viola|Vaca roxa == !Milka
+Trommelnder rosa Hase|Pink bunny beating a drum|Conejo rosa con tambor|Lapin rose au tambour|Coniglio rosa col tamburo|Coelho rosa com tambor == !Duracell ; Energizer
+Grüne Eule, die zum Lernen drängt|Green owl that nags you to practise|Búho verde que insiste en que estudies|Chouette verte qui pousse à réviser|Gufo verde che ti spinge a studiare|Coruja verde que cobra seus estudos == !Duolingo
+Clown Ronald|Ronald the clown|El payaso Ronald|Le clown Ronald|Il clown Ronald|O palhaço Ronald == !McDonald’s ; McDonalds
+Glatzköpfiger Muskelmann mit Ohrring|Bald, muscular man with an earring|Hombre calvo y musculoso con pendiente|Homme chauve et musclé à boucle d’oreille|Uomo calvo e muscoloso con orecchino|Careca forte de brinco que limpa a casa == Meister Proper|Mr. Clean|Don Limpio|Monsieur Propre|Mastro Lindo|Mr. Músculo ; Mr. Proper ~ Mr Clean ; ~ Flash ; es:Mr. Limpio ; es:Maestro Limpio ; fr:M. Propre ; pt:Mr. Clean ; ~ Mr. Proper ; it:Mastrolindo
+Goldener Bär aus Gummi|Golden gummy bear|Osito de oro de gominola|Petit ours d’or en gélatine|Orsetto d’oro gommoso|Ursinho de ouro de goma == !Haribo
+Eisbären zu Weihnachten|Polar bears at Christmas|Osos polares en Navidad|Des ours polaires à Noël|Orsi polari a Natale|Ursos-polares no Natal == Coca-Cola ; Coca Cola ; Cola ; Coke
+Tiger Tony|Tony the Tiger|El tigre Tony|Tony le tigre|La tigre Tony|O tigre Tony == !Kellogg’s ; Frosties ; Kelloggs ; Frosted Flakes ; es:Zucaritas ; pt:Sucrilhos
+Kapitän mit Bart und Fischstäbchen|Bearded captain with fish fingers|Capitán con barba y palitos de pescado|Capitaine barbu et bâtonnets de poisson|Capitano barbuto con bastoncini di pesce|Capitão barbudo com palitos de peixe == Iglo|Birds Eye|Findus|Findus|Findus|Iglo ; Käpt’n Iglo ~ Captain Birds Eye ; Iglu ; Birds Eye ; ~ Iglo ; fr:Captain Iglo ; it:Capitan Findus ; es:Capitán Pescanova ; es:Pescanova ; fr:Iglo ; Findus ~ Findus ; pt:Pescanova ; ~ Captain Igloo ; ~ Igloo
+Rote und gelbe Schokolinse mit Armen und Beinen|Red and yellow candies with arms and legs|Caramelos rojo y amarillo con brazos y piernas|Bonbons rouge et jaune avec bras et jambes|Confetti rosso e giallo con braccia e gambe|Confeitos vermelho e amarelo com braços e pernas == !M&M’s ; M&Ms ; M und M ; M & M’s
+Männchen aus Reifen|Man made of tyres|Muñeco hecho de neumáticos|Bonhomme en pneus|Omino fatto di pneumatici|Boneco feito de pneus == !Michelin ; Bibendum
+
+T brand-country-2 | Aus welchem Land stammt die Marke?|Which country is the brand from?|¿De qué país es la marca?|De quel pays vient la marque ?|Da quale paese viene la marca?|De que país é a marca?
+Bosch == Germany
+LG == South Korea
+Philips == Netherlands
+Uniqlo == Japan
+Gucci == Italy
+Chanel == France
+Nike == USA
+Swatch == Switzerland
+Swarovski == Austria
+Electrolux == Sweden
+Havaianas == Brazil
+
+T supermarkets | Aus welchem Land stammt die Supermarktkette?|Which country is the supermarket chain from?|¿De qué país es la cadena de supermercados?|De quel pays vient la chaîne de supermarchés ?|Da quale paese viene la catena di supermercati?|De que país é a rede de supermercados?
+Aldi == Germany
+Carrefour == France
+Tesco == Vereinigtes Königreich|United Kingdom|Reino Unido|Royaume-Uni|Regno Unito|Reino Unido ; England ; Großbritannien ~ Great Britain ; ~ UK ; es:Inglaterra ; es:Gran Bretaña ; fr:Angleterre ; fr:Grande-Bretagne ; it:Inghilterra ; it:Gran Bretagna ; pt:Inglaterra ; pt:Grã-Bretanha ; ~ Britain
+Mercadona == Spain
+Migros == Switzerland
+Billa == Austria
+Albert Heijn == Netherlands
+Walmart == USA
+Biedronka == Poland
+Esselunga == Italy
+Continente == Portugal
+
+T airport-names | In welcher Stadt liegt der Flughafen?|Which city does the airport serve?|¿De qué ciudad es el aeropuerto?|Quelle ville cet aéroport dessert-il ?|Quale città serve l’aeroporto?|De que cidade é o aeroporto?
+Heathrow == London
+Charles de Gaulle == Paris
+Schiphol == Amsterdam
+Fiumicino == Rome
+John F. Kennedy == New York
+Barajas == Madrid
+Arlanda == Stockholm
+Malpensa == Milan
+O’Hare == Chicago
+Ben Gurion == !Tel Aviv ; fr:Tel-Aviv ; Tel Aviv-Jaffa ; Jerusalem ~ Jerusalem ; es:Jerusalén ; fr:Jérusalem ; it:Gerusalemme ; pt:Jerusalém
+Kastrup == Copenhagen
+
+T stations | In welcher Stadt steht der Bahnhof?|Which city is the railway station in?|¿En qué ciudad está la estación?|Dans quelle ville se trouve cette gare ?|In quale città è la stazione?|Em que cidade fica a estação?
+King’s Cross == London
+Gare du Nord == Paris
+Termini == Rome
+Atocha == Madrid
+Grand Central Terminal == New York
+Zoologischer Garten == Berlin
+Shinjuku == Tokyo
+Santa Lucia (am Kanal)|Santa Lucia (by the canal)|Santa Lucia (junto al canal)|Santa Lucia (au bord du canal)|Santa Lucia (sul canale)|Santa Lucia (junto ao canal) == Venice
+Keleti == Budapest
+Flinders Street == !Melbourne
+Sants == Barcelona
+
+T car-parts e | Auto: Welches Teil ist gemeint?|Car: which part is it?|Coche: ¿qué parte es?|Voiture : de quelle pièce s’agit-il ?|Auto: quale parte è?|Carro: que peça é?
+Damit bestimmt man die Fahrtrichtung|Turn it and the whole car turns too|Se gira para dirigir el coche|On le tourne pour diriger la voiture|Si gira per sterzare|Você gira para dirigir == Lenkrad|Steering wheel|Volante|Volant|Volante|Volante ; Volant ; Lenker ~ Wheel ; Steuer
+Hält bei Regen die Sicht frei|Keeps your view clear in the rain|Mantiene la vista despejada cuando llueve|Garde la vue claire sous la pluie|Tiene libera la vista quando piove|Mantém a visão livre na chuva == Scheibenwischer|Windscreen wiper|Limpiaparabrisas|Essuie-glace|Tergicristallo|Limpador de para-brisa ; Wischer ~ Wiper ; ~ Windshield wiper ; ~ Wipers ; es:Limpiador ; fr:Essuie-glaces ; it:Tergicristalli ; pt:Limpador ; Scheibenwischerblatt
+Bläst sich beim Aufprall in Millisekunden auf|Inflates in milliseconds in a crash|Se infla en milisegundos en un choque|Se gonfle en quelques millisecondes lors d’un choc|Si gonfia in millisecondi in un urto|Infla em milissegundos numa batida == Airbag|Airbag|Airbag|Airbag|Airbag|Airbag ; es:Bolsa de aire
+Reinigt die Abgase|Cleans the exhaust gases|Limpia los gases de escape|Nettoie les gaz d’échappement|Pulisce i gas di scarico|Limpa os gases do escapamento == Katalysator|Catalytic converter|Catalizador|Catalyseur|Marmitta catalitica|Catalisador ; Kat ~ Cat ; Partikelfilter ~ Particulate filter ; ~ Catalyst ; fr:Pot catalytique ; it:Catalizzatore ; es:Filtro de partículas ; fr:Filtre à particules ; it:Filtro antiparticolato ; pt:Filtro de partículas ; Dieselpartikelfilter ; Rußpartikelfilter
+Pedal ganz links bei Schaltwagen|Left-hand pedal in a manual car|Pedal izquierdo de un coche manual|Pédale de gauche d’une boîte manuelle|Pedale sinistro col cambio manuale|Pedal esquerdo num carro manual == Kupplung|Clutch|Embrague|Embrayage|Frizione|Embreagem ; Kupplungspedal ; es:Clutch ; es:Cloch ; es:Croche ; es:Croché
+Zeigt an, dass man abbiegt|Blinks when you turn off|Parpadea cuando vas a girar|S’allume quand on va tourner|Lampeggia quando si svolta|Acende quando você vai virar == Blinker|Indicator|Intermitente|Clignotant|Freccia|Seta ; Fahrtrichtungsanzeiger ~ Turn signal ; ~ Blinker ; Richtungsanzeiger ~ Indicators ; es:Direccional ; es:Luz de giro ; fr:Clignotants ; it:Indicatore di direzione ; pt:Pisca ; pt:Pisca-pisca ; es:Guiño ; it:Lampeggiante
+Liegt im Kofferraum, falls ein Reifen platzt|For when you have a flat|Para cuando se pincha una|Pour les crevaisons|Per quando si fora|Para quando um pneu fura == Reserverad|Spare wheel|Rueda de repuesto|Roue de secours|Ruota di scorta|Estepe ; Ersatzrad ~ Spare tyre ; ~ Spare tire ; Notrad ~ Spare ; es:Rueda de recambio ; es:Rueda de auxilio ; es:Llanta de refacción ; it:Ruotino ; pt:Pneu sobressalente ; pt:Pneu reserva ; Reservereifen ; ~ Jack ; Wagenheber
+Lässt das Gemisch im Benzinmotor explodieren|Ignites the mixture in a petrol engine|Enciende la mezcla en el motor de gasolina|Enflamme le mélange du moteur à essence|Accende la miscela nel motore a benzina|Acende a mistura no motor a gasolina == Zündkerze|Spark plug|Bujía|Bougie|Candela|Vela de ignição ; es:Bujías ; fr:Bougie d’allumage ; it:Candela d’accensione ; pt:Vela ; Zündkerzen ~ Spark plugs
+Zeigt, was hinter dem Auto los ist|Shows what is going on behind you|Muestra lo que pasa detrás|Montre ce qui se passe derrière|Mostra che cosa succede dietro|Mostra o que acontece atrás == Rückspiegel|Rear-view mirror|Retrovisor|Rétroviseur|Retrovisore|Retrovisor ; Rückfahrkamera ~ Reversing camera ; Spiegel ~ Mirror ; Seitenspiegel ~ Wing mirror ; ~ Backup camera ; Außenspiegel ~ Side mirror ; es:Espejo retrovisor ; es:Espejo ; fr:Rétro ; it:Specchietto retrovisore ; it:Specchietto ; pt:Espelho retrovisor ; pt:Espelho ; es:Cámara trasera ; fr:Caméra de recul ; it:Retrocamera ; pt:Câmera de ré ; ~ Rearview mirror
+Schnallt Fahrgäste fest|Click! Holds everyone in place|Te sujeta al asiento|Vous attache au siège|Ti tiene legato al sedile|Prende você ao banco == Sicherheitsgurt|Seat belt|Cinturón de seguridad|Ceinture de sécurité|Cintura di sicurezza|Cinto de segurança ; Gurt ~ Belt ; Anschnallgurt ~ Safety belt ; es:Cinturón ; fr:Ceinture ; it:Cintura ; pt:Cinto
+Zeigt, wie weit das Auto schon gefahren ist|Shows how far the car has ever been driven|Indica cuánto ha recorrido el coche en su vida|Indique la distance parcourue depuis le début|Dice quanta strada ha fatto l’auto in tutto|Mostra quanto o carro já rodou == Kilometerzähler|Odometer|Cuentakilómetros|Compteur kilométrique|Contachilometri|Hodômetro ; Tacho ~ Mileometer ; Tachometer ~ Milometer ; Wegstreckenzähler ; es:Odómetro ; fr:Compteur ; fr:Odomètre ; it:Odometro ; pt:Odômetro ; ~ Mileage counter
+
+T vehicle-clue | Welches Verkehrsmittel ist gemeint?|Which means of transport is it?|¿Qué medio de transporte es?|De quel moyen de transport s’agit-il ?|Quale mezzo di trasporto è?|Que meio de transporte é?
+Schwarzes Boot in Venedig|Black boat in Venice|Barca negra de Venecia|Bateau noir à Venise|Barca nera di Venezia|Barco preto de Veneza == Gondel|Gondola|Góndola|Gondole|Gondola|Gôndola
+Fahrrad für zwei hintereinander|Bicycle for two, one behind the other|Bicicleta para dos, uno detrás de otro|Vélo pour deux, l’un derrière l’autre|Bicicletta per due, uno dietro l’altro|Bicicleta para dois, um atrás do outro == Tandem|Tandem|Tándem|Tandem|Tandem|Tandem
+Zwei Räder nebeneinander, im Stehen, seit 2001|Self-balancing two-wheeler you stand on, 2001|Vehículo de dos ruedas que se equilibra solo, 2001|Deux roues côte à côte, on roule debout, 2001|Due ruote affiancate, ci si sta in piedi, 2001|Duas rodas lado a lado, anda-se em pé, 2001 == !Segway ; fr:Gyropode ; Hoverboard
+Riesiges Luftschiff wie die „Hindenburg“|Giant airship like the Hindenburg|Gran dirigible como el Hindenburg|Grand dirigeable comme le Hindenburg|Grande dirigibile come l’Hindenburg|Grande dirigível como o Hindenburg == Zeppelin|Zeppelin|Zepelín|Zeppelin|Zeppelin|Zepelim ; Luftschiff ~ Airship ; es:Zeppelin ; pt:Zeppelin ; ~ Blimp
+Schwebt knapp über Wasser und Land, mit Propellern|Floats just above water and land, with propellers|Flota justo sobre el agua y la tierra, con hélices|Flotte juste au-dessus de l’eau et du sol, à hélices|Fluttua appena sopra acqua e terra, con eliche|Flutua logo acima da água e da terra, com hélices == Luftkissenboot|Hovercraft|Aerodeslizador|Aéroglisseur|Hovercraft|Aerobarco ; Hovercraft ; Luftkissenfahrzeug ; es:Hovercraft ; fr:Hovercraft ; pt:Hovercraft ; pt:Aerodeslizador
+Taxi, das ein Mensch zu Fuß oder per Rad zieht|Taxi pulled by a person on foot or pedalling|Taxi tirado por una persona a pie o a pedales|Taxi tiré par une personne à pied ou à vélo|Taxi tirato da una persona a piedi o a pedali|Táxi puxado por uma pessoa a pé ou pedalando == Rikscha|Rickshaw|Rickshaw|Pousse-pousse|Risciò|Riquixá ; es:Bicitaxi ; fr:Rickshaw ; fr:Cyclopousse ; it:Rickshaw ; pt:Rickshaw ; ~ Pedicab ; es:Ciclotaxi
+Boot mit zwei Rümpfen|Boat with two hulls|Barco de dos cascos|Bateau à deux coques|Barca con due scafi|Barco de dois cascos == Katamaran|Catamaran|Catamarán|Catamaran|Catamarano|Catamarã
+Korb mit Brenner, startet am liebsten früh am Morgen|Basket with a burner, best launched at dawn|Cesta con quemador, despega al amanecer|Nacelle avec brûleur, décolle à l’aube|Cesta con bruciatore, parte all’alba|Cesto com maçarico, decola ao amanhecer == Heißluftballon|Hot-air balloon|Globo aerostático|Montgolfière|Mongolfiera|Balão de ar quente ; Ballon ~ Balloon ; es:Globo ; fr:Ballon ; it:Pallone aerostatico ; pt:Balão
+Geschlossene Kabine am Drahtseil, in den Bergen|Closed cabin on a wire, up a mountain|Cabina cerrada que cuelga de un cable|Cabine fermée suspendue à un câble|Cabina chiusa appesa a una fune|Cabine fechada pendurada num cabo == Seilbahn|Cable car|Teleférico|Téléphérique|Funivia|Teleférico ; Gondel ~ Gondola ; Gondelbahn ~ Aerial tramway ; Kabinenbahn ~ Gondola lift ; Luftseilbahn ; es:Telecabina ; fr:Télécabine ; it:Cabinovia ; it:Funicolare ; it:Ovovia
+Von Hunden oder Rentieren über Schnee gezogen|Pulled over snow by dogs or reindeer|Tirado por perros o renos en la nieve|Tiré sur la neige par des chiens ou des rennes|Tirata sulla neve da cani o renne|Puxado na neve por cães ou renas == Schlitten|Sleigh|Trineo|Traîneau|Slitta|Trenó ; Hundeschlitten ~ Sled ; ~ Sledge ; ~ Dog sled ; Rentierschlitten
+Fährt unter Wasser, mit Periskop|Travels underwater, has a periscope|Va bajo el agua y tiene periscopio|Plonge pendant des semaines, avec un périscope|Naviga in profondità, ha un periscopio|Anda debaixo d’água, tem periscópio == U-Boot|Submarine|Submarino|Sous-marin|Sottomarino|Submarino ; Unterseeboot ~ Sub ; it:Sommergibile
+
+C traffic-signs e | Verkehrszeichen in Europa: Was bedeuten sie?|European road signs: what type are they?|Señales de tráfico en Europa: ¿de qué tipo son?|Panneaux routiers en Europe : de quel type ?|Segnali stradali in Europa: di che tipo?|Placas de trânsito na Europa: de que tipo?
+ch: g | Gefahr|Danger|Peligro|Danger|Pericolo|Perigo
+ch: v | Verbot|Prohibition|Prohibición|Interdiction|Divieto|Proibição
+ch: b | Gebot|Order|Obligación|Obligation|Obbligo|Obrigação
+ch: h | Hinweis|Information|Información|Indication|Indicazione|Informação
+Rotes Dreieck, darin eine Kuh|Red triangle with a cow|Triángulo rojo con una vaca|Triangle rouge avec une vache|Triangolo rosso con una mucca|Triângulo vermelho com uma vaca == g
+Blauer Kreis, weißer Pfeil nach rechts|Blue circle, white arrow to the right|Círculo azul, flecha blanca a la derecha|Rond bleu, flèche blanche vers la droite|Cerchio blu, freccia bianca a destra|Círculo azul, seta branca para a direita == b
+Roter Kreis, weißer Querbalken|Red circle, white bar|Círculo rojo, barra blanca|Rond rouge, barre blanche|Cerchio rosso, barra bianca|Círculo vermelho, barra branca == v
+Blaues Quadrat mit „P“|Blue square with a “P”|Cuadrado azul con una «P»|Carré bleu avec un « P »|Quadrato blu con una «P»|Quadrado azul com um “P” == h
+Rotes Dreieck, darin eine Schneeflocke|Red triangle with a snowflake|Triángulo rojo con un copo de nieve|Triangle rouge avec un flocon|Triangolo rosso con un fiocco di neve|Triângulo vermelho com um floco de neve == g
+Weißer Kreis, roter Rand, darin ein Lkw|White circle, red edge, with a lorry|Círculo blanco de borde rojo con un camión|Rond blanc bordé de rouge avec un camion|Cerchio bianco col bordo rosso e un camion|Círculo branco de borda vermelha com um caminhão == v
+Blauer Kreis mit weißem Fahrrad|Blue circle with a white bicycle|Círculo azul con una bicicleta blanca|Rond bleu avec un vélo blanc|Cerchio blu con una bici bianca|Círculo azul com uma bicicleta branca == b
+Blaues Schild mit rotem Kreuz|Blue sign with a red cross|Señal azul con una cruz roja|Panneau bleu avec une croix rouge|Cartello blu con una croce rossa|Placa azul com uma cruz vermelha == h
+Rotes Dreieck, darin zwei Buckel|Red triangle with two bumps|Triángulo rojo con dos baches|Triangle rouge avec deux bosses|Triangolo rosso con due gobbe|Triângulo vermelho com duas lombadas == g
+Roter Rand, rotes Auto neben schwarzem|Red edge, a red car beside a black one|Borde rojo, coche rojo junto a uno negro|Bord rouge, voiture rouge à côté d’une noire|Bordo rosso, auto rossa accanto a una nera|Borda vermelha, carro vermelho ao lado de um preto == v
+Blauer Kreis mit weißer „30“|Blue circle with a white “30”|Círculo azul con un «30» blanco|Rond bleu avec un « 30 » blanc|Cerchio blu con un «30» bianco|Círculo azul com um “30” branco == b
+
+F brand-facts | Marken: Stimmt das?|Brands: is it true?|Marcas: ¿es verdad?|Marques : vrai ou faux ?|Marchi: è vero?|Marcas: é verdade?
+Adidas und Puma wurden von zwei Brüdern gegründet|Adidas and Puma were founded by two brothers|Adidas y Puma las fundaron dos hermanos|Adidas et Puma furent fondées par deux frères|Adidas e Puma furono fondate da due fratelli|Adidas e Puma foram fundadas por dois irmãos == +
+Lamborghini baute zuerst Traktoren|Lamborghini started with tractors|Lamborghini empezó con tractores|Lamborghini a commencé par des tracteurs|Lamborghini iniziò con i trattori|A Lamborghini começou com tratores == +
+Fanta wurde in Deutschland erfunden|Fanta was invented in Germany|La Fanta se inventó en Alemania|Le Fanta fut inventé en Allemagne|La Fanta fu inventata in Germania|A Fanta foi inventada na Alemanha == + ## 1940
+Im FedEx-Logo versteckt sich ein Pfeil|There is a hidden arrow in the FedEx logo|El logo de FedEx esconde una flecha|Une flèche se cache dans le logo FedEx|Nel logo FedEx si nasconde una freccia|O logo da FedEx esconde uma seta == +
+IKEA ist nach einem schwedischen See benannt|IKEA is named after a Swedish lake|IKEA debe su nombre a un lago sueco|IKEA porte le nom d’un lac suédois|IKEA prende il nome da un lago svedese|A IKEA tem o nome de um lago sueco == - ## Initialen des Gründers|founder’s initials|iniciales del fundador|initiales du fondateur|iniziali del fondatore|iniciais do fundador
+Häagen-Dazs kommt aus Dänemark|Häagen-Dazs is Danish|Häagen-Dazs es danesa|Häagen-Dazs est danoise|Häagen-Dazs è danese|A Häagen-Dazs é dinamarquesa == - ## USA, Fantasiename|USA, made-up name|EE. UU., nombre inventado|États-Unis, nom inventé|USA, nome inventato|EUA, nome inventado
+Der Name LEGO bedeutet „spiel gut“|The name LEGO means “play well”|LEGO significa «juega bien»|LEGO veut dire « joue bien »|LEGO significa «gioca bene»|LEGO significa “brinque bem” == +
+Coca-Cola gab es von Anfang an in Dosen|Coca-Cola came in cans from the start|Coca-Cola se vendió en lata desde el principio|Coca-Cola fut vendu en canette dès le début|La Coca-Cola fu in lattina fin dall’inizio|A Coca-Cola foi vendida em lata desde o início == -
+Rolls-Royce baut auch heute Flugzeugtriebwerke|Rolls-Royce makes aircraft engines today|Rolls-Royce fabrica motores de avión|Rolls-Royce fabrique des moteurs d’avion|Rolls-Royce produce motori per aerei|A Rolls-Royce fabrica motores de avião == +
+Der Nike-Swoosh kostete zuerst nur 35 Dollar|The Nike swoosh first cost only $35|El logo de Nike costó solo 35 dólares|Le logo de Nike n’a coûté que 35 dollars|Il logo Nike costò solo 35 dollari|O logo da Nike custou só 35 dólares == +
+Red Bull wurde in den USA erfunden|Red Bull was invented in the USA|Red Bull se inventó en EE. UU.|Red Bull fut inventé aux États-Unis|La Red Bull fu inventata negli USA|O Red Bull foi inventado nos EUA == - ## Thailand/Österreich|Thailand/Austria|Tailandia/Austria|Thaïlande/Autriche|Thailandia/Austria|Tailândia/Áustria
+
+T slogans g | Welche Marke wirbt oder warb so?|Which brand uses or used this slogan?
+Freude am Fahren|The ultimate driving machine == BMW
+Quadratisch. Praktisch. Gut.|Quality in a square (chocolate) == !Ritter Sport
+Nichts ist unmöglich.|Let’s go places == Toyota
+Geiz ist geil!|Never knowingly undersold == Saturn | John Lewis
+Ich bin doch nicht blöd.|Expect more. Pay less. == Media Markt | Target ; MediaMarkt ; Mediamarkt
+… verleiht Flügel|… gives you wings == Red Bull
+Wohnst du noch oder lebst du schon?|The wonderful everyday == IKEA
+Morgens halb zehn in Deutschland|Have a break == Knoppers | KitKat ; ~ Kit Kat
+… macht Kinder froh|Hippy … kids and grown-ups love it so == !Haribo
+Weil ich es mir wert bin|Because you’re worth it == L’Oréal ; Loreal ; L’Oréal Paris
+Wir lieben Lebensmittel.|Every little helps == Edeka | Tesco
+
+T generic-names g | Markenname für alles: Was ist es eigentlich?|Brand name for everything: what is it really?
+Tempo|Kleenex == Taschentuch | Tissue ; Papiertaschentuch ~ Paper tissue ; Taschentücher ~ Tissues ; ~ Handkerchief
+Tesa oder Tixo|Sellotape == Klebeband | Sticky tape ; Klebestreifen ~ Adhesive tape ; ~ Tape ; ~ Clear tape
+Edding|Sharpie == Filzstift | Marker ; Permanentmarker ~ Permanent marker ; Marker ~ Marker pen ; Faserschreiber ~ Felt-tip pen ; Stift ~ Pen
+Labello|Chapstick == Lippenpflegestift | Lip balm ; Lippenbalsam ~ Lip salve ; Lippenstift ; Lippenpflege
+Uhu|Pritt Stick == Klebstoff | Glue ; Kleber ~ Adhesive ; Klebestift
+Zewa|Bounty (not the chocolate) == Küchenrolle | Paper towel ; Küchenpapier ~ Paper towels ; Haushaltspapier ~ Kitchen roll ; Küchentuch ; Haushaltsrolle
+Q-Tip|Q-tip == Wattestäbchen | Cotton bud ; Ohrenstäbchen ~ Cotton swab ; Ohrstäbchen ~ Cotton buds
+Post-it|Post-it == Haftnotiz | Sticky note ; Klebezettel ~ Sticky notes ; Notizzettel ~ Note ; Haftnotizzettel
+Tipp-Ex|Tipp-Ex or Wite-Out == Korrekturflüssigkeit | Correction fluid ; Korrekturlack ; Korrekturband ~ Correction tape ; Tippex ~ Whiteout ; Korrekturstift
+Inbus|Allen key == Sechskantschlüssel | Hex key ; Innensechskant ~ Hexagon key ; Innensechskantschlüssel ~ Hex wrench ; Sechskant ; Schraubenschlüssel
+Aspirin|Aspirin == Schmerzmittel | Painkiller ; Schmerztablette ~ Pain reliever ; Acetylsalicylsäure ~ Acetylsalicylic acid ; Kopfschmerztablette ~ Headache tablet ; ASS
+
+C brand-kind | Auto, Uhr, Mode oder Bier?|Car, watch, fashion or beer?|¿Coche, reloj, moda o cerveza?|Voiture, montre, mode ou bière ?|Auto, orologio, moda o birra?|Carro, relógio, moda ou cerveja?
+ch: a | Auto|Car|Coche|Voiture|Auto|Carro
+ch: u | Uhr|Watch|Reloj|Montre|Orologio|Relógio
+ch: m | Mode|Fashion|Moda|Mode|Moda|Moda
+ch: b | Bier|Beer|Cerveza|Bière|Birra|Cerveja
+Omega == u
+Moretti == b
+Prada == m
+Polestar == a
+Patek Philippe == u
+Stella Artois == b
+Balenciaga == m
+Lancia == a
+Seiko == u
+Asahi == b
+Subaru == a
+
+C brand-colours e | Welche Farbe hat das Logo vor allem?|What is the main colour of the logo?|¿De qué color es sobre todo el logo?|De quelle couleur est surtout le logo ?|Di che colore è soprattutto il logo?|Qual é a cor principal do logo?
+ch: r | Rot|Red|Rojo|Rouge|Rosso|Vermelho
+ch: b | Blau|Blue|Azul|Bleu|Blu|Azul
+ch: g | Grün|Green|Verde|Vert|Verde|Verde
+ch: l | Lila|Purple|Morado|Violet|Viola|Roxo
+Coca-Cola == r
+Spotify == g
+Facebook == b
+Milka == l
+Netflix == r
+WhatsApp == g
+Twitch == l
+Starbucks == g
+YouTube == r
+PayPal == b
+Nivea == b
+
+T ship-clue | Welches Schiff ist gemeint?|Which ship is it?|¿Qué barco es?|De quel navire s’agit-il ?|Di quale nave si tratta?|Que navio é?
+Sank 1912 nach einem Eisberg|Sank in 1912 after hitting an iceberg|Se hundió en 1912 tras chocar con un iceberg|Coula en 1912 après avoir heurté un iceberg|Affondò nel 1912 dopo un iceberg|Afundou em 1912 após bater num iceberg == !Titanic
+Kenterte 2012 vor der Insel Giglio|Capsized in 2012 off the island of Giglio|Volcó en 2012 frente a la isla de Giglio|Chavira en 2012 au large du Giglio|Si ribaltò nel 2012 davanti al Giglio|Virou em 2012 perto da ilha de Giglio == !Costa Concordia
+Blockierte 2021 den Suezkanal|Blocked the Suez Canal in 2021|Bloqueó el canal de Suez en 2021|Bloqua le canal de Suez en 2021|Bloccò il canale di Suez nel 2021|Bloqueou o canal de Suez em 2021 == !Ever Given ; Evergreen
+Deutsches Schlachtschiff, 1941 versenkt|German battleship sunk in 1941|Acorazado alemán hundido en 1941|Cuirassé allemand coulé en 1941|Corazzata tedesca affondata nel 1941|Couraçado alemão afundado em 1941 == !Bismarck
+Mit Tieren aller Art, vor der Sintflut|Carried two of every animal before the flood|Llevó una pareja de cada animal antes del diluvio|Emporta un couple de chaque animal avant le Déluge|Portò una coppia di ogni animale nel diluvio|Levou um casal de cada animal no dilúvio == Arche Noah|Noah’s Ark|Arca de Noé|Arche de Noé|Arca di Noè|Arca de Noé ; Arche ~ The Ark ; es:El arca de Noé ; it:L’arca di Noè ; pt:A Arca de Noé
+Sank 1628 in Stockholm auf der Jungfernfahrt|Sank in Stockholm on her maiden voyage in 1628|Se hundió en su primer viaje en Estocolmo, 1628|Coula à Stockholm dès son premier voyage, 1628|Affondò a Stoccolma al primo viaggio, 1628|Afundou em Estocolmo na viagem inaugural, 1628 == !Vasa ; Wasa
+Meuterei gegen Kapitän Bligh, 1789|Mutiny against Captain Bligh, 1789|Motín contra el capitán Bligh, 1789|Mutinerie contre le capitaine Bligh, 1789|Ammutinamento contro il capitano Bligh, 1789|Motim contra o capitão Bligh, 1789 == !Bounty ; HMS Bounty
+Santa María, Pinta und …|Santa María, Pinta and …|Santa María, Pinta y …|Santa María, Pinta et …|Santa María, Pinta e …|Santa María, Pinta e … == !Niña
+Shackletons Schiff, vom Eis zerdrückt|Shackleton’s ship, crushed by ice|Barco de Shackleton, aplastado por el hielo|Navire de Shackleton, broyé par les glaces|Nave di Shackleton, stritolata dal ghiaccio|Navio de Shackleton, esmagado pelo gelo == !Endurance
+Greenpeace-Schiff, 1985 in Neuseeland gesprengt|Greenpeace ship blown up in New Zealand in 1985|Barco de Greenpeace volado en Nueva Zelanda, 1985|Bateau de Greenpeace saboté en 1985|Nave di Greenpeace fatta saltare nel 1985|Navio do Greenpeace explodido em 1985 == !Rainbow Warrior
+Geisterschiff, 1872 ohne Mannschaft gefunden|Ghost ship found without a crew in 1872|Barco fantasma hallado sin tripulación en 1872|Vaisseau fantôme trouvé sans équipage en 1872|Nave fantasma trovata senza equipaggio nel 1872|Navio fantasma achado sem tripulação em 1872 == !Mary Celeste ; Marie Celeste
+
+R top-speeds | Ordne nach Höchst- oder Rekordgeschwindigkeit.|Order by top speed.|Ordena por velocidad máxima.|Classe par vitesse maximale.|Ordina per velocità massima.|Ordene pela velocidade máxima.|@slow
+E-Scooter (Deutschland, erlaubt)|E-scooter (legal limit in Germany)|Patinete eléctrico (límite en Alemania)|Trottinette électrique (limite en Allemagne)|Monopattino elettrico (limite in Germania)|Patinete elétrico (limite na Alemanha) # 20 km/h
+Titanic # 43 km/h
+Zeppelin „Hindenburg“|Airship Hindenburg|Dirigible Hindenburg|Dirigeable Hindenburg|Dirigibile Hindenburg|Dirigível Hindenburg # ca. 135 km/h|c. 135 km/h|unos 135 km/h|env. 135 km/h|circa 135 km/h|cerca de 135 km/h
+ICE 3 (Fahrplan)|ICE 3 train (in service)|Tren ICE 3 (en servicio)|Train ICE 3 (en service)|Treno ICE 3 (in servizio)|Trem ICE 3 (em serviço) # 300 km/h
+Transrapid Shanghai|Shanghai maglev train|Tren maglev de Shanghái|Train à sustentation de Shanghai|Treno maglev di Shanghai|Trem maglev de Xangai # 431 km/h
+Bugatti Chiron (Rekord)|Bugatti Chiron (record)|Bugatti Chiron (récord)|Bugatti Chiron (record)|Bugatti Chiron (record)|Bugatti Chiron (recorde) # 490 km/h
+Airbus A320 im Reiseflug|Airbus A320 cruising|Airbus A320 en crucero|Airbus A320 en croisière|Airbus A320 in crociera|Airbus A320 em cruzeiro # ca. 830 km/h|c. 830 km/h|unos 830 km/h|env. 830 km/h|circa 830 km/h|cerca de 830 km/h
+ThrustSSC (schnellstes Auto)|ThrustSSC (fastest car)|ThrustSSC (coche más rápido)|ThrustSSC (voiture la plus rapide)|ThrustSSC (auto più veloce)|ThrustSSC (carro mais rápido) # 1.228 km/h|1,228 km/h|1228 km/h|1 228 km/h|1.228 km/h|1.228 km/h
+Concorde # ca. 2.180 km/h|c. 2,180 km/h|unos 2180 km/h|env. 2 180 km/h|circa 2.180 km/h|cerca de 2.180 km/h
+Lockheed SR-71 „Blackbird“|Lockheed SR-71 Blackbird|Lockheed SR-71 Blackbird|Lockheed SR-71 Blackbird|Lockheed SR-71 Blackbird|Lockheed SR-71 Blackbird # ca. 3.530 km/h|c. 3,530 km/h|unos 3530 km/h|env. 3 530 km/h|circa 3.530 km/h|cerca de 3.530 km/h
+ISS # ca. 28.000 km/h|c. 28,000 km/h|unos 28 000 km/h|env. 28 000 km/h|circa 28.000 km/h|cerca de 28.000 km/h
+
+R transport-first | Ordne nach dem ersten Mal.|Order by when it first happened.|Ordena por cuándo ocurrió por primera vez.|Classe par date de la première fois.|Ordina per data della prima volta.|Ordene pela data da primeira vez.|@early
+Flug im Heißluftballon mit Menschen|Hot-air balloon flight with people|Vuelo en globo con personas|Vol en montgolfière avec passagers|Volo in mongolfiera con persone|Voo de balão com pessoas # 1783
+Öffentliche Dampfeisenbahn für Personen|Public steam railway for passengers|Tren de vapor público de pasajeros|Train à vapeur public pour voyageurs|Treno a vapore pubblico per passeggeri|Trem público a vapor para passageiros # 1825
+U-Bahn in London|London Underground|Metro de Londres|Métro de Londres|Metropolitana di Londra|Metrô de Londres # 1863
+Auto von Carl Benz|Carl Benz’s car|Coche de Carl Benz|Voiture de Carl Benz|Auto di Carl Benz|Carro de Carl Benz # 1886
+Motorflug der Brüder Wright|Wright brothers’ powered flight|Vuelo a motor de los hermanos Wright|Vol motorisé des frères Wright|Volo a motore dei fratelli Wright|Voo motorizado dos irmãos Wright # 1903
+Alleinflug über den Atlantik (Lindbergh)|Solo flight across the Atlantic (Lindbergh)|Vuelo en solitario sobre el Atlántico (Lindbergh)|Traversée de l’Atlantique en solo (Lindbergh)|Volo in solitaria sull’Atlantico (Lindbergh)|Voo solo sobre o Atlântico (Lindbergh) # 1927
+Dreipunktgurt im Serienauto|Three-point seat belt in a production car|Cinturón de tres puntos de serie|Ceinture à trois points de série|Cintura a tre punti di serie|Cinto de três pontos de série # 1959
+Shinkansen in Japan|Shinkansen in Japan|Shinkansen en Japón|Shinkansen au Japon|Shinkansen in Giappone|Shinkansen no Japão # 1964
+Linienflug der Concorde|Concorde passenger service|Vuelo regular del Concorde|Vol commercial du Concorde|Volo di linea del Concorde|Voo comercial do Concorde # 1976
+Eurotunnel unter dem Ärmelkanal|Channel Tunnel|Eurotúnel bajo el canal de la Mancha|Tunnel sous la Manche|Tunnel sotto la Manica|Túnel sob o canal da Mancha # 1994
+Tesla Model S # 2012
+
+R company-ages h | Ordne nach dem Gründungsjahr.|Order by founding year.|Ordena por año de fundación.|Classe par année de fondation.|Ordina per anno di fondazione.|Ordene pelo ano de fundação.|@early
+Beretta # 1526
+Faber-Castell # 1761
+Siemens # 1847
+Levi’s # 1853
+Heineken # 1864
+Nestlé # 1866
+Ford # 1903
+Boeing # 1916
+Disney # 1923
+Honda # 1948
+Nike # 1964
+
+N traffic-numbers | Unterwegs: Wie viele?|On the road: how many?|En ruta: ¿cuántos?|En route : combien ?|In viaggio: quanti?|Na estrada: quantos?
+Tempolimit innerorts in Deutschland (km/h)|Speed limit in German towns (km/h)|Límite en ciudad en Alemania (km/h)|Limite en ville en Allemagne (km/h)|Limite in città in Germania (km/h)|Limite em cidades na Alemanha (km/h) == 50
+Höchsttempo auf Österreichs Autobahnen (km/h)|Speed limit on Austrian motorways (km/h)|Límite en autopistas austriacas (km/h)|Limite sur autoroute en Autriche (km/h)|Limite in autostrada in Austria (km/h)|Limite nas autoestradas da Áustria (km/h) == 130
+Autobahn-Tempolimit in der Schweiz (km/h)|Motorway speed limit in Switzerland (km/h)|Límite en autopistas suizas (km/h)|Limite sur autoroute en Suisse (km/h)|Limite in autostrada in Svizzera (km/h)|Limite nas autoestradas da Suíça (km/h) == 120
+Notruf in ganz Europa|Emergency number across Europe|Número de emergencias en toda Europa|Numéro d’urgence dans toute l’Europe|Numero d’emergenza in tutta Europa|Número de emergência em toda a Europa == 112
+Triebwerke einer Boeing 747|Engines on a Boeing 747|Motores de un Boeing 747|Réacteurs d’un Boeing 747|Motori di un Boeing 747|Motores de um Boeing 747 == 4
+Sitzreihe, die in vielen Flugzeugen fehlt|Row number missing on many planes|Fila que falta en muchos aviones|Rangée absente de nombreux avions|Fila che manca su molti aerei|Fileira que falta em muitos aviões == 13
+Mindestalter fürs Alleinfahren (meist in der EU)|Minimum age to drive alone in most EU countries|Edad mínima para conducir solo en casi toda la UE|Âge minimal pour conduire seul (UE, en général)|Età minima per guidare da soli (quasi tutta l’UE)|Idade mínima para dirigir sozinho (quase toda a UE) == 18
+Jahr, in dem die Titanic sank|Year the Titanic sank|Año en que se hundió el Titanic|Année du naufrage du Titanic|Anno in cui affondò il Titanic|Ano em que o Titanic afundou == 1912
+Schornsteine der Titanic|Funnels on the Titanic|Chimeneas del Titanic|Cheminées du Titanic|Fumaioli del Titanic|Chaminés do Titanic == 4
+Meter einer Seemeile|Metres in a nautical mile|Metros de una milla náutica|Mètres dans un mille marin|Metri di un miglio nautico|Metros numa milha náutica == 1852
+Sterne auf der Euro-NCAP-Bestnote|Stars for a top crash-test score|Estrellas de la mejor nota de choque|Étoiles de la meilleure note de crash-test|Stelle del massimo nei crash test|Estrelas da nota máxima no teste de colisão == 5
+
+T ship-terms | An Bord: Was ist gemeint?|On board: what is it?|A bordo: ¿qué es?|À bord : de quoi s’agit-il ?|A bordo: che cos’è?|A bordo: o que é?
+Vorderster Teil des Schiffs|Front end of a ship|Parte delantera del barco|Partie avant du navire|Parte anteriore della nave|Parte da frente do navio == Bug|Bow|Proa|Proue|Prua|Proa ; ~ Prow ; fr:Avant ; it:Prora ; fr:L’avant
+Hinterster Teil des Schiffs|Back end of a ship|Parte trasera del barco|Partie arrière du navire|Parte posteriore della nave|Parte de trás do navio == Heck|Stern|Popa|Poupe|Poppa|Popa ; Achtern ~ Aft ; fr:Arrière ; fr:L’arrière
+Links, in Fahrtrichtung gesehen|Left, facing forward|Izquierda, mirando hacia delante|Gauche, en regardant vers l’avant|Sinistra, guardando avanti|Esquerda, olhando para a frente == Backbord|Port|Babor|Bâbord|Babordo|Bombordo ; ~ Larboard ; ~ Port side
+Rechts, in Fahrtrichtung gesehen|Right, facing forward|Derecha, mirando hacia delante|Droite, en regardant vers l’avant|Destra, guardando avanti|Direita, olhando para a frente == Steuerbord|Starboard|Estribor|Tribord|Tribordo|Estibordo ; it:Dritta ; pt:Boreste
+Schweres Eisen, das das Schiff am Grund festhält|Heavy iron that holds the ship in place|Hierro pesado que sujeta el barco al fondo|Lourd fer qui retient le navire au fond|Ferro pesante che tiene ferma la nave|Ferro pesado que prende o navio ao fundo == Anker|Anchor|Ancla|Ancre|Ancora|Âncora
+Senkrechter Pfahl, an dem die Segel hängen|Upright pole that carries the sails|Palo vertical que sostiene las velas|Poteau vertical qui porte les voiles|Palo verticale che regge le vele|Poste vertical que sustenta as velas == Mast|Mast|Mástil|Mât|Albero|Mastro ; es:Palo ; Mastbaum ; it:Albero maestro
+Schlafraum mit Bullauge|Bedroom with a porthole|Dormitorio con ojo de buey|Chambre avec hublot|Camera con oblò|Quarto com escotilha == Kabine|Cabin|Camarote|Cabine|Cabina|Cabine ; Kajüte ~ Stateroom ; Koje ~ Berth ; fr:Couchette ; pt:Camarote ; es:Cabina
+Schwarze Fahne mit Totenkopf|Black flag with a skull|Bandera negra con calavera|Drapeau noir à tête de mort|Bandiera nera con il teschio|Bandeira preta com caveira == Jolly Roger|Jolly Roger|Bandera pirata|Pavillon noir|Jolly Roger|Bandeira pirata ; Piratenflagge ~ Pirate flag ; Totenkopfflagge ~ Skull and crossbones ; es:Jolly Roger ; fr:Jolly Roger ; fr:Drapeau pirate ; it:Bandiera pirata ; it:Bandiera dei pirati ; pt:Jolly Roger ; Piratenfahne
+Maß für das Tempo auf See|Unit of speed at sea|Unidad de velocidad en el mar|Unité de vitesse en mer|Unità di velocità in mare|Unidade de velocidade no mar == Knoten|Knot|Nudo|Nœud|Nodo|Nó ; ~ Knots ; es:Nudos ; fr:Nœuds ; it:Nodi ; pt:Nós
+Rund, orange, wird Ertrinkenden zugeworfen|Round, orange, thrown to a drowning person|Redondo, naranja, se lanza a quien se ahoga|Ronde, orange, lancée à qui se noie|Rotondo, arancione, si lancia a chi annega|Redondo, laranja, lançado a quem se afoga == Rettungsring|Lifebuoy|Salvavidas|Bouée de sauvetage|Salvagente|Boia salva-vidas ; ~ Life ring ; ~ Lifebelt ; ~ Life preserver ; Schwimmreifen ; es:Aro salvavidas ; es:Flotador ; fr:Bouée ; it:Ciambella di salvataggio ; pt:Boia ; pt:Salva-vidas ; ~ Life buoy
+Notruf mit drei kurzen, drei langen, drei kurzen|Emergency signal: three short, three long, three short|Señal de auxilio: tres cortas, tres largas, tres cortas|Signal de détresse : trois courts, trois longs, trois courts|Segnale di aiuto: tre brevi, tre lunghi, tre brevi|Sinal de socorro: três curtos, três longos, três curtos == !SOS ; S.O.S.
