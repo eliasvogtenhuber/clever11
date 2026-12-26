@@ -310,7 +310,7 @@ Hürden auf 110 Metern|Hurdles in the 110 metres hurdles|Vallas en los 110 metro
 Ringe im Olympia-Logo|Rings in the Olympic logo|Aros del logo olímpico|Anneaux du logo olympique|Anelli del logo olimpico|Anéis do logo olímpico == 5
 Punkte für einen Korb von weit draußen|Points for a long-range basket|Puntos de una canasta lejana|Points d’un panier de loin|Punti di un canestro da lontano|Pontos de uma cesta de longe == 3
 
-C sport-surface | Worauf findet die Sportart statt?|What does the sport take place on?|¿Sobre qué se practica el deporte?|Sur quoi pratique-t-on ce sport ?|Su che cosa si pratica lo sport?|Sobre o que se pratica o esporte?
+C sport-surface | Eis, Schnee, Wasser oder Matte: Worauf findet die Sportart statt?|Ice, snow, water or mat: what does the sport take place on?|Hielo, nieve, agua o tatami: ¿sobre qué se practica el deporte?|Glace, neige, eau ou tapis : sur quoi pratique-t-on ce sport ?|Ghiaccio, neve, acqua o tappeto: su che cosa si pratica lo sport?|Gelo, neve, água ou tatame: sobre o que se pratica o esporte?
 ch: i | Eis|Ice|Hielo|Glace|Ghiaccio|Gelo
 ch: s | Schnee|Snow|Nieve|Neige|Neve|Neve
 ch: w | Wasser|Water|Agua|Eau|Acqua|Água

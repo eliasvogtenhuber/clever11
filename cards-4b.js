@@ -234,7 +234,7 @@ Kilokalorien in einem Gramm Zucker ~ Calories (kcal) in a gram of sugar == 4
 Halswirbel des Menschen ~ Vertebrae in the human neck == 7
 Obst- und Gemüseportionen am Tag laut bekannter Regel ~ Portions of fruit and veg a day, as the slogan says == 5
 
-C m-body-region | Zu welcher Körperregion gehört es? | Which part of the body is it in?
+C m-body-region | Kopf, Rumpf, Arm oder Bein: Wo sitzt dieser Körperteil? | Head, torso, arm or leg: where is this body part?
 ch: k | Kopf | Head | Schädel;Gesicht
 ch: r | Rumpf | Torso | Oberkörper;Körpermitte
 ch: a | Arm und Hand | Arm and hand | Arm;Hand
@@ -537,7 +537,7 @@ Nobelpreisträger aus „A Beautiful Mind“ ~ Nobel winner in “A Beautiful Mi
 Dreieck aus Zahlen und eine frühe Rechenmaschine ~ A number triangle and an early calculator == Blaise Pascal; Pascal
 Großer Satz von 1637, erst 1994 bewiesen ~ His last theorem of 1637 was proved only in 1994 == Pierre de Fermat; Fermat
 
-C m-bigger-unit | Welche Größe misst man damit? | What is measured with this unit?
+C m-bigger-unit | Länge, Gewicht, Fläche oder Volumen: Was misst man damit? | Length, weight, area or volume: what is measured with it?
 ch: l | Länge | Length | Strecke;Distance
 ch: g | Gewicht | Weight | Masse;Mass
 ch: f | Fläche | Area
@@ -1277,22 +1277,18 @@ Taubblind, wurde Schriftstellerin ~ Deafblind, became a writer == Helen Keller; 
 Gründete die Pfadfinder ~ Founded the Scouts == Robert Baden-Powell; Baden-Powell
 Verriet die Überwachung durch die NSA und floh nach Moskau ~ Revealed NSA surveillance and fled to Moscow == Edward Snowden; Snowden
 
-C m-known-for | Wofür ist die Person vor allem berühmt? | What is the person most famous for?
-ch: m | Musik | Music
-ch: s | Sport | Sport
-ch: f | Film | Film | Kino;Schauspiel;Acting;Movies
-ch: l | Bücher | Books | Literatur;Literature
-Rihanna == m
-Roger Federer == s
-Stephen King == l
-Meryl Streep == f
-Lionel Messi == s
-Ed Sheeran == m
-Leonardo DiCaprio == f
-J. K. Rowling == l
-Serena Williams == s
-Agatha Christie == l
-Freddie Mercury == m
+T m-known-for | Musik, Sport, Film oder Bücher: Wofür ist die Person berühmt? | Music, sport, film or books: what is the person famous for?
+Rihanna == Musik ~ Music; Singen ~; ~ Singing; Songs; Popmusik ~; ~ Pop music; Pop; Lieder ~; Gesang ~
+Roger Federer == Sport; ~ Sports; Tennis; Tennisspielen ~; ~ Playing tennis
+Stephen King == Bücher ~ Books; Literatur ~; ~ Literature; Schreiben ~; ~ Writing; Romane ~; ~ Novels; Horror; Horrorromane ~; ~ Horror novels; Horrorbücher ~; ~ Horror books
+Meryl Streep == Film; Filme ~; ~ Films; Kino ~; ~ Movies; Schauspiel ~; ~ Acting; Schauspielerei ~; Hollywood
+Lionel Messi == Sport; ~ Sports; Fußball ~; ~ Football; ~ Soccer
+Ed Sheeran == Musik ~ Music; Singen ~; ~ Singing; Songs; Popmusik ~; ~ Pop music; Pop; Lieder ~; Gesang ~
+Leonardo DiCaprio == Film; Filme ~; ~ Films; Kino ~; ~ Movies; Schauspiel ~; ~ Acting; Schauspielerei ~; Hollywood
+J. K. Rowling == Bücher ~ Books; Literatur ~; ~ Literature; Schreiben ~; ~ Writing; Romane ~; ~ Novels; Harry Potter
+Serena Williams == Sport; ~ Sports; Tennis; Tennisspielen ~; ~ Playing tennis
+Agatha Christie == Bücher ~ Books; Literatur ~; ~ Literature; Schreiben ~; ~ Writing; Romane ~; ~ Novels; Krimis ~; ~ Crime novels; Kriminalromane ~; ~ Detective stories
+Freddie Mercury == Musik ~ Music; Singen ~; ~ Singing; Songs; Popmusik ~; ~ Pop music; Pop; Lieder ~; Gesang ~; Queen; Rock; Rockmusik ~; ~ Rock music
 
 T m-first-names-1 | Welchen Vornamen haben alle drei? | Which first name do all three share?
 Jackson, Jordan, Schumacher == Michael
@@ -1987,7 +1983,7 @@ Lila Wolken == Marteria; Yasha; Miss Platnum
 Schrei nach Liebe == Die Ärzte; Ärzte
 Applaus, Applaus == Sportfreunde Stiller; Sportis
 
-C m-tempo-terms | Musikbegriffe: Was regelt das Wort? | Musical terms: what does the word tell you?
+C m-tempo-terms | Tempo, Lautstärke oder Spielweise: Was regelt der Musikbegriff? | Tempo, volume or way of playing: what does the musical term set?
 ch: t | Tempo | Tempo | Geschwindigkeit;Speed
 ch: l | Lautstärke | Volume | Dynamik;Dynamics
 ch: s | Spielweise | Way of playing | Artikulation;Technik
@@ -2198,22 +2194,18 @@ Meiste Muttersprachler der Welt ~ Most native speakers in the world == Chinesisc
 Vierte Landessprache der Schweiz ~ The fourth national language of Switzerland == Rätoromanisch ~ Romansh; Romanisch; Bündnerromanisch ~; ~ Romansch
 Keltisch, mit Orten wie Llanfairpwll ~ Celtic, with place names like Llanfairpwll == Walisisch ~ Welsh; Kymrisch; Englisch ~; ~ English
 
-C m-language-family | Zu welcher Gruppe gehört die Sprache? | Which group does the language belong to?
-ch: g | Germanisch | Germanic
-ch: r | Romanisch | Romance | es:Romance;it:Neolatina
-ch: s | Slawisch | Slavic
-ch: o | keine davon | none of these | Andere;Other;keine
-Norwegisch ~ Norwegian == g
-Rumänisch ~ Romanian == r
-Bulgarisch ~ Bulgarian == s
-Ungarisch ~ Hungarian == o ## finno-ugrisch ~ Finno-Ugric
-Katalanisch ~ Catalan == r
-Niederländisch ~ Dutch == g
-Finnisch ~ Finnish == o ## finno-ugrisch ~ Finno-Ugric
-Slowenisch ~ Slovenian == s
-Albanisch ~ Albanian == o ## eigener Zweig ~ its own branch
-Griechisch ~ Greek == o ## eigener Zweig ~ its own branch
-Afrikaans == g
+T m-language-family | Zu welcher Sprachgruppe gehört die Sprache (z. B. Baltisch)? | Which language group does it belong to (e.g. Baltic)?
+Norwegisch ~ Norwegian == Germanisch ~ Germanic; Nordgermanisch ~; ~ North Germanic; Skandinavisch ~; ~ Scandinavian; Nordisch ~; ~ Nordic
+Rumänisch ~ Romanian == Romanisch ~ Romance
+Bulgarisch ~ Bulgarian == Slawisch ~ Slavic; Südslawisch ~; ~ South Slavic; ~ Slavonic
+Ungarisch ~ Hungarian == Finno-ugrisch ~ Finno-Ugric; Uralisch ~; ~ Uralic; Ugrisch ~; ~ Ugric
+Katalanisch ~ Catalan == Romanisch ~ Romance
+Niederländisch ~ Dutch == Germanisch ~ Germanic; Westgermanisch ~; ~ West Germanic
+Finnisch ~ Finnish == Finno-ugrisch ~ Finno-Ugric; Uralisch ~; ~ Uralic; Ugrisch ~; ~ Ugric; Ostseefinnisch ~; ~ Finnic
+Slowenisch ~ Slovenian == Slawisch ~ Slavic; Südslawisch ~; ~ South Slavic; ~ Slavonic
+Arabisch ~ Arabic == Semitisch ~ Semitic; Afroasiatisch ~; ~ Afro-Asiatic
+Irisch ~ Irish == Keltisch ~ Celtic; Gälisch ~; ~ Gaelic; Inselkeltisch ~
+Afrikaans == Germanisch ~ Germanic; Westgermanisch ~; ~ West Germanic
 
 F m-invented-languages | Ist es eine erfundene Sprache? | Is it an invented language?
 Klingonisch ~ Klingon == + ## Star Trek

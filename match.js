@@ -49,6 +49,37 @@
   }
   const allowed = len => (len <= 3 ? 0 : len <= 5 ? 1 : 2);
 
+  /* Words that mean the same, mostly Austrian, Swiss and German ones: "Schreibtischsessel" counts where "Schreibtischstuhl" is an answer.
+   * PARTS also inside a longer word, WHOLE only as a word of its own; the first one of a row stands for all. */
+  const PARTS = ['stuhl sessel', 'schrank kasten', 'tüte sackerl beutel', 'kissen polster', 'tasse häferl haferl', 'eimer kübel', 'treppe stiege', 'brötchen semmel weckerl', 'aprikose marille', 'kartoffel erdäpfel erdapfel', 'tomate paradeiser', 'blumenkohl karfiol', 'sahne obers',
+    'johannisbeere ribisel', 'hackfleisch faschiertes', 'pflaume zwetschke zwetschge', 'mücke gelse', 'schornstein rauchfang kamin', 'bettlaken leintuch', 'aufkleber pickerl', 'aufzug fahrstuhl', 'gehsteig bürgersteig gehweg trottoir', 'metzger fleischhauer fleischer schlachter', 'tischler schreiner', 'klempner installateur',
+    'schnuller nuckel nuggi luller', 'streichholz zündholz', 'hähnchen hendl hühnchen', 'frikadelle fleischlaibchen fleischlaberl bulette fleischpflanzerl', 'karotte möhre rüebli', 'aubergine melanzani', 'rosenkohl kohlsprosse sprossenkohl', 'rotkohl blaukraut rotkraut blaukohl', 'weißkohl weißkraut', 'puderzucker staubzucker', 'ohrfeige watsche',
+    'schnürsenkel schuhband', 'lutscher schlecker', 'nachttisch nachtkästchen nachtkastl', 'krankenwagen rettungswagen', 'torwart tormann torhüter', 'feldsalat vogerlsalat'];
+  const WHOLE = ['januar jänner', 'februar feber', 'quark topfen', 'meerrettich kren', 'hefe germ', 'mais kukuruz', 'hausschuhe patschen', 'pilze schwammerl', 'pilz schwammerl', 'aufzug lift', 'fahrrad velo', 'handy natel mobiltelefon', 'abitur matura', 'sofa couch', 'bonbon zuckerl', 'bohnen fisolen', 'grüne=bohnen fisolen', 'müll mist', 'mülleimer mistkübel', 'hocker stockerl', 'schubkarre scheibtruhe', 'harke rechen',
+    'elevator lift', 'eggplant aubergine', 'zucchini courgette', 'truck lorry', 'cookie biscuit', 'cookies biscuits', 'flashlight torch', 'diaper nappy', 'sidewalk pavement', 'trash garbage rubbish', 'autumn fall', 'corn maize', 'cilantro coriander', 'faucet tap', 'wrench spanner', 'trousers pants', 'stroller pram pushchair buggy', 'airplane aeroplane plane aircraft', 'bicycle bike', 'motorcycle motorbike', 'ladybug ladybird',
+    'coche carro auto', 'ordenador computadora computador', 'patata papa', 'patatas papas', 'móvil celular', 'zumo jugo', 'melocotón durazno', 'maíz elote choclo', 'gafas lentes anteojos', 'nevera frigorífico heladera refrigerador', 'cacahuete maní cacahuate', 'judías frijoles alubias porotos', 'fresa frutilla', 'plátano banana', 'aguacate palta', 'bolígrafo lapicera birome', 'cerilla fósforo',
+    'ônibus autocarro', 'celular telemóvel', 'trem comboio', 'geladeira frigorífico', 'abacaxi ananás', 'sorvete gelado', 'xícara chávena', 'goleiro guarda-redes', 'cocomero anguria', 'cellulare telefonino', 'voiture auto', 'vélo bicyclette', 'courriel e-mail email', 'myrtille bleuet'];
+  const ROWS = [...PARTS.map(r => [r, false]), ...WHOLE.map(r => [r, true])].map(([r, whole]) => ({ whole, w: r.split(' ').map(x => x.replace('=', ' ')) })), sisters = new Map();
+  /* the answer once more with every other word of a row in place of its own: "Schreibtischstuhl" → "Schreibtischsessel" */
+  function sistersOf(answer) {
+    let r = sisters.get(answer); if (r) return r;
+    const s = String(answer).toLowerCase().replace(/^(der|die|das|the) /, ''), own = new Set(forms(answer)); r = new Set();
+    for (const { whole, w } of ROWS) { const x = w.filter(y => (whole ? s === y : s.includes(y))).sort((p, q) => q.length - p.length)[0]; if (x) for (const y of w) if (y !== x) for (const f of forms(s.replace(x, y))) if (!own.has(f)) r.add(f); }
+    sisters.set(answer, r = [...r]); return r;
+  }
+  /* another word for one of the answers, typos forgiven as usual? Not if the typed word stands on the slice itself ("Topfen" asks for "Quark") */
+  function alike(input, answers, label) {
+    const typed = forms(input), out = [].concat(label || []).flatMap(l => [...String(l).split(/[^\p{L}\p{N}]+/u), l]).flatMap(forms);
+    for (const f of typed) {
+      if (f.length < 3 || out.includes(f)) return false;
+      for (const a of answers) for (const x of sistersOf(a)) {
+        const d = Math.abs(x.length - f.length) > 2 ? 9 : dist(x, f);
+        if (!d || d <= Math.min(allowed(x.length), x.length > 9 ? 2 : 1) && x.length > 6 && !dict.includes(f)) return true;
+      }
+    }
+    return false;
+  }
+
   let dict = [];
   function setDictionary(words) {
     const s = new Set();
@@ -56,8 +87,12 @@
     dict = [...s];
   }
 
-  /* returns {ok, exact, near} */
-  function check(input, answers) {
+  /* returns {ok, exact, near}; label = the text on the slice */
+  function check(input, answers, label) {
+    const r = spelled(input, answers);
+    return !r.ok && alike(input, answers, label) ? { ok: true, exact: true } : r;
+  }
+  function spelled(input, answers) {
     const inF = forms(input).filter(Boolean);
     if (!inF.length) return { ok: false };
     const good = new Set();
@@ -143,6 +178,7 @@
     const all = one(input);
     if (all.ok || all.near) return all;
     if (!card.x && lists(card, i).good.has(glued(input))) return { ok: true, exact: false };
+    if (!card.x && alike(input, flat(card.o[i][1]), card.o[i][0])) return { ok: true, exact: true };
     const seg = String(input).split(',');
     if (seg.length === 2 && one(seg[0]).exact && ![...variants(seg[1], card)].some(v => lists(card, i).other.has(v))) return { ok: true, exact: false }; // "New Orleans, Louisiana"
     const bare = String(input).replace(/\([^)]*\)/g, ' ');
@@ -163,5 +199,5 @@
     return parseInt(m, 10);
   }
 
-  root.C11Match = { norm, forms, dist, check, setDictionary, allowed, checkDaily, number, forget: card => known.delete(card) };
+  root.C11Match = { norm, forms, dist, check, alike, sistersOf, setDictionary, allowed, checkDaily, number, forget: card => known.delete(card) };
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -275,10 +275,10 @@ Brunost (brauner Käse)|Brunost (brown cheese)|Brunost (queso marrón)|Brunost (
 Oaxaca-Käse (zieht Fäden)|Oaxaca cheese (stringy)|Queso Oaxaca (en hebras)|Fromage d’Oaxaca (en filaments)|Formaggio di Oaxaca (a fili)|Queijo Oaxaca (em fios) == Mexico
 !Danablu == Denmark
 
-C food-groups e | Was ist es im Supermarkt?|What is it at the supermarket?|¿Qué es en el supermercado?|Qu’est-ce que c’est, au supermarché ?|Che cos’è, al supermercato?|O que é, no supermercado?
+C food-groups e | Obst, Gemüse, Getreide oder Gewürz?|Fruit, vegetable, grain or spice?|¿Fruta, verdura, cereal o especia?|Fruit, légume, céréale ou épice ?|Frutta, verdura, cereale o spezia?|Fruta, verdura, cereal ou tempero?
 ch: o | Obst|Fruit|Fruta|Fruit|Frutta|Fruta
 ch: g | Gemüse|Vegetable|Verdura|Légume|Verdura|Verdura
-ch: k | Getreide|Cereal grain|Cereal|Céréale|Cereale|Cereal
+ch: k | Getreide|Grain|Cereal|Céréale|Cereale|Cereal ; Korn ; Cereal ; Cereal grain
 ch: w | Gewürz|Spice|Especia|Épice|Spezia|Tempero
 Hirse|Millet|Mijo|Millet|Miglio|Painço == k
 Zimt|Cinnamon|Canela|Cannelle|Cannella|Canela == w

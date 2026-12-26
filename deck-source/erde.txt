@@ -290,8 +290,8 @@ Karakorum|Karakoram|Karakórum|Karakoram|Karakorum|Caracórum == as
 Sierra Nevada mit dem Yosemite|Sierra Nevada with Yosemite|Sierra Nevada con Yosemite|Sierra Nevada avec Yosemite|Sierra Nevada con Yosemite|Sierra Nevada com Yosemite == na
 Apennin|Apennines|Apeninos|Apennins|Appennini|Apeninos == eu
 
-C rocks h | Zu welcher Gesteinsart gehört es?|Which type of rock is it?|¿Qué tipo de roca es?|De quel type de roche s’agit-il ?|Di che tipo di roccia si tratta?|Que tipo de rocha é?
-ch: i | Magmatisch (aus Magma)|Igneous (from magma)|Ígnea (de magma)|Magmatique (du magma)|Magmatica (da magma)|Ígnea (de magma) ; Magmatisch ; Igneous ; Vulkanisch ; Volcanic
+C rocks h | Magma-, Sediment- oder metamorphes Gestein: Was ist es?|Igneous, sedimentary or metamorphic: which type of rock is it?|Roca ígnea, sedimentaria o metamórfica: ¿cuál es?|Roche magmatique, sédimentaire ou métamorphique : laquelle est-ce ?|Roccia magmatica, sedimentaria o metamorfica: quale è?|Rocha ígnea, sedimentar ou metamórfica: qual é?
+ch: i | Magmatisch (aus Magma)|Igneous (from magma)|Ígnea (de magma)|Magmatique (du magma)|Magmatica (da magma)|Ígnea (de magma) ; Magmatisch ; Magma ; Magmagestein ; Magmatit ; Igneous ; Vulkanisch ; Volcanic
 ch: s | Sedimentgestein|Sedimentary|Sedimentaria|Sédimentaire|Sedimentaria|Sedimentar ; Sediment ; Ablagerung
 ch: m | Metamorph (umgewandelt)|Metamorphic (transformed)|Metamórfica (transformada)|Métamorphique (transformée)|Metamorfica (trasformata)|Metamórfica (transformada) ; Metamorph ; Metamorphic
 Granit|Granite|Granito|Granite|Granito|Granito == i

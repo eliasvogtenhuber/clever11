@@ -141,22 +141,18 @@ Erhitzen gegen Keime, nach einem Chemiker|Heating to kill germs, after a chemist
 Schrift für Blinde, nach einem Franzosen|Script for the blind, after a Frenchman|Escritura para ciegos, por un francés|Écriture des aveugles, d’après un Français|Scrittura per ciechi, da un francese|Escrita para cegos, de um francês == Braille|Braille|Braille|Braille|Braille|Braille ; Brailleschrift ; Blindenschrift ; fr:Le braille
 Sprudelbad, nach italienischen Brüdern|Whirlpool bath, after Italian brothers|Bañera de burbujas, por unos hermanos italianos|Bain à bulles, d’après des frères italiens|Vasca con bolle, da fratelli italiani|Banheira de bolhas, de irmãos italianos == !Jacuzzi ; Whirlpool ~ Hot tub ; ~ Whirlpool ; es:Hidromasaje ; it:Idromassaggio ; pt:Banheira de hidromassagem ; pt:Hidromassagem
 
-C invented-when | Wann wurde es erfunden?|When was it invented?|¿Cuándo se inventó?|Quand cela a-t-il été inventé ?|Quando fu inventato?|Quando foi inventado?
-ch: a | Vor 1800|Before 1800|Antes de 1800|Avant 1800|Prima del 1800|Antes de 1800
-ch: b | 1800–1899
-ch: c | 1900–1949
-ch: d | Ab 1950|1950 or later|1950 o después|À partir de 1950|Dal 1950 in poi|A partir de 1950
-Regenschirm|Umbrella|Paraguas|Parapluie|Ombrello|Guarda-chuva == a
-Sicherheitsnadel|Safety pin|Imperdible|Épingle à nourrice|Spilla da balia|Alfinete de segurança == b
-Teebeutel|Tea bag|Bolsita de té|Sachet de thé|Bustina di tè|Saquinho de chá == c
-Post-it|Post-it|Post-it|Post-it|Post-it|Post-it == d
-Fotografie|Photography|Fotografía|Photographie|Fotografia|Fotografia == b
-Barcode auf Waren|Barcodes on products|Código de barras en productos|Code-barres sur les produits|Codice a barre sui prodotti|Código de barras nos produtos == d
-Fallschirm (erster Sprung vom Ballon)|Parachute (first jump from a balloon)|Paracaídas (primer salto desde un globo)|Parachute (premier saut depuis un ballon)|Paracadute (primo lancio da un pallone)|Paraquedas (primeiro salto de um balão) == a
-Büroklammer aus Draht|Wire paper clip|Clip de alambre|Trombone en fil de fer|Graffetta di filo metallico|Clipe de arame == b
-Kugelschreiber zum Kaufen|Ballpoint pen in the shops|Bolígrafo a la venta|Stylo à bille en vente|Penna a sfera in vendita|Caneta esferográfica à venda == c
-Bubble Wrap (Luftpolsterfolie)|Bubble wrap|Plástico de burbujas|Papier bulle|Pluriball|Plástico-bolha == d
-Klimaanlage|Air conditioning|Aire acondicionado|Climatisation|Aria condizionata|Ar-condicionado == c
+T odd-customs | Andere Länder, andere Bräuche: In welchem Land macht man das?|Curious customs: in which country do people do this?|Costumbres curiosas: ¿en qué país se hace esto?|Drôles de coutumes : dans quel pays fait-on cela ?|Usanze curiose: in quale paese si fa così?|Costumes curiosos: em que país se faz isto?
+Zwölf Trauben um Mitternacht zu Silvester|Twelve grapes at midnight on New Year’s Eve|Doce uvas a medianoche en Nochevieja|Douze grains de raisin à minuit au Nouvel An|Dodici chicchi d’uva a mezzanotte a Capodanno|Doze uvas à meia-noite no Ano-Novo == Spain
+Zu Weihnachten Hähnchen von KFC essen|Eating KFC chicken at Christmas|Comer pollo de KFC en Navidad|Manger du poulet KFC à Noël|Mangiare il pollo di KFC a Natale|Comer frango do KFC no Natal == Japan
+Zu Silvester Teller an die Türen der Freunde werfen|Throwing plates at friends’ doors on New Year’s Eve|Tirar platos a la puerta de los amigos en Nochevieja|Jeter des assiettes à la porte de ses amis au Nouvel An|Lanciare piatti alla porta degli amici a Capodanno|Atirar pratos à porta dos amigos no Ano-Novo == Denmark
+Auf Rollschuhen zur Weihnachtsmesse|Roller-skating to Christmas mass|Ir en patines a la misa de Navidad|Aller à la messe de Noël en patins à roulettes|Andare a messa a Natale sui pattini|Ir de patins à missa de Natal == Venezuela
+13 Trolle bringen im Advent die Geschenke|13 trolls bring the presents in December|13 trols traen los regalos en diciembre|13 trolls apportent les cadeaux en décembre|13 troll portano i regali a dicembre|13 trolls trazem os presentes em dezembro == Iceland
+Künstliche Spinnennetze am Weihnachtsbaum|Artificial cobwebs on the Christmas tree|Telarañas de adorno en el árbol de Navidad|De fausses toiles d’araignée sur le sapin de Noël|Ragnatele finte sull’albero di Natale|Teias de aranha de enfeite na árvore de Natal == Ukraine
+Riesige Wasserschlacht zu Neujahr im April|A huge water fight for New Year in April|Gran batalla de agua por el Año Nuevo en abril|Grande bataille d’eau pour le Nouvel An en avril|Grande battaglia d’acqua per il Capodanno di aprile|Grande batalha de água no Ano-Novo em abril == Thailand ; Laos ; Myanmar ; Kambodscha ~ Cambodia
+Mit den Toten tanzen, in frische Tücher gehüllt|Dancing with the dead, wrapped in fresh cloth|Bailar con los muertos, envueltos en telas nuevas|Danser avec les morts, enveloppés de linceuls neufs|Ballare con i morti, avvolti in teli nuovi|Dançar com os mortos, envoltos em panos novos == Madagaskar|Madagascar|Madagascar|Madagascar|Madagascar|Madagáscar
+Vor Weihnachten um die Wette Radieschen schnitzen|Radish-carving contest just before Christmas|Concurso de tallar rábanos antes de Navidad|Concours de sculpture sur radis avant Noël|Gara di intaglio dei ravanelli prima di Natale|Concurso de esculpir rabanetes antes do Natal == Mexico
+Riesige Ziege aus Stroh, die oft abgefackelt wird|A giant straw goat that often gets burned down|Cabra gigante de paja que a menudo acaba quemada|Chèvre de paille géante, souvent incendiée|Capra di paglia gigante, spesso data alle fiamme|Cabra gigante de palha que muitas vezes é queimada == Sweden ## in Gävle
+Schon ab September Weihnachtslieder|Christmas songs from September onwards|Villancicos ya desde septiembre|Des chants de Noël dès le mois de septembre|Canzoni di Natale già da settembre|Músicas de Natal já a partir de setembro == Philippines
 
 R probability h | Ordne nach Wahrscheinlichkeit.|Order by probability.|Ordena por probabilidad.|Classe par probabilité.|Ordina per probabilità.|Ordene pela probabilidade.|@low
 Sechs Richtige mit Superzahl (6 aus 49)|German lottery jackpot (6 of 49 plus superball)|Bote de la lotería alemana (6 de 49 y extra)|Jackpot du loto allemand (6 sur 49 et bonus)|Jackpot del lotto tedesco (6 su 49 più extra)|Prêmio máximo da loteria alemã (6 de 49 e extra) # 1 : 140 Mio.|1 in 140 million|1 entre 140 millones|1 sur 140 millions|1 su 140 milioni|1 em 140 milhões

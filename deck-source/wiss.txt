@@ -271,7 +271,7 @@ Basen (Buchstaben) der DNA|Bases (letters) of DNA|Bases (letras) del ADN|Bases (
 Nobelpreise für Marie Curie|Nobel Prizes won by Marie Curie|Premios Nobel de Marie Curie|Prix Nobel de Marie Curie|Premi Nobel di Marie Curie|Prêmios Nobel de Marie Curie == 2
 Siedepunkt von Wasser in Kelvin (gerundet)|Boiling point of water in kelvin (rounded)|Punto de ebullición del agua en kelvin (redondeado)|Point d’ébullition de l’eau en kelvins (arrondi)|Punto di ebollizione dell’acqua in kelvin (arrotondato)|Ponto de ebulição da água em kelvin (arredondado) == 373
 
-C energy-kind e | Welche Art von Energiequelle ist das?|What kind of energy source is it?|¿Qué tipo de fuente de energía es?|De quel type de source d’énergie s’agit-il ?|Che tipo di fonte di energia è?|Que tipo de fonte de energia é?
+C energy-kind e | Erneuerbar, fossil oder Kernenergie?|Renewable, fossil or nuclear energy?|¿Energía renovable, fósil o nuclear?|Énergie renouvelable, fossile ou nucléaire ?|Energia rinnovabile, fossile o nucleare?|Energia renovável, fóssil ou nuclear?
 ch: r | Erneuerbar|Renewable|Renovable|Renouvelable|Rinnovabile|Renovável ; Regenerativ
 ch: f | Fossil|Fossil fuel|Fósil|Fossile|Fossile|Fóssil ; Fossile Energie
 ch: n | Kernenergie|Nuclear energy|Nuclear|Nucléaire|Nucleare|Nuclear ; Atomkraft ; Atomenergie ; Nuklear ; Kernkraft
@@ -300,7 +300,7 @@ Blei|Lead|Plomo|Plomb|Piombo|Chumbo # 1.749 °C|1,749 °C|1749 °C|1 749 °C|1.7
 Eisen|Iron|Hierro|Fer|Ferro|Ferro # 2.862 °C|2,862 °C|2862 °C|2 862 °C|2.862 °C|2.862 °C
 Wolfram|Tungsten|Wolframio|Tungstène|Tungsteno|Tungstênio # ca. 5.900 °C|c. 5,900 °C|5900 °C|env. 5 900 °C|circa 5.900 °C|cerca de 5.900 °C
 
-C science-branch | Zu welchem Fach gehört der Begriff?|Which subject does the term belong to?|¿A qué materia pertenece el término?|À quelle matière appartient ce terme ?|A quale materia appartiene il termine?|A que matéria pertence o termo?
+C science-branch | Biologie, Chemie, Physik oder Mathe: Wohin gehört der Begriff?|Biology, chemistry, physics or maths: where does the term belong?|Biología, química, física o matemáticas: ¿de dónde es el término?|Biologie, chimie, physique ou maths : d’où vient ce terme ?|Biologia, chimica, fisica o matematica: a quale materia appartiene?|Biologia, química, física ou matemática: de onde é o termo?
 ch: b | Biologie|Biology|Biología|Biologie|Biologia|Biologia
 ch: c | Chemie|Chemistry|Química|Chimie|Chimica|Química
 ch: p | Physik|Physics|Física|Physique|Fisica|Física

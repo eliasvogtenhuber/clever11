@@ -232,7 +232,7 @@ Kilokalorien in einem Gramm Zucker|Calories (kcal) in a gram of sugar|Kilocalor�
 Halswirbel des Menschen|Vertebrae in the human neck|Vértebras cervicales humanas|Vertèbres du cou humain|Vertebre cervicali umane|Vértebras do pescoço humano == 7
 Obst- und Gemüseportionen am Tag laut bekannter Regel|Portions of fruit and veg a day, as the slogan says|Raciones de fruta y verdura al día, según el lema|Fruits et légumes par jour, selon le slogan|Porzioni di frutta e verdura al giorno, secondo la regola|Porções de frutas e verduras por dia, segundo a regra == 5
 
-C body-region | Zu welcher Körperregion gehört es?|Which part of the body is it in?|¿A qué parte del cuerpo pertenece?|À quelle partie du corps appartient-il ?|A quale parte del corpo appartiene?|A que parte do corpo pertence?
+C body-region | Kopf, Rumpf, Arm oder Bein: Wo sitzt dieser Körperteil?|Head, torso, arm or leg: where is this body part?|Cabeza, tronco, brazo o pierna: ¿dónde está?|Tête, tronc, bras ou jambe : où cela se trouve-t-il ?|Testa, tronco, braccio o gamba: dove si trova?|Cabeça, tronco, braço ou perna: onde fica?
 ch: k | Kopf|Head|Cabeza|Tête|Testa|Cabeça ; Schädel ; Gesicht
 ch: r | Rumpf|Torso|Tronco|Tronc|Tronco|Tronco ; Oberkörper ; Körpermitte
 ch: a | Arm und Hand|Arm and hand|Brazo y mano|Bras et main|Braccio e mano|Braço e mão ; Arm ; Hand

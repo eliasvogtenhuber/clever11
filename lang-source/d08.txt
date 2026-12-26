@@ -166,7 +166,7 @@ con San Marino y el Vaticano|avec Saint-Marin et le Vatican|con San Marino e Vat
 ¿Cuántas estrellas tiene la bandera?|Combien d’étoiles y a-t-il sur le drapeau ?|Quante stelle ci sono sulla bandiera?|Quantas estrelas há na bandeira?
 Cabo Verde|Cap-Vert|Capo Verde|Cabo Verde
 #m-africa-part
-¿En qué parte de África está el país?|Dans quelle partie de l’Afrique se trouve le pays ?|In quale parte dell’Africa si trova il paese?|Em que parte da África fica o país?
+Norte, sur, oeste o este: ¿en qué parte de África está el país?|Nord, sud, ouest ou est : dans quelle partie de l’Afrique est ce pays ?|Nord, sud, ovest o est: in quale parte dell’Africa si trova il paese?|Norte, sul, oeste ou leste: em que parte da África fica o país?
 Sur de África|Afrique australe|Africa meridionale|África Austral
 África Occidental|Afrique de l’Ouest|Africa occidentale|África Ocidental
 África Oriental|Afrique de l’Est|Africa orientale|África Oriental
@@ -602,7 +602,7 @@ Karakórum|Karakoram|Karakorum|Caracórum
 Sierra Nevada con Yosemite|Sierra Nevada avec Yosemite|Sierra Nevada con Yosemite|Sierra Nevada com Yosemite
 Apeninos|Apennins|Appennini|Apeninos
 #m-rocks
-¿Qué tipo de roca es?|De quel type de roche s’agit-il ?|Di che tipo di roccia si tratta?|Que tipo de rocha é?
+Roca ígnea, sedimentaria o metamórfica: ¿cuál es?|Roche magmatique, sédimentaire ou métamorphique : laquelle est-ce ?|Roccia magmatica, sedimentaria o metamorfica: quale è?|Rocha ígnea, sedimentar ou metamórfica: qual é?
 Ígnea (de magma)|Magmatique (du magma)|Magmatica (da magma)|Ígnea (de magma)
 Sedimentaria|Sédimentaire|Sedimentaria|Sedimentar
 Metamórfica (transformada)|Métamorphique (transformée)|Metamorfica (trasformata)|Metamórfica (transformada)
@@ -1283,7 +1283,7 @@ Bases (letras) del ADN|Bases (lettres) de l’ADN|Basi (lettere) del DNA|Bases (
 Premios Nobel de Marie Curie|Prix Nobel de Marie Curie|Premi Nobel di Marie Curie|Prêmios Nobel de Marie Curie
 Punto de ebullición del agua en kelvin (redondeado)|Point d’ébullition de l’eau en kelvins (arrondi)|Punto di ebollizione dell’acqua in kelvin (arrotondato)|Ponto de ebulição da água em kelvin (arredondado)
 #m-energy-kind
-¿Qué tipo de fuente de energía es?|De quel type de source d’énergie s’agit-il ?|Che tipo di fonte di energia è?|Que tipo de fonte de energia é?
+¿Energía renovable, fósil o nuclear?|Énergie renouvelable, fossile ou nucléaire ?|Energia rinnovabile, fossile o nucleare?|Energia renovável, fóssil ou nuclear?
 Renovable|Renouvelable|Rinnovabile|Renovável
 Fósil|Fossile|Fossile|Fóssil
 Nuclear|Nucléaire|Nucleare|Nuclear
@@ -1300,7 +1300,7 @@ Butano (gas de mechero)|Butane (gaz à briquet)|Butano (gas da accendino)|Butano
 Alcohol de beber (etanol)|Alcool de boisson (éthanol)|Alcol etilico|Álcool de beber (etanol)
 Mercurio (metal)|Mercure (métal)|Mercurio (metallo)|Mercúrio (metal)
 #m-science-branch
-¿A qué materia pertenece el término?|À quelle matière appartient ce terme ?|A quale materia appartiene il termine?|A que matéria pertence o termo?
+Biología, química, física o matemáticas: ¿de dónde es el término?|Biologie, chimie, physique ou maths : d’où vient ce terme ?|Biologia, chimica, fisica o matematica: a quale materia appartiene?|Biologia, química, física ou matemática: de onde é o termo?
 Biología|Biologie|Biologia|Biologia
 Matemáticas|Mathématiques|Matematica|Matemática
 Fotosíntesis|Photosynthèse|Fotosintesi|Fotossíntese
@@ -1521,9 +1521,8 @@ Año en que llegó la primera tripulación a la EEI|Année d’arrivée du premi
 Año en que volvieron vivas las perras Belka y Strelka|Année du retour des chiennes Belka et Strelka|Anno del ritorno delle cagnette Belka e Strelka|Ano da volta das cadelas Belka e Strelka
 Planetas de nuestro sistema solar|Planètes de notre système solaire|Pianeti del nostro sistema solare|Planetas do nosso sistema solar
 #m-body-kind
-¿Qué es?|Qu’est-ce que c’est ?|Che cos’è?|O que é?
+¿Planeta, luna, estrella o nave espacial?|Planète, lune, étoile ou engin spatial ?|Pianeta, luna, stella o veicolo spaziale?|Planeta, lua, estrela ou nave espacial?
 Nave espacial|Engin spatial|Veicolo spaziale|Nave espacial
-Europa|Europe|Europa|Europa
 Calisto|Callisto|Callisto|Calisto
 #m-doctors
 ¿Qué trata sobre todo este especialista médico?|Que soigne surtout ce médecin spécialiste ?|Che cosa cura soprattutto questo specialista?|O que este médico especialista trata principalmente?
@@ -1787,7 +1786,7 @@ Kilocalorías en un gramo de azúcar|Kilocalories dans un gramme de sucre|Chiloc
 Vértebras cervicales humanas|Vertèbres du cou humain|Vertebre cervicali umane|Vértebras do pescoço humano
 Raciones de fruta y verdura al día, según el lema|Fruits et légumes par jour, selon le slogan|Porzioni di frutta e verdura al giorno, secondo la regola|Porções de frutas e verduras por dia, segundo a regra
 #m-body-region
-¿A qué parte del cuerpo pertenece?|À quelle partie du corps appartient-il ?|A quale parte del corpo appartiene?|A que parte do corpo pertence?
+Cabeza, tronco, brazo o pierna: ¿dónde está?|Tête, tronc, bras ou jambe : où cela se trouve-t-il ?|Testa, tronco, braccio o gamba: dove si trova?|Cabeça, tronco, braço ou perna: onde fica?
 Cabeza|Tête|Testa|Cabeça
 Tronco|Tronc|Tronco|Tronco
 Brazo y mano|Bras et main|Braccio e mano|Braço e mão
@@ -2007,7 +2006,7 @@ Premio Nobel de «Una mente maravillosa»|Prix Nobel d’« Un homme d’excepti
 Un triángulo de números y una de las primeras calculadoras|Un triangle de nombres et une des premières calculatrices|Un triangolo di numeri e una delle prime calcolatrici|Um triângulo de números e uma calculadora pioneira
 Su último teorema, de 1637, se demostró en 1994|Son dernier théorème (1637) ne fut prouvé qu’en 1994|Il suo ultimo teorema (1637) fu dimostrato nel 1994|Seu último teorema (1637) só foi provado em 1994
 #m-bigger-unit
-¿Qué se mide con esta unidad?|Que mesure-t-on avec cette unité ?|Che cosa si misura con questa unità?|O que se mede com esta unidade?
+Longitud, peso, superficie o volumen: ¿qué se mide con esta unidad?|Longueur, poids, surface ou volume : que mesure-t-on avec ?|Lunghezza, peso, superficie o volume: che cosa si misura?|Comprimento, peso, área ou volume: o que se mede?
 Longitud|Longueur|Lunghezza|Comprimento
 Hectárea|Hectare|Ettaro|Hectare
 Galón|Gallon|Gallone|Galão
@@ -2543,7 +2542,7 @@ Sordociega, llegó a ser escritora|Sourde et aveugle, devint écrivaine|Sordocie
 Fundó los scouts|Fonda le scoutisme|Fondò gli scout|Fundou o escotismo
 Reveló el espionaje de la NSA y huyó a Moscú|Révéla la surveillance de la NSA, réfugié à Moscou|Rivelò la sorveglianza della NSA, fuggì a Mosca|Revelou a espionagem da NSA e fugiu para Moscou
 #m-known-for
-¿Por qué es más famosa esta persona?|Pour quoi cette personne est-elle surtout connue ?|Per che cosa è famosa soprattutto?|Pelo que a pessoa é mais famosa?
+Música, deporte, cine o libros: ¿por qué es famosa la persona?|Musique, sport, cinéma ou livres : d’où vient sa célébrité ?|Musica, sport, cinema o libri: per che cosa è famosa la persona?|Música, esporte, cinema ou livros: pelo que a pessoa é famosa?
 Música|Musique|Musica|Música
 Libros|Livres|Libri|Livros
 #m-first-names-1
@@ -2988,7 +2987,7 @@ Desayuno con diamantes|Diamants sur canapé|Colazione da Tiffany|Bonequinha de L
 #m-eurovision-winners
 ¿Qué país ganó Eurovisión con esta canción?|Quel pays a gagné l’Eurovision avec cette chanson ?|Quale paese vinse l’Eurovision con questa canzone?|Que país venceu o Eurovision com esta música?
 #m-tempo-terms
-Términos musicales: ¿qué indica la palabra?|Termes musicaux : qu’indique ce mot ?|Termini musicali: che cosa indica la parola?|Termos musicais: o que indica a palavra?
+Tempo, intensidad o modo de tocar: ¿qué indica el término musical?|Tempo, volume ou manière de jouer : qu’indique ce terme musical ?|Tempo, volume o modo di suonare: che cosa indica il termine?|Andamento, intensidade ou modo de tocar: o que indica o termo musical?
 Intensidad|Volume sonore|Volume|Intensidade
 Modo de tocar|Manière de jouer|Modo di suonare|Modo de tocar
 Piano (indicación)|Piano (indication)|Piano (indicazione)|Piano (indicação)
@@ -3074,12 +3073,12 @@ Cuarta lengua nacional de Suiza|Quatrième langue nationale de la Suisse|Quarta 
 Celta, con lugares como Llanfairpwll|Celtique, avec des lieux comme Llanfairpwll|Celtica, con luoghi come Llanfairpwll|Celta, com lugares como Llanfairpwll
 Galés|Gallois|Gallese|Galês
 #m-language-family
-¿A qué grupo pertenece el idioma?|À quel groupe appartient cette langue ?|A quale gruppo appartiene la lingua?|A que grupo pertence a língua?
-Eslava|Slave|Slava|Eslava
-ninguna|aucun des trois|nessuno|nenhum
+¿A qué grupo de lenguas pertenece (p. ej. báltica)?|À quel groupe de langues appartient-elle (p. ex. balte) ?|A quale gruppo di lingue appartiene (es. baltica)?|A que grupo de línguas pertence (ex.: báltica)?
 Noruego|Norvégien|Norvegese|Norueguês
-ugrofinesa|finno-ougrienne|ugrofinnica|fino-úgrica
-rama propia|branche à part|ramo a sé|ramo próprio
+Eslava|Slave|Slava|Eslava
+Ugrofinesa|Finno-ougrienne|Ugrofinnica|Fino-úgrica
+Irlandés|Irlandais|Irlandese|Irlandês
+Celta|Celtique|Celtica|Celta
 #m-invented-languages
 ¿Es un idioma inventado?|Est-ce une langue inventée ?|È una lingua inventata?|É uma língua inventada?
 Klingon|Klingon|Klingon|Klingon
@@ -3304,17 +3303,13 @@ Copia ilegal de una obra ajena|Copie de l’œuvre d’autrui|Copia dell’opera
 Plagio|Plagiat|Plagio|Plágio
 Mundo futuro terrible, lo contrario de utopía|Monde futur terrible, contraire de l’utopie|Terribile mondo futuro, contrario di utopia|Mundo futuro terrível, o contrário de utopia
 Distopía|Dystopie|Distopia|Distopia
-#m-book-type
-¿Qué tipo de obra es?|De quel genre d’œuvre s’agit-il ?|Che tipo di opera è?|Que tipo de obra é?
-Teatro|Pièce de théâtre|Opera teatrale|Peça de teatro
-Poesía|Poème|Poesia|Poesia
-No ficción|Essai|Saggio|Não ficção
-La Odisea|L’Odyssée|L’Odissea|A Odisseia
-Breve historia del tiempo|Une brève histoire du temps|Dal big bang ai buchi neri|Uma Breve História do Tempo
-La Divina Comedia|La Divine Comédie|La Divina Commedia|A Divina Comédia
-El origen de las especies|L’Origine des espèces|L’origine delle specie|A Origem das Espécies
-Un mundo feliz|Le Meilleur des mondes|Il mondo nuovo|Admirável Mundo Novo
+#m-book-figures
+¿De qué libro u obra de teatro es el personaje?|De quel livre ou de quelle pièce vient ce personnage ?|Da quale libro o opera teatrale viene il personaggio?|De que livro ou peça é o personagem?
 El mercader de Venecia|Le Marchand de Venise|Il mercante di Venezia|O Mercador de Veneza
+Cumbres borrascosas|Les Hauts de Hurlevent|Cime tempestose|O Morro dos Ventos Uivantes
+Nuestra Señora de París|Notre-Dame de Paris|Notre-Dame de Paris|O Corcunda de Notre-Dame
+Matar a un ruiseñor|Ne tirez pas sur l’oiseau moqueur|Il buio oltre la siepe|O Sol É Para Todos
+La Odisea|L’Odyssée|L’Odissea|A Odisseia
 #m-nobel-literature
 ¿Recibió el Premio Nobel de Literatura?|Cette personne a-t-elle eu le prix Nobel de littérature ?|Ha vinto il Premio Nobel per la letteratura?|A pessoa ganhou o Nobel de Literatura?
 #m-stephen-king
@@ -3870,7 +3865,7 @@ Vallas en los 110 metros vallas|Haies sur 110 mètres haies|Ostacoli nei 110 met
 Aros del logo olímpico|Anneaux du logo olympique|Anelli del logo olimpico|Anéis do logo olímpico
 Puntos de una canasta lejana|Points d’un panier de loin|Punti di un canestro da lontano|Pontos de uma cesta de longe
 #m-sport-surface
-¿Sobre qué se practica el deporte?|Sur quoi pratique-t-on ce sport ?|Su che cosa si pratica lo sport?|Sobre o que se pratica o esporte?
+Hielo, nieve, agua o tatami: ¿sobre qué se practica el deporte?|Glace, neige, eau ou tapis : sur quoi pratique-t-on ce sport ?|Ghiaccio, neve, acqua o tappeto: su che cosa si pratica lo sport?|Gelo, neve, água ou tatame: sobre o que se pratica o esporte?
 Hielo|Glace|Ghiaccio|Gelo
 Nieve|Neige|Neve|Neve
 Tatami|Tapis|Tappeto|Tatame
@@ -4189,7 +4184,7 @@ Reino Unido|Royaume-Uni|Regno Unito|Reino Unido
 Brunost (queso marrón)|Brunost (fromage brun)|Brunost (formaggio marrone)|Brunost (queijo marrom)
 Queso Oaxaca (en hebras)|Fromage d’Oaxaca (en filaments)|Formaggio di Oaxaca (a fili)|Queijo Oaxaca (em fios)
 #m-food-groups
-¿Qué es en el supermercado?|Qu’est-ce que c’est, au supermarché ?|Che cos’è, al supermercato?|O que é, no supermercado?
+¿Fruta, verdura, cereal o especia?|Fruit, légume, céréale ou épice ?|Frutta, verdura, cereale o spezia?|Fruta, verdura, cereal ou tempero?
 Fruta|Fruit|Frutta|Fruta
 Verdura|Légume|Verdura|Verdura
 Cereal|Céréale|Cereale|Cereal
@@ -4621,7 +4616,7 @@ Trineo|Traîneau|Slitta|Trenó
 Va bajo el agua y tiene periscopio|Plonge pendant des semaines, avec un périscope|Naviga in profondità, ha un periscopio|Anda debaixo d’água, tem periscópio
 Submarino|Sous-marin|Sottomarino|Submarino
 #m-traffic-signs
-Señales de tráfico en Europa: ¿de qué tipo son?|Panneaux routiers en Europe : de quel type ?|Segnali stradali in Europa: di che tipo?|Placas de trânsito na Europa: de que tipo?
+Peligro, prohibición, obligación o información: ¿qué indica la señal?|Danger, interdiction, obligation ou indication : que dit le panneau ?|Pericolo, divieto, obbligo o indicazione: che cosa dice il segnale?|Perigo, proibição, obrigação ou informação: o que indica a placa?
 Peligro|Danger|Pericolo|Perigo
 Prohibición|Interdiction|Divieto|Proibição
 Obligación|Obligation|Obbligo|Obrigação
@@ -4945,10 +4940,16 @@ Blanco y dorado|Blanc et doré|Bianco e oro|Branco e dourado
 Cabeza que sale de un váter, furor de 2023|Têtes chantantes dans les WC, folie de 2023|Testa che esce da un water, mania del 2023|Cabeça que sai da privada, febre de 2023
 Gorila abatido en el zoo de Cincinnati en 2016|Gorille abattu au zoo de Cincinnati en 2016|Gorilla ucciso allo zoo di Cincinnati nel 2016|Gorila morto no zoológico de Cincinnati em 2016
 #m-software-kind
-¿Qué tipo de programa es?|Quel genre de programme est-ce ?|Che tipo di programma è?|Que tipo de programa é?
+¿Qué tipo de programa o aplicación es (p. ej. reproductor de música)?|Quel genre de programme ou d’appli est-ce (p. ex. lecteur de musique) ?|Che tipo di programma o app è (es. lettore musicale)?|Que tipo de programa ou app é (ex.: leitor de música)?
 Mensajería|Messagerie|Messaggistica|Mensageiro
-Imagen o vídeo|Image ou vidéo|Immagini o video|Imagem ou vídeo
+Editor de fotos|Retouche photo|Fotoritocco|Editor de fotos
+Hoja de cálculo|Tableur|Foglio di calcolo|Folha de cálculo
+Presentaciones|Présentations|Presentazioni|Apresentações
 Buscador|Moteur de recherche|Motore di ricerca|Buscador
+Editor de vídeo|Montage vidéo|Montaggio video|Editor de vídeo
+Correo electrónico|Messagerie e-mail|Posta elettronica|E-mail
+Antivirus|Antivirus|Antivirus|Antivírus
+Videoconferencia|Visioconférence|Videoconferenza|Videoconferência
 #m-net-numbers
 Tecnología: ¿qué número es?|Tech : quel est le nombre ?|Tecnologia: che numero è?|Tecnologia: que número é?
 Bits en un byte|Bits dans un octet|Bit in un byte|Bits num byte
@@ -5126,20 +5127,20 @@ Pasteurización|Pasteurisation|Pastorizzazione|Pasteurização
 Escritura para ciegos, por un francés|Écriture des aveugles, d’après un Français|Scrittura per ciechi, da un francese|Escrita para cegos, de um francês
 Braille|Braille|Braille|Braille
 Bañera de burbujas, por unos hermanos italianos|Bain à bulles, d’après des frères italiens|Vasca con bolle, da fratelli italiani|Banheira de bolhas, de irmãos italianos
-#m-invented-when
-¿Cuándo se inventó?|Quand cela a-t-il été inventé ?|Quando fu inventato?|Quando foi inventado?
-Antes de 1800|Avant 1800|Prima del 1800|Antes de 1800
-1950 o después|À partir de 1950|Dal 1950 in poi|A partir de 1950
-Paraguas|Parapluie|Ombrello|Guarda-chuva
-Imperdible|Épingle à nourrice|Spilla da balia|Alfinete de segurança
-Bolsita de té|Sachet de thé|Bustina di tè|Saquinho de chá
-Fotografía|Photographie|Fotografia|Fotografia
-Código de barras en productos|Code-barres sur les produits|Codice a barre sui prodotti|Código de barras nos produtos
-Paracaídas (primer salto desde un globo)|Parachute (premier saut depuis un ballon)|Paracadute (primo lancio da un pallone)|Paraquedas (primeiro salto de um balão)
-Clip de alambre|Trombone en fil de fer|Graffetta di filo metallico|Clipe de arame
-Bolígrafo a la venta|Stylo à bille en vente|Penna a sfera in vendita|Caneta esferográfica à venda
-Plástico de burbujas|Papier bulle|Pluriball|Plástico-bolha
-Aire acondicionado|Climatisation|Aria condizionata|Ar-condicionado
+#m-odd-customs
+Costumbres curiosas: ¿en qué país se hace esto?|Drôles de coutumes : dans quel pays fait-on cela ?|Usanze curiose: in quale paese si fa così?|Costumes curiosos: em que país se faz isto?
+Doce uvas a medianoche en Nochevieja|Douze grains de raisin à minuit au Nouvel An|Dodici chicchi d’uva a mezzanotte a Capodanno|Doze uvas à meia-noite no Ano-Novo
+Comer pollo de KFC en Navidad|Manger du poulet KFC à Noël|Mangiare il pollo di KFC a Natale|Comer frango do KFC no Natal
+Tirar platos a la puerta de los amigos en Nochevieja|Jeter des assiettes à la porte de ses amis au Nouvel An|Lanciare piatti alla porta degli amici a Capodanno|Atirar pratos à porta dos amigos no Ano-Novo
+Ir en patines a la misa de Navidad|Aller à la messe de Noël en patins à roulettes|Andare a messa a Natale sui pattini|Ir de patins à missa de Natal
+13 trols traen los regalos en diciembre|13 trolls apportent les cadeaux en décembre|13 troll portano i regali a dicembre|13 trolls trazem os presentes em dezembro
+Telarañas de adorno en el árbol de Navidad|De fausses toiles d’araignée sur le sapin de Noël|Ragnatele finte sull’albero di Natale|Teias de aranha de enfeite na árvore de Natal
+Gran batalla de agua por el Año Nuevo en abril|Grande bataille d’eau pour le Nouvel An en avril|Grande battaglia d’acqua per il Capodanno di aprile|Grande batalha de água no Ano-Novo em abril
+Bailar con los muertos, envueltos en telas nuevas|Danser avec les morts, enveloppés de linceuls neufs|Ballare con i morti, avvolti in teli nuovi|Dançar com os mortos, envoltos em panos novos
+Madagascar|Madagascar|Madagascar|Madagáscar
+Concurso de tallar rábanos antes de Navidad|Concours de sculpture sur radis avant Noël|Gara di intaglio dei ravanelli prima di Natale|Concurso de esculpir rabanetes antes do Natal
+Cabra gigante de paja que a menudo acaba quemada|Chèvre de paille géante, souvent incendiée|Capra di paglia gigante, spesso data alle fiamme|Cabra gigante de palha que muitas vezes é queimada
+Villancicos ya desde septiembre|Des chants de Noël dès le mois de septembre|Canzoni di Natale già da settembre|Músicas de Natal já a partir de setembro
 #m-probability
 Ordena por probabilidad.|Classe par probabilité.|Ordina per probabilità.|Ordene pela probabilidade.
 Bote de la lotería alemana (6 de 49 y extra)|Jackpot du loto allemand (6 sur 49 et bonus)|Jackpot del lotto tedesco (6 su 49 più extra)|Prêmio máximo da loteria alemã (6 de 49 e extra)

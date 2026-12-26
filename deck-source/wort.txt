@@ -76,22 +76,18 @@ Meiste Muttersprachler der Welt|Most native speakers in the world|La que tiene m
 Vierte Landessprache der Schweiz|The fourth national language of Switzerland|Cuarta lengua nacional de Suiza|Quatrième langue nationale de la Suisse|Quarta lingua nazionale della Svizzera|Quarta língua nacional da Suíça == Rätoromanisch|Romansh|Romanche|Romanche|Romancio|Romanche ; Romanisch ; Bündnerromanisch ~ Romansch ; es:Retorrománico ; it:Romancio
 Keltisch, mit Orten wie Llanfairpwll|Celtic, with place names like Llanfairpwll|Celta, con lugares como Llanfairpwll|Celtique, avec des lieux comme Llanfairpwll|Celtica, con luoghi come Llanfairpwll|Celta, com lugares como Llanfairpwll == Walisisch|Welsh|Galés|Gallois|Gallese|Galês ; Kymrisch ; Englisch ~ English ; es:Inglés ; fr:Anglais ; it:Inglese ; pt:Inglês
 
-C language-family | Zu welcher Gruppe gehört die Sprache?|Which group does the language belong to?|¿A qué grupo pertenece el idioma?|À quel groupe appartient cette langue ?|A quale gruppo appartiene la lingua?|A que grupo pertence a língua?
-ch: g | Germanisch|Germanic|Germánica|Germanique|Germanica|Germânica
-ch: r | Romanisch|Romance|Románica|Romane|Romanza|Românica ; es:Romance ; it:Neolatina
-ch: s | Slawisch|Slavic|Eslava|Slave|Slava|Eslava
-ch: o | keine davon|none of these|ninguna|aucun des trois|nessuno|nenhum ; Andere ; Other ; keine
-Norwegian == g
-Romanian == r
-Bulgarian == s
-Hungarian == o ## finno-ugrisch|Finno-Ugric|ugrofinesa|finno-ougrienne|ugrofinnica|fino-úgrica
-Catalan == r
-Dutch == g
-Finnish == o ## finno-ugrisch|Finno-Ugric|ugrofinesa|finno-ougrienne|ugrofinnica|fino-úgrica
-Slovenian == s
-Albanian == o ## eigener Zweig|its own branch|rama propia|branche à part|ramo a sé|ramo próprio
-Greek == o ## eigener Zweig|its own branch|rama propia|branche à part|ramo a sé|ramo próprio
-Afrikaans|Afrikaans|Afrikáans|Afrikaans|Afrikaans|Africâner == g
+T language-family | Zu welcher Sprachgruppe gehört die Sprache (z. B. Baltisch)?|Which language group does it belong to (e.g. Baltic)?|¿A qué grupo de lenguas pertenece (p. ej. báltica)?|À quel groupe de langues appartient-elle (p. ex. balte) ?|A quale gruppo di lingue appartiene (es. baltica)?|A que grupo de línguas pertence (ex.: báltica)?
+Norwegian == Germanisch|Germanic|Germánica|Germanique|Germanica|Germânica ; Nordgermanisch ~ North Germanic ; Skandinavisch ~ Scandinavian ; Nordisch ~ Nordic ; es:Escandinava ; es:Nórdica ; fr:Scandinave ; fr:Nordique ; it:Scandinava ; it:Nordica ; pt:Escandinava ; pt:Nórdica
+Romanian == Romanisch|Romance|Románica|Romane|Romanza|Românica ; es:Romance ; es:Latina ; fr:Latine ; it:Neolatina ; it:Latina ; pt:Latina ; pt:Neolatina
+Bulgarian == Slawisch|Slavic|Eslava|Slave|Slava|Eslava ; Südslawisch ~ South Slavic ; ~ Slavonic
+Hungarian == Finno-ugrisch|Finno-Ugric|Ugrofinesa|Finno-ougrienne|Ugrofinnica|Fino-úgrica ; Uralisch ~ Uralic ; Ugrisch ~ Ugric ; es:Urálica ; es:Finoúgria ; fr:Ouralienne ; it:Uralica ; it:Finnica ; pt:Urálica ; pt:Ugro-finesa
+Catalan == Romanisch|Romance|Románica|Romane|Romanza|Românica ; es:Romance ; es:Latina ; fr:Latine ; it:Neolatina ; it:Latina ; pt:Latina ; pt:Neolatina
+Dutch == Germanisch|Germanic|Germánica|Germanique|Germanica|Germânica ; Westgermanisch ~ West Germanic
+Finnish == Finno-ugrisch|Finno-Ugric|Ugrofinesa|Finno-ougrienne|Ugrofinnica|Fino-úgrica ; Uralisch ~ Uralic ; Ugrisch ~ Ugric ; es:Urálica ; es:Finoúgria ; fr:Ouralienne ; it:Uralica ; it:Finnica ; pt:Urálica ; pt:Ugro-finesa ; Ostseefinnisch ~ Finnic
+Slovenian == Slawisch|Slavic|Eslava|Slave|Slava|Eslava ; Südslawisch ~ South Slavic ; ~ Slavonic
+Arabic == Semitisch|Semitic|Semítica|Sémitique|Semitica|Semítica ; Afroasiatisch ~ Afro-Asiatic ; es:Semita ; es:Afroasiática ; fr:Afro-asiatique ; it:Afroasiatica ; pt:Semita ; pt:Afro-asiática
+Irish == Keltisch|Celtic|Celta|Celtique|Celtica|Celta ; Gälisch ~ Gaelic ; Inselkeltisch ~ ; es:Céltica ; es:Gaélica ; fr:Gaélique ; it:Gaelica ; pt:Céltica ; pt:Gaélica
+Afrikaans|Afrikaans|Afrikáans|Afrikaans|Afrikaans|Africâner == Germanisch|Germanic|Germánica|Germanique|Germanica|Germânica ; Westgermanisch ~ West Germanic
 
 F invented-languages | Ist es eine erfundene Sprache?|Is it an invented language?|¿Es un idioma inventado?|Est-ce une langue inventée ?|È una lingua inventata?|É uma língua inventada?
 Klingonisch|Klingon|Klingon|Klingon|Klingon|Klingon == + ## Star Trek
@@ -432,22 +428,18 @@ Hauptfigur|Main character|Personaje principal|Personnage principal|Personaggio p
 Unerlaubtes Abschreiben|Copying someone else’s work|Copia ilegal de una obra ajena|Copie de l’œuvre d’autrui|Copia dell’opera altrui|Cópia da obra alheia == Plagiat|Plagiarism|Plagio|Plagiat|Plagio|Plágio
 Böse Welt der Zukunft, Gegenteil der Utopie|A terrible future world, the opposite of utopia|Mundo futuro terrible, lo contrario de utopía|Monde futur terrible, contraire de l’utopie|Terribile mondo futuro, contrario di utopia|Mundo futuro terrível, o contrário de utopia == Dystopie|Dystopia|Distopía|Dystopie|Distopia|Distopia
 
-C book-type | Was ist das Werk vor allem?|What kind of work is it mainly?|¿Qué tipo de obra es?|De quel genre d’œuvre s’agit-il ?|Che tipo di opera è?|Que tipo de obra é?
-ch: r | Roman|Novel|Novela|Roman|Romanzo|Romance ; Erzählung
-ch: t | Theaterstück|Play|Teatro|Pièce de théâtre|Opera teatrale|Peça de teatro ; Drama
-ch: g | Dichtung in Versen|Poem|Poesía|Poème|Poesia|Poesia ; Gedicht ; Poetry
-ch: s | Sachbuch|Non-fiction|No ficción|Essai|Saggio|Não ficção ; Sachtext ; Essay
-Die Odyssee|The Odyssey|La Odisea|L’Odyssée|L’Odissea|A Odisseia == g
-Hamlet|Hamlet|Hamlet|Hamlet|Amleto|Hamlet == t
-Frankenstein == r
-Eine kurze Geschichte der Zeit|A Brief History of Time|Breve historia del tiempo|Une brève histoire du temps|Dal big bang ai buchi neri|Uma Breve História do Tempo == s
-Die Göttliche Komödie|The Divine Comedy|La Divina Comedia|La Divine Comédie|La Divina Commedia|A Divina Comédia == g
-Dracula|Dracula|Drácula|Dracula|Dracula|Drácula == r
-Warten auf Godot|Waiting for Godot|Esperando a Godot|En attendant Godot|Aspettando Godot|Esperando Godot == t
-Über die Entstehung der Arten|On the Origin of Species|El origen de las especies|L’Origine des espèces|L’origine delle specie|A Origem das Espécies == s
-Schöne neue Welt|Brave New World|Un mundo feliz|Le Meilleur des mondes|Il mondo nuovo|Admirável Mundo Novo == r
-Der Kaufmann von Venedig|The Merchant of Venice|El mercader de Venecia|Le Marchand de Venise|Il mercante di Venezia|O Mercador de Veneza == t
-Anna Karenina|Anna Karenina|Ana Karenina|Anna Karénine|Anna Karenina|Anna Kariênina == r
+T book-figures | Aus welchem Buch oder Theaterstück kennt man die Figur?|Which book or play is the character from?|¿De qué libro u obra de teatro es el personaje?|De quel livre ou de quelle pièce vient ce personnage ?|Da quale libro o opera teatrale viene il personaggio?|De que livro ou peça é o personagem?
+Ophelia|Ophelia|Ofelia|Ophélie|Ofelia|Ofélia == Hamlet|Hamlet|Hamlet|Hamlet|Amleto|Hamlet ; it:Amleto
+Shylock == Der Kaufmann von Venedig|The Merchant of Venice|El mercader de Venecia|Le Marchand de Venise|Il mercante di Venezia|O Mercador de Veneza ; Kaufmann von Venedig ~ Merchant of Venice
+Long John Silver == Die Schatzinsel|Treasure Island|La isla del tesoro|L’Île au trésor|L’isola del tesoro|A Ilha do Tesouro
+Heathcliff == Sturmhöhe|Wuthering Heights|Cumbres borrascosas|Les Hauts de Hurlevent|Cime tempestose|O Morro dos Ventos Uivantes ; pt:O Monte dos Vendavais ; pt:Morro dos Ventos Uivantes
+Daisy Buchanan == Der große Gatsby|The Great Gatsby|El gran Gatsby|Gatsby le Magnifique|Il grande Gatsby|O Grande Gatsby ; Gatsby
+Quasimodo == Der Glöckner von Notre-Dame|The Hunchback of Notre Dame|Nuestra Señora de París|Notre-Dame de Paris|Notre-Dame de Paris|O Corcunda de Notre-Dame ; Glöckner ~ Hunchback ; Notre-Dame ; Notre-Dame von Paris ~ ; es:El jorobado de Notre Dame ; fr:Le Bossu de Notre-Dame ; it:Il gobbo di Notre-Dame ; pt:Nossa Senhora de Paris
+Van Helsing == Dracula|Dracula|Drácula|Dracula|Dracula|Drácula
+Atticus Finch == Wer die Nachtigall stört|To Kill a Mockingbird|Matar a un ruiseñor|Ne tirez pas sur l’oiseau moqueur|Il buio oltre la siepe|O Sol É Para Todos ; Gehe hin, stelle einen Wächter ~ Go Set a Watchman ; pt:Mataram a Cotovia ; pt:Não Matem a Cotovia
+Scarlett O’Hara|Scarlett O’Hara|Escarlata O’Hara|Scarlett O’Hara|Rossella O’Hara|Scarlett O’Hara == Vom Winde verweht|Gone with the Wind|Lo que el viento se llevó|Autant en emporte le vent|Via col vento|E o Vento Levou ; pt:E Tudo o Vento Levou
+D’Artagnan == Die drei Musketiere|The Three Musketeers|Los tres mosqueteros|Les Trois Mousquetaires|I tre moschettieri|Os Três Mosqueteiros ; Musketiere ~ Musketeers ; Drei Musketiere ~ Three Musketeers
+Penelope|Penelope|Penélope|Pénélope|Penelope|Penélope == Die Odyssee|The Odyssey|La Odisea|L’Odyssée|L’Odissea|A Odisseia ; Odyssee ~ Odyssey
 
 F nobel-literature | Hat die Person den Literaturnobelpreis bekommen?|Did the person win the Nobel Prize in Literature?|¿Recibió el Premio Nobel de Literatura?|Cette personne a-t-elle eu le prix Nobel de littérature ?|Ha vinto il Premio Nobel per la letteratura?|A pessoa ganhou o Nobel de Literatura?
 Bob Dylan == + ## 2016

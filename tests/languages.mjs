@@ -22,7 +22,7 @@ const run = () => { bad = []; hint = []; answers = 0; for (const c of [...CARDS.
   if (/[;~|]\S/.test(tx(c.q))) say('question looks like a list');
   if (c.type === 'choice') { const n = c.ch.map(chName); n.forEach((x, i) => { if (n.indexOf(x) !== i) say(`choice "${x}" twice`); for (const j in c.ch) if (j != i && !M.check(x, chWords(c.ch[j])).ok === false) say(`choice "${x}" counts for "${n[j]}"`); }); }
   if (c.type !== 'text') continue;
-  const ok = (g, i) => (isDay(c) ? M.checkDaily(g, c, i) : M.check(g, flatAns(c.o[i][1]))).ok, en = o => list(o[1][0]).slice(0, 2).pop();
+  const ok = (g, i) => (isDay(c) ? M.checkDaily(g, c, i) : M.check(g, flatAns(c.o[i][1]), L[i])).ok, en = o => list(o[1][0]).slice(0, 2).pop();
   c.o.forEach((o, i) => { const A = acceptedList(c, i); if (!A.length || !A[0]) say(`slice ${i + 1} has no answer`);
     for (const a of A) { answers++; if (/[;~|]/.test(a)) say(`answer "${a}"`); if (!ok(a, i)) say(`"${a}" refused for "${L[i]}"`); if (!ok(a.toUpperCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''), i)) say(`"${a}" without accents refused`);
       c.o.forEach((q, j) => { if (j !== i && en(q) !== en(o) && ok(a, j)) hint.push({ k: `${c.id} ${i} ${j}`, m: `${c.id}: "${a}" (${L[i]}) also counts for "${L[j]}" (${acceptedList(c, j)[0]})` }); });

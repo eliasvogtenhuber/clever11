@@ -297,22 +297,18 @@ Taubblind, wurde Schriftstellerin|Deafblind, became a writer|Sordociega, llegó 
 Gründete die Pfadfinder|Founded the Scouts|Fundó los scouts|Fonda le scoutisme|Fondò gli scout|Fundou o escotismo == !Robert Baden-Powell ; Baden-Powell
 Verriet die Überwachung durch die NSA und floh nach Moskau|Revealed NSA surveillance and fled to Moscow|Reveló el espionaje de la NSA y huyó a Moscú|Révéla la surveillance de la NSA, réfugié à Moscou|Rivelò la sorveglianza della NSA, fuggì a Mosca|Revelou a espionagem da NSA e fugiu para Moscou == !Edward Snowden ; Snowden
 
-C known-for e | Wofür ist die Person vor allem berühmt?|What is the person most famous for?|¿Por qué es más famosa esta persona?|Pour quoi cette personne est-elle surtout connue ?|Per che cosa è famosa soprattutto?|Pelo que a pessoa é mais famosa?
-ch: m | Musik|Music|Música|Musique|Musica|Música
-ch: s | Sport|Sport|Deporte|Sport|Sport|Esporte
-ch: f | Film|Film|Cine|Cinéma|Cinema|Cinema ; Kino ; Schauspiel ; Acting ; Movies
-ch: l | Bücher|Books|Libros|Livres|Libri|Livros ; Literatur ; Literature
-Rihanna == m
-Roger Federer == s
-Stephen King == l
-Meryl Streep == f
-Lionel Messi == s
-Ed Sheeran == m
-Leonardo DiCaprio == f
-J. K. Rowling == l
-Serena Williams == s
-Agatha Christie == l
-Freddie Mercury == m
+T known-for e | Musik, Sport, Film oder Bücher: Wofür ist die Person berühmt?|Music, sport, film or books: what is the person famous for?|Música, deporte, cine o libros: ¿por qué es famosa la persona?|Musique, sport, cinéma ou livres : d’où vient sa célébrité ?|Musica, sport, cinema o libri: per che cosa è famosa la persona?|Música, esporte, cinema ou livros: pelo que a pessoa é famosa?
+Rihanna == Musik|Music|Música|Musique|Musica|Música ; Singen ~ Singing ; Songs ; Popmusik ~ Pop music ; Pop ; Lieder ~ ; Gesang ~ ; es:Cantar ; es:Canciones ; fr:Chanson ; fr:Chanter ; fr:Chant ; it:Canto ; it:Cantare ; it:Canzoni ; pt:Cantar ; pt:Canções
+Roger Federer == Sport|Sport|Deporte|Sport|Sport|Esporte ; ~ Sports ; pt:Desporto ; Tennis ; Tennisspielen ~ Playing tennis ; es:Tenis ; pt:Tênis ; pt:Ténis
+Stephen King == Bücher|Books|Libros|Livres|Libri|Livros ; Literatur ~ Literature ; Schreiben ~ Writing ; Romane ~ Novels ; es:Literatura ; es:Escribir ; es:Novelas ; fr:Littérature ; fr:Romans ; fr:Écriture ; it:Letteratura ; it:Romanzi ; it:Scrivere ; pt:Literatura ; pt:Romances ; pt:Escrever ; Horror ; Horrorromane ~ Horror novels ; Horrorbücher ~ Horror books
+Meryl Streep == Film|Film|Cine|Cinéma|Cinema|Cinema ; Filme ~ Films ; Kino ~ Movies ; Schauspiel ~ Acting ; Schauspielerei ~ ; Hollywood ; es:Películas ; es:Actuar ; es:Actuación ; fr:Films ; fr:Film ; fr:Jouer la comédie ; it:Film ; it:Recitazione ; it:Recitare ; pt:Filmes ; pt:Atuação
+Lionel Messi == Sport|Sport|Deporte|Sport|Sport|Esporte ; ~ Sports ; pt:Desporto ; Fußball ~ Football ; ~ Soccer ; es:Fútbol ; fr:Football ; fr:Foot ; it:Calcio ; pt:Futebol
+Ed Sheeran == Musik|Music|Música|Musique|Musica|Música ; Singen ~ Singing ; Songs ; Popmusik ~ Pop music ; Pop ; Lieder ~ ; Gesang ~ ; es:Cantar ; es:Canciones ; fr:Chanson ; fr:Chanter ; fr:Chant ; it:Canto ; it:Cantare ; it:Canzoni ; pt:Cantar ; pt:Canções
+Leonardo DiCaprio == Film|Film|Cine|Cinéma|Cinema|Cinema ; Filme ~ Films ; Kino ~ Movies ; Schauspiel ~ Acting ; Schauspielerei ~ ; Hollywood ; es:Películas ; es:Actuar ; es:Actuación ; fr:Films ; fr:Film ; fr:Jouer la comédie ; it:Film ; it:Recitazione ; it:Recitare ; pt:Filmes ; pt:Atuação
+J. K. Rowling == Bücher|Books|Libros|Livres|Libri|Livros ; Literatur ~ Literature ; Schreiben ~ Writing ; Romane ~ Novels ; es:Literatura ; es:Escribir ; es:Novelas ; fr:Littérature ; fr:Romans ; fr:Écriture ; it:Letteratura ; it:Romanzi ; it:Scrivere ; pt:Literatura ; pt:Romances ; pt:Escrever ; Harry Potter
+Serena Williams == Sport|Sport|Deporte|Sport|Sport|Esporte ; ~ Sports ; pt:Desporto ; Tennis ; Tennisspielen ~ Playing tennis ; es:Tenis ; pt:Tênis ; pt:Ténis
+Agatha Christie == Bücher|Books|Libros|Livres|Libri|Livros ; Literatur ~ Literature ; Schreiben ~ Writing ; Romane ~ Novels ; es:Literatura ; es:Escribir ; es:Novelas ; fr:Littérature ; fr:Romans ; fr:Écriture ; it:Letteratura ; it:Romanzi ; it:Scrivere ; pt:Literatura ; pt:Romances ; pt:Escrever ; Krimis ~ Crime novels ; Kriminalromane ~ Detective stories ; es:Novelas policíacas ; fr:Romans policiers ; it:Gialli ; pt:Romances policiais
+Freddie Mercury == Musik|Music|Música|Musique|Musica|Música ; Singen ~ Singing ; Songs ; Popmusik ~ Pop music ; Pop ; Lieder ~ ; Gesang ~ ; es:Cantar ; es:Canciones ; fr:Chanson ; fr:Chanter ; fr:Chant ; it:Canto ; it:Cantare ; it:Canzoni ; pt:Cantar ; pt:Canções ; Queen ; Rock ; Rockmusik ~ Rock music
 
 T first-names-1 | Welchen Vornamen haben alle drei?|Which first name do all three share?|¿Qué nombre de pila comparten los tres?|Quel prénom ont-ils en commun ?|Quale nome hanno in comune tutti e tre?|Que primeiro nome os três têm em comum?
 Jackson, Jordan, Schumacher == !Michael

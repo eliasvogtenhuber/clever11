@@ -258,7 +258,7 @@ Nobelpreisträger aus „A Beautiful Mind“|Nobel winner in “A Beautiful Mind
 Dreieck aus Zahlen und eine frühe Rechenmaschine|A number triangle and an early calculator|Un triángulo de números y una de las primeras calculadoras|Un triangle de nombres et une des premières calculatrices|Un triangolo di numeri e una delle prime calcolatrici|Um triângulo de números e uma calculadora pioneira == !Blaise Pascal ; Pascal
 Großer Satz von 1637, erst 1994 bewiesen|His last theorem of 1637 was proved only in 1994|Su último teorema, de 1637, se demostró en 1994|Son dernier théorème (1637) ne fut prouvé qu’en 1994|Il suo ultimo teorema (1637) fu dimostrato nel 1994|Seu último teorema (1637) só foi provado em 1994 == !Pierre de Fermat ; Fermat
 
-C bigger-unit | Welche Größe misst man damit?|What is measured with this unit?|¿Qué se mide con esta unidad?|Que mesure-t-on avec cette unité ?|Che cosa si misura con questa unità?|O que se mede com esta unidade?
+C bigger-unit | Länge, Gewicht, Fläche oder Volumen: Was misst man damit?|Length, weight, area or volume: what is measured with it?|Longitud, peso, superficie o volumen: ¿qué se mide con esta unidad?|Longueur, poids, surface ou volume : que mesure-t-on avec ?|Lunghezza, peso, superficie o volume: che cosa si misura?|Comprimento, peso, área ou volume: o que se mede?
 ch: l | Länge|Length|Longitud|Longueur|Lunghezza|Comprimento ; Strecke ; Distance
 ch: g | Gewicht|Weight|Peso|Poids|Peso|Peso ; Masse ; Mass
 ch: f | Fläche|Area|Superficie|Surface|Superficie|Área

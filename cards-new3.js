@@ -487,7 +487,7 @@ Google == Larry Page; Page; Sergey Brin; Brin
 Python (Programmiersprache) ~ Python (programming language) == Guido van Rossum; van Rossum; Rossum
 Netflix == Reed Hastings; Hastings; Marc Randolph; Randolph
 
-C x-file-types | Was steckt normalerweise in der Datei? | What does the file usually contain?
+C x-file-types | Bild, Ton, Video, Text oder Archiv: Was steckt in der Datei? | Image, audio, video, text or archive: what is in the file?
 ch: pic | Bild | Image | Foto;Picture;Photo;Grafik;Graphic
 ch: snd | Ton | Audio | Musik;Music;Sound;Lied;Song
 ch: vid | Video | Video | Film;Movie

@@ -271,12 +271,12 @@ Jahr, in dem die erste Crew auf die ISS zog|Year the first crew moved into the I
 Jahr, in dem die Hunde Belka und Strelka lebend zurückkehrten|Year the dogs Belka and Strelka came back alive|Año en que volvieron vivas las perras Belka y Strelka|Année du retour des chiennes Belka et Strelka|Anno del ritorno delle cagnette Belka e Strelka|Ano da volta das cadelas Belka e Strelka == 1960
 Planeten in unserem Sonnensystem|Planets in our solar system|Planetas de nuestro sistema solar|Planètes de notre système solaire|Pianeti del nostro sistema solare|Planetas do nosso sistema solar == 8
 
-C body-kind | Was ist es?|What is it?|¿Qué es?|Qu’est-ce que c’est ?|Che cos’è?|O que é?
+C body-kind | Planet, Mond, Stern oder Raumfahrzeug?|Planet, moon, star or spacecraft?|¿Planeta, luna, estrella o nave espacial?|Planète, lune, étoile ou engin spatial ?|Pianeta, luna, stella o veicolo spaziale?|Planeta, lua, estrela ou nave espacial?
 ch: p | Planet|Planet|Planeta|Planète|Pianeta|Planeta
 ch: m | Mond|Moon|Luna|Lune|Luna|Lua
 ch: s | Stern|Star|Estrella|Étoile|Stella|Estrela ; Sonne ; Sun
-ch: r | Raumfahrzeug|Spacecraft|Nave espacial|Engin spatial|Veicolo spaziale|Nave espacial ; Sonde ; Raumsonde ; Probe ; Satellit ; Satellite
-Europa|Europa (moon)|Europa|Europe|Europa|Europa == m ## Jupiter
+ch: r | Raumfahrzeug|Spacecraft|Nave espacial|Engin spatial|Veicolo spaziale|Nave espacial ; Sonde ; Raumsonde ; Probe ; Satellit ; Satellite ; Raumschiff ; Spaceship ; Rakete ; Rocket
+!Io == m ## Jupiter
 Aldebaran|Aldebaran|Aldebarán|Aldébaran|Aldebaran|Aldebaran == s
 Hayabusa == r ## Japan
 Callisto|Callisto|Calisto|Callisto|Callisto|Calisto == m ## Jupiter

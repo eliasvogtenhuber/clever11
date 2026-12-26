@@ -41,6 +41,7 @@
       rematch: 'Revanche', newGame: 'Neues Spiel', credits: 'Bildnachweise', close: 'Schließen', confirmNew: 'Das laufende Spiel beenden und ein neues starten?',
       yes: 'Ja, neues Spiel', no: 'Nein', tf: 'Wahr oder falsch?', choice: 'Wähle die passende Antwort', rankT: 'Bringe in die richtige Reihenfolge',
       text: 'Freie Antwort', num: 'Zahl', total: 'Gesamt', lost: 'alles verloren', banked: 'gesichert', yours: 'Du bist dran',
+      hideO: 'Antworten der anderen nicht einblenden', hideL: 'Antworten der anderen', hideS: 'einblenden', hideH: 'ausblenden', hideN: 'Gilt nur für dich. Im Antwortverlauf kannst du alles nachlesen.', logT: 'Antwortverlauf', logTip: 'Tippen für Details', logNone: 'Noch keine Antworten auf dieser Karte.',
       typoNote: 'Groß-/Kleinschreibung egal, kleine Tippfehler werden verziehen.', photo: 'Foto', flagsSrc: 'Flaggen: flagcdn.com (gemeinfrei)',
       photosSrc: 'Fotos: Wikimedia Commons. Lizenzen siehe Links.', leader: 'Spitze', cardsLeft: 'neu', resetDeck: 'Alle Fragen neu mischen',
       deckReset: 'Alle Fragen sind wieder dabei.', tapHint: 'Antippen, um zu antworten',
@@ -85,6 +86,7 @@
       rematch: 'Rematch', newGame: 'New game', credits: 'Image credits', close: 'Close', confirmNew: 'End the current game and start a new one?',
       yes: 'Yes, new game', no: 'No', tf: 'True or false?', choice: 'Pick the right answer', rankT: 'Put them in the right order',
       text: 'Free answer', num: 'Number', total: 'Total', lost: 'lost everything', banked: 'banked', yours: 'Your turn',
+      hideO: 'Don’t pop up other players’ answers', hideL: 'Other players’ answers', hideS: 'show', hideH: 'hide', hideN: 'Only applies to you. You can look everything up in the answer history.', logT: 'Answer history', logTip: 'Tap for details', logNone: 'No answers on this card yet.',
       typoNote: 'Case doesn’t matter, small typos are forgiven.', photo: 'Photo', flagsSrc: 'Flags: flagcdn.com (public domain)',
       photosSrc: 'Photos: Wikimedia Commons. See links for licences.', leader: 'Leader', cardsLeft: 'new', resetDeck: 'Reshuffle all questions',
       deckReset: 'All questions are back in.', tapHint: 'Tap to answer',
@@ -136,8 +138,9 @@
       <p><b>Kartentypen:</b> Wahr/Falsch und Reihenfolge (Platz 1 bis 11) per Knopf; alles andere – Farben, Länder, Namen, Zahlen – wird frei eingetippt.</p>
       <p><b>Freie Antworten</b>: Groß-/Kleinschreibung egal, Umlaute dürfen als ae/oe/ue geschrieben werden, Tippfehler werden verziehen (ab 6 Buchstaben bis zu 2, bei 4–5 Buchstaben einer, kürzere Antworten müssen stimmen). Deutsche und englische Namen sowie gängige Synonyme zählen.</p>
       <p><b>Entscheidung ändern</b>: Seid ihr euch einig, dass die Wertung unfair ist, dreht „Doch richtig/falsch werten“ sie um – direkt nach der Antwort oder am Rundenende in der Übersicht. <b>Rückgängig</b> nimmt die letzte Aktion zurück.</p>
+      <p><b>Antwortverlauf</b>: Während der Runde stehen alle bisherigen Antworten der Karte beim Rad. Ein Tipp auf eine Antwort öffnet sie noch einmal, auch um die Wertung zu ändern.</p>
       <p><b>Karte überspringen</b> geht, solange in der Runde noch niemand geantwortet hat.</p>
-      <p><b>Online mit Freunden</b>: Der Host erstellt einen Raum und verschickt Code oder Link. Er legt die Spielerzahl fest (2 bis 8), kann sie auch während des Spiels ändern und Personen entfernen. Wer später dazukommt, spielt ab der nächsten Runde mit. „Doch richtig/falsch werten“, „Rückgängig“ und „Karte überspringen“ starten online eine <b>Abstimmung</b>: Mehr als die Hälfte aller Mitspielenden muss zustimmen, zu zweit also beide. Nach 30 Sekunden zählen fehlende Stimmen als Nein. Überspringen könnt ihr bis zur ersten Antwort: Wer in den ersten 5 Sekunden einer Karte antwortet, dessen Antwort wird erst nach Ablauf dieser Zeit gezeigt. Stimmt die Mehrheit fürs Überspringen, verfällt sie. Das Ergebnis einer Antwort schließt jede Person selbst, wann sie möchte. Mit Zeitlimit beginnt die Zeit der nächsten Person 3 Sekunden, nachdem das Ergebnis erscheint. Schaltet der Host „Live mitlesen“ ein, sehen alle sofort, was gerade eingetippt wird.</p>`,
+      <p><b>Online mit Freunden</b>: Der Host erstellt einen Raum und verschickt Code oder Link. Er legt die Spielerzahl fest (2 bis 8), kann sie auch während des Spiels ändern und Personen entfernen. Wer später dazukommt, spielt ab der nächsten Runde mit. „Doch richtig/falsch werten“, „Rückgängig“ und „Karte überspringen“ starten online eine <b>Abstimmung</b>: Mehr als die Hälfte aller Mitspielenden muss zustimmen, zu zweit also beide. Nach 30 Sekunden zählen fehlende Stimmen als Nein. Überspringen könnt ihr bis zur ersten Antwort: Wer in den ersten 5 Sekunden einer Karte antwortet, dessen Antwort wird erst nach Ablauf dieser Zeit gezeigt. Stimmt die Mehrheit fürs Überspringen, verfällt sie. Das Ergebnis einer Antwort schließt jede Person selbst, wann sie möchte. Wer das nicht bei jeder Antwort tun will, setzt das Häkchen bei „Antworten der anderen nicht einblenden“. Mit Zeitlimit beginnt die Zeit der nächsten Person 3 Sekunden, nachdem das Ergebnis erscheint. Schaltet der Host „Live mitlesen“ ein, sehen alle sofort, was gerade eingetippt wird.</p>`,
     en: `<h2>Rules</h2>
       <p><b>Daily Challenge</b>: a new card every day at midnight (German time), the same for everyone. You answer all 11 slices on your own; each correct answer is one point and mistakes cost nothing. You get one try and 5:30 minutes in total, and the clock keeps running if you close the page. Then you see your place in the ranking: more correct answers always come first, and with the same number the faster time wins. You don’t need an account for this.</p>
       <h3>Playing together</h3>
@@ -156,8 +159,9 @@
       <p><b>Card types:</b> true/false and ranking (place 1 to 11) use buttons; everything else – colours, countries, names, numbers – is typed freely.</p>
       <p><b>Free answers</b>: case doesn’t matter, accents are optional, typos are forgiven (up to 2 for 6+ letters, 1 for 4–5 letters, shorter answers must be exact). German and English names and common synonyms count.</p>
       <p><b>Override</b>: if you agree a call was unfair, “Count as correct/wrong” flips it – right after the answer or in the summary at the end of the round. <b>Undo</b> takes back the last action.</p>
+      <p><b>Answer history</b>: during the round, all answers given on this card so far are listed next to the wheel. Tap an answer to open it again, also to change the decision.</p>
       <p><b>Skip card</b> works as long as nobody has answered yet this round.</p>
-      <p><b>Online with friends</b>: the host creates a room and shares the code or link. They set the number of players (2 to 8), can change it during the game and can remove people. Latecomers join in from the next round. Online, “Count as correct/wrong”, “Undo” and “Skip card” start a <b>vote</b>: more than half of all players must agree, so with two players both. After 30 seconds, missing votes count as no. You can skip until the first answer: if someone answers within the first 5 seconds of a card, the answer is only shown once that time is up. If the majority votes to skip, it is dropped. Everyone closes the result of an answer themselves, whenever they like. With a time limit, the next person’s time starts 3 seconds after the result appears. If the host turns on “Live typing”, everyone sees what is being typed right away.</p>`
+      <p><b>Online with friends</b>: the host creates a room and shares the code or link. They set the number of players (2 to 8), can change it during the game and can remove people. Latecomers join in from the next round. Online, “Count as correct/wrong”, “Undo” and “Skip card” start a <b>vote</b>: more than half of all players must agree, so with two players both. After 30 seconds, missing votes count as no. You can skip until the first answer: if someone answers within the first 5 seconds of a card, the answer is only shown once that time is up. If the majority votes to skip, it is dropped. Everyone closes the result of an answer themselves, whenever they like. If you don’t want to do that for every answer, tick “Don’t pop up other players’ answers”. With a time limit, the next person’s time starts 3 seconds after the result appears. If the host turns on “Live typing”, everyone sees what is being typed right away.</p>`
   };
 
   /* ================================================================ state */
@@ -178,7 +182,7 @@
    *   C11Lang('es', { ui: {…}, rules: '…', w: { 'English text': 'texto' | ['texto', 'other accepted name', '~accepted but not listed'] } })
    * A key "card-id|English text" is for that card only. */
   const LANGS = { de: ['Deutsch', 'de-DE'], en: ['English', 'en-GB'], es: ['Español', 'es-ES'], fr: ['Français', 'fr-FR'], it: ['Italiano', 'it-IT'], pt: ['Português', 'pt-BR'] };
-  const CODES = Object.keys(LANGS), LANGV = 4;
+  const CODES = Object.keys(LANGS), LANGV = 5;
   function localize(card, code) {
     const { w } = PACK[code], own = (card.l || {})[code] || {}, n = CODES.indexOf(code), get = v => { const e = Array.isArray(v) ? v[1] ?? v[0] : v, k = card.id + '|' + e, x = own[k] ?? own[e] ?? w[k] ?? w[e]; return x == null ? null : [].concat(x); };
     const put = v => { const x = v == null ? null : get(v); if (!x) return v; const a = Array.isArray(v) ? v : [v, v]; a[n] = x[0]; return a; };
@@ -266,7 +270,7 @@
       case 'choice': return M.check(g, choiceAnswers(card, o[1])).ok;
       case 'rank': return Number(g) === i + 1;
       case 'num': if (isDay(card)) return M.number(g) === o[1]; { const n = parseInt(String(g).replace(/[^\d-]/g, ''), 10); return n === o[1]; }
-      case 'text': return isDay(card) ? M.checkDaily(g, card, i).ok : M.check(g, flatAns(o[1])).ok;
+      case 'text': return isDay(card) ? M.checkDaily(g, card, i).ok : M.check(g, flatAns(o[1]), labelText(o)).ok;
     }
     return false;
   }
@@ -408,7 +412,9 @@
     newsAt = { id, n, turn };
     if (view !== 'play') return; // told when it happens, not later
     for (let i = !was ? n : was.id === id ? was.n : 0; i < n; i++) {
-      const e = r.log[i]; if (e.t !== 'p' || e.gone) continue;
+      const e = r.log[i]; if (e.gone) continue;
+      if (e.t === 'a') { if (hides(e)) { const c = BY[r.cardId], ok = okOf(e), pt = c.type === 'party'; flash(pt ? (ok ? '👍' : '👎') : ok ? '✓' : '✗', `${pname(e.p)}: ${labelText(c.o[e.i]) || t('option') + ' ' + (r.pos.indexOf(e.i) + 1)}`, `${quote(givenText(c, e.g))} · ${t(pt ? (ok ? 'counts' : 'countsNot') : ok ? 'correct' : 'wrong')}`, col(e.p)); } continue; }
+      if (e.t !== 'p') continue;
       const kept = d.banked[e.p] ? `+${d.banked[e.p]} ${t(d.banked[e.p] === 1 ? 'point1' : 'points')}` : '';
       if (e.out) flash('⌛', `${pname(e.p)}: ${t('timeUp')}`, [t('autoPass'), kept].filter(Boolean).join(' · '), col(e.p));
       else flash('✋', `${pname(e.p)} ${t('passes')}`, kept, col(e.p));
@@ -692,7 +698,7 @@
           ${wheel}${hub}
         </div></div>
         <p class="status" aria-live="polite">${status}</p>
-        ${r.done ? summaryHtml(card, d) : ''}
+        ${r.done ? summaryHtml(card, d) : logHtml(card, r)}
       </section>`;
     sizeWheel();
     wireSlices(i => { modal = { type: 'answer', i, card: card.id }; sendLook(i); renderModal(); });
@@ -703,6 +709,8 @@
     app.querySelector('#sumNext')?.addEventListener('click', () => act({ k: 'round' }));
     app.querySelectorAll('[data-dlg]').forEach(b => b.onclick = () => openDlg(b.dataset.dlg));
     app.querySelector('#bSkip')?.addEventListener('click', () => act({ k: 'propose', v: 'skip' }));
+    app.querySelectorAll('[data-log]').forEach(b => b.onclick = () => { modal = { type: 'verdict', no: g.roundNo, i: +b.dataset.log, again: true }; renderModal(); });
+    wireHide(app);
     app.querySelectorAll('[data-flip]').forEach(b => b.onclick = () => act({ k: 'propose', v: 'flip', x: +b.dataset.flip }));
   }
   /* the wheel itself; look(i) says how slice i is shown: {cls, click, e: {ok, void, who}, sol} */
@@ -760,6 +768,31 @@
   }
 
   const votesText = e => (e.y ? ` · ${t('jRes').replace('{y}', e.y[0]).replace('{n}', e.y[1])}` : '');
+  /* everything that has happened on this card, the latest first; a tap opens an answer again */
+  function logHtml(card, r) {
+    const rows = r.log.map((e, i) => {
+      const who = `<span class="dot" style="background:${col(e.p)}"></span>`;
+      if (e.t === 'p') return `<li class="pass"><p>${who}<span><b>${esc(pname(e.p))}</b> ${e.gone ? t('left') : e.out ? `⌛ ${t('timeUp')}` : t('passesAct')}</span></p></li>`;
+      const ok = okOf(e), pt = card.type === 'party';
+      return `<li class="${e.void ? 'void' : ok ? 'ok' : 'bad'}"><button type="button" data-log="${i}">${who}<span><b>${esc(pname(e.p))}</b> – ${labelText(card.o[e.i]) || !labelImg(card.o[e.i]) ? '' : `${t('option')} ${r.pos.indexOf(e.i) + 1} `}${optLabelHtml(card, e.i)}: ${quote(esc(givenText(card, e.g)))} ${e.void ? '' : ok ? '<b class="y">✓</b>' : `<b class="n">✗</b>${pt ? '' : ` · ${t('solution')}: ${esc(solution(card, e.i))}`}`}${votesText(e)}${e.ov ? ` <small>(${t('overridden')})</small>` : ''}</span><i aria-hidden="true">›</i></button></li>`;
+    }).reverse().join('');
+    if (!rows && !net) return '';
+    return `<section class="log"><h3>${t('logT')}${r.log.some(e => e.t === 'a') ? ` <small>${t('logTip')}</small>` : ''}</h3>${rows ? `<ul class="anslist">${rows}</ul>` : `<p class="note">${t('logNone')}</p>`}${net ? hideHtml() : ''}</section>`;
+  }
+  /* online, everybody for themselves: the others' answers don't open a screen that has to be closed */
+  const hides = e => !!(net && S.setup.hideO && e.p !== myP());
+  const hideHtml = () => `<label class="tick"><input type="checkbox" data-hide ${S.setup.hideO ? 'checked' : ''}><span>${t('hideO')}</span></label>`;
+  const hideRow = () => `<div class="row"><span class="lbl">${t('hideL')}</span><div class="seg mix" role="group" aria-label="${t('hideL')}">${[0, 1].map(v => `<button type="button" data-hs="${v || ''}" aria-pressed="${!!v === !!S.setup.hideO}">${t(v ? 'hideH' : 'hideS')}</button>`).join('')}</div></div>
+      <p class="note catsum">${t('hideN')}</p>`; // the same in the lobby
+  function wireHide(root) {
+    const c = root.querySelector('[data-hide]'); if (!c) return;
+    c.onchange = () => {
+      S.setup.hideO = c.checked;
+      const open = modal && modal.type === 'verdict' && !modal.again; // the one on screen stays until it is closed
+      net.views = net.views.filter((v, k) => (open && !k) || !hides(((logOf(v.no) || { log: [] }).log)[v.i] || {}));
+      save(); render(); (root === app ? app : ov).querySelector('[data-hide]')?.focus({ preventScroll: true });
+    };
+  }
   function summaryHtml(card, d) {
     const g = S.game, r = g.round, party = card.type === 'party';
     const rows = g.players.map((p, i) => {
@@ -1014,9 +1047,10 @@
   function renderModal() {
     const g = S.game;
     const here = view === 'play', voting = !!(here && net && g && g.vote && !g.over);
+    if (modal && modal.again && !(here && g && !g.over && g.round && modal.no === g.roundNo && g.round.log[modal.i])) modal = null;
     if (here && !voting) {
       if (net) {
-        if (modal && (modal.type === 'verdict' || (modal.type === 'answer' && (!g || g.over || !canPlay() || g.round.cardId !== modal.card)))) modal = null;
+        if (modal && ((modal.type === 'verdict' && !modal.again) || (modal.type === 'answer' && (!g || g.over || !canPlay() || g.round.cardId !== modal.card)))) modal = null;
         if (!modal && g && net.views.length) modal = { type: 'verdict', ...net.views[0] };
       } else if (g && g.round && g.round.pending != null && !g.over) modal = { type: 'verdict' };
     }
@@ -1027,7 +1061,7 @@
     const sheet = ov.querySelector('.sheet');
     ov.hidden = false; document.body.classList.add('locked');
     // news from other players must not rebuild the answer box somebody is typing in
-    const r = g && g.round, key = shown === 'answer' ? ['a', r.cardId, modal.i, r.log.length, modal.said ? 's' : '', S.lang].join('|') : shown === 'verdict' ? ['v', modal.no ?? g.roundNo, modal.i ?? r.pending].join('|') : shown === 'dAnswer' ? ['d', modal.day, modal.i, S.lang].join('|') : ACCM[shown] ? [shown, modal.mode, modal.err, modal.busy, S.lang].join('|') : shown === 'settings' ? ['s', JSON.stringify(S.setup), S.lang].join('|') : shown;
+    const r = g && g.round, key = shown === 'answer' ? ['a', r.cardId, modal.i, r.log.length, modal.said ? 's' : '', S.lang].join('|') : shown === 'verdict' ? ['v', modal.no ?? g.roundNo, modal.i ?? r.pending, modal.again ? 'a' : ''].join('|') : shown === 'dAnswer' ? ['d', modal.day, modal.i, S.lang].join('|') : ACCM[shown] ? [shown, modal.mode, modal.err, modal.busy, S.lang].join('|') : shown === 'settings' ? ['s', JSON.stringify(S.setup), S.lang].join('|') : shown;
     const fresh = ov.dataset.key !== key;
     ov.dataset.key = key;
     if ((shown === 'answer' || shown === 'dAnswer' || shown === 'settings' || ACCM[shown]) && !fresh) return;
@@ -1125,9 +1159,9 @@
   }
 
   function verdictModal(sheet, fresh) {
-    const now = S.game.round, r = net ? logOf(modal.no) : now, x = net ? modal.i : r.pending, card = BY[r.cardId], e = r.log[x], live = net && !now.done && now.pending == null && !S.game.over;
-    const ok = okOf(e), party = card.type === 'party', inf = party ? '' : info(card, e.i), more = net ? net.views.length - 1 : 0;
-    const mayFlip = !net || (r === now && mayPropose('flip', x));
+    const now = S.game.round, again = modal.again, r = net ? logOf(modal.no) : now, x = net || again ? modal.i : r.pending, card = BY[r.cardId], e = r.log[x], live = net && !now.done && now.pending == null && !S.game.over;
+    const ok = okOf(e), party = card.type === 'party', inf = party ? '' : info(card, e.i), more = net && !again ? net.views.length - 1 : 0;
+    const mayFlip = net ? r === now && mayPropose('flip', x) : !e.void;
     sheet.innerHTML = `<div class="verdict ${ok ? 'ok' : 'bad'}">
         <p class="vbig">${party ? (ok ? '👍 ' + t('counts') : '👎 ' + t('countsNot')) : ok ? '✓ ' + t('correct') : '✗ ' + t('wrong')}</p>
         <p class="who2" style="--pc:${col(e.p)}">${esc(pname(e.p))}</p>
@@ -1138,8 +1172,10 @@
       ${e.ov ? `<p class="note">${t('overridden')}</p>` : ''}
       ${live ? `<div class="vturn${now.turn === myP() ? ' me' : ''}" style="--pc:${col(now.turn)}"><p class="who2">${now.turn === myP() ? '👉 ' + t('yours') : '▶ ' + esc(pname(now.turn)) + ' ' + t('turn')}</p>${now.turn === myP() ? tlHtml() : ''}</div>` : ''}
       ${more ? `<p class="note">${t('moreAns').replace('{n}', more)}</p>` : ''}
-      <div class="btns"><button class="go" id="vNext">${t('next')}</button>${more ? `<button class="ghost" id="vAll">${t('toWheel')}</button>` : ''}${mayFlip ? `<button class="ghost" id="vFlip">${ok ? t('flipToBad') : t('flipToOk')}${net ? ` (${t('byVote')})` : ''}</button>` : ''}</div>`;
-    sheet.querySelector('#vNext').onclick = () => (net ? closeView() : act({ k: 'next' }));
+      <div class="btns"><button class="go" id="vNext">${t(again ? 'close' : 'next')}</button>${more ? `<button class="ghost" id="vAll">${t('toWheel')}</button>` : ''}${mayFlip ? `<button class="ghost" id="vFlip">${ok ? t('flipToBad') : t('flipToOk')}${net ? ` (${t('byVote')})` : ''}</button>` : ''}</div>
+      ${net && !again && e.p !== myP() ? hideHtml() : ''}`;
+    sheet.querySelector('#vNext').onclick = () => (again ? closeModal() : net ? closeView() : act({ k: 'next' }));
+    wireHide(sheet);
     if (more) sheet.querySelector('#vAll').onclick = () => closeView(true);
     if (mayFlip) sheet.querySelector('#vFlip').onclick = () => act({ k: 'propose', v: 'flip', x });
     if (live) limitTick();
@@ -1221,7 +1257,7 @@
   /* ================================================================ online rooms
    * The host's browser runs the game: the others send wishes ("act"), the host checks them, applies
    * them and sends the whole state back. net.js carries the encrypted messages. */
-  const NKEY = 'clever11.online.v1', NETV = 4, VOTE_SECS = 30, SKIP_MS = 5000, MAXP = 8,
+  const NKEY = 'clever11.online.v1', NETV = 5, VOTE_SECS = 30, SKIP_MS = 5000, MAXP = 8,
     VIEW_MS = 3000; // the next person's time starts this long after an answer is shown
   const rid = () => [...crypto.getRandomValues(new Uint8Array(9))].map(b => b.toString(36).padStart(2, '0')).join('');
   const isHost = () => !net || net.role === 'host';
@@ -1259,7 +1295,7 @@
       else if (a.k === 'round') finishRound();
       else if (a.v === 'undo') undo();
       else if (a.v === 'skip') skipCard();
-      else if (a.v === 'flip') { const e = S.game.round.log[a.x]; e.ov = !e.ov; save(); render(); }
+      else if (a.v === 'flip') { const r = S.game.round, e = r.log[a.x]; e.ov = !e.ov; if (r.pending == null) settle(); save(); render(); }
       return;
     }
     a.at = stamp();
@@ -1391,7 +1427,7 @@
     const d = derive(r), e = r.pending != null ? r.log[r.pending] : null;
     if (e ? d.over : !d.over && d.st[r.turn] === 'in') return;
     r.pending = null; r.look = null;
-    advance(e ? e.p : r.turn); r.since += VIEW_MS;
+    advance(e ? e.p : r.turn); if (net) r.since += VIEW_MS;
   }
   function skipOnline() { // fresh card, fresh start: whoever had passed is back in
     const g = S.game, r = g.round, gone = r.log.filter(e => e.gone).map(e => e.p), c = drawCard(r.cardId);
@@ -1649,7 +1685,7 @@
     else for (let no = at.no; no <= g.roundNo; no++) {
       const l = (logOf(no) || { log: [] }).log;
       if (no === at.no) net.views = net.views.filter(v => v.no !== no || v.i < l.length); // taken back
-      for (let i = no === at.no ? at.len : 0; i < l.length; i++) if (l[i].t === 'a') net.views.push({ no, i });
+      for (let i = no === at.no ? at.len : 0; i < l.length; i++) if (l[i].t === 'a' && !hides(l[i])) net.views.push({ no, i });
     }
     net.views = net.views.filter(v => v.no >= g.roundNo - 1);
     net.at = { gid: g.gid, no: g.roundNo, len: r.log.length };
@@ -1749,9 +1785,11 @@
         <div class="row"><span class="lbl">${t('target')}</span>${h ? `<div class="chips">${[10, 15, 20, 30, 50].map(v => `<button type="button" class="chip" data-target="${v}" aria-pressed="${R.target === v}">${v}</button>`).join('')}
           <input type="number" id="lTarget" min="3" max="500" value="${R.target}" aria-label="${t('target')}" style="width:84px"> <span>${t('points')}</span></div>` : `<b>${R.target} ${t('points')}</b>`}</div>
         ${optsHtml(h, h ? opts() : R)}
+        ${hideRow()}
         ${h ? `<button class="go" id="lStart" ${R.members.length < 2 || noneChosen() ? 'disabled' : ''}>${t('start')}</button>${R.members.length < 2 ? `<p class="note">${t('needTwo')}</p>` : ''}` : `<p class="big center">${t('waitHostStart')}</p>`}
         <button class="ghost" id="lLeave">${t('leave')}</button></section>`;
     wireRoom(app);
+    app.querySelectorAll('[data-hs]').forEach(b => b.onclick = () => { S.setup.hideO = !!b.dataset.hs; save(); render(); app.querySelector(`[data-hs="${b.dataset.hs}"]`)?.focus({ preventScroll: true }); });
     app.querySelector('#lLeave').onclick = () => { modal = { type: 'confirmLeave' }; renderModal(); };
     if (!h) return;
     wireCats(() => { Object.assign(net.room, opts()); });
@@ -1821,7 +1859,7 @@
   const dayText = (d, o) => new Intl.DateTimeFormat(locale(), { timeZone: 'UTC', ...(o || { weekday: 'long', day: 'numeric', month: 'long' }) }).format(dayMs(d));
   const hash = s => { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.codePointAt(0), 16777619); h = Math.imul(h ^ h >>> 15, 2246822507); return (h ^ h >>> 13) >>> 0; };
   /* The first days have cards of their own (daily/001.js …), loaded only when their day has come; after that the deck is used. */
-  const PLANNED = 100, DAYV = 4, planned = d => dayNo(d) >= 1 && dayNo(d) <= PLANNED, DC = {}, asked = {};
+  const PLANNED = 100, DAYV = 5, planned = d => dayNo(d) >= 1 && dayNo(d) <= PLANNED, DC = {}, asked = {};
   window.C11Day = (n, code) => {
     const b = Uint8Array.from(atob(code), (c, i) => c.charCodeAt(0) ^ 'Clever11'.charCodeAt(i % 8) ^ (i & 63));
     const c = JSON.parse(new TextDecoder().decode(b));
@@ -2439,11 +2477,11 @@
   document.getElementById('bRoom').onclick = () => { modal = { type: 'room' }; renderModal(); };
   ov.addEventListener('click', e => {
     if (e.target !== ov) return;
-    if (shown === 'verdict' || shown === 'vote' || shown === 'welcome') return; // these need an answer
+    if ((shown === 'verdict' && !modal.again) || shown === 'vote' || shown === 'welcome') return; // these need an answer
     closeModal();
   });
   document.addEventListener('keydown', e => {
-    if (e.key === 'Escape' && shown && shown !== 'verdict' && shown !== 'vote' && shown !== 'welcome') closeModal();
+    if (e.key === 'Escape' && shown && (shown !== 'verdict' || modal.again) && shown !== 'vote' && shown !== 'welcome') closeModal();
   });
   document.getElementById('bHome').onclick = goHome;
   document.getElementById('bProf').onclick = () => { if (!spinning) go('profile'); };

@@ -398,3 +398,11 @@ pcNote|El color y el porcentaje muestran cuántos de los {n} jugadores acertaron
 pcRow|{x} acertó|{x} ont trouvé|{x} ha indovinato|{x} acertaram
 pcWait|Cuando haya jugado más gente, verás aquí qué porcentaje acertó cada casilla.|Quand plus de monde aura joué, tu verras ici quel pourcentage a trouvé chaque case.|Quando avranno giocato più persone, qui vedrai che percentuale ha indovinato ogni spicchio.|Quando mais gente tiver jogado, você verá aqui a porcentagem de acertos de cada fatia.
 qN1|pregunta|question|domanda|pergunta
+hideO|No mostrar las respuestas de los demás|Ne pas afficher les réponses des autres|Non mostrare le risposte degli altri|Não mostrar as respostas dos outros
+hideN|Solo se aplica a ti. Todo queda en el historial de respuestas.|Valable uniquement pour toi. Tout reste dans l’historique des réponses.|Vale solo per te. Trovi tutto nella cronologia delle risposte.|Vale só para você. Tudo fica no histórico de respostas.
+logT|Historial de respuestas|Historique des réponses|Cronologia delle risposte|Histórico de respostas
+logTip|Toca para ver detalles|Touche pour les détails|Tocca per i dettagli|Toque para ver detalhes
+logNone|Aún no hay respuestas en esta carta.|Pas encore de réponse sur cette carte.|Ancora nessuna risposta su questa carta.|Ainda não há respostas nesta carta.
+hideL|Respuestas de los demás|Réponses des autres|Risposte degli altri|Respostas dos outros
+hideS|mostrar|afficher|mostra|mostrar
+hideH|ocultar|masquer|nascondi|ocultar

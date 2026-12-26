@@ -382,7 +382,7 @@ Pável Dúrov;Durov|Pavel Dourov;Dourov;Durov|Pavel Durov;Durov|Pavel Durov;Duro
 Alekséi Pázhitnov;Pajitnov;Pazhitnov|Alekseï Pajitnov;Pajitnov|Aleksej Pažitnov;Pažitnov;Pajitnov|Alexey Pajitnov;Pajitnov
 Python (lenguaje de programación)|Python (langage de programmation)|Python (linguaggio di programmazione)|Python (linguagem de programação)
 #x-file-types
-¿Qué contiene normalmente el archivo?|Que contient d’habitude le fichier ?|Che cosa contiene di solito il file?|O que o arquivo costuma conter?
+Imagen, audio, vídeo, texto o comprimido: ¿qué contiene el archivo?|Image, audio, vidéo, texte ou archive : que contient le fichier ?|Immagine, audio, video, testo o archivio: che cosa contiene il file?|Imagem, áudio, vídeo, texto ou compactado: o que o arquivo contém?
 Imagen|Image|Immagine|Imagem
 Audio|Audio|Audio|Áudio
 Comprimido|Archive|Archivio|Compactado

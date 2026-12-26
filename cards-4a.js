@@ -390,7 +390,7 @@ Singapur ~ Singapore == 5
 Neuseeland ~ New Zealand == 4
 Slowenien ~ Slovenia == 3
 
-C m-africa-part | In welchem Teil Afrikas liegt das Land? | In which part of Africa is the country?
+C m-africa-part | Nord, Süd, West oder Ost: In welchem Teil Afrikas liegt das Land? | North, south, west or east: in which part of Africa is the country?
 ch: n | Nordafrika | North Africa | Norden;North;Nord
 ch: s | Südliches Afrika | Southern Africa | Süden;South;Süd
 ch: w | Westafrika | West Africa | Westen;West
@@ -1050,8 +1050,8 @@ Karakorum ~ Karakoram == as
 Sierra Nevada mit dem Yosemite ~ Sierra Nevada with Yosemite == na
 Apennin ~ Apennines == eu
 
-C m-rocks | Zu welcher Gesteinsart gehört es? | Which type of rock is it?
-ch: i | Magmatisch (aus Magma) | Igneous (from magma) | Magmatisch;Igneous;Vulkanisch;Volcanic
+C m-rocks | Magma-, Sediment- oder metamorphes Gestein: Was ist es? | Igneous, sedimentary or metamorphic: which type of rock is it?
+ch: i | Magmatisch (aus Magma) | Igneous (from magma) | Magmatisch;Magma;Magmagestein;Magmatit;Igneous;Vulkanisch;Volcanic
 ch: s | Sedimentgestein | Sedimentary | Sediment;Ablagerung
 ch: m | Metamorph (umgewandelt) | Metamorphic (transformed) | Metamorph;Metamorphic
 Granit ~ Granite == i
@@ -2072,7 +2072,7 @@ Basen (Buchstaben) der DNA ~ Bases (letters) of DNA == 4
 Nobelpreise für Marie Curie ~ Nobel Prizes won by Marie Curie == 2
 Siedepunkt von Wasser in Kelvin (gerundet) ~ Boiling point of water in kelvin (rounded) == 373
 
-C m-energy-kind | Welche Art von Energiequelle ist das? | What kind of energy source is it?
+C m-energy-kind | Erneuerbar, fossil oder Kernenergie? | Renewable, fossil or nuclear energy?
 ch: r | Erneuerbar | Renewable | Regenerativ
 ch: f | Fossil | Fossil fuel | Fossile Energie
 ch: n | Kernenergie | Nuclear energy | Atomkraft;Atomenergie;Nuklear;Kernkraft
@@ -2101,7 +2101,7 @@ Blei ~ Lead # 1.749 °C ~ 1,749 °C
 Eisen ~ Iron # 2.862 °C ~ 2,862 °C
 Wolfram ~ Tungsten # ca. 5.900 °C ~ c. 5,900 °C
 
-C m-science-branch | Zu welchem Fach gehört der Begriff? | Which subject does the term belong to?
+C m-science-branch | Biologie, Chemie, Physik oder Mathe: Wohin gehört der Begriff? | Biology, chemistry, physics or maths: where does the term belong?
 ch: b | Biologie | Biology
 ch: c | Chemie | Chemistry
 ch: p | Physik | Physics
@@ -2391,12 +2391,12 @@ Jahr, in dem die erste Crew auf die ISS zog ~ Year the first crew moved into the
 Jahr, in dem die Hunde Belka und Strelka lebend zurückkehrten ~ Year the dogs Belka and Strelka came back alive == 1960
 Planeten in unserem Sonnensystem ~ Planets in our solar system == 8
 
-C m-body-kind | Was ist es? | What is it?
+C m-body-kind | Planet, Mond, Stern oder Raumfahrzeug? | Planet, moon, star or spacecraft?
 ch: p | Planet | Planet
 ch: m | Mond | Moon
 ch: s | Stern | Star | Sonne;Sun
-ch: r | Raumfahrzeug | Spacecraft | Sonde;Raumsonde;Probe;Satellit;Satellite
-Europa ~ Europa (moon) == m ## Jupiter
+ch: r | Raumfahrzeug | Spacecraft | Sonde;Raumsonde;Probe;Satellit;Satellite;Raumschiff;Spaceship;Rakete;Rocket
+Io == m ## Jupiter
 Aldebaran == s
 Hayabusa == r ## Japan
 Callisto == m ## Jupiter

@@ -258,7 +258,7 @@ Lila Wolken == !Marteria ; Yasha ; Miss Platnum
 Schrei nach Liebe == !Die Ärzte ; Ärzte
 Applaus, Applaus == !Sportfreunde Stiller ; Sportis
 
-C tempo-terms h | Musikbegriffe: Was regelt das Wort?|Musical terms: what does the word tell you?|Términos musicales: ¿qué indica la palabra?|Termes musicaux : qu’indique ce mot ?|Termini musicali: che cosa indica la parola?|Termos musicais: o que indica a palavra?
+C tempo-terms h | Tempo, Lautstärke oder Spielweise: Was regelt der Musikbegriff?|Tempo, volume or way of playing: what does the musical term set?|Tempo, intensidad o modo de tocar: ¿qué indica el término musical?|Tempo, volume ou manière de jouer : qu’indique ce terme musical ?|Tempo, volume o modo di suonare: che cosa indica il termine?|Andamento, intensidade ou modo de tocar: o que indica o termo musical?
 ch: t | Tempo|Tempo|Tempo|Tempo|Tempo|Andamento ; Geschwindigkeit ; Speed
 ch: l | Lautstärke|Volume|Intensidad|Volume sonore|Volume|Intensidade ; Dynamik ; Dynamics
 ch: s | Spielweise|Way of playing|Modo de tocar|Manière de jouer|Modo di suonare|Modo de tocar ; Artikulation ; Technik

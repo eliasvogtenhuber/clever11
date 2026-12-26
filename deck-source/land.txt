@@ -362,7 +362,7 @@ Singapore == 5
 New Zealand == 4
 Slovenia == 3
 
-C africa-part | In welchem Teil Afrikas liegt das Land?|In which part of Africa is the country?|¿En qué parte de África está el país?|Dans quelle partie de l’Afrique se trouve le pays ?|In quale parte dell’Africa si trova il paese?|Em que parte da África fica o país?
+C africa-part | Nord, Süd, West oder Ost: In welchem Teil Afrikas liegt das Land?|North, south, west or east: in which part of Africa is the country?|Norte, sur, oeste o este: ¿en qué parte de África está el país?|Nord, sud, ouest ou est : dans quelle partie de l’Afrique est ce pays ?|Nord, sud, ovest o est: in quale parte dell’Africa si trova il paese?|Norte, sul, oeste ou leste: em que parte da África fica o país?
 ch: n | Nordafrika|North Africa|Norte de África|Afrique du Nord|Nordafrica|Norte da África ; Norden ; North ; Nord
 ch: s | Südliches Afrika|Southern Africa|Sur de África|Afrique australe|Africa meridionale|África Austral ; Süden ; South ; Süd
 ch: w | Westafrika|West Africa|África Occidental|Afrique de l’Ouest|Africa occidentale|África Ocidental ; Westen ; West

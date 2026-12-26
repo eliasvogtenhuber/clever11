@@ -271,22 +271,18 @@ Kleid: Blau-Schwarz oder …?|The 2015 dress: blue and black, or …?|El vestido
 Kopf aus der Kloschüssel, Hit bei Kindern 2023|Singing heads in the bathroom, 2023 craze|Cabeza que sale de un váter, furor de 2023|Têtes chantantes dans les WC, folie de 2023|Testa che esce da un water, mania del 2023|Cabeça que sai da privada, febre de 2023 == !Skibidi Toilet ; Skibidi
 Gorilla, 2016 im Zoo von Cincinnati erschossen|Gorilla shot at Cincinnati Zoo in 2016|Gorila abatido en el zoo de Cincinnati en 2016|Gorille abattu au zoo de Cincinnati en 2016|Gorilla ucciso allo zoo di Cincinnati nel 2016|Gorila morto no zoológico de Cincinnati em 2016 == !Harambe
 
-C software-kind | Was für ein Programm ist das?|What kind of program is it?|¿Qué tipo de programa es?|Quel genre de programme est-ce ?|Che tipo di programma è?|Que tipo de programa é?
-ch: b | Browser|Browser|Navegador|Navigateur|Browser|Navegador
-ch: m | Messenger|Messaging app|Mensajería|Messagerie|Messaggistica|Mensageiro
-ch: f | Bild oder Video|Image or video|Imagen o vídeo|Image ou vidéo|Immagini o video|Imagem ou vídeo
-ch: s | Suchmaschine|Search engine|Buscador|Moteur de recherche|Motore di ricerca|Buscador
-Firefox == b
-Signal == m
-Photoshop == f
-Ecosia == s
-Threema == m
-Opera == b
-DuckDuckGo == s
-Final Cut Pro == f
-Telegram == m
-Bing == s
-Safari == b
+T software-kind | Was für ein Programm bzw. eine App ist das (z. B. Musikplayer)?|What kind of program or app is it (e.g. music player)?|¿Qué tipo de programa o aplicación es (p. ej. reproductor de música)?|Quel genre de programme ou d’appli est-ce (p. ex. lecteur de musique) ?|Che tipo di programma o app è (es. lettore musicale)?|Que tipo de programa ou app é (ex.: leitor de música)?
+Firefox == Browser|Browser|Navegador|Navigateur|Browser|Navegador ; Webbrowser ~ Web browser ; Internetbrowser ~ Internet browser ; es:Navegador web ; fr:Navigateur web ; it:Navigatore ; pt:Browser
+Signal == Messenger|Messaging app|Mensajería|Messagerie|Messaggistica|Mensageiro ; Messenger-App ~ Messenger ; Nachrichten-App ~ Messaging ; Chat ; Chat-App ~ Chat app ; Nachrichtendienst ~ ; Messaging ; es:App de mensajería ; fr:Messagerie instantanée ; it:App di messaggistica ; it:Messaggi ; pt:Mensagens ; pt:App de mensagens
+Photoshop == Bildbearbeitung|Photo editor|Editor de fotos|Retouche photo|Fotoritocco|Editor de fotos ; Bildbearbeitungsprogramm ~ Image editor ; Fotobearbeitung ~ Photo editing ; Bildbearbeitungssoftware ~ Image editing ; Fotobearbeitungsprogramm ~ Picture editor ; Grafikprogramm ~ Graphics software ; Grafik ~ Graphics ; es:Edición de fotos ; es:Editor de imágenes ; es:Edición de imágenes ; fr:Retouche d’images ; fr:Logiciel de retouche ; fr:Éditeur d’images ; it:Editor di immagini ; it:Elaborazione immagini ; it:Modifica foto ; pt:Edição de fotos ; pt:Editor de imagens ; pt:Edição de imagens
+Excel == Tabellenkalkulation|Spreadsheet|Hoja de cálculo|Tableur|Foglio di calcolo|Folha de cálculo ; Tabellen ~ Spreadsheets ; Tabellenprogramm ~ Spreadsheet program ; Kalkulation ~ ; Kalkulationsprogramm ~ Spreadsheet software ; Tabellenkalkulationsprogramm ~ ; es:Hojas de cálculo ; es:Tablas ; fr:Feuille de calcul ; fr:Tableaux ; it:Fogli di calcolo ; it:Tabelle ; pt:Planilha ; pt:Planilhas ; pt:Tabelas
+PowerPoint == Präsentationsprogramm|Presentation software|Presentaciones|Présentations|Presentazioni|Apresentações ; Präsentation ~ Presentation ; Präsentationen ~ Presentations ; Präsentationssoftware ~ Slides ; Folien ~ Slideshow ; es:Presentación ; es:Diapositivas ; fr:Présentation ; fr:Diaporama ; fr:PréAO ; it:Presentazione ; it:Diapositive ; pt:Apresentação ; pt:Slides
+DuckDuckGo == Suchmaschine|Search engine|Buscador|Moteur de recherche|Motore di ricerca|Buscador ; Suche ~ Search ; Browser ; es:Motor de búsqueda ; fr:Navigateur ; es:Navegador ; pt:Motor de busca ; pt:Motor de pesquisa ; pt:Navegador
+Final Cut Pro == Videoschnitt|Video editor|Editor de vídeo|Montage vidéo|Montaggio video|Editor de vídeo ; Videobearbeitung ~ Video editing ; Schnittprogramm ~ Film editing ; Videoschnittprogramm ~ Video editing software ; Videobearbeitungsprogramm ~ Movie editor ; Filmschnitt ~ ; es:Edición de vídeo ; fr:Logiciel de montage ; fr:Montage ; it:Editor video ; pt:Edição de vídeo
+Outlook == E-Mail-Programm|Email program|Correo electrónico|Messagerie e-mail|Posta elettronica|E-mail ; E-Mail ~ Email ; Mail ; Mailprogramm ~ Email client ; Mail-Client ~ Mail client ; Kalender ~ Calendar ; es:Correo ; es:Email ; fr:E-mail ; fr:Messagerie ; fr:Courriel ; it:E-mail ; it:Mail ; pt:Correio eletrônico ; pt:Correio
+Linux == Betriebssystem|Operating system|Sistema operativo|Système d’exploitation|Sistema operativo|Sistema operacional ; OS ; pt:Sistema operativo
+Norton == Virenschutz|Antivirus software|Antivirus|Antivirus|Antivirus|Antivírus ; Antivirenprogramm ~ Antivirus ; Virenscanner ~ Virus scanner ; Antivirus-Programm ~ Virus protection ; Virenprogramm ~ ; Antivirensoftware ~ Security software ; Sicherheitssoftware ~
+Zoom == Videokonferenz|Video conferencing|Videoconferencia|Visioconférence|Videoconferenza|Videoconferência ; Videoanruf ~ Video call ; Videotelefonie ~ Video calls ; Videocall ~ Video chat ; Videochat ~ Video conference ; Videokonferenzen ~ Online meetings ; Online-Meeting ~ Meetings ; es:Videollamada ; es:Videollamadas ; fr:Visio ; fr:Appel vidéo ; fr:Appels vidéo ; it:Videochiamata ; it:Videochiamate ; pt:Videochamada ; pt:Videochamadas
 
 N net-numbers | Technik: Welche Zahl ist gesucht?|Tech: which number is it?|Tecnología: ¿qué número es?|Tech : quel est le nombre ?|Tecnologia: che numero è?|Tecnologia: que número é?
 Bits in einem Byte|Bits in a byte|Bits en un byte|Bits dans un octet|Bit in un byte|Bits num byte == 8

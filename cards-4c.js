@@ -156,22 +156,18 @@ Hauptfigur ~ Main character == Protagonist; Held ~; ~ Hero; Protagonistin
 Unerlaubtes Abschreiben ~ Copying someone else’s work == Plagiat ~ Plagiarism
 Böse Welt der Zukunft, Gegenteil der Utopie ~ A terrible future world, the opposite of utopia == Dystopie ~ Dystopia
 
-C m-book-type | Was ist das Werk vor allem? | What kind of work is it mainly?
-ch: r | Roman | Novel | Erzählung
-ch: t | Theaterstück | Play | Drama
-ch: g | Dichtung in Versen | Poem | Gedicht;Poetry
-ch: s | Sachbuch | Non-fiction | Sachtext;Essay
-Die Odyssee ~ The Odyssey == g
-Hamlet == t
-Frankenstein == r
-Eine kurze Geschichte der Zeit ~ A Brief History of Time == s
-Die Göttliche Komödie ~ The Divine Comedy == g
-Dracula == r
-Warten auf Godot ~ Waiting for Godot == t
-Über die Entstehung der Arten ~ On the Origin of Species == s
-Schöne neue Welt ~ Brave New World == r
-Der Kaufmann von Venedig ~ The Merchant of Venice == t
-Anna Karenina == r
+T m-book-figures | Aus welchem Buch oder Theaterstück kennt man die Figur? | Which book or play is the character from?
+Ophelia == Hamlet
+Shylock == Der Kaufmann von Venedig ~ The Merchant of Venice; Kaufmann von Venedig ~; ~ Merchant of Venice
+Long John Silver == Die Schatzinsel ~ Treasure Island
+Heathcliff == Sturmhöhe ~ Wuthering Heights
+Daisy Buchanan == Der große Gatsby ~ The Great Gatsby; Gatsby
+Quasimodo == Der Glöckner von Notre-Dame ~ The Hunchback of Notre Dame; Glöckner ~; ~ Hunchback; Notre-Dame; Notre-Dame von Paris ~
+Van Helsing == Dracula
+Atticus Finch == Wer die Nachtigall stört ~ To Kill a Mockingbird; Gehe hin, stelle einen Wächter ~; ~ Go Set a Watchman
+Scarlett O’Hara == Vom Winde verweht ~ Gone with the Wind
+D’Artagnan == Die drei Musketiere ~ The Three Musketeers; Musketiere ~; ~ Musketeers; Drei Musketiere ~; ~ Three Musketeers
+Penelope == Die Odyssee ~ The Odyssey; Odyssee ~; ~ Odyssey
 
 F m-nobel-literature | Hat die Person den Literaturnobelpreis bekommen? | Did the person win the Nobel Prize in Literature?
 Bob Dylan == + ## 2016
@@ -866,7 +862,7 @@ Hürden auf 110 Metern ~ Hurdles in the 110 metres hurdles == 10
 Ringe im Olympia-Logo ~ Rings in the Olympic logo == 5
 Punkte für einen Korb von weit draußen ~ Points for a long-range basket == 3
 
-C m-sport-surface | Worauf findet die Sportart statt? | What does the sport take place on?
+C m-sport-surface | Eis, Schnee, Wasser oder Matte: Worauf findet die Sportart statt? | Ice, snow, water or mat: what does the sport take place on?
 ch: i | Eis | Ice
 ch: s | Schnee | Snow
 ch: w | Wasser | Water
@@ -1199,10 +1195,10 @@ Brunost (brauner Käse) ~ Brunost (brown cheese) == Norwegen ~ Norway; Norge
 Oaxaca-Käse (zieht Fäden) ~ Oaxaca cheese (stringy) == Mexiko ~ Mexico; México
 Danablu == Dänemark ~ Denmark; Danmark
 
-C m-food-groups | Was ist es im Supermarkt? | What is it at the supermarket?
+C m-food-groups | Obst, Gemüse, Getreide oder Gewürz? | Fruit, vegetable, grain or spice?
 ch: o | Obst | Fruit
 ch: g | Gemüse | Vegetable
-ch: k | Getreide | Cereal grain
+ch: k | Getreide | Grain | Korn;Cereal;Cereal grain
 ch: w | Gewürz | Spice
 Hirse ~ Millet == k
 Zimt ~ Cinnamon == w
@@ -1512,16 +1508,16 @@ Wer es erzählt, hat es nicht mehr ~ Share it, and you no longer have it == Gehe
 
 T m-ikea-names | IKEA: Was für ein Produkt ist das? | IKEA: what kind of product is it?
 BILLY == Bücherregal ~ Bookcase; Regal ~; ~ Bookshelf; ~ Shelf; Schrank; ~ Shelves; Bücherschrank
-MALM == Bett ~ Bed; Kommode ~; ~ Chest of drawers; ~ Dresser; Nachttisch ~; ~ Bedside table; Schminktisch
-PAX == Kleiderschrank ~ Wardrobe; Schrank ~; ~ Closet; Schranksystem
-FRAKTA (blau) ~ FRAKTA (blue) == Tasche ~ Bag; Tragetasche ~; ~ Carrier bag; Einkaufstasche ~; ~ Shopping bag; Sack; Tüte ~; ~ Tote bag
-POÄNG == Sessel ~ Armchair; Stuhl ~; ~ Chair; Schwingsessel; Lehnstuhl; Schaukelstuhl ~; ~ Rocking chair
-LACK == Beistelltisch ~ Side table; Tisch ~; ~ Table; Couchtisch ~; ~ Coffee table; Wandregal ~; ~ Wall shelf; Regal ~; ~ Shelf
-KLIPPAN == Sofa; Couch ~; ~ Settee; Zweisitzer
+MALM == Bett ~ Bed; Bettgestell ~; ~ Bed frame; Doppelbett ~; ~ Double bed; Nachtkästchen ~; ~ Nightstand; Kommode ~; ~ Chest of drawers; ~ Dresser; Nachttisch ~; ~ Bedside table; Schminktisch
+PAX == Kleiderschrank ~ Wardrobe; Schrank ~; ~ Closet; Schranksystem; Kasten ~; Garderobe ~
+FRAKTA (blau) ~ FRAKTA (blue) == Tasche ~ Bag; Tragetasche ~; ~ Carrier bag; Einkaufstasche ~; ~ Shopping bag; Sack; Tüte ~; ~ Tote bag; Sackerl ~; Einkaufssackerl ~; Einkaufstüte ~
+POÄNG == Sessel ~ Armchair; Stuhl ~; ~ Chair; Schwingsessel; Lehnstuhl; Lehnsessel; Fauteuil; Relaxsessel ~; ~ Lounge chair; Schaukelsessel; Schaukelstuhl ~; ~ Rocking chair
+LACK == Beistelltisch ~ Side table; Tisch ~; ~ Table; Couchtisch ~; ~ Coffee table; Sofatisch ~; Wohnzimmertisch ~; Kaffeetisch ~; Wandregal ~; ~ Wall shelf; Regal ~; ~ Shelf
+KLIPPAN == Sofa; Couch ~; ~ Settee; Zweisitzer ~; ~ Loveseat; Zweiersofa ~; ~ Two-seater; Diwan
 BLÅHAJ == Stoffhai ~ Toy shark; Hai ~; ~ Shark; Stofftier ~; ~ Soft toy; Kuscheltier ~; ~ Cuddly toy; Plüschhai; Plüschtier ~; ~ Plush shark; ~ Stuffed shark; Kuschelhai
 FÄRGRIK == Tasse ~ Mug; Kaffeetasse ~; ~ Cup; Becher ~; ~ Coffee mug; Häferl; Geschirr
-MARKUS == Bürostuhl ~ Office chair; Schreibtischstuhl ~; ~ Desk chair; Drehstuhl ~; ~ Swivel chair; Stuhl ~; ~ Chair; Sessel; Bürosessel
-HUVUDROLL (im Restaurant) ~ HUVUDROLL (in the restaurant) == Fleischbällchen ~ Meatballs; Köttbullar; Fleischklößchen ~; ~ Meatball; Hackbällchen
+MARKUS == Bürostuhl ~ Office chair; Schreibtischstuhl ~; ~ Desk chair; Schreibtischsessel ~; ~ Computer chair; Drehstuhl ~; ~ Swivel chair; Drehsessel ~; ~ Desk seat; Chefsessel ~; ~ Gaming chair; Computerstuhl ~; Stuhl ~; ~ Chair; Sessel; Bürosessel
+HUVUDROLL (im Restaurant) ~ HUVUDROLL (in the restaurant) == Fleischbällchen ~ Meatballs; Köttbullar; Fleischklößchen ~; ~ Meatball; Faschierte Laibchen ~; Faschierte Bällchen ~; Fleischknödel ~; Fleischbälle ~; Hackbällchen
 
 T m-brand-product | Wofür ist die Marke vor allem bekannt? | What is the brand mainly known for?
 Steinway & Sons == Klaviere ~ Pianos; Flügel ~; ~ Grand pianos; Klavier ~; ~ Piano; Konzertflügel
@@ -1666,7 +1662,7 @@ Geschlossene Kabine am Drahtseil, in den Bergen ~ Closed cabin on a wire, up a m
 Von Hunden oder Rentieren über Schnee gezogen ~ Pulled over snow by dogs or reindeer == Schlitten ~ Sleigh; Hundeschlitten ~; ~ Sled; ~ Sledge; ~ Dog sled; Rentierschlitten
 Fährt unter Wasser, mit Periskop ~ Travels underwater, has a periscope == U-Boot ~ Submarine; Unterseeboot ~; ~ Sub
 
-C m-traffic-signs | Verkehrszeichen in Europa: Was bedeuten sie? | European road signs: what type are they?
+C m-traffic-signs | Gefahr, Verbot, Gebot oder Hinweis: Was bedeutet das Verkehrszeichen? | Danger, prohibition, order or information: what does the road sign mean?
 ch: g | Gefahr | Danger
 ch: v | Verbot | Prohibition
 ch: b | Gebot | Order
@@ -2107,22 +2103,18 @@ Kleid: Blau-Schwarz oder …? ~ The 2015 dress: blue and black, or …? == Weiß
 Kopf aus der Kloschüssel, Hit bei Kindern 2023 ~ Singing heads in the bathroom, 2023 craze == Skibidi Toilet; Skibidi
 Gorilla, 2016 im Zoo von Cincinnati erschossen ~ Gorilla shot at Cincinnati Zoo in 2016 == Harambe
 
-C m-software-kind | Was für ein Programm ist das? | What kind of program is it?
-ch: b | Browser | Browser
-ch: m | Messenger | Messaging app
-ch: f | Bild oder Video | Image or video
-ch: s | Suchmaschine | Search engine
-Firefox == b
-Signal == m
-Photoshop == f
-Ecosia == s
-Threema == m
-Opera == b
-DuckDuckGo == s
-Final Cut Pro == f
-Telegram == m
-Bing == s
-Safari == b
+T m-software-kind | Was für ein Programm bzw. eine App ist das (z. B. Musikplayer)? | What kind of program or app is it (e.g. music player)?
+Firefox == Browser; Webbrowser ~; ~ Web browser; Internetbrowser ~; ~ Internet browser
+Signal == Messenger ~ Messaging app; Messenger-App ~; Nachrichten-App ~; ~ Messaging; Chat; Chat-App ~; ~ Chat app; Nachrichtendienst ~
+Photoshop == Bildbearbeitung ~ Photo editor; Bildbearbeitungsprogramm ~; ~ Image editor; Fotobearbeitung ~; ~ Photo editing; Bildbearbeitungssoftware ~; ~ Image editing; Fotobearbeitungsprogramm ~; ~ Picture editor; Grafikprogramm ~; ~ Graphics software; Grafik ~; ~ Graphics
+Excel == Tabellenkalkulation ~ Spreadsheet; Tabellen ~; ~ Spreadsheets; Tabellenprogramm ~; ~ Spreadsheet program; Kalkulation ~; Kalkulationsprogramm ~; ~ Spreadsheet software; Tabellenkalkulationsprogramm ~
+PowerPoint == Präsentationsprogramm ~ Presentation software; Präsentation ~; ~ Presentation; Präsentationen ~; ~ Presentations; Präsentationssoftware ~; ~ Slides; Folien ~; ~ Slideshow
+DuckDuckGo == Suchmaschine ~ Search engine; Suche ~; ~ Search; Browser
+Final Cut Pro == Videoschnitt ~ Video editor; Videobearbeitung ~; ~ Video editing; Schnittprogramm ~; ~ Film editing; Videoschnittprogramm ~; ~ Video editing software; Videobearbeitungsprogramm ~; ~ Movie editor; Filmschnitt ~
+Outlook == E-Mail-Programm ~ Email program; E-Mail ~; ~ Email; Mail; Mailprogramm ~; ~ Email client; Mail-Client ~; ~ Mail client; Kalender ~; ~ Calendar
+Linux == Betriebssystem ~ Operating system; OS
+Norton == Virenschutz ~ Antivirus software; Antivirenprogramm ~; ~ Antivirus; Virenscanner ~; ~ Virus scanner; Antivirus-Programm ~; ~ Virus protection; Virenprogramm ~; Antivirensoftware ~; ~ Security software; Sicherheitssoftware ~
+Zoom == Videokonferenz ~ Video conferencing; Videoanruf ~; ~ Video call; Videotelefonie ~; ~ Video calls; Videocall ~; ~ Video chat; Videochat ~; ~ Video conference; Videokonferenzen ~; ~ Online meetings; Online-Meeting ~; ~ Meetings
 
 N m-net-numbers | Technik: Welche Zahl ist gesucht? | Tech: which number is it?
 Bits in einem Byte ~ Bits in a byte == 8
@@ -2293,22 +2285,18 @@ Erhitzen gegen Keime, nach einem Chemiker ~ Heating to kill germs, after a chemi
 Schrift für Blinde, nach einem Franzosen ~ Script for the blind, after a Frenchman == Braille; Brailleschrift; Blindenschrift
 Sprudelbad, nach italienischen Brüdern ~ Whirlpool bath, after Italian brothers == Jacuzzi; Whirlpool ~; ~ Hot tub
 
-C m-invented-when | Wann wurde es erfunden? | When was it invented?
-ch: a | Vor 1800 | Before 1800
-ch: b | 1800–1899 | 1800–1899
-ch: c | 1900–1949 | 1900–1949
-ch: d | Ab 1950 | 1950 or later
-Regenschirm ~ Umbrella == a
-Sicherheitsnadel ~ Safety pin == b
-Teebeutel ~ Tea bag == c
-Post-it == d
-Fotografie ~ Photography == b
-Barcode auf Waren ~ Barcodes on products == d
-Fallschirm (erster Sprung vom Ballon) ~ Parachute (first jump from a balloon) == a
-Büroklammer aus Draht ~ Wire paper clip == b
-Kugelschreiber zum Kaufen ~ Ballpoint pen in the shops == c
-Bubble Wrap (Luftpolsterfolie) ~ Bubble wrap == d
-Klimaanlage ~ Air conditioning == c
+T m-odd-customs | Andere Länder, andere Bräuche: In welchem Land macht man das? | Curious customs: in which country do people do this?
+Zwölf Trauben um Mitternacht zu Silvester ~ Twelve grapes at midnight on New Year’s Eve == Spanien ~ Spain; Königreich Spanien ~; España
+Zu Weihnachten Hähnchen von KFC essen ~ Eating KFC chicken at Christmas == Japan; Nippon
+Zu Silvester Teller an die Türen der Freunde werfen ~ Throwing plates at friends’ doors on New Year’s Eve == Dänemark ~ Denmark; Danmark
+Auf Rollschuhen zur Weihnachtsmesse ~ Roller-skating to Christmas mass == Venezuela
+13 Trolle bringen im Advent die Geschenke ~ 13 trolls bring the presents in December == Island ~ Iceland
+Künstliche Spinnennetze am Weihnachtsbaum ~ Artificial cobwebs on the Christmas tree == Ukraine; Weißrussland
+Riesige Wasserschlacht zu Neujahr im April ~ A huge water fight for New Year in April == Thailand; Laos; Myanmar; Kambodscha ~; ~ Cambodia
+Mit den Toten tanzen, in frische Tücher gehüllt ~ Dancing with the dead, wrapped in fresh cloth == Madagaskar ~ Madagascar
+Vor Weihnachten um die Wette Radieschen schnitzen ~ Radish-carving contest just before Christmas == Mexiko ~ Mexico; México
+Riesige Ziege aus Stroh, die oft abgefackelt wird ~ A giant straw goat that often gets burned down == Schweden ~ Sweden; Sverige ## in Gävle
+Schon ab September Weihnachtslieder ~ Christmas songs from September onwards == Philippinen ~ Philippines; Die Philippinen; The Philippines
 
 R m-probability | Ordne nach Wahrscheinlichkeit. | Order by probability. | 1 = kleinste | 1 = lowest
 Sechs Richtige mit Superzahl (6 aus 49) ~ German lottery jackpot (6 of 49 plus superball) # 1 : 140 Mio. ~ 1 in 140 million
