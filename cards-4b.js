@@ -29,21 +29,21 @@
 T m-body-reaction | Was macht der Körper da? | What is the body doing?
 „Gesundheit!“ sagt man danach ~ People say “Bless you!” after it == Niesen ~ Sneezing; Nieser ~; ~ Sneeze
 Der Mund geht weit auf, und alle machen mit ~ The mouth opens wide, and it is contagious == Gähnen ~ Yawning; ~ Yawn
-Kühlt die Haut in der Sauna ~ Cools the skin in the sauna == Schwitzen ~ Sweating; Schweiß ~; ~ Sweat
+Kühlt die Haut in der Sauna ~ Cools the skin in the sauna == Schwitzen ~ Sweating; Schweiß ~; ~ Sweat; Transpirieren ~; Transpiration ~
 Die Härchen stellen sich bei Kälte auf ~ Little hairs stand up in the cold == Gänsehaut ~ Goose bumps; ~ Goose pimples
-Die Wangen werden vor Scham rot ~ Cheeks turn red with embarrassment == Erröten ~ Blushing; Rot werden ~; ~ Blush
+Die Wangen werden vor Scham rot ~ Cheeks turn red with embarrassment == Erröten ~ Blushing; Rot werden ~; ~ Blush; Rotwerden ~; Schamröte ~
 Lautes Geräusch im Schlaf ~ Loud noise while asleep == Schnarchen ~ Snoring; ~ Snore
 Tropfen aus den Augen bei Trauer oder Zwiebeln ~ Drops from the eyes: grief or onions == Weinen ~ Crying; Tränen ~; ~ Tears; Heulen
-Augen kurz schließen, etwa 15-mal pro Minute ~ Quickly shutting the eyes, about 15 times a minute == Blinzeln ~ Blinking; ~ Blink; Zwinkern
-Ein Muskel zieht sich schmerzhaft zusammen, oft in der Wade ~ Painful tightening of a muscle, often in the calf == Krampf ~ Cramp; Muskelkrampf ~; ~ Muscle cramp; Wadenkrampf
-Bohnen und Kohl sind oft schuld ~ Beans and cabbage are often to blame == Blähungen ~ Flatulence; Pupsen ~; ~ Farting; Furzen ~; ~ Wind; ~ Gas; Furz ~; ~ Fart
+Augen kurz schließen, etwa 15-mal pro Minute ~ Quickly shutting the eyes, about 15 times a minute == Blinzeln ~ Blinking; ~ Blink; Zwinkern; Lidschlag ~
+Ein Muskel zieht sich schmerzhaft zusammen, oft in der Wade ~ Painful tightening of a muscle, often in the calf == Krampf ~ Cramp; Muskelkrampf ~; ~ Muscle cramp; Wadenkrampf; Spasmus ~
+Bohnen und Kohl sind oft schuld ~ Beans and cabbage are often to blame == Blähungen ~ Flatulence; Pupsen ~; ~ Farting; Furzen ~; ~ Wind; ~ Gas; Furz ~; ~ Fart; Flatulenz ~; Flatulenzen ~; Winde ~; Pupse ~; Schas ~
 Erhöhte Temperatur über 38 °C im Kampf gegen Viren ~ Temperature above 38 °C to fight viruses == Fieber ~ Fever
 
 T m-medical-tools | Medizin: Was ist gemeint? | Medicine: what is it?
 Damit hört die Ärztin das Herz ab ~ The doctor listens to your heart with it == Stethoskop ~ Stethoscope
 Kleines Gerät in der Brust gegen Rhythmusstörungen ~ Small device in the chest that keeps the rhythm == Herzschrittmacher ~ Pacemaker; Schrittmacher
 Messer für die Operation ~ Knife for surgery == Skalpell ~ Scalpel
-Piks mit abgeschwächtem Erreger ~ Jab with a weakened germ == Impfung ~ Vaccination; Impfen ~; ~ Vaccine; Impfstoff ~; ~ Immunisation; Spritze ~; ~ Injection
+Piks mit abgeschwächtem Erreger ~ Jab with a weakened germ == Impfung ~ Vaccination; Impfen ~; ~ Vaccine; Impfstoff ~; ~ Immunisation; Spritze ~; ~ Injection; Immunisierung ~; Vakzin ~; Vakzination ~; Schutzimpfung ~
 Macht vor der Operation bewusstlos ~ Makes you unconscious before surgery == Narkose ~ Anaesthetic; Anästhesie ~; ~ Anaesthesia; ~ Anesthesia; Vollnarkose ~; ~ General anaesthetic; Betäubung ~; ~ Anesthetic; Narkosemittel
 Scheinmedikament ohne Wirkstoff ~ Fake drug without an active ingredient == Placebo; Placebopräparat
 Macht Babys im Bauch sichtbar, ohne Strahlung ~ Shows babies in the womb, without radiation == Ultraschall ~ Ultrasound; Sonografie ~; ~ Sonogram; Sonographie
@@ -54,13 +54,13 @@ Gezacktes Bild des Herzschlags auf Papier ~ Jagged picture of the heartbeat on p
 
 T m-people-words | Wie nennt man so jemanden? | What do you call such a person?
 Isst weder Fleisch noch Fisch ~ Eats neither meat nor fish == Vegetarier ~ Vegetarian; Vegetarierin; Vegetarisch; Veganer ~; ~ Vegan
-Steht nachts auf und läuft umher, ohne wach zu sein ~ Gets up at night and wanders around, still asleep == Schlafwandler ~ Sleepwalker; Schlafwandlerin; Mondsüchtig
-Glaubt ständig, krank zu sein ~ Always believes they are ill == Hypochonder ~ Hypochondriac; Hypochonderin; Eingebildeter Kranker
-Muss zwanghaft stehlen ~ Has a compulsion to steal == Kleptomane ~ Kleptomaniac; Kleptomanin
-Kann nicht lesen und schreiben ~ Cannot read or write == Analphabet ~ Illiterate; Analphabetin; ~ Illiterate person
+Steht nachts auf und läuft umher, ohne wach zu sein ~ Gets up at night and wanders around, still asleep == Schlafwandler ~ Sleepwalker; Schlafwandlerin; Mondsüchtig; Somnambuler ~; Somnambul ~; Mondsüchtiger ~
+Glaubt ständig, krank zu sein ~ Always believes they are ill == Hypochonder ~ Hypochondriac; Hypochonderin; Eingebildeter Kranker; Hypochondrisch ~
+Muss zwanghaft stehlen ~ Has a compulsion to steal == Kleptomane ~ Kleptomaniac; Kleptomanin; Kleptomanie ~; Kleptomanisch ~
+Kann nicht lesen und schreiben ~ Cannot read or write == Analphabet ~ Illiterate; Analphabetin; ~ Illiterate person; Illiterat ~; Analphabetismus ~
 Verschmiert beim Schreiben die Tinte, etwa jeder Zehnte ~ Smudges the ink when writing, about one in ten == Linkshänder ~ Left-hander; Linkshänderin ~; ~ Left-handed; ~ Lefty
-Sitzt auch am Sonntag im Büro und kann nicht abschalten ~ Is at the office even on Sundays, cannot switch off == Workaholic; Arbeitssüchtiger; Workaholiker
-Findet sich selbst großartig und braucht Bewunderung ~ Thinks they are wonderful and needs admiration == Narzisst ~ Narcissist; Narzisstin; ~ Egomaniac; Egozentriker
+Sitzt auch am Sonntag im Büro und kann nicht abschalten ~ Is at the office even on Sundays, cannot switch off == Workaholic; Arbeitssüchtiger; Workaholiker; Arbeitstier ~; Arbeitssüchtig ~
+Findet sich selbst großartig und braucht Bewunderung ~ Thinks they are wonderful and needs admiration == Narzisst ~ Narcissist; Narzisstin; ~ Egomaniac; Egozentriker; Egomane ~; Egoist ~; Narzisstisch ~; Selbstverliebt ~
 Kann rechts und links gleich gut benutzen ~ Uses both hands equally well == Beidhänder ~ Ambidextrous; Beidhändig; Ambidexter; Beidhänderin
 Haut, Haare und Augen ohne Farbstoff ~ Skin, hair and eyes without pigment == Albino; Mensch mit Albinismus ~; ~ Person with albinism; Albinismus ~; ~ Albinism
 Sieht überall das Schlechte kommen ~ Always expects the worst == Pessimist; Pessimistin; Schwarzseher; Schwarzmaler
@@ -253,16 +253,16 @@ Achillessehne ~ Achilles tendon == b
 
 T m-phobia-senses | Körper und Gefühl: Wie nennt man das? | Body and feelings: what is it called?
 Müdigkeit nach einem Langstreckenflug ~ Tiredness after a long-haul flight == Jetlag ~ Jet lag
-Tut am Tag nach dem Sport bei jedem Schritt weh ~ Hurts with every step the day after sport == Muskelkater ~ Muscle soreness; ~ Soreness; ~ DOMS; ~ Sore muscles
+Tut am Tag nach dem Sport bei jedem Schritt weh ~ Hurts with every step the day after sport == Muskelkater ~ Muscle soreness; ~ Soreness; ~ DOMS; ~ Sore muscles; Muskelschmerzen ~
 Kopfweh und Übelkeit nach zu viel Alkohol ~ Headache and nausea after too much alcohol == Kater ~ Hangover; Katerstimmung
-Kribbeln, wenn ein Bein abgedrückt war ~ Tingling when your leg has been squashed == Eingeschlafener Fuß ~ Pins and needles; Ameisenlaufen ~; ~ Numbness; Eingeschlafenes Bein; Taubheit
+Kribbeln, wenn ein Bein abgedrückt war ~ Tingling when your leg has been squashed == Eingeschlafener Fuß ~ Pins and needles; Ameisenlaufen ~; ~ Numbness; Eingeschlafenes Bein; Taubheit; Parästhesie ~; Einschlafen ~
 Rote, heiße Haut nach einem Tag am Strand ~ Red, hot skin after a day at the beach == Sonnenbrand ~ Sunburn
 Panik im Aufzug (umgangssprachlich) ~ Fear of tight spaces == Platzangst ~ Claustrophobia; Klaustrophobie; Raumangst
 Stundenlang wach im Bett, Nacht für Nacht ~ Lying awake night after night == Schlaflosigkeit ~ Insomnia; Schlafstörung ~; ~ Sleeplessness; Insomnie; Schlafstörungen
 Zittern vor Kälte bei steigendem Fieber ~ Shivering as a fever rises == Schüttelfrost ~ Chills; Frösteln ~; ~ Shivers; ~ The shivers; ~ The chills
 Juckende Beule nach einer Sommernacht am See ~ Itchy bump after a summer night by the lake == Mückenstich ~ Mosquito bite; Gelsenstich ~; ~ Insect bite; Insektenstich ~; ~ Midge bite; Stich ~; ~ Bite; Gelsentippel; Bremsenstich ~; ~ Horsefly bite
 Drehgefühl auf dem hohen Turm ~ Dizzy, spinning feeling on a high tower == Schwindel ~ Vertigo; Höhenschwindel ~; ~ Dizziness; Höhenangst ~; ~ Fear of heights; Akrophobie ~; ~ Acrophobia
-Übelkeit im Auto oder auf dem Schiff ~ Feeling queasy in a car or on a boat == Reisekrankheit ~ Travel sickness; Seekrankheit ~; ~ Motion sickness; Reiseübelkeit ~; ~ Seasickness; ~ Car sickness; Seekrank ~; ~ Carsickness
+Übelkeit im Auto oder auf dem Schiff ~ Feeling queasy in a car or on a boat == Reisekrankheit ~ Travel sickness; Seekrankheit ~; ~ Motion sickness; Reiseübelkeit ~; ~ Seasickness; ~ Car sickness; Seekrank ~; ~ Carsickness; Kinetose ~
 
 F m-body-odd | Der menschliche Körper: Stimmt das? | The human body: is it true?
 Kinder haben weniger Zähne als Erwachsene ~ Children have fewer teeth than adults == + ## 20 / 32
@@ -500,15 +500,15 @@ Mitglieder der Vereinten Nationen ~ Members of the United Nations # 193
 
 T m-shape-objects | Welche Form hat das? | What shape is it?
 Bienenwabe (eine Zelle) ~ Cell of a honeycomb == Sechseck ~ Hexagon; sechseckig ~; ~ hexagonal
-Stoppschild ~ Stop sign == Achteck ~ Octagon; Oktogon; achteckig ~; ~ octagonal
+Stoppschild ~ Stop sign == Achteck ~ Octagon; Oktogon; achteckig ~; ~ octagonal; Oktagon ~
 Vorfahrt-gewähren-Schild ~ Give-way sign == Dreieck ~ Triangle; dreieckig ~; ~ triangular
-Konservendose ~ Tin can == Zylinder ~ Cylinder
-Globus ~ Globe == Kugel ~ Sphere; ~ Ball; rund ~; ~ round
-Partyhut ~ Party hat == Kegel ~ Cone
+Konservendose ~ Tin can == Zylinder ~ Cylinder; zylindrisch ~; Walze ~
+Globus ~ Globe == Kugel ~ Sphere; ~ Ball; rund ~; ~ round; Sphäre ~; kugelförmig ~
+Partyhut ~ Party hat == Kegel ~ Cone; Konus ~; kegelförmig ~
 Toblerone == Prisma ~ Prism; Dreiecksprisma ~; ~ Triangular prism; Dreieck ~; ~ Triangle
 Umlaufbahn der Erde ~ Orbit of the Earth == Ellipse; elliptisch ~; ~ elliptical; Oval
 Donut ~ Doughnut == Torus; Ring
-Zuckerstück ~ Sugar lump == Würfel ~ Cube; Quader ~; ~ Cuboid
+Zuckerstück ~ Sugar lump == Würfel ~ Cube; Quader ~; ~ Cuboid; Kubus ~; würfelförmig ~
 US-Verteidigungsministerium von oben ~ US defence ministry seen from above == Fünfeck ~ Pentagon; fünfeckig ~; ~ pentagonal
 
 T m-symbols | Wie heißt das Zeichen? | What is the symbol called?
@@ -832,7 +832,7 @@ T m-politics-terms | Politik: Welcher Begriff ist gemeint? | Politics: which ter
 Ein Einzelner herrscht mit Gewalt und ohne Kontrolle ~ One person rules by force, without checks == Diktatur ~ Dictatorship; Autokratie ~; ~ Autocracy; Diktator ~; ~ Dictator; Tyrannei ~; ~ Tyranny
 König oder Königin an der Spitze ~ A king or queen is head of state == Monarchie ~ Monarchy; Königreich ~; ~ Kingdom
 Kirche und Priester regieren den Staat ~ Priests govern the state == Theokratie ~ Theocracy; Gottesstaat
-Das Volk stimmt direkt über eine Frage ab ~ The people vote directly on a question == Referendum; Volksabstimmung ~; ~ Plebiscite; Volksentscheid; Volksbefragung
+Das Volk stimmt direkt über eine Frage ab ~ The people vote directly on a question == Referendum; Volksabstimmung ~; ~ Plebiscite; Volksentscheid; Volksbefragung; Plebiszit ~
 Zusammenschluss von Parteien zur Regierung ~ Parties join forces to govern == Koalition ~ Coalition; ~ Coalition government
 Parteien im Parlament, die nicht regieren ~ Parties in parliament that do not govern == Opposition
 Grundgesetz eines Staates ~ The basic law of a state == Verfassung ~ Constitution
@@ -969,7 +969,7 @@ T m-law-terms | Recht und Gericht: Was ist gemeint? | Law and court: what is it?
 Beweis, dass man zur Tatzeit woanders war ~ Proof you were elsewhere at the time of the crime == Alibi
 Geld, damit man bis zum Prozess freikommt ~ Money paid to be free until the trial == Kaution ~ Bail
 Hat die Tat gesehen und sagt vor Gericht aus ~ Saw the crime and speaks in court == Zeuge ~ Witness; Zeugin ~; ~ Eyewitness; Augenzeuge
-Zwölf Laien, die über Schuld entscheiden ~ Twelve ordinary people who decide guilt == Geschworene ~ Jury; ~ Jurors; Schöffen ~; ~ The jury; Geschworenengericht; Laienrichter
+Zwölf Laien, die über Schuld entscheiden ~ Twelve ordinary people who decide guilt == Geschworene ~ Jury; ~ Jurors; Schöffen ~; ~ The jury; Geschworenengericht; Laienrichter; Geschworener ~; Schöffe ~
 Lüge vor Gericht unter Eid ~ Lying in court under oath == Meineid ~ Perjury; Falschaussage ~; ~ False testimony
 Regelt schriftlich, wer nach dem Tod was bekommt ~ Your last wishes on paper == Testament ~ Will; ~ Last will; Letzter Wille
 Darum darf man einen Angreifer schlagen, ohne Strafe ~ Lets you hit an attacker without being punished == Notwehr ~ Self-defence; ~ Self defence; ~ Self-defense; Selbstverteidigung; Nothilfe
@@ -1490,10 +1490,10 @@ Leitet den Dreh und die Schauspieler ~ Leads the shoot and guides the actors == 
 Springt für den Star aus dem Fenster ~ Jumps out of the window for the star == Stuntman ~ Stunt performer; Stuntfrau ~; Stuntdouble ~; ~ Stunt double; Double; ~ Stuntwoman
 Schreibt die Dialoge und die Handlung ~ Writes the plot and the dialogue == Drehbuchautor ~ Screenwriter; Autor ~; ~ Writer; Drehbuchautorin ~; ~ Scriptwriter; Drehbuch
 Besorgt das Geld und die Leute ~ Gets the money and the people together == Produzent ~ Producer; Produzentin
-Setzt aus stundenlangem Material den Film zusammen ~ Turns hours of footage into one film == Cutter ~ Editor; Cutterin ~; ~ Film editor; Schnitt; Schnittmeister
+Setzt aus stundenlangem Material den Film zusammen ~ Turns hours of footage into one film == Cutter ~ Editor; Cutterin ~; ~ Film editor; Schnitt; Schnittmeister; Filmeditor ~; Filmeditorin ~
 Läuft im Hintergrund durchs Bild ~ Walks past in the background == Statist ~ Extra; Komparse ~; ~ Background actor; Statistin; Komparsin
 Leiht dem Star in der eigenen Sprache die Stimme ~ Lends the star a voice in another language == Synchronsprecher ~ Voice actor; Sprecher; Synchronsprecherin ~; ~ Dubbing artist; Synchronstimme ~; ~ Voice artist
-Nimmt die Bilder auf ~ Films the pictures == Kameramann ~ Camera operator; Kamerafrau ~; ~ Cameraman; ~ Cinematographer; ~ Camerawoman; Kamera
+Nimmt die Bilder auf ~ Films the pictures == Kameramann ~ Camera operator; Kamerafrau ~; ~ Cameraman; ~ Cinematographer; ~ Camerawoman; Kamera; Kameraführung ~; Bildgestalter ~
 Vertont Schritte mit Schuhen und Hufe mit Kokosnüssen ~ Makes hooves with coconuts and steps with shoes == Geräuschemacher ~ Foley artist; ~ Foley; Foley Artist ~; ~ Sound effects artist; Tontechniker ~; ~ Sound engineer
 Sucht aus, wer die Rolle bekommt (Fachwort) ~ The search for the right actors (one word) == Casting; Besetzung; Vorsprechen ~; ~ Audition; Casting-Direktor ~; ~ Casting director
 Chef über alle Lampen und Scheinwerfer ~ Head of the lighting crew == Oberbeleuchter ~ Gaffer; Beleuchter ~; ~ Lighting technician

@@ -823,6 +823,7 @@
   }
 
   const WORDS = window.C11Words || {}, ONLY = Object.fromEntries(['de', 'en'].map(k => [k, new Set([...(WORDS[k] || []), ...(WORDS.nat || [])])])); // words of one language, not shown in the other
+  const BOTH = new Set(WORDS.both || []); // "Taxidermist": English word, but good German as well
   /* every answer that counts for option i, in the language on screen (other languages and typos are accepted on top) */
   function acceptedList(card, i) {
     const o = card.o[i];
@@ -830,7 +831,8 @@
     if (card.type === 'text') {
       const n = CODES.indexOf(S.lang), own = n < 2, first = o[1][0], other = Array.isArray(first) ? String(first[1 - n] ?? '').toLowerCase() : '', foreign = own ? ONLY[n ? 'de' : 'en'] : null;
       const rest = o[1].slice(1, card.k ? card.k[i] + (own ? 0 : 1e3) : undefined).map(a => (Array.isArray(a) ? a[n] : own && a.toLowerCase() !== other && !foreign.has(a.toLowerCase()) ? a : ''));
-      return uniq([tx(first), ...rest]);
+      const also = n ? [] : o[1].slice(0, card.k ? card.k[i] : undefined).flat().filter(a => a && BOTH.has(a.toLowerCase()));
+      return uniq([tx(first), ...also, ...rest]);
     }
     if (card.type === 'choice') {
       return uniq([].concat(o[1]).flatMap(k => { const ch = card.ch.find(x => x[0] === k), x = (ch[5] || {})[S.lang]; if (x) return x; const n = S.lang === 'de' ? 1 : 2; return [ch[n], ...(ch[4] || []).filter(a => !ONLY[n === 1 ? 'en' : 'de'].has(a.toLowerCase()))]; }));

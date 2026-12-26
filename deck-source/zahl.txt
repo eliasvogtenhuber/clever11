@@ -221,15 +221,15 @@ Mitglieder der Vereinten Nationen|Members of the United Nations|Miembros de las 
 
 T shape-objects e | Welche Form hat das?|What shape is it?|¿Qué forma tiene?|Quelle est sa forme ?|Che forma ha?|Que forma tem?
 Bienenwabe (eine Zelle)|Cell of a honeycomb|Celda de un panal|Alvéole de ruche|Cella di un favo|Célula de um favo de mel == Sechseck|Hexagon|Hexágono|Hexagone|Esagono|Hexágono ; Hexagon ; sechseckig ~ hexagonal
-Stoppschild|Stop sign|Señal de stop|Panneau stop|Segnale di stop|Placa de pare == Achteck|Octagon|Octógono|Octogone|Ottagono|Octógono ; Oktogon ; achteckig ~ octagonal
+Stoppschild|Stop sign|Señal de stop|Panneau stop|Segnale di stop|Placa de pare == Achteck|Octagon|Octógono|Octogone|Ottagono|Octógono ; Oktogon ; achteckig ~ octagonal ; Oktagon ~
 Vorfahrt-gewähren-Schild|Give-way sign|Señal de ceda el paso|Panneau « cédez le passage »|Segnale di dare precedenza|Placa “dê a preferência” == Dreieck|Triangle|Triángulo|Triangle|Triangolo|Triângulo ; dreieckig ~ triangular
-Konservendose|Tin can|Lata de conservas|Boîte de conserve|Scatoletta|Lata de conserva == Zylinder|Cylinder|Cilindro|Cylindre|Cilindro|Cilindro
-Globus|Globe|Globo terráqueo|Globe terrestre|Mappamondo|Globo terrestre == Kugel|Sphere|Esfera|Sphère|Sfera|Esfera ; ~ Ball ; es:Bola ; fr:Boule ; it:Palla ; pt:Bola ; rund ~ round
-Partyhut|Party hat|Gorro de cumpleaños|Chapeau de fête|Cappellino di compleanno|Chapéu de aniversário == Kegel|Cone|Cono|Cône|Cono|Cone
+Konservendose|Tin can|Lata de conservas|Boîte de conserve|Scatoletta|Lata de conserva == Zylinder|Cylinder|Cilindro|Cylindre|Cilindro|Cilindro ; zylindrisch ~ ; Walze ~
+Globus|Globe|Globo terráqueo|Globe terrestre|Mappamondo|Globo terrestre == Kugel|Sphere|Esfera|Sphère|Sfera|Esfera ; ~ Ball ; es:Bola ; fr:Boule ; it:Palla ; pt:Bola ; rund ~ round ; Sphäre ~ ; kugelförmig ~
+Partyhut|Party hat|Gorro de cumpleaños|Chapeau de fête|Cappellino di compleanno|Chapéu de aniversário == Kegel|Cone|Cono|Cône|Cono|Cone ; Konus ~ ; kegelförmig ~
 Toblerone == Prisma|Prism|Prisma|Prisme|Prisma|Prisma ; Dreiecksprisma ~ Triangular prism ; Dreieck ~ Triangle ; es:Triángulo ; fr:Triangle ; it:Triangolo ; pt:Triângulo
 Umlaufbahn der Erde|Orbit of the Earth|Órbita de la Tierra|Orbite de la Terre|Orbita della Terra|Órbita da Terra == Ellipse|Ellipse|Elipse|Ellipse|Ellisse|Elipse ; elliptisch ~ elliptical ; Oval
 Donut|Doughnut|Dónut|Donut|Ciambella|Donut == Torus|Torus|Toro|Tore|Toro|Toro ; Ring ; es:Anillo ; fr:Anneau ; it:Anello ; pt:Anel
-Zuckerstück|Sugar lump|Terrón de azúcar|Morceau de sucre|Zolletta di zucchero|Torrão de açúcar == Würfel|Cube|Cubo|Cube|Cubo|Cubo ; Quader ~ Cuboid
+Zuckerstück|Sugar lump|Terrón de azúcar|Morceau de sucre|Zolletta di zucchero|Torrão de açúcar == Würfel|Cube|Cubo|Cube|Cubo|Cubo ; Quader ~ Cuboid ; Kubus ~ ; würfelförmig ~
 US-Verteidigungsministerium von oben|US defence ministry seen from above|Ministerio de Defensa de EE. UU. desde arriba|Ministère américain de la Défense, vu d’en haut|Ministero della Difesa USA dall’alto|Ministério da Defesa dos EUA visto de cima == Fünfeck|Pentagon|Pentágono|Pentagone|Pentagono|Pentágono ; Pentagon ; fünfeckig ~ pentagonal
 
 T symbols | Wie heißt das Zeichen?|What is the symbol called?|¿Cómo se llama el signo?|Comment s’appelle ce signe ?|Come si chiama il simbolo?|Como se chama o sinal?

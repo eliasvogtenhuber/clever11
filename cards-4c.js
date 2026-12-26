@@ -502,7 +502,7 @@ T m-theatre-terms | Theater und Bühne: Was ist gemeint? | Theatre and stage: wh
 Allererste Aufführung ~ The very first performance == Premiere; Uraufführung ~; ~ Opening night; Erstaufführung ~; ~ First night
 Flüstert vergessenen Text zu ~ Whispers forgotten lines == Souffleur ~ Prompter; Souffleuse ~; ~ Prompt; Einsager
 Leitet die Proben und gibt Anweisungen ~ Runs rehearsals and tells actors what to do == Regisseur ~ Stage director; Regie ~; ~ Director; Regisseurin
-Extra-Lied, wenn das Publikum nicht aufhört ~ Extra song when the audience won’t stop clapping == Zugabe ~ Encore
+Extra-Lied, wenn das Publikum nicht aufhört ~ Extra song when the audience won’t stop clapping == Zugabe ~ Encore; Dacapo ~; Da capo ~
 Nervosität vor dem Auftritt ~ Shaking knees before the show == Lampenfieber ~ Stage fright; ~ Performance anxiety
 „Hals- und Beinbruch!“ wünscht man, das heißt … ~ “Break a leg!” means … == Viel Glück ~ Good luck; Glück ~; ~ Luck; Viel Erfolg
 Kleine Rolle ohne Text, in der Menge ~ Person in the crowd with no lines == Statist ~ Extra; Komparse ~; ~ Background actor; Statistin
@@ -1647,7 +1647,7 @@ Liegt im Kofferraum, falls ein Reifen platzt ~ For when you have a flat == Reser
 Lässt das Gemisch im Benzinmotor explodieren ~ Ignites the mixture in a petrol engine == Zündkerze ~ Spark plug; Zündkerzen ~; ~ Spark plugs
 Zeigt, was hinter dem Auto los ist ~ Shows what is going on behind you == Rückspiegel ~ Rear-view mirror; Rückfahrkamera ~; ~ Reversing camera; Spiegel ~; ~ Mirror; Seitenspiegel ~; ~ Wing mirror; ~ Backup camera; Außenspiegel ~; ~ Side mirror; ~ Rearview mirror
 Schnallt Fahrgäste fest ~ Click! Holds everyone in place == Sicherheitsgurt ~ Seat belt; Gurt ~; ~ Belt; Anschnallgurt ~; ~ Safety belt
-Zeigt, wie weit das Auto schon gefahren ist ~ Shows how far the car has ever been driven == Kilometerzähler ~ Odometer; Tacho ~; ~ Mileometer; Tachometer ~; ~ Milometer; Wegstreckenzähler; ~ Mileage counter
+Zeigt, wie weit das Auto schon gefahren ist ~ Shows how far the car has ever been driven == Kilometerzähler ~ Odometer; Tacho ~; ~ Mileometer; Tachometer ~; ~ Milometer; Wegstreckenzähler; ~ Mileage counter; Hodometer ~
 
 T m-vehicle-clue | Welches Verkehrsmittel ist gemeint? | Which means of transport is it?
 Schwarzes Boot in Venedig ~ Black boat in Venice == Gondel ~ Gondola
@@ -2416,15 +2416,15 @@ Matratze, Kissen, Decke ~ Mattress, pillow, duvet == Bett ~ Bed; Sofa ~; Schlafs
 Zifferblatt, Zeiger, Lederriemen ~ Dial, hands, leather strap == Armbanduhr ~ Wristwatch; Uhr ~; ~ Watch
 
 T m-jobs-clue | Welcher Beruf ist gemeint? | Which job is it?
-Kümmert sich um Bienenvölker und Honig ~ Looks after bee colonies and honey == Imker ~ Beekeeper; Bienenzüchter ~; ~ Apiarist; Imkerin
+Kümmert sich um Bienenvölker und Honig ~ Looks after bee colonies and honey == Imker ~ Beekeeper; Bienenzüchter ~; ~ Apiarist; Imkerin; Bienenwirt ~; Zeidler ~
 Empfiehlt im Restaurant den passenden Wein ~ Recommends the right wine in a restaurant == Sommelier; Weinkellner ~; ~ Wine waiter; Sommelière
-Kehrt Kamine und soll Glück bringen ~ Cleans flues and is said to bring luck == Schornsteinfeger ~ Chimney sweep; Rauchfangkehrer; Kaminkehrer; Kaminfeger
-Hilft Babys auf die Welt ~ Helps babies into the world == Hebamme ~ Midwife; Geburtshelfer ~; ~ Obstetrician; Frauenarzt ~; ~ Gynaecologist; ~ Doula
-Übersetzt mündlich, oft gleichzeitig ~ Translates out loud, often at the same time == Dolmetscher ~ Interpreter; Dolmetscherin ~; ~ Translator; Übersetzer
+Kehrt Kamine und soll Glück bringen ~ Cleans flues and is said to bring luck == Schornsteinfeger ~ Chimney sweep; Rauchfangkehrer; Kaminkehrer; Kaminfeger; Schlotfeger ~; Essenkehrer ~; Schornsteinfegerin ~; Rauchfangkehrerin ~
+Hilft Babys auf die Welt ~ Helps babies into the world == Hebamme ~ Midwife; Geburtshelfer ~; ~ Obstetrician; Frauenarzt ~; ~ Gynaecologist; ~ Doula; Geburtshelferin ~; Entbindungspfleger ~; Frauenärztin ~; Gynäkologe ~; Gynäkologin ~
+Übersetzt mündlich, oft gleichzeitig ~ Translates out loud, often at the same time == Dolmetscher ~ Interpreter; Dolmetscherin ~; ~ Translator; Übersetzer; Dolmetsch ~; Simultandolmetscher ~; Übersetzerin ~
 Fällt vom Dach, damit es der Star nicht muss ~ Falls off roofs so the star doesn’t have to == Stuntman ~ Stunt double; Stuntdouble ~; Stuntwoman ~; Double ~; ~ Stunt performer
-Beurkundet Hauskauf und Testament ~ Certifies house sales and wills in much of Europe == Notar ~ Notary; Notarin ~; ~ Notary public; ~ Solicitor; ~ Lawyer; Anwalt
+Beurkundet Hauskauf und Testament ~ Certifies house sales and wills in much of Europe == Notar ~ Notary; Notarin ~; ~ Notary public; ~ Solicitor; ~ Lawyer; Anwalt; Rechtsanwalt ~; Notariat ~
 Macht hinter der Bar Herzen in den Milchschaum ~ Draws hearts in your cappuccino foam == Barista
 Beschlägt Pferde mit Eisen ~ Fits iron shoes on horses == Hufschmied ~ Farrier; Schmied ~; ~ Blacksmith; Hufschmiedin ~; ~ Smith
-Leitet Starts und Landungen vom Tower aus ~ Guides take-offs and landings from the tower == Fluglotse ~ Air traffic controller; Lotse ~; ~ Air-traffic controller; ~ Controller; Fluglotsin
-Macht tote Füchse fürs Museum haltbar ~ Makes dead foxes last for the museum == Tierpräparator ~ Taxidermist; Präparator
+Leitet Starts und Landungen vom Tower aus ~ Guides take-offs and landings from the tower == Fluglotse ~ Air traffic controller; Lotse ~; ~ Air-traffic controller; ~ Controller; Fluglotsin; Flugverkehrsleiter ~; Towerlotse ~; Flugsicherung ~
+Macht tote Füchse fürs Museum haltbar ~ Makes dead foxes last for the museum == Tierpräparator ~ Taxidermist; Präparator; Taxidermistin ~; Tierpräparatorin ~; Präparatorin ~; Tierausstopfer ~; Ausstopfer ~; Dermoplastiker ~
 `);

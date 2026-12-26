@@ -767,9 +767,9 @@ Fächerförmige Flussmündung ~ Fan-shaped river mouth == Delta; Flussdelta ~; ~
 Trennt Nord- und Südhalbkugel ~ Divides the northern and southern hemispheres == Äquator ~ Equator
 Inselgruppe ~ Group of islands == Archipel ~ Archipelago
 Boden in Sibirien, der nie ganz auftaut ~ Ground in Siberia that never fully thaws == Permafrost; Dauerfrostboden; Permafrostboden
-Fließt ganz langsam durchs Gebirge und schmilzt weg ~ Flows very slowly down mountains and is melting away == Gletscher ~ Glacier
+Fließt ganz langsam durchs Gebirge und schmilzt weg ~ Flows very slowly down mountains and is melting away == Gletscher ~ Glacier; Ferner ~; Kees ~
 Land, das an drei Seiten vom Meer umgeben ist ~ Land with the sea on three sides == Halbinsel ~ Peninsula
-Täglicher Wechsel des Meeresspiegels ~ Daily rise and fall of the sea == Gezeiten ~ Tides; Tide; Ebbe und Flut ~; ~ High and low tide
+Täglicher Wechsel des Meeresspiegels ~ Daily rise and fall of the sea == Gezeiten ~ Tides; Tide; Ebbe und Flut ~; ~ High and low tide; Tiden ~
 
 T m-geo-terms-2 | Naturphänomene: Was ist gemeint? | Natural phenomena: what is it?
 Riesenwelle nach einem Seebeben ~ Giant wave after an undersea earthquake == Tsunami
@@ -1437,10 +1437,10 @@ Trägt einen Panzer und rollt sich zur Kugel ~ Wears armour and rolls into a bal
 Zieht zu Hunderttausenden durch die Serengeti ~ Migrates across the Serengeti in huge herds == Gnu ~ Wildebeest
 Schwarz-weiß, verspritzt zur Abwehr ein übles Sekret ~ Black and white, sprays a foul liquid in defence == Stinktier ~ Skunk
 Klingt nachts, als würde es lachen ~ Its call sounds like laughter == Hyäne ~ Hyena
-Wird wegen seines Horns gewildert ~ Poached for its horn == Nashorn ~ Rhinoceros; Rhino; Breitmaulnashorn ~; ~ White rhino
+Wird wegen seines Horns gewildert ~ Poached for its horn == Nashorn ~ Rhinoceros; Rhino; Breitmaulnashorn ~; ~ White rhino; Rhinozeros ~
 Blind, faltig, lebt in Kolonien unter der Erde ~ Blind, wrinkly, lives in underground colonies == Nacktmull ~ Naked mole-rat; Nacktmulle
 Stellt sich bei Gefahr tot ~ Plays dead when in danger == Opossum; Possum; Beutelratte
-Steht oft aufrecht Wache, bekannt durch Timon ~ Stands guard upright, known from Timon == Erdmännchen ~ Meerkat; ~ Suricate
+Steht oft aufrecht Wache, bekannt durch Timon ~ Stands guard upright, known from Timon == Erdmännchen ~ Meerkat; ~ Suricate; Surikate ~; Surikat ~
 Punxsutawney Phil ist eines ~ Punxsutawney Phil is one == Murmeltier ~ Groundhog; Waldmurmeltier ~; ~ Marmot; ~ Woodchuck
 
 T m-animal-clue-2 | Welches Tier ist gemeint? | Which animal is it?
@@ -1463,7 +1463,7 @@ Friedlicher Riese, Vorbild der Meerjungfrauen ~ Gentle giant once taken for a me
 Lähmt Beute mit 600 Volt, lebt im Amazonas ~ Stuns prey with 600 volts in the Amazon == Zitteraal ~ Electric eel; ~ Eel; Aal
 Schwimmt zum Laichen flussaufwärts ~ Swims upriver to spawn == Lachs ~ Salmon
 Giftige Delikatesse in Japan (Fugu) ~ Poisonous delicacy in Japan (fugu) == Kugelfisch ~ Pufferfish; ~ Blowfish
-Besteht fast nur aus Wasser und hat Nesselfäden ~ Almost all water, with stinging tentacles == Qualle ~ Jellyfish
+Besteht fast nur aus Wasser und hat Nesselfäden ~ Almost all water, with stinging tentacles == Qualle ~ Jellyfish; Meduse ~
 Wohnt in fremden Schneckenhäusern ~ Lives in empty snail shells == Einsiedlerkrebs ~ Hermit crab; Krebs ~; ~ Crab
 Kopf in Form eines Werkzeugs ~ Shark with a tool-shaped head == Hammerhai ~ Hammerhead shark; ~ Hammerhead
 Kann verlorene Arme nachwachsen lassen und hat meist fünf ~ Usually has five arms and can regrow them == Seestern ~ Starfish; ~ Sea star
@@ -1472,8 +1472,8 @@ Baut Riffe und stirbt bei „Bleiche“ ~ Builds reefs and suffers from bleachin
 T m-small-animals | Welches kleine Tier ist gemeint? | Which small creature is it?
 Überträgt Borreliose ~ Spreads Lyme disease == Zecke ~ Tick; Holzbock
 Überträgt Malaria ~ Spreads malaria == Mücke ~ Mosquito; Stechmücke; Gelse; Moskito; Anophelesmücke ~; ~ Anopheles
-Leuchtet in Sommernächten ~ Glows on summer nights == Glühwürmchen ~ Firefly; Leuchtkäfer ~; ~ Glow-worm
-Roter Glücksbringer mit schwarzen Punkten ~ Red lucky charm with black dots == Marienkäfer ~ Ladybird; ~ Ladybug
+Leuchtet in Sommernächten ~ Glows on summer nights == Glühwürmchen ~ Firefly; Leuchtkäfer ~; ~ Glow-worm; Johanniskäfer ~; Johanniswürmchen ~
+Roter Glücksbringer mit schwarzen Punkten ~ Red lucky charm with black dots == Marienkäfer ~ Ladybird; ~ Ladybug; Glückskäfer ~; Siebenpunkt ~
 Springt weit und trinkt das Blut von Haustieren ~ Jumps far and drinks pets’ blood == Floh ~ Flea
 Frisst Holz und baut meterhohe Hügel ~ Eats wood and builds tall mounds == Termite
 Lockert als „Gärtner“ den Boden ~ Loosens the soil like a gardener == Regenwurm ~ Earthworm; Wurm ~; ~ Worm
@@ -1813,21 +1813,21 @@ Nach ihm heißen ein Pinguin und ein Meeresstrom ~ A penguin and an ocean curren
 Ihr Röntgenbild zeigte den Weg zur DNA-Doppelhelix ~ Her X-ray image led to the DNA double helix == Rosalind Franklin; Franklin
 
 T m-invention-clue | Welche Erfindung ist gemeint? | Which invention is it?
-Damit rettete Otis die Fahrgäste, als das Seil riss ~ Otis made it safe even if the cable snapped == Aufzug ~ Lift; Fahrstuhl ~; ~ Elevator
+Damit rettete Otis die Fahrgäste, als das Seil riss ~ Otis made it safe even if the cable snapped == Aufzug ~ Lift; Fahrstuhl ~; ~ Elevator; Personenaufzug ~
 Zeigt nach Norden, kam aus China ~ Points north, came from China == Kompass ~ Compass
 Sechs Punkte, mit den Fingern gelesen ~ Six dots read with the fingertips == Blindenschrift ~ Braille; Brailleschrift
-Hält Getränke dank Vakuum stundenlang heiß ~ Keeps drinks hot for hours thanks to a vacuum == Thermoskanne ~ Thermos flask; Thermosflasche ~; ~ Thermos; Isolierkanne ~; ~ Vacuum flask
-Zwei Zahnreihen und ein Schieber an der Hose ~ Two rows of teeth and a slider on your trousers == Reißverschluss ~ Zip; ~ Zipper
+Hält Getränke dank Vakuum stundenlang heiß ~ Keeps drinks hot for hours thanks to a vacuum == Thermoskanne ~ Thermos flask; Thermosflasche ~; ~ Thermos; Isolierkanne ~; ~ Vacuum flask; Isolierflasche ~
+Zwei Zahnreihen und ein Schieber an der Hose ~ Two rows of teeth and a slider on your trousers == Reißverschluss ~ Zip; ~ Zipper; Zipp ~; Zippverschluss ~
 Lässt sanft zur Erde schweben, schon Leonardo zeichnete einen ~ Lets you float to earth, already sketched by Leonardo == Fallschirm ~ Parachute
 Beschichtung, an der kein Ei kleben bleibt ~ Coating that no egg sticks to == Teflon; PTFE; Antihaftbeschichtung ~; ~ Non-stick coating
 Schwarz-weiße Streifen an der Kasse ~ Black-and-white stripes at the checkout == Strichcode ~ Barcode; EAN-Code
-Zwei Linsen auf der Nase ~ Two lenses on your nose == Brille ~ Glasses; ~ Spectacles
-Behälter aus Metall, der Öffner kam erst Jahrzehnte später ~ Metal container whose opener came decades later == Konservendose ~ Tin can; Dose ~; ~ Can; Konserve ~; ~ Tin
+Zwei Linsen auf der Nase ~ Two lenses on your nose == Brille ~ Glasses; ~ Spectacles; Augengläser ~; Augenglas ~
+Behälter aus Metall, der Öffner kam erst Jahrzehnte später ~ Metal container whose opener came decades later == Konservendose ~ Tin can; Dose ~; ~ Can; Konserve ~; ~ Tin; Büchse ~; Blechdose ~; Konservenbüchse ~; Konserven ~
 Zündet durch Reiben, in kleiner Schachtel ~ Lights when struck, sold in small boxes == Streichholz ~ Match; Zündholz ~; ~ Matches; Streichhölzer
 
 T m-physics-terms | Physik: Welcher Begriff ist gemeint? | Physics: which term is it?
-Lässt den Apfel vom Baum fallen ~ Makes the apple fall from the tree == Schwerkraft ~ Gravity; Gravitation ~; Erdanziehung
-Bremst den Schlitten auf dem Asphalt ~ Stops a sledge sliding on asphalt == Reibung ~ Friction
+Lässt den Apfel vom Baum fallen ~ Makes the apple fall from the tree == Schwerkraft ~ Gravity; Gravitation ~; Erdanziehung; Gravitationskraft ~; Anziehungskraft ~; Erdanziehungskraft ~
+Bremst den Schlitten auf dem Asphalt ~ Stops a sledge sliding on asphalt == Reibung ~ Friction; Friktion ~; Reibungskraft ~
 Der Schall kommt vom Berg zurück ~ Sound bouncing back from the mountain == Echo; Widerhall
 Gasförmiges wird flüssig, z. B. am Badspiegel ~ Gas turns liquid, as on a bathroom mirror == Kondensation ~ Condensation; Kondensieren
 Fest wird direkt gasförmig ~ Solid turns straight into gas == Sublimation; Sublimieren
@@ -2412,10 +2412,10 @@ T m-doctors | Was behandelt diese Fachärztin bzw. dieser Facharzt vor allem? | 
 Dermatologe ~ Dermatologist == Haut ~ Skin; Hautkrankheiten ~; ~ Skin diseases
 Kardiologe ~ Cardiologist == Herz ~ Heart
 Ophthalmologe ~ Ophthalmologist == Augen ~ Eyes; Auge ~; ~ Eye
-Onkologe ~ Oncologist == Krebs ~ Cancer; Tumore ~; ~ Tumours; ~ Tumors
+Onkologe ~ Oncologist == Krebs ~ Cancer; Tumore ~; ~ Tumours; ~ Tumors; Tumoren ~; Krebserkrankungen ~; Tumorerkrankungen ~
 Nephrologe ~ Nephrologist == Nieren ~ Kidneys; Niere ~; ~ Kidney
 Hepatologe ~ Hepatologist == Leber ~ Liver
-Pädiater ~ Paediatrician == Kinder ~ Children; Kinderkrankheiten ~; ~ Kids; Babys ~; ~ Babies
+Pädiater ~ Paediatrician == Kinder ~ Children; Kinderkrankheiten ~; ~ Kids; Babys ~; ~ Babies; Säuglinge ~; Kleinkinder ~
 Neurologe ~ Neurologist == Nerven ~ Nerves; Nervensystem ~; ~ Nervous system; Gehirn ~; ~ Brain
 Geriater ~ Geriatrician == Alte Menschen ~ Elderly people; Senioren ~; ~ Old people; Alte ~; ~ Seniors
 Pneumologe ~ Pulmonologist == Lunge ~ Lungs; ~ Lung; Atemwege ~; ~ Airways
@@ -2423,7 +2423,7 @@ Veterinär ~ Veterinarian == Tiere ~ Animals
 
 T m-body-clue | Welcher Körperteil ist gemeint? | Which part of the body is it?
 Nach einem griechischen Helden benannt, über der Ferse ~ Named after a Greek hero, above the heel == Achillessehne ~ Achilles tendon; Achillesferse ~; ~ Achilles
-Hebt und senkt sich beim Atmen, zuckt bei Schluckauf ~ Muscle that moves with breathing and hiccups == Zwerchfell ~ Diaphragm
+Hebt und senkt sich beim Atmen, zuckt bei Schluckauf ~ Muscle that moves with breathing and hiccups == Zwerchfell ~ Diaphragm; Diaphragma ~
 Vibriert, wenn Schall ins Ohr dringt ~ Vibrates when sound enters the ear == Trommelfell ~ Eardrum
 Knubbel vorn am Hals, bei Männern gut zu sehen ~ Lump at the front of the neck, visible in men == Adamsapfel ~ Adam’s apple; Kehlkopf ~; ~ Larynx
 Andenken an die Zeit im Mutterleib ~ Reminder of the umbilical cord == Bauchnabel ~ Navel; Nabel ~; ~ Belly button
@@ -2431,6 +2431,6 @@ Kommen als letzte und müssen oft raus ~ Come in last and often have to come out
 Rest eines Schwanzes am Ende der Wirbelsäule ~ Very end of the spine, hurts if you fall on it == Steißbein ~ Tailbone; ~ Coccyx
 Scheibe im Knie, die beim Sport oft reißt ~ Cartilage in the knee, often torn in sport == Meniskus ~ Meniscus
 Farbiger Ring um die Pupille ~ Coloured ring around the pupil == Iris; Regenbogenhaut
-Muskel, auf dem man sitzt ~ The muscle you sit on == Gesäß ~ Buttocks; Po ~; ~ Bottom; Hintern ~; ~ Glutes; Gesäßmuskel ~; ~ Gluteus maximus; Popo ~; ~ Bum; Arsch ~; ~ Butt
+Muskel, auf dem man sitzt ~ The muscle you sit on == Gesäß ~ Buttocks; Po ~; ~ Bottom; Hintern ~; ~ Glutes; Gesäßmuskel ~; ~ Gluteus maximus; Popo ~; ~ Bum; Arsch ~; ~ Butt; Gluteus ~; Popsch ~; Hinterteil ~; Allerwertester ~
 Verbindet Mund und Magen ~ Connects the mouth and the stomach == Speiseröhre ~ Oesophagus; ~ Esophagus; ~ Gullet; Ösophagus
 `);

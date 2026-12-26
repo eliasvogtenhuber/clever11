@@ -136,12 +136,12 @@ Behandelt man mit Insulin ~ Treated with insulin == Diabetes; Zuckerkrankheit ~;
 „Schwarzer Tod“ des Mittelalters ~ “Black Death” of the Middle Ages == Pest ~ Plague; Beulenpest ~ Bubonic plague
 Fieber, übertragen durch die Anophelesmücke ~ Fever spread by Anopheles mosquitoes == Malaria; Sumpffieber ~
 Früher „Schwindsucht“ genannt ~ Once called “consumption” == Tuberkulose ~ Tuberculosis; TBC ~ TB
-Seit 1980 dank Impfung ausgerottet ~ Wiped out by vaccination since 1980 == Pocken ~ Smallpox; Blattern ~
+Seit 1980 dank Impfung ausgerottet ~ Wiped out by vaccination since 1980 == Pocken ~ Smallpox; Blattern ~; Variola ~
 Harnsäure-Kristalle in den Gelenken ~ Uric acid crystals in the joints == Gicht ~ Gout
 Zittern durch Dopaminmangel ~ Tremor from a lack of dopamine == Parkinson; Morbus Parkinson ~ Parkinson’s disease
 Der Darm verträgt kein Gluten ~ The gut can’t handle gluten == Zöliakie ~ Coeliac disease; ~ Celiac disease; Sprue
-Tödlich, übertragen durch den Biss kranker Tiere ~ Deadly, spread by the bite of sick animals == Tollwut ~ Rabies
-Haut und Augen werden gelb ~ Skin and eyes turn yellow == Gelbsucht ~ Jaundice; Hepatitis
+Tödlich, übertragen durch den Biss kranker Tiere ~ Deadly, spread by the bite of sick animals == Tollwut ~ Rabies; Lyssa ~
+Haut und Augen werden gelb ~ Skin and eyes turn yellow == Gelbsucht ~ Jaundice; Hepatitis; Ikterus ~
 
 R x-rank-organs | Ordne nach Gewicht beim Erwachsenen. | Order by weight in an adult. | 1 = am leichtesten | 1 = lightest
 Zirbeldrüse ~ Pineal gland # 0,1 g ~ 0.1 g
@@ -167,17 +167,17 @@ Epistaxis == Nasenbluten ~ Nosebleed
 Varizen ~ Varices == Krampfadern ~ Varicose veins
 Influenza == Grippe ~ Flu
 Singultus == Schluckauf ~ Hiccups; ~ Hiccup; Schnackerl ~
-Emesis == Erbrechen ~ Vomiting; Kotzen ~ Throwing up; Übergeben ~
+Emesis == Erbrechen ~ Vomiting; Kotzen ~ Throwing up; Übergeben ~; Brechen ~; Speiben ~; Erbrochenes ~
 
 T x-made-in-body | Wo im Körper wird das gebildet? | Where in the body is it made?
 Insulin == Bauchspeicheldrüse ~ Pancreas; Pankreas ~
-Adrenalin ~ Adrenaline == Nebennieren ~ Adrenal glands; Nebenniere ~ Adrenal gland
+Adrenalin ~ Adrenaline == Nebennieren ~ Adrenal glands; Nebenniere ~ Adrenal gland; Nebennierenmark ~
 Galle ~ Bile == Leber ~ Liver
 Pepsin == Magen ~ Stomach
 Melatonin == Zirbeldrüse ~ Pineal gland; Gehirn ~ Brain; Epiphyse ~
-Thyroxin ~ Thyroxine == Schilddrüse ~ Thyroid; ~ Thyroid gland
-Testosteron ~ Testosterone == Hoden ~ Testicles; ~ Testes
-Östrogen ~ Oestrogen == Eierstöcke ~ Ovaries; Eierstock ~ Ovary
+Thyroxin ~ Thyroxine == Schilddrüse ~ Thyroid; ~ Thyroid gland; Thyreoidea ~
+Testosteron ~ Testosterone == Hoden ~ Testicles; ~ Testes; Testikel ~
+Östrogen ~ Oestrogen == Eierstöcke ~ Ovaries; Eierstock ~ Ovary; Ovarien ~
 Wachstumshormon ~ Growth hormone == Hirnanhangdrüse ~ Pituitary gland; Hypophyse ~ Pituitary
 Urin ~ Urine == Nieren ~ Kidneys; Niere ~ Kidney
 Rote Blutkörperchen ~ Red blood cells == Knochenmark ~ Bone marrow; Knochen ~ Bones
