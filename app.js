@@ -761,11 +761,36 @@
   function sizeWheel() {
     const w = document.getElementById('wheel');
     if (!w) return;
-    const set = () => w.style.setProperty('--w', w.clientWidth + 'px');
+    const set = () => { w.style.setProperty('--w', w.clientWidth + 'px'); w.parentNode.style.position = w.clientHeight > innerHeight - 24 ? 'static' : ''; }; // a wheel taller than the window has to scroll along
     set();
-    if (!sizeWheel.ro) { sizeWheel.ro = new ResizeObserver(() => { const el = document.getElementById('wheel'); if (el) el.style.setProperty('--w', el.clientWidth + 'px'); }); }
-    sizeWheel.ro.disconnect(); sizeWheel.ro.observe(w);
+    if (!sizeWheel.ro) sizeWheel.ro = new ResizeObserver(() => sizeWheel.set());
+    sizeWheel.set = set; sizeWheel.ro.disconnect(); sizeWheel.ro.observe(w);
   }
+
+  /* Browser zoom on a computer (Ctrl and +): wheels and pictures are measured against the window's height, and that gets
+     smaller by zooming, so they would stay as they are. --z is the zoom and makes up for it. No browser says how far it is
+     zoomed, so it is worked out: the window's outer size stays the same, the inner one and the pixel ratio change. */
+  const ZOOMS = [.25, .3, 1 / 3, .5, 2 / 3, .75, .8, .9, 1, 1.1, 1.2, 1.25, 4 / 3, 1.5, 1.7, 1.75, 2, 2.4, 2.5, 3, 4, 5];
+  let ownPx = 0; // pixel ratio of the screen itself, without zoom
+  function fitZoom() {
+    let z = 1;
+    if (matchMedia('(hover:hover) and (pointer:fine)').matches && innerWidth && outerWidth) {
+      const px = devicePixelRatio, side = l => outerWidth - l * innerWidth, bars = l => outerHeight - l * innerHeight;
+      const full = l => side(l) > -8 && side(l) < 45; // the page is as wide as the window
+      if ('GestureEvent' in window) z = [.5, .75, .85, 1, 1.15, 1.25, 1.5, 1.75, 2, 2.5, 3].filter(full).pop() || 1; // Safari: the pixel ratio doesn't tell
+      else {
+        const usual = l => { const q = px / l * 4; return q > 3.95 && Math.abs(q - Math.round(q)) < q * .011; }; // screens have 100, 125, 150 % ...
+        const can = ZOOMS.filter(l => usual(l) && side(l) > -8 && side(l) < 600 && bars(l) > -8 && bars(l) < 180), hit = can.filter(full).pop() || (can.length ? 0 : ZOOMS.filter(full).pop());
+        if (hit) ownPx = px / hit;
+        else if (!ownPx) ownPx = px / (can.sort((a, b) => Math.abs(a - 1) - Math.abs(b - 1))[0] || 1); // a side bar is open
+        z = px / ownPx;
+      }
+      if (z > 1) z = Math.max(1, Math.min(z, outerHeight / innerHeight));
+    }
+    const root = document.documentElement; root.style.setProperty('--z', z.toFixed(3)); root.classList.toggle('zoomed', z > 1.05);
+    if (sizeWheel.set) sizeWheel.set();
+  }
+  fitZoom(); addEventListener('resize', fitZoom);
 
   const votesText = e => (e.y ? ` · ${t('jRes').replace('{y}', e.y[0]).replace('{n}', e.y[1])}` : '');
   /* everything that has happened on this card, the latest first; a tap opens an answer again */
